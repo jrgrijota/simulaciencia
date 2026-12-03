@@ -16,9 +16,9 @@ Amb la simulació de densitat descobriràs per què dos objectes de la mateixa m
 
 Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
 
-Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/densidad** i posa-hi el que diu «Prepara la simulació».
+Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/densidad** i posa-hi el que diu «Prepara la simulació». Prem «Deixa-la caure a l'aigua» (o la tecla S) per deixar caure la mostra a la cubeta, i el botó «?» per llegir què és la densitat.
 
-**Unitats.** El volum va en litres (L), la massa en quilograms (kg) i la densitat en quilograms per litre (kg/L). Un litre d’aigua té una massa d’1 kg.
+**Unitats.** El volum va en litres (L), la massa en quilograms (kg) i la densitat en quilograms per litre (kg/L). Un litre d’aigua té una massa d’1 kg. La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -34,7 +34,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). No passa res si no ho saps: 
 
 ## Activitat 1. Dos blocs de la mateixa mida
 
-**Prepara la simulació:** mode **Comparar**, **Mateix volum**, objecte A de **fusta**, objecte B de **ferro** i 1 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
+**Prepara la simulació:** mode **Comparar**, **Mateix volum**, mostra A **Fusta**, mostra B **Ferro** i 1 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
 
 **Prediu.** Els dos blocs ocupen el mateix: 1 L. Si els poses en una balança, cap a quin costat s’inclinarà? Per què ho creus?
 
@@ -42,7 +42,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). No passa res si no ho saps: 
 | --- |
 |  |
 
-**Observa.** Anota la massa de cada bloc. Després canvia el material de l’objecte B pels de la taula, sense tocar el volum.
+**Observa.** Anota la massa de cada bloc (és a «El que mesuren els aparells»). Després canvia el material de B al seu desplegable pels de la taula, sense tocar el volum.
 
 | Material | Volum (L) | Massa (kg) |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). No passa res si no ho saps: 
 | --- |
 |  |
 
-**Observa.** Mou el control lliscant «Volum de la mostra» i anota la massa per a cada volum. Calcula tu l’última columna: divideix la massa entre el volum.
+**Observa.** Mou el control lliscant «Volum» i anota la massa per a cada volum. Calcula tu l’última columna: divideix la massa entre el volum, i després compara-ho amb la densitat que escriu el tauler.
 
 | Volum V (L) | Massa m (kg) | m / V (kg/L) |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 
 **Prediu.** Abans de triar cada material a la simulació, escriu si creus que surarà o s’enfonsarà a l’aigua.
 
-**Observa.** Tria cada material al desplegable. Anota’n la densitat i el que diu la simulació sota la fórmula.
+**Observa.** Tria cada material a la fila «Material» i prem «Deixa-la caure a l'aigua». Anota’n la densitat i el que diu el rètol del tauler («SURA» o «S'ENFONSA»). Fixa’t també on queda el material al regle de sota.
 
 | Material | La meva predicció (sura / s’enfonsa) | Densitat (kg/L) | Què passa a l’aigua? |
 | --- | --- | --- | --- |
@@ -112,7 +112,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 **Explica.**
 
 1. Què tenen en comú els materials que suren? I els que s’enfonsen?
-2. Quin nombre separa els que suren dels que s’enfonsen? Per què creus que és justament aquest nombre? Pista: tria l’aigua al desplegable.
+2. Quin nombre separa els que suren dels que s’enfonsen? Per què creus que és justament aquest nombre? Pista: mira la línia blava del regle de sota i el rètol «aigua».
 
 | Les meves respostes |
 | --- |
@@ -121,7 +121,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 
 ## Activitat 4. Un quilo de suro i un quilo de plom
 
-**Prepara la simulació:** mode **Comparar**, **Mateixa massa**, objecte A de **suro**, objecte B de **plom** i 1 kg. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
+**Prepara la simulació:** mode **Comparar**, **Mateixa massa**, mostra A **Suro**, mostra B **Plom** i 1 kg. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
 
 **Prediu.** Tens 1 kg de suro i 1 kg de plom. Cap a on s’inclinarà la balança? Quin dels dos ocuparà més?
 
@@ -129,7 +129,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 | --- |
 |  |
 
-**Observa.** Anota el volum de cada bloc.
+**Observa.** Anota el volum de cada bloc (és a «El que mesuren els aparells»). Prem «Deixa-la caure a l'aigua» per veure què fa cadascun.
 
 | Material | Massa (kg) | Volum (L) |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 
 ## Activitat 5. Gel i aigua
 
-**Prepara la simulació:** mode **Comparar**, **Mateix volum**, objecte A de **gel**, objecte B d’**aigua** i 1 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
+**Prepara la simulació:** mode **Comparar**, **Mateix volum**, mostra A **Gel**, mostra B **Aigua** i 1 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
 
 **Prediu.** Què té més massa, 1 L de gel o 1 L d’aigua líquida? O tenen la mateixa?
 
@@ -173,7 +173,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 
 ## Activitat 6. Repte: un objecte de 15 kg que suri
 
-**Prepara la simulació:** mode **Un objecte**, material **Personalitzat**, massa de 15 kg i volum de 10 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
+**Prepara la simulació:** mode **Un objecte**, material **Personalitzat**, «Massa» de 15 kg i «Volum» de 10 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
 
 **Prediu.** Aquest objecte té una massa de 15 kg i ocupa 10 L. Surarà a l’aigua? Calcula’n la densitat abans de mirar.
 
@@ -181,7 +181,7 @@ El que has calculat a l’última columna és la **densitat** (ρ, la lletra gre
 | --- |
 |  |
 
-**Observa.** Comprova el teu càlcul a la simulació. Després, sense canviar la massa, mou el control lliscant del volum fins que l’objecte suri.
+**Observa.** Comprova el teu càlcul a la simulació. Després, sense canviar la massa, mou el control lliscant «Volum» fins que el rètol digui «SURA».
 
 | Quin és el volum més petit amb què sura? | Quina densitat té llavors? |
 | --- | --- |

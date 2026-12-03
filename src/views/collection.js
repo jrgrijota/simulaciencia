@@ -61,10 +61,8 @@ export function renderCollection(root, { courseId = null, topicId = null }) {
             </ol>
           </nav>
           <h1 class="mt-3 text-3xl font-extrabold leading-[1.1] text-balance text-[#0f172a] sm:text-4xl md:text-5xl lg:text-wrap">${info.h1}</h1>
-          <div class="mt-5 grid gap-3 lg:grid-cols-2 lg:gap-12">
-            ${info.text ? `<p class="text-lg leading-relaxed text-[#334155]">${info.text}</p>` : ''}
-            <p class="${info.text ? 'leading-relaxed text-[#475569] lg:pt-1' : 'text-lg leading-relaxed text-[#334155] lg:col-span-2 lg:columns-2 lg:gap-12'}">${info.intro}</p>
-          </div>
+          ${info.text ? `<p class="mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl">${info.text}</p>` : ''}
+          <p class="${info.text ? 'mt-3 leading-relaxed text-[#475569] lg:text-lg' : 'mt-5 text-lg leading-relaxed text-[#334155] lg:text-xl'}">${info.intro}</p>
           ${info.note ? `<p class="mt-3 text-sm text-[#64748b]">${info.note}</p>` : ''}
         </div>
       </section>

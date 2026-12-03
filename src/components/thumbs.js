@@ -315,7 +315,7 @@ export function thumbSvgMarkup(simId) {
   return `<svg viewBox="0 0 320 180" width="100%" height="100%" aria-hidden="true" focusable="false">${body}</svg>`;
 }
 
-// Capturas reales de las escenas (public/miniaturas/<id>.webp, 640 × 360). Las
+// Capturas reales de las escenas (public/miniaturas/<id>.webp, 800 × 450). Las
 // simulaciones que no tienen captura siguen con su esquema SVG.
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
@@ -325,6 +325,6 @@ const PHOTOS = new Set([
 
 export function thumbMarkup(simId) {
   if (PHOTOS.has(simId))
-    return `<img src="/miniaturas/${simId}.webp" alt="" width="640" height="360" loading="lazy" decoding="async" class="block h-full w-full object-cover" />`;
+    return `<img src="/miniaturas/${simId}.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="block h-full w-full object-cover" />`;
   return thumbSvgMarkup(simId);
 }

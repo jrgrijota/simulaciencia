@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-La simulació del principi d’Arquimedes deixa caure un bloc en un dipòsit i calcula a cada instant el seu pes, l’empenta i la força neta. A Catalunya el seu ús principal és a 4t d’ESO, on el currículum situa l’empenta i les forces en líquids i gasos, amb aplicació al bloc de 1r a 3r d’ESO per a l’estudi de les forces i de la seva resultant.
+La simulació del principi d’Arquimedes deixa caure un bloc (o Arquimedes mateix) en un dipòsit de vidre i calcula a cada instant el seu pes, l’empenta i la força neta. Al costat del dipòsit dibuixa les forces a escala i el líquid que desplaça el bloc. A Catalunya el seu ús principal és a 4t d’ESO, on el currículum situa l’empenta i les forces en líquids i gasos, amb aplicació al bloc de 1r a 3r d’ESO per a l’estudi de les forces i de la seva resultant.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,25 +12,36 @@ La simulació del principi d’Arquimedes deixa caure un bloc en un dipòsit i c
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
 | Coneixements previs | Densitat (ρ = m / V), pes (P = m · g), força com a magnitud amb direcció i sentit |
-| Accessibilitat | Tema fosc, clar i d’alt contrast (botó de la roda dentada) |
+| Accessibilitat | Quatre temes a «⚙» (SimulaCiencia, Fosc, Clar i Alt contrast), pantalla completa, teclat (S per deixar caure de nou, F per a les forces, fletxes amunt i avall per subjectar el bloc) i missatges que llegeixen els lectors de pantalla |
 
 ## Com funciona la simulació
 
-La simulació té dos modes, «Valors lliures» i «Materials reals», que es trien al tauler esquerre. En tots dos es veu el dipòsit amb el bloc i, a la seva esquerra, el percentatge submergit. Una escala vertical de densitats marca la del líquid i la del bloc. Sota el dipòsit apareixen les fórmules del pes i de l’empenta amb els nombres actuals.
+La pantalla és una escena amb tres parts: a l’esquerra, el dipòsit de vidre amb el bloc i, a sota, els comandaments; al centre, el paper amb les forces a escala; a la dreta, el tauler d’estat amb els càlculs. A sota hi ha una tira amb la regla de densitats. A la capçalera, el carril tria entre «Valors lliures», el mode inicial, i «Materials reals». Al costat hi ha «Deixa-la caure de nou», l’interruptor «Forces», el botó «?», «★ Reptes» i «⚙».
 
 | Mode | Què controla el docent | Què mostra |
 | --- | --- | --- |
-| Valors lliures | Massa (10–200 kg), Volum (50–150 L) i Densitat del líquid (0,50–13,60 kg/L, en passos de 0,01). Valors inicials: 50 kg, 100 L i 1,000 kg/L | La densitat del bloc que en resulta (de 0,07 a 4,00 kg/L), el pes, l’empenta, la força neta, el volum submergit i l’estat del sistema |
-| Materials reals | «Material del bloc»: suro (0,24), fusta (0,60), gel (0,917), plàstic (0,95), alumini (2,70), ferro (7,87), plom (11,34) i or (19,30 kg/L). «Líquid del dipòsit»: gasolina (0,740), etanol (0,789), oli (0,920), aigua dolça (1,000), aigua de mar (1,025), glicerina (1,261) i mercuri (13,534 kg/L) | El mateix, amb textures del material i del líquid. El volum queda fix en 100 L i la massa surt de m = ρ · V. Comença amb fusta en aigua dolça |
-| Botó «Diagrama de cos lliure» (en tots dos modes) | Mostrar o amagar el tauler dret | Fletxes de pes (vermella), empenta (blava) i força neta, amb llargada proporcional al valor; amb el bloc recolzat al fons, també la normal (violeta). Rètol «P > E», «P < E», «P = E» (en repòs; «P ≈ E» mentre oscil·la) o «P = E + N» i el càlcul «PAS A PAS» |
+| Valors lliures | «Massa del bloc» (10–200 kg, inicial 50 kg), «Volum del bloc» (50–150 L, inicial 100 L) i «Densitat del líquid» (0,50–13,60 kg/L, en passos de 0,01, inicial 1,00 kg/L) | Un cub massís que cau al líquid. La seva densitat surt de m / V i va de 0,07 a 4,00 kg/L. Amb els valors inicials el bloc sura |
+| Materials reals | Fila de blocs: «Suro» (0,24 kg/L), «Fusta» (0,60), «Gel» (0,917), «Plàstic» (0,95), «Alumini» (2,70), «Ferro» (7,87), «Plom» (11,34), «Or» (19,30) i «Arquimedes» (0,98). «Líquid del dipòsit»: «Gasolina» (0,740), «Etanol» (0,789), «Oli» (0,920), «Aigua dolça» (1,000), «Aigua de mar» (1,025), «Glicerina» (1,261) i «Mercuri» (13,534 kg/L) | El mateix, amb l’aspecte de cada material i de cada líquid. Els blocs fan sempre 100 L i la massa surt de m = ρ · V. Comença amb fusta en aigua dolça. En canviar de material el bloc es deixa caure de nou; en canviar de líquid, es mou des d’on és |
+| «Arquimedes» (a Materials reals) | «↑ Treu-lo de l'aigua» o «↓ Fica'l a l'aigua», i «↺ Omple fins a la vora» | Una figura de 70 L i 0,98 kg/L (68,6 kg) que salta a un dipòsit ple fins a la vora. L’aigua que vessa és el volum del seu cos que queda sota l’aigua. Aquí «Deixa-la caure de nou» se substitueix per aquests botons |
+| Interruptor «Forces» (en tots dos modes) | Encès en obrir; també amb la tecla F | Encès: el paper, les fletxes i els newtons. Apagat: el dipòsit creix, desapareixen el paper i els newtons i el tauler parla de densitats i de litres desplaçats. Està pensat per a 1r a 3r d’ESO i per començar sense càlculs |
 
-Tres elements sostenen l’explicació:
+Cinc elements sostenen l’explicació:
 
-- **Les fórmules amb nombres.** Sota el dipòsit es llegeix, per exemple, P = m·g = 50.0 × 9.8 = 490 N i E = Vsub·ρlíq·g = 50.0 × 1.00 × 9.8 = 490 N. Permeten comprovar el càlcul en veu alta.
-- **El volum submergit.** La targeta «Vol. submergit» i el percentatge al costat del dipòsit mostren quina part del bloc desplaça líquid. Quan sura, la fracció submergida coincideix amb ρbloc / ρlíquid. El nivell del líquid puja a mesura que el bloc s’enfonsa: és el volum desplaçat.
-- **El diagrama de cos lliure.** Les fletxes de P i E surten del centre del bloc. La força neta apareix a dalt en groc si apunta cap avall i en verd si apunta cap amunt.
+- **El tauler d’estat.** Un rètol diu què passa («CAU», «ENTRANT», «SURA», «S'ENFONSA», «AL FONS», «NI SURA NI S'ENFONSA», «EL SUBJECTES»; amb Arquimedes, també «FORA» i «A L'AIGUA!») al costat del percentatge submergit i una explicació en llenguatge planer. A sota, «Pes», «Empenta» (amb el seu càlcul, per exemple E = Vsub · ρlíq · g = 50,0 · 1,000 · 9,8), «Normal (fons)» o «Mà» quan existeixen i «Força neta» amb el seu comentari («P − E = 0 → quiet»). Quan el bloc queda quiet apareix un segell al dipòsit: «SURA!», «S'ENFONSA!» o «NI SURA NI S'ENFONSA!».
+- **El paper.** Amb la pestanya «Forces» es veuen, a escala, les fletxes de pes (vermella), empenta (blava) i normal (violeta) «sobre el bloc» i, al costat, «el líquid desplaçat»: un bloc de líquid amb els seus litres i el seu pes («50 L de líquid pesen 490 N»). A sota, «Empenta = pes del líquid desplaçat» i la força neta. Amb la pestanya «D'on surt l'empenta?» es veuen les forces del líquid sobre les cares del bloc: «dalt», «baix» i «costats: s'anul·len».
+- **La regla de densitats.** Una escala de 0 a 20 kg/L, comprimida a partir de 2 (rètol «escala comprimida»), amb els vuit materials, la densitat del bloc en una bombolla i la del líquid en una marca. El que queda a l’esquerra del líquid sura (verd) i el que queda a la dreta s’enfonsa (taronja).
+- **El nivell del líquid.** El dipòsit mesura 12 · 6,5 · 11 dm. Una línia contínua «amb bloc» i una altra discontínua «sense bloc» mostren quant puja el nivell en entrar el bloc: és el volum desplaçat repartit sobre la base.
+- **La mà.** Es pot agafar el bloc amb el ratolí, el dit o les fletxes del teclat (amb el focus al bloc; l’Espai el deixa anar). Mentre se subjecta, el tauler diu «EL SUBJECTES» i afegeix «Mà (cap amunt)» o «Mà (cap avall)» amb la força que cal. El botó «?» obre «Què diu el principi d'Arquimedes?», amb les tres fórmules (empenta, pes i «Sura quiet») i cinc idees clau.
 
-El desplegable «Monitoratge en temps real» és obert en començar. Conté sis targetes i el bloc «Estat del sistema». Aquest compara amb dues barres les dues densitats i escriu «Surant», «Enfonsant-se», «Al fons» o «Equilibri neutre»; aquest últim només quan les dues densitats coincideixen. El desplegable «Fórmules essencials» resumeix densitat, empenta, pes i la condició d’equilibri Vsub/V = ρbloc/ρlíquid. A la capçalera, «Descripció i regles ràpides» dona les tres regles de comparació de densitats.
+La caiguda va a càmera lenta perquè es vegi. Amb «Deixa-la caure de nou» (o la tecla S) el bloc torna a caure des de dalt.
+
+### Reptes i àlbum
+
+El botó «★ Reptes» obre cinc reptes: fer que un bloc suri amb més de la meitat fora del líquid; aconseguir un bloc que ni suri ni s’enfonsi; fer surar un bloc de ferro; trobar un líquid en què el gel s’enfonsi; i submergir un bloc que s’enfonsa per veure si l’empenta canvia amb la profunditat. A sota hi ha l’àlbum «Àlbum: alguna cosa que suri en…», amb set segells, un per líquid, que es guanyen en veure surar quiet un bloc en aquest líquid. Hi ha a més un segell secret, «Eureka!», que l’alumnat descobreix en provar el bloc «Arquimedes» (si no vols desvelar-ho, no ho esmentis). El que s’ha aconseguit es guarda només en aquest navegador, sense galetes, i «↺ Esborrar el que s'ha aconseguit» ho buida.
+
+### Arquimedes i el vessament
+
+Amb «Materials reals» i «Arquimedes», el dipòsit comença ple fins a la vora i la figura salta a l’aigua. Sura amb el 98 % del cos submergit (E = P = 672 N), i vessen uns 69–70 L d’aigua dolça, el volum del seu cos sota l’aigua (68,6 L). Amb «↑ Treu-lo de l'aigua», el tauler diu quants litres falten per omplir el dipòsit; «↺ Omple fins a la vora» el torna a omplir. En aigua de mar vessen uns 69 L i se submergeix el 96 %. En gasolina, que és menys densa que ell, s’enfonsa i vessen els seus 70 L sencers.
 
 ## Ús a cada curs
 
@@ -50,16 +61,17 @@ A Catalunya l’empenta i la pressió en fluids apareixen amb nom propi a 4t; el
 
 El currículum català no anomena el principi d’Arquimedes ni el de Pascal; formen part dels «efectes de les forces aplicades en líquids i gasos».
 
-**Objectius.** Enunciar el principi d’Arquimedes. Calcular l’empenta amb E = ρlíquid · g · Vsubmergit. Predir si un cos sura comparant la seva densitat amb la del líquid. Explicar quina fracció queda submergida quan sura.
+**Objectius.** Enunciar el principi d’Arquimedes. Calcular l’empenta amb E = ρlíquid · g · Vsubmergit. Predir si un cos sura comparant la seva densitat amb la del líquid. Explicar quina fracció queda submergida quan sura. Entendre d’on surt l’empenta.
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Valors lliures amb els valors inicials: 50 kg, 100 L i 1,000 kg/L. Preguntar per què el bloc s’atura a mitja altura. Llegir «Vol. submergit»: 50,0 L. Aquests 50 L d’aigua tenen 50 kg i pesen 490 N, igual que l’empenta. Enunciar el principi.
-2. Activar «Diagrama de cos lliure». Assenyalar P = 490,0 N i E = 490,0 N, amb fletxes iguals i el rètol «P = E». Surar és equilibri de forces, no absència de pes.
-3. Demanar una predicció i pujar la massa a 80 kg. El bloc baixa fins a 80,0 L submergits i E = P = 784 N. Obrir «Fórmules essencials» i llegir Vsub/V = ρbloc/ρlíquid: 0,80 / 1,00 = 80 %.
-4. Pujar la massa a 150 kg (ρ = 1,50 kg/L). El bloc s’enfonsa. Amb tot el volum dins, l’empenta arriba al màxim: 100 × 1,00 × 9,8 = 980 N, menor que P = 1470 N. En arribar al fons, el diagrama hi afegeix la normal: N = 1470 − 980 = 490 N, i el rètol passa a «P = E + N».
-5. Sense tocar la massa, portar «Densitat del líquid» a 2,00 kg/L. El bloc puja i sura amb 75,0 L submergits: 75 × 2,00 × 9,8 = 1470 N. L’empenta depèn del líquid, no del bloc.
-6. Passar a «Materials reals». El ferro s’enfonsa en aigua dolça i sura en mercuri amb uns 58,1 L submergits (7,87 / 13,534). Tancar amb el gel: 91,7 L submergits en aigua dolça i 89,5 L en aigua de mar. Relacionar-ho amb els icebergs i amb la línia de flotació dels vaixells.
+1. Valors lliures amb els valors inicials: 50 kg, 100 L i 1,00 kg/L. Preguntar per què el bloc s’atura a mitja altura. Llegir «50 % submergit» i els 50 L de líquid desplaçats. Aquests 50 L d’aigua tenen 50 kg i pesen 490 N, igual que l’empenta. Enunciar el principi amb el botó «?».
+2. Mirar el paper: «Pes» i «Empenta» valen 490 N, les fletxes són iguals i la força neta és «P − E = 0 → quiet». Surar és equilibri de forces, no absència de pes.
+3. Demanar una predicció i pujar «Massa del bloc» a 80 kg. El bloc baixa fins a desplaçar 80 L i E = P = 784 N. A la regla, la bombolla del bloc (0,80) queda sota el líquid (1,000): Vsub / V = ρbloc / ρlíq = 0,80 / 1,00 = 80 %.
+4. Pujar la massa a 150 kg (ρ = 1,50 kg/L). El bloc s’enfonsa. Amb tot el volum a dins, l’empenta arriba al màxim: 100 · 1,00 · 9,8 = 980 N, menor que P = 1470 N. En arribar al fons apareix «Normal (fons)»: N = 1470 − 980 = 490 N. El rètol passa a «AL FONS» i la força neta és «P − E − N = 0 → quiet al fons».
+5. Obrir la pestanya «D'on surt l'empenta?». Amb el bloc al fons, el líquid empeny cap avall a la cara de dalt amb uns 346 N i cap amunt a la de baix amb uns 1326 N. La diferència és l’empenta: 1326 − 346 = 980 N. Els costats s’anul·len. Més endins, les dues forces creixen igual i la diferència no canvia.
+6. Sense tocar la massa, portar «Densitat del líquid» a 2,00 kg/L. El bloc puja i sura amb 75 L desplaçats: 75 · 2,00 · 9,8 = 1470 N. L’empenta depèn del líquid, no del bloc.
+7. Passar a «Materials reals». El ferro s’enfonsa en aigua dolça i sura en mercuri amb uns 58 L desplaçats (7,87 / 13,534). Tancar amb el gel: 92 L submergits en aigua dolça i 89 L en aigua de mar (el tauler arrodoneix els litres a unitats a partir de 10 L). Relacionar-ho amb els icebergs i la línia de flotació dels vaixells.
 
 ### 1r a 3r d’ESO: l’empenta com a força i la resultant
 
@@ -75,18 +87,19 @@ A aquesta edat convé mantenir el càlcul senzill (P = m · g i restes de dues f
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Valors lliures amb els valors inicials i «Diagrama de cos lliure» activat. Presentar les dues forces: pes cap avall i empenta cap amunt. Amb el bloc quiet, P = E = 490,0 N i la resultant és nul·la.
-2. Calcular el pes a la pissarra: P = m · g = 50 × 9,8 = 490 N. Comprovar-ho al requadre «PAS A PAS».
-3. Pujar la massa a 150 kg. Mentre baixa, el diagrama marca «P > E» i una fletxa groga cap avall. Amb el bloc ja cobert, Fn = 1470 − 980 = 490 N. Hi ha resultant i per això canvia la velocitat.
-4. Amb el bloc quiet al fons, assenyalar la tercera força: el fons empeny cap amunt amb N = 490 N i la resultant torna a ser 0 (P = E + N). Després, baixar la massa a 30 kg. Durant la pujada el diagrama marca «P < E» i una fletxa verda cap amunt: 294 − 980 = −686 N. El signe negatiu indica que la resultant apunta cap amunt.
-5. El bloc queda surant amb 30,0 L submergits i E = P = 294 N. Resultant nul·la de nou: primera llei de Newton.
-6. Passar a «Materials reals» amb aigua dolça: els materials menys densos que 1,000 kg/L suren i els més densos s’enfonsen. Canvi d’unitats amb la targeta «Dens. bloc»: 30 kg / 100 L = 0,30 kg/L = 300 kg/m³. Recordar que 1 kg/L = 1 g/cm³ = 1000 kg/m³. Per introduir la densitat és millor la simulació de densitat.
+1. Valors lliures amb els valors inicials i «Forces» encès. Presentar les dues forces: pes cap avall i empenta cap amunt. Amb el bloc quiet, «Pes» i «Empenta» valen 490 N i la força neta és 0 N.
+2. Calcular el pes a la pissarra: P = m · g = 50 · 9,8 = 490 N. Comprovar-ho al tauler («P = m · g = 50,0 · 9,8»).
+3. Pujar la massa a 150 kg. Mentre baixa, el tauler diu «S'ENFONSA» i la força neta és «P − E: cap avall → se submergeix més». Amb el bloc ja cobert, Fn = 1470 − 980 = 490 N cap avall. Hi ha resultant i per això canvia la velocitat.
+4. Amb el bloc quiet al fons, assenyalar la tercera força: el fons empeny cap amunt amb «Normal (fons)» N = 490 N i la resultant torna a ser 0 (P − E − N = 0). Agafar el bloc amb el ratolí o el dit i pujar-lo una mica sense treure’l de l’aigua: el tauler mostra «Mà (cap amunt)» 490 N, just el que falta, perquè E = 980 N i P = 1470 N.
+5. Baixar la massa a 30 kg. En deixar anar el bloc, el tauler indica «E − P: cap amunt → puja» i una força neta cap amunt de fins a 980 − 294 = 686 N. En aquest moment el rètol diu «ENTRANT»: no cal comentar-ho.
+6. El bloc queda surant amb 30 L desplaçats i E = P = 294 N. Resultant nul·la de nou: primera llei de Newton.
+7. Amb «Forces» apagat, el tauler mostra «Densitat del bloc» (0,30 kg/L). Canvi d’unitats: 30 kg / 100 L = 0,30 kg/L = 300 kg/m³. Recordar que 1 kg/L = 1 g/cm³ = 1000 kg/m³. Per introduir la densitat és millor la simulació de densitat.
 
 ### Física de 1r de Batxillerat: repàs puntual
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
-A Estàtica i dinàmica hi ha «Predicció, a partir de la composició vectorial, del comportament estàtic o dinàmic d’una partícula o un sòlid rígid» i «Descripció i argumentació de la relació entre la mecànica vectorial aplicada sobre una partícula o un sòlid rígid amb el seu estat de repòs o moviment…». La simulació serveix per repassar l’equilibri de translació d’un cos que sura i per treballar el pes i la normal. Amb 150 kg i 100 L el bloc reposa al fons i el diagrama dibuixa la normal: N = P − E = 1470 − 980 = 490 N. Es pot demanar a l’alumnat que la calculi abans d’activar el diagrama.
+A Estàtica i dinàmica hi ha «Predicció, a partir de la composició vectorial, del comportament estàtic o dinàmic d’una partícula o un sòlid rígid» i «Descripció i argumentació de la relació entre la mecànica vectorial aplicada sobre una partícula o un sòlid rígid amb el seu estat de repòs o moviment…». La simulació serveix per repassar l’equilibri de translació d’un cos que sura i per treballar el pes i la normal. Amb 150 kg i 100 L el bloc reposa al fons i el tauler dona «Normal (fons)»: N = P − E = 1470 − 980 = 490 N. Es pot demanar a l’alumnat que la calculi amb «Forces» apagat i la comprovi després en encendre’l.
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -96,25 +109,27 @@ La simulació ataca sobretot la idea que surar depèn del pes o de la mida de l�
 | --- | --- | --- |
 | «El que pesa molt s’enfonsa i el que és lleuger sura» | Surar depèn de la densitat del cos comparada amb la del líquid | Valors lliures amb 140 kg i 150 L: P = 1372 N, ρ = 0,93 kg/L i sura. Després 60 kg i 50 L: P = 588 N, ρ = 1,20 kg/L i s’enfonsa |
 | «Els objectes grans suren i els petits s’enfonsen» | Amb la mateixa mida uns suren i altres no | Materials reals en aigua dolça: tots els blocs fan 100 L. La fusta sura i l’alumini s’enfonsa |
-| «Si un objecte s’enfonsa, l’aigua no l’empeny» | Tot cos submergit rep empenta, suri o no | Materials reals, ferro en aigua dolça: el bloc s’enfonsa amb E = 980 N davant de P = 7713 N |
-| «Com més endins, més empenta» | L’empenta depèn del volum submergit, no de la profunditat | Valors lliures amb 150 kg i 100 L: mentre el bloc baixa totalment submergit, «Empenta (E)» es manté en 980 N |
-| «Un cos més pesant rep més empenta» | Amb el mateix volum submergit i el mateix líquid, l’empenta és la mateixa | Materials reals en aigua dolça: alumini, plom i or reben tots tres E = 980 N |
-| «Si sura, l’empenta és més gran que el pes» | En un cos que sura en repòs, E = P | Valors inicials amb «Diagrama de cos lliure»: P = E = 490,0 N i rètol «P = E» |
+| «Si un objecte s’enfonsa, l’aigua no l’empeny» | Tot cos submergit rep empenta, suri o no | Materials reals, ferro en aigua dolça: el bloc s’enfonsa amb «Empenta» 980 N davant de «Pes» 7713 N |
+| «Com més endins, més empenta» | L’empenta depèn del volum submergit, no de la profunditat | Valors lliures amb 150 kg i 100 L: mentre el bloc baixa totalment submergit, «Empenta» es manté en 980 N. Amb el bloc subjectat a altures diferents, també |
+| «Un cos més pesant rep més empenta» | Amb el mateix volum submergit i el mateix líquid, l’empenta és la mateixa | Materials reals en aigua dolça: alumini, plom i or reben tots tres 980 N |
+| «Si sura, l’empenta és més gran que el pes» | En un cos que sura en repòs, E = P | Valors inicials: «Pes» i «Empenta» valen 490 N i la força neta és «P − E = 0 → quiet» |
 | «Un objecte sura o s’enfonsa per si mateix, sigui quin sigui el líquid» | Depèn de la densitat del líquid | Materials reals: el plàstic sura en aigua dolça (0,95 < 1,000) i s’enfonsa en oli (0,95 > 0,920). El ferro sura en mercuri |
+| «El gel sempre sura» | Sura en aigua perquè és menys dens que ella, no perquè sigui gel | Materials reals: el gel (0,917) s’enfonsa en gasolina (0,740) i en etanol (0,789) |
 
 ## Simplificacions que convé conèixer
 
 La simulació prioritza la comparació entre pes i empenta i, per això, simplifica el moviment, el dipòsit i algunes forces. Convé conèixer aquestes llicències per no reforçar idees incorrectes sense voler.
 
-1. **La normal només apareix al fons.** El fons és l’única superfície de suport: no hi ha parets laterals ni tapa que empenyin. Amb el bloc al fons la normal és N = P − E i la força neta, 0.
-2. **«Equilibri neutre» exigeix densitats iguals.** El rètol només apareix si ρbloc i ρlíquid coincideixen (amb una tolerància del 0,1 % per l’arrodoniment). És un cas límit: qualsevol diferència apreciable fa que el bloc pugi o baixi, encara que sigui molt a poc a poc.
-3. **El nivell puja en un dipòsit pla.** El nivell del líquid puja segons l’àrea submergida del bloc repartida sobre l’amplada del dipòsit, com si tot fos un tall en 2D. Per això puja més amb el diagrama obert, quan el dipòsit es dibuixa més estret.
-4. **No es veu la pressió.** L’empenta surt directament d’E = ρlíquid · g · Vsub. No es calcula a partir de la diferència de pressions entre les cares. Les marques del 17 % al 83 % del lateral només indiquen profunditat relativa. A 4t d’ESO cal explicar l’origen de l’empenta a la pissarra.
-5. **Unitats pràctiques, no SI.** Les densitats van en kg/L i els volums en L; així L × kg/L × 9,8 dona newtons directament. S’utilitza g = 9,8 m/s². La interfície escriu els decimals amb punt. Convé passar a kg/m³ i m³ quan es treballin els canvis d’unitats.
-6. **Intervals limitats a Valors lliures.** Amb els lliscadors la densitat del bloc només va de 0,07 a 4,00 kg/L. Per a densitats més grans cal fer servir Materials reals, on el volum és sempre 100 L i la massa arriba a 1930 kg amb l’or.
-7. **Moviment només qualitatiu.** La velocitat es multiplica per 0,90 a cada fotograma dins del líquid, té un límit i no hi ha fregament amb l’aire. El bloc oscil·la i es frena de manera orientativa. No serveix per mesurar temps ni acceleracions.
-8. **Bloc ideal.** El bloc és sempre un quadrat que no gira ni bolca, i la seva mida a la pantalla creix amb el volum de manera lineal. No es tracta l’estabilitat dels vaixells ni la forma del buc.
-9. **Densitats fixes.** Cada material i cada líquid té un valor únic, sense efecte de la temperatura. Les bombolles que pugen quan el bloc és més dens que el líquid són només decoratives.
+1. **La normal només apareix al fons.** El fons és l’única superfície de suport (i la taula, quan Arquimedes surt de l’aigua): no hi ha parets laterals ni tapa que empenyin. Amb el bloc al fons la normal és N = P − E i la força neta, 0.
+2. **«NI SURA NI S'ENFONSA» exigeix densitats iguals.** Només apareix si la del bloc i la del líquid coincideixen (amb una tolerància de 0,001 kg/L). És un cas límit: el bloc es queda quiet allà on és. Qualsevol diferència apreciable el fa pujar o baixar.
+3. **El nivell puja de debò, en 3D.** El nivell del líquid puja segons el volum desplaçat repartit sobre la base del dipòsit (12 · 6,5 dm). Els blocs són cubs massissos i el seu costat creix amb l’arrel cúbica del volum: amb 100 L fan uns 4,6 dm.
+4. **Les pressions són una explicació, no una mesura.** A «D'on surt l'empenta?» les forces de dalt i de baix es calculen amb la profunditat de cada cara i l’empenta surt de la seva diferència. Al tauler, l’empenta es calcula directament com E = ρlíquid · g · Vsub. Els dos camins donen el mateix valor. Els costats s’anul·len per simetria i no es calculen.
+5. **Unitats pràctiques, no SI.** Les densitats van en kg/L i els volums en L; així L · kg/L · 9,8 dona newtons directament. S’utilitza g = 9,8 N/kg. Els litres s’arrodoneixen a unitats a partir de 10 L (91,7 L es llegeix 92 L) i les xifres de cinc dígits porten un espai (11 113 N). Convé passar a kg/m³ i m³ quan es treballin els canvis d’unitats.
+6. **Intervals limitats.** Amb els lliscadors la densitat del bloc només va de 0,07 a 4,00 kg/L i la del líquid va de 0,01 en 0,01: no es pot posar 1,025, sinó 1,02 o 1,03. Per a densitats més grans cal fer servir Materials reals, on el volum és sempre 100 L i la massa arriba a 1930 kg amb l’or.
+7. **Moviment només qualitatiu.** La caiguda va a càmera lenta i el líquid frena el bloc amb un fregament inventat. El bloc oscil·la una mica i s’atura de manera orientativa. No serveix per mesurar temps ni acceleracions. Fins que s’atura, els valors d’«Empenta» i de «Força neta» canvien: convé esperar el segell.
+8. **Bloc ideal.** El bloc és sempre un cub que no gira ni bolca. No es tracta l’estabilitat dels vaixells ni la forma del buc. Les ones i les bombolles que pugen quan el bloc s’enfonsa són només decoratives.
+9. **Arquimedes és un cos de joguina.** Es dibuixa com una caixa de flotació de 70 L amb 0,98 kg/L. El que vessa (uns 69–70 L) és una mica més que el volum que acaba sota l’aigua (68,6 L) perquè el cos oscil·la en entrar. Amb altres líquids es comporta com qualsevol bloc.
+10. **Densitats fixes.** Cada material i cada líquid té un valor únic, sense efecte de la temperatura.
 
 ## Fitxa d’activitats de l’alumnat
 
@@ -123,21 +138,21 @@ La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/arquimedes/) seguei
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teves idees i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
-| 1r a 3r d’ESO | Activitats 1, 2 i 3, centrades en el pes, l’empenta, la normal i la resultant | Una sessió |
+| 1r a 3r d’ESO | Activitats 1, 2 i 3, centrades en el pes, l’empenta, la normal, la mà i la resultant | Una sessió |
 | Física de 1r de Batxillerat | Activitat 2 i Per ampliar, com a repàs de l’equilibri de translació | 20–25 minuts |
 
-La taula d’«Abans de començar» recull cinc de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees».
+La taula d’«Abans de començar» recull cinc de les idees prèvies de la taula de concepcions alternatives. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees». Amb el bloc ja quiet, els valors coincideixen amb els de les solucions; si encara es mou, difereixen uns quants newtons.
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
 | Abans de començar | Totes falses. a) Depèn de la densitat, no del pes (activitats 2 i 5). b) Tot cos submergit rep empenta (activitats 3 i 5). c) L’empenta depèn del volum submergit, no de la profunditat (activitat 3). d) Si sura en repòs, E = P (activitat 1). e) Depèn del líquid (activitats 4 i 6) |
-| Activitat 1 | P = 490 N, E = 490 N, 50 L submergits, «P = E». Està quiet perquè la resultant és nul·la. 50 L d’aigua tenen 50 kg i pesen 490 N, igual que l’empenta. Principi d’Arquimedes: tot cos submergit en un fluid rep una empenta vertical cap amunt igual al pes del fluid que desplaça |
-| Activitat 2 | 50 kg: 0,50 kg/L, 50 L, 490 N, sura. 80 kg: 0,80 kg/L, 80 L, 784 N, sura. 100 kg: 1,00 kg/L, 100 L, 980 N, equilibri neutre. 150 kg: 1,50 kg/L, 100 L, 980 N, s’enfonsa. La fracció submergida és ρbloc / ρlíquid. Amb 150 kg el bloc ja és tot dins i l’empenta màxima és 980 N; al fons apareix la normal, N = 1470 − 980 = 490 N |
-| Activitat 3 | L’empenta es manté en 980 N mentre baixa cobert i al fons. Depèn del volum submergit i del líquid, no de la profunditat |
-| Activitat 4 | 1,00 kg/L: s’enfonsa, 100 L, 980 N. 1,50 kg/L: equilibri neutre, 100 L, 1470 N. 2,00 kg/L: sura, 75 L, 1470 N. 3,00 kg/L: sura, 50 L, 1470 N. Com més dens és el líquid, més pesa cada litre desplaçat i cal menys volum per igualar el pes |
+| Activitat 1 | P = 490 N, E = 490 N, 50 L desplaçats, «SURA». Està quiet perquè la força neta és nul·la. 50 L d’aigua tenen 50 kg i pesen 490 N, igual que l’empenta. Principi d’Arquimedes: tot cos submergit en un fluid rep una empenta vertical cap amunt igual al pes del fluid que desallotja |
+| Activitat 2 | 50 kg: 0,50 kg/L, 50 L, 490 N, sura. 80 kg: 0,80 kg/L, 80 L, 784 N, sura. 100 kg: 1,00 kg/L, 100 L, 980 N, «NI SURA NI S'ENFONSA». 150 kg: 1,50 kg/L, 100 L, 980 N, s’enfonsa («AL FONS»). La fracció submergida és ρbloc / ρlíquid. Amb 150 kg el bloc ja és sencer a dins i l’empenta màxima és 980 N; al fons apareix «Normal (fons)», N = 1470 − 980 = 490 N |
+| Activitat 3 | Empenta mentre baixa cobert: 980 N. Al fons: 980 N. Cara de dalt: uns 346 N cap avall. Cara de baix: uns 1326 N cap amunt. 1326 − 346 = 980 N. Amb el bloc subjectat i cobert, a qualsevol altura: «Empenta» 980 N i «Mà (cap amunt)» 490 N (1470 − 980). L’empenta depèn del volum submergit i del líquid, no de la profunditat: en baixar, les dues forces de pressió creixen igual i la seva diferència no canvia |
+| Activitat 4 | 1,00 kg/L: s’enfonsa, 100 L, 980 N. 1,50 kg/L: «NI SURA NI S'ENFONSA», 100 L, 1470 N. 2,00 kg/L: sura, 75 L, 1470 N. 3,00 kg/L: sura, 50 L, 1470 N. Com més dens és el líquid, més pesa cada litre desplaçat i en basta menys volum per igualar el pes |
 | Activitat 5 | Suro 0,24 kg/L, P = E = 235 N, sura. Fusta 0,60, P = E = 588 N, sura. Alumini 2,70, P = 2646 N, E = 980 N, s’enfonsa. Plom 11,34, P = 11 113 N, E = 980 N. Or 19,30, P = 18 914 N, E = 980 N. Suren els menys densos que l’aigua. Els tres metalls desplacen els mateixos 100 L d’aigua, així que reben la mateixa empenta |
-| Activitat 6 | Gel: sura amb 91,7 L en aigua dolça i 89,5 L en aigua de mar (sobresurt més al mar). Plàstic: sura en aigua dolça amb 95 L i s’enfonsa en oli. Ferro: s’enfonsa en aigua dolça i sura en mercuri amb uns 58 L. Surar depèn de la densitat del cos comparada amb la del líquid |
-| Aplica el que has après | 1) E = 40 L · 1,00 kg/L · 9,8 N/kg = 392 N. 2) V<sub>sub</sub> = 10 · 0,24 / 1,00 = 2,4 L; en sobresurt el 76 %. 3) P = 29,4 N; E = 1,2 · 1,00 · 9,8 = 11,76 N; s’enfonsa; P − E = 17,64 N. 4) V = 2 000 000 kg / 1,025 kg/L ≈ 1 951 000 L ≈ 1951 m³ |
-| Per ampliar | 1) N = P − E = 1470 − 980 = 490 N. 2) S’enfonsa si m > 120 L · 1,025 kg/L = 123 kg |
+| Activitat 6 | Gel: sura amb 92 L en aigua dolça i 89 L en aigua de mar (sobresurt més al mar), i s’enfonsa en gasolina. Plàstic: sura en aigua dolça amb 95 L i s’enfonsa en oli. Ferro: s’enfonsa en aigua dolça i sura en mercuri amb uns 58 L. Surar depèn de la densitat del cos comparada amb la del líquid |
+| Aplica el que has après | 1) E = 40 L · 1,00 kg/L · 9,8 N/kg = 392 N. 2) V<sub>sub</sub> = 10 · 0,24 / 1,00 = 2,4 L; en surt el 76 %. 3) P = 29,4 N; E = 1,2 · 1,00 · 9,8 = 11,76 N; s’enfonsa; P − E = 17,64 N. 4) V = 2 000 000 kg / 1,025 kg/L ≈ 1 951 000 L ≈ 1951 m³ |
+| Per ampliar | 1) N = P − E = 1470 − 980 = 490 N. 2) Amb 1,03 kg/L s’enfonsa si m > 120 L · 1,03 kg/L = 123,6 kg, és a dir, a partir de 124 kg (amb 1,025 kg/L, a partir de 123 kg) |

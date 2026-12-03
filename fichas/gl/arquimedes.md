@@ -16,9 +16,11 @@ Coa simulación do principio de Arquímedes vas descubrir que forzas actúan sob
 
 Se a túa predición non se cumpre, non a borres: equivocarse e entender por que é a mellor maneira de aprender.
 
-Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/arquimedes** e pon o que di «Prepara a simulación».
+Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/arquimedes** e pon o que di «Prepara a simulación». As masas, os volumes e a densidade do líquido cámbianse cos desprazadores.
 
-**Datos.** A simulación usa g = 9,8 N/kg. O volume vai en litros (L), a masa en quilogramos (kg), a densidade en kg/L e as forzas en newtons (N). O empuxe calcúlase con **E = V<sub>mergullado</sub> · ρ<sub>líquido</sub> · g** e o peso con **P = m · g**.
+**Datos.** A simulación usa g = 9,8 N/kg. O volume vai en litros (L), a masa en quilogramos (kg), a densidade en kg/L e as forzas en newtons (N). O empuxe calcúlase con **E = V<sub>mergullado</sub> · ρ<sub>líquido</sub> · g** e o peso con **P = m · g**. Co interruptor «Forzas» aceso, o panel da dereita dá o peso e o empuxe en newtons. A caída vai a cámara lenta: **despois de cada cambio, agarda a que o bloque se pare** (o rótulo pasa a «FLOTA», «NO FONDO» ou «NIN FLOTA NIN SE AFUNDE»). Se o perdes, preme «Soltar outra vez».
+
+A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
 ## Antes de comezar
 
@@ -34,7 +36,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 1. Por que flota o bloque?
 
-**Prepara a simulación:** modo **Valores libres**, masa 50 kg, volume 100 L, densidade do líquido 1,000 kg/L e **Diagrama de corpo libre** activado. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara a simulación:** modo **Valores libres**, masa 50 kg, volume 100 L, densidade do líquido 1,00 kg/L e o interruptor **Forzas** aceso. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Predí.** O bloque flota quieto. Que forza é maior, o seu peso ou o empuxe da auga? Ou son iguais?
 
@@ -42,9 +44,9 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Agarda a que o bloque se pare e anota os datos.
+**Observa.** Agarda a que o bloque se pare e anota os datos do panel da dereita. Os litros desprazados están no texto do panel e no papel.
 
-| Peso P (N) | Empuxe E (N) | Volume mergullado (L) | Rótulo do diagrama |
+| Peso P (N) | Empuxe E (N) | Líquido desprazado (L) | Rótulo do panel |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -62,7 +64,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 2. Cada vez máis masa
 
-**Prepara a simulación:** modo **Valores libres**, masa 50 kg, volume 100 L, auga (1,000 kg/L) e diagrama activado. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara a simulación:** modo **Valores libres**, masa 50 kg, volume 100 L, auga (1,00 kg/L) e o interruptor **Forzas** aceso. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Predí.** Se sobes a masa sen cambiar o tamaño do bloque, afundirase máis? Chegará un momento no que vaia ao fondo? Con que masa?
 
@@ -70,9 +72,9 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Move a masa aos valores da táboa e agarda a que o bloque se pare cada vez.
+**Observa.** Move o desprazador «Masa do bloque» aos valores da táboa e agarda a que o bloque se pare cada vez. A densidade do bloque lese na burbulla da regra de densidades de abaixo.
 
-| Masa (kg) | Densidade do bloque (kg/L) | Volume mergullado (L) | Empuxe E (N) | Flota ou afúndese? |
+| Masa (kg) | Densidade do bloque (kg/L) | Líquido desprazado (L) | Empuxe E (N) | Rótulo do panel |
 | --- | --- | --- | --- | --- |
 | 50 |  |  |  |  |
 | 80 |  |  |  |  |
@@ -82,7 +84,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 **Explica.**
 
 1. Mentres o bloque flota, que relación hai entre a súa densidade e a fracción que queda mergullada?
-2. Con 150 kg, por que o empuxe non pode medrar máis? Que forza aparece no diagrama cando o bloque toca o fondo e canto vale?
+2. Con 150 kg, por que o empuxe non pode medrar máis? Que forza aparece no panel cando o bloque toca o fondo e canto vale?
 
 | As miñas respostas |
 | --- |
@@ -91,7 +93,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 3. Máis fondo, máis empuxe?
 
-**Prepara a simulación:** modo **Valores libres**, masa 150 kg, volume 100 L e auga. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prepara a simulación:** modo **Valores libres**, masa 150 kg, volume 100 L, auga e o papel na lapela **De onde sae o empuxe?** [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1&presion=1)
 
 **Predí.** O bloque afúndese. Mentres baixa, o empuxe aumentará, diminuirá ou quedará igual?
 
@@ -99,21 +101,31 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Recarga a páxina para velo caer outra vez. Fíxate na tarxeta «Empuxe (E)» mentres o bloque baixa xa totalmente cuberto pola auga.
+**Observa.** Preme «Soltar outra vez». Fíxate en «Empuxe» do panel mentres o bloque baixa xa totalmente cuberto pola auga. Cando estea no fondo, le no papel as forzas do líquido sobre a cara de arriba e a de abaixo.
 
-| Empuxe mentres baixa cuberto (N) | Empuxe no fondo (N) |
+| Empuxe mentres baixa cuberto (N) | Empuxe no fondo (N) | Cara de arriba (N) | Cara de abaixo (N) |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+Agora colle o bloque co rato ou o dedo e súbeo e baixao amodo **sen sacalo da auga**. Mira «Empuxe» e «Man» no panel.
+
+| Empuxe co bloque suxeito (N) | Forza da man (N) |
 | --- | --- |
 |  |  |
 
-**Explica.** De que depende o empuxe: da profundidade ou do volume mergullado? Por que?
+**Explica.**
 
-| A miña explicación |
+1. Calcula «cara de abaixo» − «cara de arriba». Con que outro valor coincide?
+2. De que depende o empuxe: da profundidade ou do volume mergullado? Por que?
+
+| As miñas respostas |
 | --- |
+|  |
 |  |
 
 ## Actividade 4. Cambia o líquido
 
-**Prepara a simulación:** modo **Valores libres**, masa 150 kg, volume 100 L e auga. O bloque está no fondo. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prepara a simulación:** modo **Valores libres**, masa 150 kg, volume 100 L e auga. Agarda a que o bloque chegue ao fondo. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
 
 **Predí.** Sen tocar o bloque, que tería que pasarlle ao líquido para que o bloque flotase?
 
@@ -121,9 +133,9 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Sobe a densidade do líquido aos valores da táboa.
+**Observa.** Move o desprazador «Densidade do líquido» aos valores da táboa e agarda a que o bloque se pare cada vez.
 
-| Densidade do líquido (kg/L) | Flota ou afúndese? | Volume mergullado (L) | Empuxe E (N) |
+| Densidade do líquido (kg/L) | Rótulo do panel | Líquido desprazado (L) | Empuxe E (N) |
 | --- | --- | --- | --- |
 | 1,00 |  |  |  |
 | 1,50 |  |  |  |
@@ -138,13 +150,13 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 5. Bloques do mesmo tamaño
 
-**Prepara a simulación:** modo **Materiais reais**, líquido **auga doce**. Todos os bloques miden 100 L. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
+**Prepara a simulación:** modo **Materiais reais**, líquido **Auga doce**. Todos os bloques miden 100 L. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
 
 **Predí.** Antes de escoller cada material, escribe se cres que flotará ou se afundirá en auga doce.
 
-**Observa.** Escolle cada material e anota os datos cando o bloque se pare.
+**Observa.** Escolle cada material na fila de botóns de arriba e anota os datos do panel cando o bloque se pare.
 
-| Material | A miña predición | Densidade (kg/L) | Peso P (N) | Empuxe E (N) | Que pasa? |
+| Material | A miña predición | Densidade (kg/L) | Peso P (N) | Empuxe E (N) | Rótulo do panel |
 | --- | --- | --- | --- | --- | --- |
 | Cortiza |  |  |  |  |  |
 | Madeira |  |  |  |  |  |
@@ -164,7 +176,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 6. Reto: icebergs, plástico e ferro
 
-**Prepara a simulación:** modo **Materiais reais**, bloque de **xeo** en **auga doce**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
+**Prepara a simulación:** modo **Materiais reais**, bloque de **Xeo** en **Auga doce**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
 
 **Predí.** Asomará máis parte do iceberg en auga doce ou en auga de mar? Flotará un bloque de ferro nalgún líquido?
 
@@ -172,12 +184,13 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Proba as combinacións da táboa.
+**Observa.** Proba as combinacións da táboa cos botóns «Líquido do depósito» e a fila de bloques. O panel arredonda os litros a unidades. Se queres, abre «★ Retos»: piden que fagas flotar ferro e que atopes un líquido no que o xeo se afunda.
 
-| Bloque | Líquido | Flota ou afúndese? | Volume mergullado (L) |
+| Bloque | Líquido | Flota ou afúndese? | Líquido desprazado (L) |
 | --- | --- | --- | --- |
 | Xeo | Auga doce |  |  |
 | Xeo | Auga de mar |  |  |
+| Xeo | Gasolina |  |  |
 | Plástico | Auga doce |  |  |
 | Plástico | Aceite |  |  |
 | Ferro | Auga doce |  |  |
@@ -216,8 +229,8 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 
 ## Para ampliar (1.º de Bacharelato)
 
-1. Con 150 kg e 100 L en auga, debuxa o diagrama de corpo libre do bloque no fondo e calcula a normal antes de mirar a simulación. Comproba o teu resultado.
-2. Busca a masa mínima coa que un bloque de 120 L se afunde en auga de mar (1,025 kg/L). Compróbao na simulación con valores libres.
+1. Con 150 kg e 100 L en auga, debuxa o diagrama de corpo libre do bloque no fondo e calcula a normal antes de mirar o panel. Despois acende «Forzas» e comproba o teu resultado. [Abrir a simulación con «Forzas» apagado](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=0)
+2. Busca a masa mínima coa que un bloque de 120 L se afunde en auga de mar. A simulación só admite dous decimais: usa 1,03 kg/L. Comproba o resultado na simulación. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/arquimedes/?modo=libre&masa=120&volumen=120&densidad=1.03&fuerzas=1)
 
 | As miñas respostas |
 | --- |

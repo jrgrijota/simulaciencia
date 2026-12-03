@@ -16,9 +16,11 @@ Arkimedesen printzipioaren simulazioarekin ikusiko duzu zer indarrek eragiten di
 
 Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertzea da ikasteko modurik onena.
 
-Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/arquimedes** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena.
+Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/arquimedes** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena. Masak, bolumenak eta likidoaren dentsitatea graduatzaileekin aldatzen dira.
 
-**Datuak.** Simulazioak g = 9,8 N/kg erabiltzen du. Bolumena litrotan (L) adierazten da, masa kilogramotan (kg), dentsitatea kg/L-tan eta indarrak newtonetan (N). Bultzada **E = V<sub>murgildua</sub> · ρ<sub>likidoa</sub> · g** formularekin kalkulatzen da, eta pisua **P = m · g** formularekin.
+**Datuak.** Simulazioak g = 9,8 N/kg erabiltzen du. Bolumena litrotan (L) adierazten da, masa kilogramotan (kg), dentsitatea kg/L-tan eta indarrak newtonetan (N). Bultzada **E = V<sub>murgildua</sub> · ρ<sub>likidoa</sub> · g** formularekin kalkulatzen da, eta pisua **P = m · g** formularekin. «Indarrak» etengailua aktibatuta dagoenean, eskuineko panelak pisua eta bultzada newtonetan ematen ditu. Erorketa mantso doa: **aldaketa bakoitzaren ondoren, itxaron blokea gelditu arte** (errotulua «FLOTATZEN DU», «HONDOAN» edo «EZ FLOTATU EZ HONDORATU» bihurtzen da). Galtzen baduzu, sakatu «Bota berriro».
+
+Simulazioa ikasgelako ikasgela birtualean ere txerta daiteke (Moodle, Google Sites…).
 
 ## Hasi aurretik
 
@@ -34,7 +36,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 1. jarduera. Zergatik flotatzen du blokeak?
 
-**Prestatu simulazioa:** **Balio libreak** modua, 50 kg-ko masa, 100 L-ko bolumena, likidoaren dentsitatea 1,000 kg/L eta **Gorputz askearen diagrama** aktibatuta. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prestatu simulazioa:** **Balio libreak** modua, 50 kg-ko masa, 100 L-ko bolumena, likidoaren dentsitatea 1,00 kg/L eta **Indarrak** etengailua aktibatuta. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Iragarri.** Blokeak geldirik flotatzen du. Zein indar da handiagoa, haren pisua ala uraren bultzada? Ala berdinak dira?
 
@@ -42,9 +44,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Itxaron blokea gelditu arte eta idatzi datuak.
+**Behatu.** Itxaron blokea gelditu arte eta idatzi eskuineko paneleko datuak. Desplazatutako litroak paneleko testuan eta paperean daude.
 
-| P pisua (N) | E bultzada (N) | Bolumen murgildua (L) | Diagramaren etiketa |
+| P pisua (N) | E bultzada (N) | Desplazatutako likidoa (L) | Panelaren errotulua |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -62,7 +64,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 2. jarduera. Gero eta masa handiagoa
 
-**Prestatu simulazioa:** **Balio libreak** modua, 50 kg-ko masa, 100 L-ko bolumena, ura (1,000 kg/L) eta diagrama aktibatuta. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prestatu simulazioa:** **Balio libreak** modua, 50 kg-ko masa, 100 L-ko bolumena, ura (1,00 kg/L) eta **Indarrak** etengailua aktibatuta. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Iragarri.** Masa igotzen baduzu blokearen tamaina aldatu gabe, gehiago hondoratuko da? Iritsiko da hondora joaten den unea? Zer masarekin?
 
@@ -70,9 +72,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Eraman masa taulako balioetara eta itxaron blokea gelditu arte aldi bakoitzean.
+**Behatu.** Eraman «Blokearen masa» graduatzailea taulako balioetara eta itxaron blokea gelditu arte aldi bakoitzean. Blokearen dentsitatea beheko dentsitate-erregelako burbuilan irakurtzen da.
 
-| Masa (kg) | Blokearen dentsitatea (kg/L) | Bolumen murgildua (L) | E bultzada (N) | Flotatzen du ala hondoratzen da? |
+| Masa (kg) | Blokearen dentsitatea (kg/L) | Desplazatutako likidoa (L) | E bultzada (N) | Panelaren errotulua |
 | --- | --- | --- | --- | --- |
 | 50 |  |  |  |  |
 | 80 |  |  |  |  |
@@ -82,7 +84,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 **Azaldu.**
 
 1. Blokeak flotatzen duen bitartean, zer erlazio dago haren dentsitatearen eta murgilduta geratzen den zatiaren artean?
-2. 150 kg-rekin, zergatik ezin da bultzada gehiago handitu? Zer indar agertzen da diagraman blokeak hondoa ukitzen duenean, eta zenbat balio du?
+2. 150 kg-rekin, zergatik ezin da bultzada gehiago handitu? Zer indar agertzen da panelean blokeak hondoa ukitzen duenean, eta zenbat balio du?
 
 | Nire erantzunak |
 | --- |
@@ -91,7 +93,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 3. jarduera. Sakonago, bultzada handiagoa?
 
-**Prestatu simulazioa:** **Balio libreak** modua, 150 kg-ko masa, 100 L-ko bolumena eta ura. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prestatu simulazioa:** **Balio libreak** modua, 150 kg-ko masa, 100 L-ko bolumena, ura eta papera **Nondik dator bultzada?** fitxan. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1&presion=1)
 
 **Iragarri.** Blokea hondoratu egiten da. Jaisten den bitartean, bultzada handitu egingo da, txikitu ala berdin geratuko da?
 
@@ -99,21 +101,31 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Kargatu berriro orria berriz erortzen ikusteko. Begiratu «Bultzada (E)» txartelari, blokea urak erabat estalita jaisten ari den bitartean.
+**Behatu.** Sakatu «Bota berriro». Begiratu paneleko «Bultzada» datuari, blokea urak erabat estalita jaisten ari den bitartean. Hondoan dagoenean, irakurri paperean likidoak goiko eta beheko aurpegietan egiten dituen indarrak.
 
-| Bultzada estalita jaisten den bitartean (N) | Bultzada hondoan (N) |
+| Bultzada estalita jaisten den bitartean (N) | Bultzada hondoan (N) | Goiko aurpegia (N) | Beheko aurpegia (N) |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+Orain hartu blokea saguarekin edo hatzarekin eta igo eta jaitsi poliki-poliki **uretatik atera gabe**. Begiratu paneleko «Bultzada» eta «Eskua» datuei.
+
+| Bultzada blokeari eutsita (N) | Eskuaren indarra (N) |
 | --- | --- |
 |  |  |
 
-**Azaldu.** Zeren mende dago bultzada: sakoneraren ala bolumen murgilduaren mende? Zergatik?
+**Azaldu.**
 
-| Nire azalpena |
+1. Kalkulatu «beheko aurpegia» − «goiko aurpegia». Beste zer baliorekin bat dator?
+2. Zeren mende dago bultzada: sakoneraren ala bolumen murgilduaren mende? Zergatik?
+
+| Nire erantzunak |
 | --- |
+|  |
 |  |
 
 ## 4. jarduera. Aldatu likidoa
 
-**Prestatu simulazioa:** **Balio libreak** modua, 150 kg-ko masa, 100 L-ko bolumena eta ura. Blokea hondoan dago. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prestatu simulazioa:** **Balio libreak** modua, 150 kg-ko masa, 100 L-ko bolumena eta ura. Itxaron blokea hondora irits dadin. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
 
 **Iragarri.** Blokea ukitu gabe, zer gertatu beharko litzaioke likidoari blokeak flotatzeko?
 
@@ -121,9 +133,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Igo likidoaren dentsitatea taulako balioetara.
+**Behatu.** Eraman «Likido-dentsitatea» graduatzailea taulako balioetara eta itxaron blokea gelditu arte aldi bakoitzean.
 
-| Likidoaren dentsitatea (kg/L) | Flotatzen du ala hondoratzen da? | Bolumen murgildua (L) | E bultzada (N) |
+| Likidoaren dentsitatea (kg/L) | Panelaren errotulua | Desplazatutako likidoa (L) | E bultzada (N) |
 | --- | --- | --- | --- |
 | 1,00 |  |  |  |
 | 1,50 |  |  |  |
@@ -138,13 +150,13 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 5. jarduera. Tamaina bereko blokeak
 
-**Prestatu simulazioa:** **Material errealak** modua, **ur geza** likidoa. Bloke guztiek 100 L dituzte. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
+**Prestatu simulazioa:** **Material errealak** modua, **Ur geza** likidoa. Bloke guztiek 100 L dituzte. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
 
 **Iragarri.** Material bakoitza aukeratu aurretik, idatzi ur gezatan flotatuko duela ala hondoratuko dela uste duzun.
 
-**Behatu.** Aukeratu material bakoitza eta idatzi datuak blokea gelditzen denean.
+**Behatu.** Aukeratu material bakoitza goiko botoi-errenkadan eta idatzi paneleko datuak blokea gelditzen denean.
 
-| Materiala | Nire iragarpena | Dentsitatea (kg/L) | P pisua (N) | E bultzada (N) | Zer gertatzen da? |
+| Materiala | Nire iragarpena | Dentsitatea (kg/L) | P pisua (N) | E bultzada (N) | Panelaren errotulua |
 | --- | --- | --- | --- | --- | --- |
 | Kortxoa |  |  |  |  |  |
 | Egurra |  |  |  |  |  |
@@ -164,7 +176,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 6. jarduera. Erronka: izozmendiak, plastikoa eta burdina
 
-**Prestatu simulazioa:** **Material errealak** modua, **izotzezko** blokea **ur gezatan**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
+**Prestatu simulazioa:** **Material errealak** modua, **Izotza** blokea **Ur gezan**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
 
 **Iragarri.** Izozmendiaren zati handiagoa aterako da kanpora ur gezatan ala itsasoko uretan? Burdinazko bloke batek flotatuko du likidoren batean?
 
@@ -172,12 +184,13 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Probatu taulako konbinazioak.
+**Behatu.** Probatu taulako konbinazioak «Deposituko likidoa» botoiekin eta bloke-errenkadarekin. Panelak litroak unitateetara biribiltzen ditu. Nahi baduzu, ireki «★ Erronkak»: burdina flotarazteko eta izotza hondoratzen den likido bat aurkitzeko eskatzen dizute.
 
-| Blokea | Likidoa | Flotatzen du ala hondoratzen da? | Bolumen murgildua (L) |
+| Blokea | Likidoa | Flotatzen du ala hondoratzen da? | Desplazatutako likidoa (L) |
 | --- | --- | --- | --- |
 | Izotza | Ur geza |  |  |
 | Izotza | Itsasoko ura |  |  |
+| Izotza | Gasolina |  |  |
 | Plastikoa | Ur geza |  |  |
 | Plastikoa | Olioa |  |  |
 | Burdina | Ur geza |  |  |
@@ -216,8 +229,8 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 
 ## Gehiago jakiteko (Batxilergoko 1. maila)
 
-1. 150 kg eta 100 L uretan izanik, marraztu hondoan dagoen blokearen gorputz askearen diagrama eta kalkulatu normala simulazioari begiratu aurretik. Egiaztatu zure emaitza.
-2. Bilatu 120 L-ko bloke bat itsasoko uretan (1,025 kg/L) hondoratzeko behar den masarik txikiena. Egiaztatu simulazioan balio libreekin.
+1. 150 kg eta 100 L uretan izanik, marraztu hondoan dagoen blokearen gorputz askearen diagrama eta kalkulatu normala panelari begiratu aurretik. Gero aktibatu «Indarrak» eta egiaztatu zure emaitza. [Ireki simulazioa «Indarrak» desaktibatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=0)
+2. Bilatu 120 L-ko bloke bat itsasoko uretan hondoratzeko behar den masarik txikiena. Simulazioak bi hamartar bakarrik onartzen ditu: erabili 1,03 kg/L. Egiaztatu emaitza simulazioan. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/arquimedes/?modo=libre&masa=120&volumen=120&densidad=1.03&fuerzas=1)
 
 | Nire erantzunak |
 | --- |

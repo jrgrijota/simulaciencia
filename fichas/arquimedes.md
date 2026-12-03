@@ -16,9 +16,11 @@ Con la simulación del principio de Arquímedes vas a descubrir qué fuerzas act
 
 Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es la mejor manera de aprender.
 
-Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/arquimedes** y pon lo que dice «Prepara la simulación».
+Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/arquimedes** y pon lo que dice «Prepara la simulación». Las masas, los volúmenes y la densidad del líquido se cambian con los deslizadores.
 
-**Datos.** La simulación usa g = 9,8 N/kg. El volumen va en litros (L), la masa en kilogramos (kg), la densidad en kg/L y las fuerzas en newtons (N). El empuje se calcula con **E = V<sub>sumergido</sub> · ρ<sub>líquido</sub> · g** y el peso con **P = m · g**.
+**Datos.** La simulación usa g = 9,8 N/kg. El volumen va en litros (L), la masa en kilogramos (kg), la densidad en kg/L y las fuerzas en newtons (N). El empuje se calcula con **E = V<sub>sumergido</sub> · ρ<sub>líquido</sub> · g** y el peso con **P = m · g**. Con el interruptor «Fuerzas» encendido, el panel de la derecha da el peso y el empuje en newtons. La caída va a cámara lenta: **después de cada cambio, espera a que el bloque se pare** (el rótulo pasa a «FLOTA», «EN EL FONDO» o «NI FLOTA NI SE HUNDE»). Si te lo pierdes, pulsa «Soltar otra vez».
+
+La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 ## Antes de empezar
 
@@ -34,7 +36,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. ¿Por qué flota el bloque?
 
-**Prepara la simulación:** modo **Valores libres**, masa 50 kg, volumen 100 L, densidad del líquido 1,000 kg/L y **Diagrama de cuerpo libre** activado. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulación:** modo **Valores libres**, masa 50 kg, volumen 100 L, densidad del líquido 1,00 kg/L y el interruptor **Fuerzas** encendido. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Predice.** El bloque flota quieto. ¿Qué fuerza es mayor, su peso o el empuje del agua? ¿O son iguales?
 
@@ -42,9 +44,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Espera a que el bloque se pare y apunta los datos.
+**Observa.** Espera a que el bloque se pare y apunta los datos del panel de la derecha. Los litros apartados están en el texto del panel y en el papel.
 
-| Peso P (N) | Empuje E (N) | Volumen sumergido (L) | Rótulo del diagrama |
+| Peso P (N) | Empuje E (N) | Líquido apartado (L) | Rótulo del panel |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -62,7 +64,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 2. Cada vez más masa
 
-**Prepara la simulación:** modo **Valores libres**, masa 50 kg, volumen 100 L, agua (1,000 kg/L) y diagrama activado. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulación:** modo **Valores libres**, masa 50 kg, volumen 100 L, agua (1,00 kg/L) y el interruptor **Fuerzas** encendido. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Predice.** Si subes la masa sin cambiar el tamaño del bloque, ¿se hundirá más? ¿Llegará un momento en que se vaya al fondo? ¿Con qué masa?
 
@@ -70,9 +72,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Mueve la masa a los valores de la tabla y espera a que el bloque se pare cada vez.
+**Observa.** Mueve el deslizador «Masa del bloque» a los valores de la tabla y espera a que el bloque se pare cada vez. La densidad del bloque se lee en la burbuja de la regla de densidades de abajo.
 
-| Masa (kg) | Densidad del bloque (kg/L) | Volumen sumergido (L) | Empuje E (N) | ¿Flota o se hunde? |
+| Masa (kg) | Densidad del bloque (kg/L) | Líquido apartado (L) | Empuje E (N) | Rótulo del panel |
 | --- | --- | --- | --- | --- |
 | 50 |  |  |  |  |
 | 80 |  |  |  |  |
@@ -82,7 +84,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 **Explica.**
 
 1. Mientras el bloque flota, ¿qué relación hay entre su densidad y la fracción que queda sumergida?
-2. Con 150 kg, ¿por qué el empuje no puede crecer más? ¿Qué fuerza aparece en el diagrama cuando el bloque toca el fondo y cuánto vale?
+2. Con 150 kg, ¿por qué el empuje no puede crecer más? ¿Qué fuerza aparece en el panel cuando el bloque toca el fondo y cuánto vale?
 
 | Mis respuestas |
 | --- |
@@ -91,7 +93,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 3. ¿Más hondo, más empuje?
 
-**Prepara la simulación:** modo **Valores libres**, masa 150 kg, volumen 100 L y agua. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulación:** modo **Valores libres**, masa 150 kg, volumen 100 L, agua y el papel en la pestaña **¿De dónde sale el empuje?** [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1&presion=1)
 
 **Predice.** El bloque se hunde. Mientras baja, ¿el empuje aumentará, disminuirá o se quedará igual?
 
@@ -99,21 +101,31 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Recarga la página para verlo caer otra vez. Fíjate en la tarjeta «Empuje (E)» mientras el bloque baja ya totalmente cubierto por el agua.
+**Observa.** Pulsa «Soltar otra vez». Fíjate en «Empuje» del panel mientras el bloque baja ya totalmente cubierto por el agua. Cuando esté en el fondo, lee en el papel las fuerzas del líquido sobre la cara de arriba y la de abajo.
 
-| Empuje mientras baja cubierto (N) | Empuje en el fondo (N) |
+| Empuje mientras baja cubierto (N) | Empuje en el fondo (N) | Cara de arriba (N) | Cara de abajo (N) |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+Ahora coge el bloque con el ratón o el dedo y súbelo y bájalo despacio **sin sacarlo del agua**. Mira «Empuje» y «Mano» en el panel.
+
+| Empuje con el bloque sujeto (N) | Fuerza de la mano (N) |
 | --- | --- |
 |  |  |
 
-**Explica.** ¿De qué depende el empuje: de la profundidad o del volumen sumergido? ¿Por qué?
+**Explica.**
 
-| Mi explicación |
+1. Calcula «cara de abajo» − «cara de arriba». ¿Con qué otro valor coincide?
+2. ¿De qué depende el empuje: de la profundidad o del volumen sumergido? ¿Por qué?
+
+| Mis respuestas |
 | --- |
+|  |
 |  |
 
 ## Actividad 4. Cambia el líquido
 
-**Prepara la simulación:** modo **Valores libres**, masa 150 kg, volumen 100 L y agua. El bloque está en el fondo. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulación:** modo **Valores libres**, masa 150 kg, volumen 100 L y agua. Espera a que el bloque llegue al fondo. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
 
 **Predice.** Sin tocar el bloque, ¿qué tendría que pasarle al líquido para que el bloque flotara?
 
@@ -121,9 +133,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Sube la densidad del líquido a los valores de la tabla.
+**Observa.** Mueve el deslizador «Densidad del líquido» a los valores de la tabla y espera a que el bloque se pare cada vez.
 
-| Densidad del líquido (kg/L) | ¿Flota o se hunde? | Volumen sumergido (L) | Empuje E (N) |
+| Densidad del líquido (kg/L) | Rótulo del panel | Líquido apartado (L) | Empuje E (N) |
 | --- | --- | --- | --- |
 | 1,00 |  |  |  |
 | 1,50 |  |  |  |
@@ -138,13 +150,13 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 5. Bloques del mismo tamaño
 
-**Prepara la simulación:** modo **Materiales reales**, líquido **agua dulce**. Todos los bloques miden 100 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
+**Prepara la simulación:** modo **Materiales reales**, líquido **Agua dulce**. Todos los bloques miden 100 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
 
 **Predice.** Antes de elegir cada material, escribe si crees que flotará o se hundirá en agua dulce.
 
-**Observa.** Elige cada material y apunta los datos cuando el bloque se pare.
+**Observa.** Elige cada material en la fila de botones de arriba y apunta los datos del panel cuando el bloque se pare.
 
-| Material | Mi predicción | Densidad (kg/L) | Peso P (N) | Empuje E (N) | ¿Qué pasa? |
+| Material | Mi predicción | Densidad (kg/L) | Peso P (N) | Empuje E (N) | Rótulo del panel |
 | --- | --- | --- | --- | --- | --- |
 | Corcho |  |  |  |  |  |
 | Madera |  |  |  |  |  |
@@ -164,7 +176,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Reto: icebergs, plástico y hierro
 
-**Prepara la simulación:** modo **Materiales reales**, bloque de **hielo** en **agua dulce**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
+**Prepara la simulación:** modo **Materiales reales**, bloque de **Hielo** en **Agua dulce**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
 
 **Predice.** ¿Asomará más parte del iceberg en agua dulce o en agua de mar? ¿Flotará un bloque de hierro en algún líquido?
 
@@ -172,12 +184,13 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Prueba las combinaciones de la tabla.
+**Observa.** Prueba las combinaciones de la tabla con los botones «Líquido del depósito» y la fila de bloques. El panel redondea los litros a unidades. Si quieres, abre «★ Retos»: te piden hacer flotar hierro y encontrar un líquido donde el hielo se hunda.
 
-| Bloque | Líquido | ¿Flota o se hunde? | Volumen sumergido (L) |
+| Bloque | Líquido | ¿Flota o se hunde? | Líquido apartado (L) |
 | --- | --- | --- | --- |
 | Hielo | Agua dulce |  |  |
 | Hielo | Agua de mar |  |  |
+| Hielo | Gasolina |  |  |
 | Plástico | Agua dulce |  |  |
 | Plástico | Aceite |  |  |
 | Hierro | Agua dulce |  |  |
@@ -216,8 +229,8 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 
 ## Para ampliar (1.º Bachillerato)
 
-1. Con 150 kg y 100 L en agua, dibuja el diagrama de cuerpo libre del bloque en el fondo y calcula la normal antes de mirar la simulación. Comprueba tu resultado.
-2. Busca la masa mínima con la que un bloque de 120 L se hunde en agua de mar (1,025 kg/L). Comprueba en la simulación con valores libres.
+1. Con 150 kg y 100 L en agua, dibuja el diagrama de cuerpo libre del bloque en el fondo y calcula la normal antes de mirar el panel. Después enciende «Fuerzas» y comprueba tu resultado. [Abrir la simulación con «Fuerzas» apagado](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=0)
+2. Busca la masa mínima con la que un bloque de 120 L se hunde en agua de mar. La simulación solo admite dos decimales: usa 1,03 kg/L. Comprueba el resultado en la simulación. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/arquimedes/?modo=libre&masa=120&volumen=120&densidad=1.03&fuerzas=1)
 
 | Mis respuestas |
 | --- |

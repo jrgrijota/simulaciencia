@@ -179,8 +179,8 @@ export function renderCatalog(root) {
       icon: '<path d="M4 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z"/><path d="M13 8a3 3 0 0 1 3-3h4v13h-5a2 2 0 0 0-2 2"/>',
       title: L('Guía docente y ficha de actividades en cada simulación', 'A teacher guide and an activity worksheet for every simulation', 'Guia docent i fitxa d’activitats per a cada simulació', 'Irakaslearen gida eta jarduera-fitxa simulazio bakoitzean', 'Guía docente e ficha de actividades en cada simulación'),
       text: L(
-        'Cursos, saberes básicos, una secuencia para la clase y las concepciones alternativas que ayuda a corregir. Y una ficha de actividades para el alumnado, con enlaces que abren la simulación ya preparada.',
-        'Year groups, curriculum content, a lesson sequence and the misconceptions it helps to address. And an activity worksheet for students, with links that open the simulation already set up.',
+        'Cursos, saberes básicos de la LOMLOE, una secuencia para la clase y las concepciones alternativas que ayuda a corregir. Y una ficha de actividades para el alumnado, con enlaces que abren la simulación ya preparada.',
+        'Year groups, curriculum content (Spanish LOMLOE), a lesson sequence and the misconceptions it helps to address. And an activity worksheet for students, with links that open the simulation already set up.',
         'Cursos, sabers bàsics, una seqüència per a la classe i les concepcions alternatives que ajuda a corregir, segons el currículum de Catalunya. I una fitxa d’activitats per a l’alumnat, amb enllaços que obren la simulació ja preparada.',
         'Mailak, oinarrizko jakintzak, eskolarako sekuentzia bat eta zuzentzen laguntzen dituen ideia okerrak, Euskadiko curriculumaren arabera. Eta ikasleentzako jarduera-fitxa bat, simulazioa prestatuta irekitzen duten estekekin.',
         'Cursos, saberes básicos, unha secuencia para a clase e as concepcións alternativas que axuda a corrixir, segundo o currículo de Galicia. E unha ficha de actividades para o alumnado, con ligazóns que abren a simulación xa preparada.',
@@ -188,24 +188,24 @@ export function renderCatalog(root) {
     },
     {
       icon: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
-      title: L('En el aula o en casa', 'In class or at home', "A l'aula o a casa", 'Ikasgelan edo etxean', 'Na aula ou na casa'),
+      title: L('Gratis, sin instalar y sin registro', 'Free, nothing to install, no sign-up', 'Gratis, sense instal·lar res i sense registre', 'Doan, ezer instalatu gabe eta erregistrorik gabe', 'De balde, sen instalar nada e sen rexistro'),
       text: L(
-        `Sin instalar nada: en el ordenador, la pizarra digital o el móvil. Compártelas con un enlace o <a href="${PAGE_PATHS.insertar}" data-route class="font-semibold text-[#7dd3fc] underline hover:text-white">insértalas en tu Moodle, Google Sites o web</a>.`,
-        'Nothing to install: on a computer, an interactive whiteboard or a phone, with a direct link for Classroom, Moodle or Teams.',
-        "Sense instal·lar res: a l'ordinador, la pissarra digital o el mòbil, amb enllaç directe per a Classroom, Moodle o Teams.",
-        'Ezer instalatu gabe: ordenagailuan, arbel digitalean edo mugikorrean, Classroom, Moodle edo Teamserako esteka zuzenarekin.',
-        'Sen instalar nada: no ordenador, no encerado dixital ou no móbil, con ligazón directa para Classroom, Moodle ou Teams.',
+        `En el ordenador, la pizarra digital, la tablet o el móvil, para 2.º, 3.º y 4.º de ESO y 1.º y 2.º de Bachillerato. Y prácticas de laboratorio virtual para preparar o repasar las del laboratorio real. Compártelas con un enlace o <a href="${PAGE_PATHS.insertar}" data-route class="font-semibold text-[#7dd3fc] underline hover:text-white">insértalas en tu Moodle, Google Sites o web</a>.`,
+        'On a computer, an interactive whiteboard, a tablet or a phone, for students aged 12 to 18 (ESO and Bachillerato in Spain). Plus virtual lab practicals to prepare for or review the real ones. Share them with a direct link for Classroom, Moodle or Teams.',
+        "A l'ordinador, la pissarra digital, la tauleta o el mòbil, per a 2n, 3r i 4t d’ESO i 1r i 2n de Batxillerat. I pràctiques de laboratori virtual per preparar o repassar les del laboratori real. Amb enllaç directe per a Classroom, Moodle o Teams.",
+        'Ordenagailuan, arbel digitalean, tabletan edo mugikorrean, DBHko 2., 3. eta 4. mailetarako eta Batxilergoko 1. eta 2. mailetarako. Eta laborategi birtualeko praktikak, benetako laborategikoak prestatzeko edo errepasatzeko. Classroom, Moodle edo Teamserako esteka zuzenarekin.',
+        'No ordenador, no encerado dixital, na tableta ou no móbil, para 2.º, 3.º e 4.º da ESO e 1.º e 2.º de Bacharelato. E prácticas de laboratorio virtual para preparar ou repasar as do laboratorio real. Con ligazón directa para Classroom, Moodle ou Teams.',
       ),
     },
     {
       icon: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.75-1.4"/>',
-      title: L('Libre y abierto', 'Free and open', 'Lliure i obert', 'Librea eta irekia', 'Libre e aberto'),
+      title: L('Libre, abierto y en cinco idiomas', 'Free, open and in five languages', 'Lliure, obert i en cinc llengües', 'Librea, irekia eta bost hizkuntzatan', 'Libre, aberto e en cinco linguas'),
       text: L(
-        'Código con licencia MIT y contenidos CC BY-SA 4.0: úsalas, adáptalas y compártelas.',
-        'MIT-licensed code and CC BY-SA 4.0 content: use them, adapt them and share them.',
-        'Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i comparteix-les.',
-        'MIT lizentziako kodea eta CC BY-SA 4.0 edukiak: erabili, egokitu eta partekatu.',
-        'Código con licenza MIT e contidos CC BY-SA 4.0: úsaas, adáptaas e compárteas.',
+        'En castellano, catalán, euskera, gallego e inglés. Código con licencia MIT y contenidos CC BY-SA 4.0: úsalas, adáptalas y compártelas.',
+        'In Spanish, Catalan, Basque, Galician and English. MIT-licensed code and CC BY-SA 4.0 content: use them, adapt them and share them.',
+        'En castellà, català, euskera, gallec i anglès. Codi amb llicència MIT i continguts CC BY-SA 4.0: fes-les servir, adapta-les i comparteix-les.',
+        'Gaztelaniaz, katalanez, euskaraz, galegoz eta ingelesez. MIT lizentziako kodea eta CC BY-SA 4.0 edukiak: erabili, egokitu eta partekatu.',
+        'En castelán, catalán, éuscaro, galego e inglés. Código con licenza MIT e contidos CC BY-SA 4.0: úsaas, adáptaas e compárteas.',
       ),
     },
   ]
@@ -227,12 +227,12 @@ export function renderCatalog(root) {
       <section class="paper border-b border-[#e2e8f0]">
         <div class="mx-auto max-w-6xl px-4 py-8 md:py-14">
           <div class="text-center">
-            <h1 class="text-4xl font-extrabold leading-[1.05] text-balance text-[#0f172a] sm:text-5xl md:text-6xl xl:whitespace-nowrap">${L(
-              'La física y la química, <span class="text-[#0369a1]">para tocarlas.</span>',
-              'Physics and chemistry <span class="text-[#0369a1]">you can touch.</span>',
-              'La física i la química, <span class="text-[#0369a1]">per tocar-les.</span>',
-              'Fisika eta kimika, <span class="text-[#0369a1]">ukitzeko moduan.</span>',
-              'A física e a química, <span class="text-[#0369a1]">para tocalas.</span>',
+            <h1 class="text-4xl font-extrabold leading-[1.05] text-balance text-[#0f172a] sm:text-5xl md:text-6xl xl:whitespace-nowrap xl:text-[3.375rem]">${L(
+              'La física y la química, <span class="text-[#0369a1]">para ver lo invisible.</span>',
+              'Physics and chemistry, <span class="text-[#0369a1]">made visible.</span>',
+              'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
+              'Fisika eta kimika, <span class="text-[#0369a1]">ikusezina ikusteko.</span>',
+              'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>',
             )}</h1>
           </div>
         </div>
@@ -287,7 +287,7 @@ export function renderCatalog(root) {
 
       <section data-print-hide class="bg-[#0f172a]" aria-labelledby="aula-titulo">
         <div class="mx-auto max-w-6xl px-4 py-14">
-          <h2 id="aula-titulo" class="text-center text-3xl font-bold text-white">${L('Pensado para el aula', 'Made for the classroom', "Pensat per a l'aula", 'Ikasgelarako pentsatua', 'Pensado para a aula')}</h2>
+          <h2 id="aula-titulo" class="text-center text-3xl font-bold text-white">${L('Simulaciones de física y química para el aula', 'Physics and chemistry simulations for the classroom', 'Simulacions de física i química per a l’aula', 'Fisika eta kimikako simulazioak ikasgelarako', 'Simulacións de física e química para a aula')}</h2>
           <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">${features}</div>
         </div>
       </section>

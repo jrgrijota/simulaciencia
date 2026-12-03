@@ -46,6 +46,7 @@ import { renderLegal } from './views/legal.js';
 import { renderAbout } from './views/about.js';
 import { renderNews } from './views/news.js';
 import { renderEmbedHelp } from './views/embed-help.js';
+import { renderResources } from './views/resources.js';
 import { renderCollection } from './views/collection.js';
 import { renderGuide } from './views/guide.js';
 import { hasGuide, hasGuion } from './data/guides.js';
@@ -141,6 +142,7 @@ function render() {
   else if (page === 'legal') cleanup = renderLegal(app);
   else if (page === 'news') cleanup = renderNews(app);
   else if (page === 'insertar') cleanup = renderEmbedHelp(app);
+  else if (page === 'recursos') cleanup = renderResources(app);
   else cleanup = renderCatalog(app);
 
   updateHead({ sim, guideSim, guionSim, courseId, topicId, page: sim || guideSim || guionSim ? null : page, lang: route.lang });

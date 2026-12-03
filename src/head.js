@@ -55,6 +55,9 @@ const ABOUT_DESCRIPTION = {
 const EMBED_DESCRIPTION = {
   es: 'Inserta gratis las simulaciones de Física y Química de SimulaCiencia en tu Moodle, Google Sites, web o blog, paso a paso. Y cómo compartirlas en Classroom y Teams.',
 };
+const RESOURCES_DESCRIPTION = {
+  es: 'Recursos recomendados para el profesorado de Física y Química de ESO y Bachillerato: simulaciones, apuntes, problemas resueltos, vídeos y comunidad docente.',
+};
 const NEWS_DESCRIPTION = {
   es: 'Novedades de SimulaCiencia: simulaciones y prácticas de laboratorio nuevas, guías y fichas para el aula y mejoras de las simulaciones de Física y Química.',
   en: 'What’s new in SimulaCiencia: new Physics and Chemistry simulations, classroom guides and worksheets, and improvements to the simulations.',
@@ -218,6 +221,7 @@ const PAGES = {
   about: { es: `Quién hace SimulaCiencia y por qué · Sobre el proyecto`, en: `Who makes SimulaCiencia and why · About the project`, ca: `Sobre el projecte · ${SITE}`, eu: `Proiektuari buruz · ${SITE}`, gl: `Sobre o proxecto · ${SITE}` },
   legal: { es: `Aviso legal y privacidad · ${SITE}` },
   insertar: { es: `Cómo insertar las simulaciones en Moodle, Google Sites o tu web · ${SITE}` },
+  recursos: { es: `Recursos recomendados para Física y Química · ${SITE}` },
   news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
 };
 
@@ -350,7 +354,7 @@ export function updateHead({ sim, guideSim, guionSim, courseId = null, topicId =
   }
   if (PAGES[page]) {
     const url = absoluteUrl(pagePath(page, lang));
-    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: lang });
+    return set(lang, PAGES[page][lang], (page === 'about' && ABOUT_DESCRIPTION[lang]) || (page === 'news' && NEWS_DESCRIPTION[lang]) || (page === 'insertar' && EMBED_DESCRIPTION[lang]) || (page === 'recursos' && RESOURCES_DESCRIPTION[lang]) || DEFAULT_DESCRIPTION[lang], url, { '@type': 'WebPage', url, inLanguage: lang });
   }
   const home = absoluteUrl(homePath(lang));
   set(lang, DEFAULT_TITLE[lang], DEFAULT_DESCRIPTION[lang], home, {

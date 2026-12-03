@@ -2,7 +2,7 @@ import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 
 const CONTACT = 'contacto@simulaciencia.es';
-const UPDATED = '26 de noviembre de 2026';
+const UPDATED = '3 de diciembre de 2026';
 
 const H2 = 'mt-8 mb-2 text-lg font-semibold text-[#1e293b]';
 const P = 'mb-3 leading-relaxed';
@@ -74,7 +74,7 @@ export function renderLegal(root) {
 
       <h2 class="${H2}">5. Privacidad y cookies</h2>
       <p class="${P}">
-        SimulaCiencia <strong>no recoge datos personales</strong>: no tiene registro ni formularios,
+        SimulaCiencia <strong>no recoge datos personales</strong>: no tiene registro,
         <strong>no usa cookies</strong> ni publicidad, y no rastrea a sus visitantes.
       </p>
       <p class="${P}">
@@ -101,6 +101,17 @@ export function renderLegal(root) {
         que reenvía el mensaje al correo del titular. Junto al mensaje se envían la página desde la
         que escribes y su idioma; el correo electrónico es opcional y solo hace falta si quieres
         respuesta. ${ext('https://formspree.io/legal/privacy-policy/', 'Política de privacidad de Formspree')}.
+      </p>
+      <p class="${P}">
+        Si te suscribes al boletín (una casilla opcional, al final de las páginas y en Novedades),
+        tu correo electrónico se guarda en MailerLite (empresa con sede en Lituania, dentro de la
+        Unión Europea), el servicio con el que envío los avisos.
+        La base legal es tu consentimiento: recibirás primero un correo para confirmar la
+        suscripción y no se te escribirá hasta que lo hagas. Solo lo uso para avisarte, unas pocas
+        veces al año, de simulaciones y materiales nuevos; no se cede a nadie ni se usa para otra
+        cosa. Puedes darte de baja con el enlace que lleva cada correo, o pedir que se borren tus
+        datos escribiendo a la dirección de contacto.
+        ${ext('https://www.mailerlite.com/legal/privacy-policy', 'Política de privacidad de MailerLite')}.
       </p>
       <p class="${P}">
         Si escribes por el formulario o a la dirección de contacto, tus datos se usarán solo para

@@ -56,6 +56,7 @@ import { hasGuide, hasGuion } from './data/guides.js';
 import { updateLangNotice } from './components/lang-notice.js';
 import { trackPageview } from './analytics.js';
 import { installContact } from './components/contact.js';
+import { installSubscribe } from './components/subscribe.js';
 import { homePath, coursePath, topicPath } from './paths.js';
 
 const app = document.getElementById('app');
@@ -174,5 +175,6 @@ document.addEventListener('click', (e) => {
 });
 
 installContact();
+installSubscribe();
 onRouteChange(render);
 render();

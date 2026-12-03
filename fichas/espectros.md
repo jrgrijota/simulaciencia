@@ -111,7 +111,7 @@ La simulación también se puede insertar en el aula virtual de clase (Moodle, G
 
 ## Actividad 4. La huella de cada elemento
 
-**Prepara la simulación:** modo **Gas ionizado**, hidrógeno, «Energía de los electrones» de 5,0 eV. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Prepara la simulación:** modo **Gas ionizado**, hidrógeno, «Energía de los electrones» de 5,0 eV. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=gas&elemento=hidrogeno&energia=5)
 
 **Predice.** Si encendemos un tubo con otro gas, ¿saldrán las mismas líneas?
 

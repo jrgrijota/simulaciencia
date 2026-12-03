@@ -111,7 +111,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 4. jarduera. Elementu bakoitzaren hatz-marka
 
-**Prestatu simulazioa:** **Gas ionizatua** modua, hidrogenoa, «Elektroien energia» 5,0 eV. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Prestatu simulazioa:** **Gas ionizatua** modua, hidrogenoa, «Elektroien energia» 5,0 eV. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/espectros/?modo=gas&elemento=hidrogeno&energia=5)
 
 **Iragarri.** Beste gas bat duen hodi bat pizten badugu, lerro berak aterako dira?
 

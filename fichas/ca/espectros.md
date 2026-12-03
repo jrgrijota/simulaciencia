@@ -111,7 +111,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 4. L’empremta de cada element
 
-**Prepara la simulació:** mode **Gas ionitzat**, hidrogen, «Energia dels electrons» de 5,0 eV. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Prepara la simulació:** mode **Gas ionitzat**, hidrogen, «Energia dels electrons» de 5,0 eV. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=gas&elemento=hidrogeno&energia=5)
 
 **Prediu.** Si encenem un tub amb un altre gas, sortiran les mateixes línies?
 

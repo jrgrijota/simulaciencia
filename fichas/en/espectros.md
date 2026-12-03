@@ -111,7 +111,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 4. Each element's fingerprint
 
-**Set up the simulation:** **Ionised gas** mode, hydrogen, “Electron energy” of 5.0 eV. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Set up the simulation:** **Ionised gas** mode, hydrogen, “Electron energy” of 5.0 eV. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/espectros/?modo=gas&elemento=hidrogeno&energia=5)
 
 **Predict.** If we switch on a tube with a different gas, will the same lines appear?
 

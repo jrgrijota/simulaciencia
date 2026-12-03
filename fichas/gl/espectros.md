@@ -111,7 +111,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 4. A pegada de cada elemento
 
-**Prepara a simulación:** modo **Gas ionizado**, hidróxeno, «Enerxía dos electróns» de 5,0 eV. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Prepara a simulación:** modo **Gas ionizado**, hidróxeno, «Enerxía dos electróns» de 5,0 eV. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/espectros/?modo=gas&elemento=hidrogeno&energia=5)
 
 **Predí.** Se acendemos un tubo con outro gas, sairán as mesmas liñas?
 

@@ -36,7 +36,7 @@ const t = {
 
 // Botón de la cabecera: discreto, con borde, para no ser un tercer enlace igual.
 export function contactHeaderButton({ hideOnMobile = false } = {}) {
-  return `<button type="button" data-contact="general" class="${hideOnMobile ? 'max-sm:hidden ' : ''}inline-flex min-h-11 flex-col items-center justify-center rounded-md border border-[#cbd5e1] px-2 text-xs font-bold text-[#0369a1] transition-colors hover:border-[#0369a1] hover:bg-[#f0f9ff] sm:flex-row sm:gap-1.5 sm:px-3 sm:text-sm">
+  return `<button type="button" data-contact="general" class="${hideOnMobile ? 'max-sm:hidden ' : ''}inline-flex min-h-11 flex-col items-center justify-center rounded-md border border-[#cbd5e1] px-1.5 text-xs font-bold text-[#0369a1] transition-colors hover:border-[#0369a1] hover:bg-[#f0f9ff] sm:flex-row sm:gap-1.5 sm:px-3 sm:text-sm">
             <i data-lucide="mail" class="h-4 w-4"></i>
             <span>${t.open()}</span>
           </button>`;

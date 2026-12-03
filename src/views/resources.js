@@ -192,7 +192,7 @@ const card = (r) => `
 export function renderResources(root) {
   root.innerHTML = `
   <div class="min-h-screen bg-[#f8fafc]">
-    ${siteHeaderMarkup()}
+    ${siteHeaderMarkup({ current: 'recursos' })}
 
     <main class="mx-auto max-w-6xl px-4 py-10 text-[#334155] sm:py-14">
       <header class="max-w-3xl">

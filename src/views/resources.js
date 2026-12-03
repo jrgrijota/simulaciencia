@@ -6,7 +6,8 @@
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 
-// mark: { logo } (archivo en /recursos/), o { icon: 'youtube' | 'podcast' | 'journal' }.
+// mark: { logo } (archivo en /recursos/), o { icon: 'youtube' | 'podcast' | 'journal' },
+// con { cover } (imagen cuadrada del canal o del pódcast) si la hay.
 export const RESOURCE_GROUPS = [
   {
     id: 'simulaciones',
@@ -57,10 +58,9 @@ export const RESOURCE_GROUPS = [
       },
       {
         name: 'Aprendiendo Física con Berto Tomás',
-        by: 'Canal de YouTube',
-        url: 'https://www.youtube.com/@aprendiendofisicaconbertot2522',
-        icon: 'youtube',
-        why: 'Vídeos claros de teoría y problemas resueltos paso a paso, muy útiles para recomendar al alumnado.',
+        url: 'https://aprendiendofisicac.wixsite.com/my-site',
+        logo: 'berto.webp',
+        why: 'Guías, cuadernos, ilustraciones y juegos de física hechos por un profesor, con un diseño muy cuidado.',
       },
     ],
   },
@@ -73,6 +73,7 @@ export const RESOURCE_GROUPS = [
         by: 'Canal de YouTube',
         url: 'https://www.youtube.com/@QuantumFracture',
         icon: 'youtube',
+        cover: 'quantumfracture.webp',
         why: 'Física explicada con animaciones rápidas y muy cuidadas, perfectas para despertar preguntas en clase.',
       },
       {
@@ -80,6 +81,7 @@ export const RESOURCE_GROUPS = [
         by: 'Canal de YouTube',
         url: 'https://www.youtube.com/@dateunvlog',
         icon: 'youtube',
+        cover: 'dateunvlog.webp',
         why: 'Física de partículas, cuántica y cosmología contadas de forma cercana y divertida.',
       },
       {
@@ -87,6 +89,7 @@ export const RESOURCE_GROUPS = [
         by: 'Pódcast',
         url: 'https://podcasts.apple.com/es/podcast/coffee-break-se%C3%B1al-y-ruido/id1028912310',
         icon: 'podcast',
+        cover: 'coffeebreak.webp',
         why: 'Tertulia semanal de actualidad científica con investigadores, sobre todo de astrofísica.',
       },
       {
@@ -94,6 +97,7 @@ export const RESOURCE_GROUPS = [
         by: 'Pódcast del IFIC (CSIC y Universitat de València)',
         url: 'https://www.ivoox.com/podcast-oscilador-armonico_sq_f11799533_1.html',
         icon: 'podcast',
+        cover: 'oscilador.webp',
         why: 'Física contada por quienes la investigan, en episodios cortos y fáciles de seguir.',
       },
       {
@@ -101,6 +105,7 @@ export const RESOURCE_GROUPS = [
         by: 'Pódcast',
         url: 'https://www.ivoox.com/podcast-a-ciencia-cierta_sq_f1286369_1.html',
         icon: 'podcast',
+        cover: 'acienciacierta.webp',
         why: 'Tertulia científica dirigida por Antonio Rivera, con temas variados de actualidad.',
       },
     ],
@@ -140,6 +145,7 @@ export const RESOURCE_GROUPS = [
 ];
 
 const YOUTUBE = `<svg viewBox="0 0 48 34" class="h-8 w-11" aria-hidden="true"><rect width="48" height="34" rx="9" fill="#e11d27"/><path d="M19 10v14l12-7z" fill="#fff"/></svg>`;
+const YOUTUBE_SMALL = `<svg viewBox="0 0 48 34" class="h-3.5 w-5" aria-hidden="true"><rect width="48" height="34" rx="9" fill="#e11d27"/><path d="M19 10v14l12-7z" fill="#fff"/></svg>`;
 const TILE = {
   youtube: { bg: '#fef2f2', mark: YOUTUBE, label: 'YouTube' },
   podcast: { bg: '#f5f3ff', mark: '<i data-lucide="mic" class="h-8 w-8 text-[#7c3aed]"></i>', label: 'Pódcast' },
@@ -155,6 +161,12 @@ function markArea(r) {
     </div>`;
   }
   const t = TILE[r.icon];
+  if (r.cover) {
+    return `<div class="flex w-24 shrink-0 items-center justify-center gap-3 border-r border-[#f1f5f9] p-3 sm:h-24 sm:w-auto sm:justify-start sm:border-r-0 sm:border-b sm:px-5" style="background:${t.bg}">
+      <img src="/recursos/${r.cover}" alt="" loading="lazy" width="56" height="56" class="h-14 w-14 shrink-0 object-cover shadow-sm ${r.icon === 'youtube' ? 'rounded-full' : 'rounded-lg'}">
+      <span class="hidden items-center gap-1.5 text-sm font-bold uppercase tracking-wide text-[#475569] sm:flex">${r.icon === 'youtube' ? YOUTUBE_SMALL : '<i data-lucide="mic" class="h-4 w-4 text-[#7c3aed]"></i>'}${t.label}</span>
+    </div>`;
+  }
   return `<div class="flex w-24 shrink-0 items-center justify-center gap-3 border-r border-[#f1f5f9] p-3 sm:h-24 sm:w-auto sm:border-r-0 sm:border-b sm:px-6" style="background:${t.bg}">
       ${t.mark}
       <span class="hidden text-sm font-bold uppercase sm:inline tracking-wide text-[#475569]">${t.label}</span>

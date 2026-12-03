@@ -56,10 +56,13 @@ export function subscribeMarkup({ large = false } = {}) {
   if (!configured() && !preview()) return '';
   const lang = getLang();
   return `
-    <aside data-print-hide data-subscribe aria-labelledby="subscribe-title" class="mx-auto mb-5 max-w-xl rounded-lg border border-[#bae6fd] bg-[#f0f9ff] p-4 text-left sm:p-5">
-      <h2 id="subscribe-title" class="${large ? 'text-lg' : 'text-base'} font-bold text-[#0f172a]">${t.title()}</h2>
-      <p class="mt-1 text-sm leading-relaxed text-[#334155]">${t.text()}</p>
-      <form data-subscribe-form novalidate class="mt-3">
+    <aside data-print-hide data-subscribe aria-labelledby="subscribe-title" class="mb-5 w-full rounded-lg border border-[#bae6fd] bg-[#f0f9ff] p-4 text-left sm:p-5 md:flex md:items-center md:gap-8">
+      <div class="md:w-1/2">
+        <h2 id="subscribe-title" class="${large ? 'text-lg' : 'text-base'} font-bold text-[#0f172a]">${t.title()}</h2>
+        <p class="mt-1 text-sm leading-relaxed text-[#334155]">${t.text()}</p>
+      </div>
+      <div class="mt-3 md:mt-0 md:w-1/2">
+      <form data-subscribe-form novalidate>
         <div class="flex flex-col gap-2 sm:flex-row">
           <label class="sr-only" for="subscribe-email${large ? '-news' : ''}">${t.label()}</label>
           <input id="subscribe-email${large ? '-news' : ''}" type="email" name="fields[email]" required autocomplete="email" inputmode="email" placeholder="${t.label()}" class="${FIELD}" />
@@ -71,7 +74,8 @@ export function subscribeMarkup({ large = false } = {}) {
         <p class="mt-2 text-xs text-[#475569]">${t.privacy()} <a href="${PAGE_PATHS.legal}" data-route${lang !== 'es' ? ' hreflang="es"' : ''} class="underline hover:text-[#0369a1]">${t.privacyLink()}</a></p>
         <p data-subscribe-error hidden role="alert" class="mt-2 text-sm font-bold text-[#b91c1c]">${t.error()}</p>
       </form>
-      <p data-subscribe-done hidden role="status" class="mt-1 text-sm font-bold text-[#047857]">${t.done()}</p>
+      <p data-subscribe-done hidden role="status" class="text-sm font-bold text-[#047857]">${t.done()}</p>
+      </div>
     </aside>`;
 }
 

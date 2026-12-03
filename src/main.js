@@ -17,6 +17,7 @@ import {
   Play,
   Maximize,
   Newspaper,
+  Library,
   Minimize,
   Share2,
   Mail,
@@ -34,6 +35,8 @@ import {
   Send,
   CodeXml,
   Sparkles,
+  Mic,
+  ExternalLink,
 } from 'lucide';
 
 import { getRoute, onRouteChange, navigateTo } from './router.js';
@@ -46,6 +49,7 @@ import { renderLegal } from './views/legal.js';
 import { renderAbout } from './views/about.js';
 import { renderNews } from './views/news.js';
 import { renderEmbedHelp } from './views/embed-help.js';
+import { renderResources } from './views/resources.js';
 import { renderCollection } from './views/collection.js';
 import { renderGuide } from './views/guide.js';
 import { hasGuide, hasGuion } from './data/guides.js';
@@ -55,7 +59,7 @@ import { installContact } from './components/contact.js';
 import { homePath, coursePath, topicPath } from './paths.js';
 
 const app = document.getElementById('app');
-const ICONS = { Newspaper, Search, SearchX, ArrowLeft, Copy, Check, Play, Maximize, Minimize, Share2, Mail, X, Info, Download, BookOpen, SlidersHorizontal, FlaskConical, ClipboardList, MonitorPlay, LayoutGrid, GraduationCap, ArrowRight, Send, CodeXml, Sparkles };
+const ICONS = { Newspaper, Library, Search, SearchX, ArrowLeft, Copy, Check, Play, Maximize, Minimize, Share2, Mail, X, Info, Download, BookOpen, SlidersHorizontal, FlaskConical, ClipboardList, MonitorPlay, LayoutGrid, GraduationCap, ArrowRight, Send, CodeXml, Sparkles, Mic, ExternalLink };
 
 // Expone createIcons globalmente para que el modal de lab.js pueda usarlo.
 window.lucide = { createIcons: (opts) => createIcons({ icons: ICONS, ...opts }) };
@@ -141,6 +145,7 @@ function render() {
   else if (page === 'legal') cleanup = renderLegal(app);
   else if (page === 'news') cleanup = renderNews(app);
   else if (page === 'insertar') cleanup = renderEmbedHelp(app);
+  else if (page === 'recursos') cleanup = renderResources(app);
   else cleanup = renderCatalog(app);
 
   updateHead({ sim, guideSim, guionSim, courseId, topicId, page: sim || guideSim || guionSim ? null : page, lang: route.lang });

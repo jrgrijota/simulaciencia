@@ -455,31 +455,31 @@ export const simulations = [
     id: 'sim-cinematica',
     title: 'Gráficas del Movimiento',
     description:
-      'Un coche o una persona en una pista recta y sus gráficas x‑t, v‑t y a‑t en vivo: MRU y MRUA, 10 retos para reproducir gráficas y modo para moverlo con la mano.',
+      "Un coche o una persona en una calle con cinta métrica y sus gráficas x‑t, v‑t y a‑t a la vista: MRU y MRUA, 10 gráficas para copiar, retos ★ y un modo para moverlo tú.",
     tags: ['Física', 'ESO'],
     url: 'https://jrgrijota.github.io/simulacion-cinematica/',
     responsive: true,
-    params: ['modo', 'tipo', 'ejemplo', 'x0', 'v', 'a', 'para', 'reto', 'tramos', 'seguir', 'movil', 'graficas', 'marcas', 'pendiente', 'area', 'anterior', 'pausar', 'velocidad'],
+    params: ['modo', 'tipo', 'ejemplo', 'x0', 'v', 'a', 'para', 'reto', 'tramos', 'seguir', 'movil', 'marcas', 'pendiente', 'area', 'anterior', 'pausar', 'vectores', 'velocidad', 'ritmo', 't', 'pausa', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
     en: {
       title: 'Motion Graphs',
       description:
-        'A car or a person on a straight track with live x‑t, v‑t and a‑t graphs: constant velocity and constant acceleration, 10 graph-matching challenges and a hands-on mode.',
+      "A car or a person on a street with a tape measure and live x‑t, v‑t and a‑t graphs: uniform and accelerated motion, 10 graphs to copy, ★ challenges and a mode to move it yourself.",
     },
     ca: {
       title: 'Gràfiques del Moviment',
       description:
-        'Un cotxe o una persona en una pista recta i les seves gràfiques x‑t, v‑t i a‑t en directe: MRU i MRUA, 10 reptes per reproduir gràfiques i un mode per moure’l amb la mà.',
+      "Un cotxe o una persona en un carrer amb cinta mètrica i les gràfiques x‑t, v‑t i a‑t a la vista: MRU i MRUA, 10 gràfiques per copiar, reptes ★ i un mode per moure’l tu.",
     },
     eu: {
       title: 'Mugimenduaren grafikoak',
       description:
-        'Auto bat edo pertsona bat pista zuzen batean, eta haren x‑t, v‑t eta a‑t grafikoak zuzenean: MZU eta MZUA, grafikoak errepikatzeko 10 erronka eta eskuz mugitzeko modua.',
+      "Auto bat edo pertsona bat metro-zinta duen kale batean, eta haren x‑t, v‑t eta a‑t grafikoak ikusgai: MZU eta MZUA, kopiatzeko 10 grafiko, ★ erronkak eta zuk mugitzeko modua.",
     },
     gl: {
       title: 'Gráficas do movemento',
       description:
-        'Un coche ou unha persoa nunha pista recta e as súas gráficas x‑t, v‑t e a‑t en directo: MRU e MRUA, 10 retos para reproducir gráficas e un modo para movelo coa man.',
+      "Un coche ou unha persoa nunha rúa con cinta métrica e as súas gráficas x‑t, v‑t e a‑t á vista: MRU e MRUA, 10 gráficas para copiar, retos ★ e un modo para movelo ti.",
     },
   },
   {

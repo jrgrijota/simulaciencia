@@ -18,7 +18,11 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/espectros** i posa-hi el que diu «Prepara la simulació».
 
-**Dades.** La longitud d’ona (λ) de la llum es mesura en nanòmetres (nm). La llum visible va d’uns 380 nm (violeta) a uns 780 nm (vermell). L’energia es mesura en electronvolts (eV). L’energia d’un fotó és **E = h · c / λ**, amb h = 6,63 · 10⁻³⁴ J·s, c = 3,00 · 10⁸ m/s i 1 eV = 1,60 · 10⁻¹⁹ J.
+**Dades.** La longitud d’ona (λ) de la llum es mesura en nanòmetres (nm). La llum visible va d’uns 380 nm (violeta) a uns 780 nm (vermell). L’energia es mesura en electronvolts (eV). L’energia d’un fotó és **E = h · c / λ**, amb h = 6,63 · 10⁻³⁴ J·s, c = 3,00 · 10⁸ m/s i 1 eV = 1,60 · 10⁻¹⁹ J. Amb λ en nm, l’energia en eV surt de **E = 1240 / λ**.
+
+**Com es maneja la simulació.** Els botons es diuen igual que en aquesta fitxa. Per moure un lliscador amb precisió, fes-hi clic i fes servir les fletxes del teclat. Un àtom excitat no absorbeix un altre fotó fins que baixa al nivell inferior: espera uns segons o prem «Netejar» (tecla L).
+
+La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -34,7 +38,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 1. Quina llum absorbeix l’hidrogen?
 
-**Prepara la simulació:** mode **Fotons**, hidrogen, llum **Monocromàtica** de 550 nm i «Un fotó». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=550&fotones=uno)
+**Prepara la simulació:** mode **Fotons**, hidrogen, «**Un sol color**» de 550 nm i «Un fotó». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=550&fotones=uno)
 
 **Prediu.** Llançaràs fotons de colors diferents contra un àtom d’hidrogen. Creus que els absorbirà tots?
 
@@ -42,7 +46,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Fes clic a la font del llenç per disparar un fotó. Canvia la longitud d’ona i repeteix-ho.
+**Observa.** Prem «▸ Dispara» (o la làmpada) per llançar un fotó i llegeix l’etiqueta del tauler de la dreta. Canvia la «Longitud d'ona» amb el lliscador (avança de 2 en 2 nm) i repeteix-ho. Si l’àtom ha absorbit un fotó, espera que baixi de nivell (uns 5 s) abans de disparar-ne un altre, o prem «Netejar».
 
 | Longitud d’ona (nm) | Color | S’absorbeix? | Si s’absorbeix, salt (de n = … a n = …) i energia (eV) |
 | --- | --- | --- | --- |
@@ -60,7 +64,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 2. Tot el que puja baixa
 
-**Prepara la simulació:** mode **Fotons**, hidrogen, llum monocromàtica de **656 nm**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
+**Prepara la simulació:** mode **Fotons**, hidrogen, «Un sol color» de **656 nm** i «Un fotó». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
 
 **Prediu.** Quan l’electró absorbeix el fotó i puja de nivell, s’hi quedarà per sempre?
 
@@ -68,14 +72,14 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Dispara un fotó i espera uns segons. Repeteix-ho amb 486 nm.
+**Observa.** Dispara un fotó i espera uns segons. Mira l’etiqueta del tauler, la fletxa de «Nivells d'energia» i la banda «emissió · de costat» de l’espectroscopi. Repeteix-ho amb 486 nm.
 
-| Fotó absorbit (nm) | Què emet després l’àtom? | En quina direcció surt el fotó emès? | On apareix a l’espectre? |
+| Fotó absorbit (nm) | Què emet l’àtom després? | En quina direcció surt el fotó emès? | On apareix a l’espectroscopi? |
 | --- | --- | --- | --- |
 | 656 |  |  |  |
 | 486 |  |  |  |
 
-**Explica.** De vegades, després d’absorbir 486 nm, l’àtom emet dos fotons: un d’infraroig de 1879 nm i un de vermell de 656 nm. Suma’n les energies amb el diagrama de nivells. Què es conserva?
+**Explica.** De vegades, després d’absorbir 486 nm, l’àtom emet dos fotons: un d’infraroig de 1879 nm i un de vermell de 656 nm. Suma’n les energies amb «Nivells d'energia». Què es conserva?
 
 | La meva explicació |
 | --- |
@@ -83,7 +87,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Color i energia
 
-**Prepara la simulació:** mode **Fotons**, hidrogen, monocromàtica de 656 nm. Obre el desplegable «Transicions de l'àtom». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
+**Prepara la simulació:** mode **Fotons**, hidrogen, «Un sol color» de 656 nm. Prem «Veure salts» per obrir la taula «Salts de l'hidrogen». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
 
 **Prediu.** Què creus que porta més energia, un fotó vermell o un de violeta?
 
@@ -91,13 +95,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Busca l’energia de cada salt al diagrama de nivells.
+**Observa.** Busca a la taula de salts el salt i l’energia (ΔE) de cada línia.
 
-| Línia | Longitud d’ona (nm) | Color | Energia del salt (eV) |
-| --- | --- | --- | --- |
-| H-α | 656 |  |  |
-| H-β | 486 |  |  |
-| H-γ | 434 |  |  |
+| Línia | Longitud d’ona (nm) | Color | Salt (n = … ↔ n = …) | Energia del salt (eV) |
+| --- | --- | --- | --- | --- |
+| H-α | 656 |  |  |  |
+| H-β | 486 |  |  |  |
+| H-γ | 434 |  |  |  |
 
 **Explica.** Quina relació hi ha entre la longitud d’ona i l’energia del fotó? Concorda amb E = h · c / λ?
 
@@ -107,7 +111,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 4. L’empremta de cada element
 
-**Prepara la simulació:** mode **Gas Ionitzat**, hidrogen, voltatge 5,0 eV. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Prepara la simulació:** mode **Gas ionitzat**, hidrogen, «Energia dels electrons» de 5,0 eV. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=gas&elemento=hidrogeno&energia=5)
 
 **Prediu.** Si encenem un tub amb un altre gas, sortiran les mateixes línies?
 
@@ -115,7 +119,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Espera que s’encengui l’espectre d’emissió i canvia d’element. Prem «↺ Neteja» entre l’un i l’altre.
+**Observa.** Espera que s’encenguin les ratlles a la banda «emissió» de l’espectroscopi (de 10 a 40 s, segons l’element). Canvia d’element amb el carril «Element»: l’espectre s’esborra sol. Fixa’t en el segell que apareix quan han sortit totes les ratlles visibles.
 
 | Element | Línies visibles (nm) | Color dominant |
 | --- | --- | --- |
@@ -136,7 +140,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Excitar amb xocs
 
-**Prepara la simulació:** mode **Col·lisió**, hidrogen, energia de l’electró 1,5 eV i «Tret únic». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=colision&elemento=hidrogeno&energia=1.5&disparo=uno)
+**Prepara la simulació:** mode **Col·lisió**, hidrogen, «Energia de l'electró» d’1,5 eV i «Un electró». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=colision&elemento=hidrogeno&energia=1.5&disparo=uno)
 
 **Prediu.** Un electró xoca amb l’àtom. Quina energia mínima necessita per excitar-lo?
 
@@ -144,15 +148,15 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Fes clic al canó per disparar. Canvia l’energia i repeteix-ho. Mira el quadre «Amb … eV pots arribar a».
+**Observa.** Prem «▸ Dispara» (o el canó). Canvia l’energia de l’electró i repeteix-ho. Llegeix l’etiqueta del tauler i mira a «Nivells d'energia» quins nivells marquen «✓ hi arriba».
 
-| Energia de l’electró (eV) | Què passa en el xoc? | Nivells assolibles |
-| --- | --- | --- |
-| 1,5 |  |  |
-| 2,0 |  |  |
-| 3,0 |  |  |
+| Energia de l’electró (eV) | Què passa en el xoc? | Nivells que assoleix | Amb quina energia continua l’electró? |
+| --- | --- | --- | --- |
+| 1,5 |  |  |  |
+| 2,0 |  |  |  |
+| 3,0 |  |  |  |
 
-**Explica.** Un fotó només s’absorbeix si té exactament l’energia del salt. Passa el mateix amb un electró que xoca? Quina diferència hi ha?
+**Explica.** Un fotó només s’absorbeix si té exactament l’energia del salt. Passa el mateix amb un electró que xoca? Quina diferència hi ha? Què fa l’electró amb l’energia que li sobra?
 
 | La meva explicació |
 | --- |
@@ -160,7 +164,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 6. Repte: espectre d’absorció
 
-**Prepara la simulació:** mode **Fotons**, hidrogen, llum **blanca** i emissió contínua al flux màxim. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=blanca&fotones=continua&flujo=5)
+**Prepara la simulació:** mode **Fotons**, hidrogen, «Llum blanca», «Contínua» i «Flux de fotons» a «Màxim». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=fotones&elemento=hidrogeno&luz=blanca&fotones=continua&flujo=5)
 
 **Prediu.** La llum blanca té tots els colors. Després de travessar l’hidrogen, hi faltarà algun color?
 
@@ -168,13 +172,37 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Espera un minut i compara l’«Espectre d'absorció» (a dalt) amb l’«Espectre d'emissió» (a baix).
+**Observa.** Espera uns 30 s i compara la banda de dalt de l’espectroscopi, «absorció · de cara», amb la de baix, «emissió · de costat». Anota també el segell que apareix.
 
-| Ratlles fosques de l’espectre d’absorció (nm) | Línies brillants de l’espectre d’emissió (nm) |
-| --- | --- |
-|  |  |
+| Ratlles fosques d’«absorció · de cara» (nm) | Línies brillants d’«emissió · de costat» (nm) | Segell que apareix |
+| --- | --- | --- |
+|  |  |  |
 
 **Explica.** Per què les ratlles fosques i les línies brillants són al mateix lloc?
+
+| La meva explicació |
+| --- |
+|  |
+
+## Activitat 7. Repte: el gas misteriós
+
+**Prepara la simulació:** obre la simulació amb el tauler «★ Reptes» desplegat, prem «? Prova un gas misteriós» i fes servir la taula de l’activitat 4. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/espectros/?modo=gas&elemento=hidrogeno&retos=1)
+
+**Prediu.** Si et mostren les ratlles d’un gas sense dir-te quin és, sabràs quin element és? Quines ratlles et faran falta?
+
+| La meva predicció |
+| --- |
+|  |
+
+**Observa.** Mira les ratlles que apareixen i prem l’element que creguis. Per guanyar has d’encertar-ne tres de seguits («Ratxa: 3 de 3»); si falles, la ratxa torna a 0 i surt un altre gas. Anota cada intent. «✕ Sortir del repte» l’abandona.
+
+| Intent | Ratlles que veig (nm) | Element que trio | Encert? |
+| --- | --- | --- | --- |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+
+**Explica.** L’heli i el sodi tenen una ratlla groga gairebé igual. Com els has distingit? Cal esperar a veure totes les ratlles per encertar?
 
 | La meva explicació |
 | --- |
@@ -208,7 +236,7 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 ## Per ampliar (2n de Batxillerat)
 
 1. Segons Bohr, E<sub>n</sub> = −13,6 / n² eV. Calcula E₃ − E₂, E₄ − E₂ i E₅ − E₂ i compara-les amb el diagrama de nivells de l’hidrogen.
-2. Al mode Gas Ionitzat amb hidrogen, busca el voltatge mínim amb què apareix cada línia visible. Què demostra que hi hagi un llindar per a cadascuna?
+2. Al mode Gas ionitzat amb hidrogen, busca l’energia mínima dels electrons amb què apareix cada línia visible. Prem «Netejar» i espera uns 30 s a cada valor; el lliscador avança de 0,2 en 0,2 eV. Què demostra que hi hagi un llindar per a cadascuna?
 
 | Les meves respostes |
 | --- |
@@ -225,4 +253,5 @@ Marca amb una X com et veus en acabar.
 | Relacionar absorbir amb pujar de nivell i emetre amb baixar-ne |  |  |  |
 | Relacionar el color de la llum amb l’energia del salt |  |  |  |
 | Explicar per què cada element té el seu propi espectre |  |  |  |
+| Reconèixer un element per les ratlles del seu espectre |  |  |  |
 | Fer servir una predicció i una observació per canviar una idea que tenia |  |  |  |

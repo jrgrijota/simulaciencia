@@ -18,7 +18,9 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/modelos** y pon lo que dice «Prepara la simulación».
 
-**Las partículas α** tienen dos protones y dos neutrones: su carga es positiva. Con el lanzamiento «Una a una (clic)», cada clic en la zona azul junto a la fuente lanza una α a esa altura. El «Gráfico de ángulos» cuenta cuánto se desvía cada partícula, de 0° (sigue recta) a 180° (vuelve hacia atrás).
+**Las partículas α** tienen dos protones y dos neutrones: su carga es positiva. No se ven en el aparato: solo se ve el destello que dejan al llegar a la pantalla. Con «Una a una», eliges la «Altura del disparo» (de −1,00 a 1,00; 0,00 es la altura del centro del átomo, y da lo mismo que sea positiva o negativa) y pulsas «▶ Lanzar α». También puedes arrastrar la mirilla sobre el círculo del modelo. El panel de la derecha, en «Última α», y la gráfica «Ángulo de desviación» dicen cuánto se desvía cada partícula, de 0° (sigue recta) a 180° (vuelve hacia atrás).
+
+La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 ## Antes de empezar
 
@@ -34,7 +36,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. El modelo de Thomson
 
-**Prepara la simulación:** modelo **Thomson**, vista **Átomo**, Z = 79 (oro), lanzamiento una a una. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=thomson&vista=atomo&z=79&lanzamiento=clic)
+**Prepara la simulación:** pulsa **Thomson**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=thomson&vista=atomo&z=79&lanzamiento=clic)
 
 **Predice.** En el modelo de Thomson, la carga positiva está repartida por todo el átomo y los electrones están incrustados en ella. Si lanzas partículas α contra este átomo, ¿qué les pasará?
 
@@ -42,7 +44,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Lanza al menos ocho partículas a distintas alturas.
+**Observa.** Lanza al menos ocho partículas a distintas alturas: cambia la «Altura del disparo» y pulsa «▶ Lanzar α». Lee el ángulo en «Última α».
 
 | ¿Cuántas atraviesan el átomo? | ¿Cuánto se desvían como mucho? | ¿Alguna vuelve hacia atrás? |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 2. El experimento con una lámina de oro
 
-**Prepara la simulación:** modelo **Thomson**, vista **Lámina**, Z = 79, lluvia continua con la emisión activada y el gráfico de ángulos abierto. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=thomson&vista=lamina&z=79&lanzamiento=lluvia&ritmo=60&emision=1&grafico=1)
+**Prepara la simulación:** pulsa **Thomson**, **Ver la lámina**, **Oro** (Z = 79) y **Lluvia** en marcha, con «Ritmo» 60. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=thomson&vista=lamina&z=79&lanzamiento=lluvia&ritmo=60&emision=1)
 
 **Predice.** Ahora cambiarás al modelo de Rutherford, con un núcleo pequeño y toda la carga positiva concentrada en él. ¿Qué diferencia esperas en el gráfico?
 
@@ -64,9 +66,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Espera a unas 500 partículas (n = 500) con cada modelo. Pasa el ratón por las barras para leer su porcentaje. Cambia de modelo en el desplegable «Modelo».
+**Observa.** Espera a unas 500 partículas (n = 500, arriba a la derecha de la gráfica) con cada modelo. Apunta los porcentajes del panel «Lo que hacen las α». Pasa el ratón por las barras de la gráfica para leer su porcentaje. Cambia de modelo pulsando «Thomson» o «Rutherford» en la cabecera: la gráfica del otro modelo se queda como un contorno gris discontinuo.
 
-| Modelo | % en la primera barra (0–10°) | ¿Hay barras rojas (más de 90°)? | % aproximado en las barras rojas |
+| Modelo | «Pasan casi rectas» (menos de 10°) | «Se desvían» (de 10° a 90°) | «Vuelven hacia atrás» (más de 90°, barras rojas) |
 | --- | --- | --- | --- |
 | Thomson |  |  |  |
 | Rutherford |  |  |  |
@@ -79,7 +81,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 3. Un núcleo diminuto
 
-**Prepara la simulación:** modelo **Rutherford**, vista **Átomo**, Z = 79, lanzamiento una a una. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**, con «Rapidez de las α» 10. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Predice.** ¿Qué crees que pasará si lanzas una α justo a la altura del núcleo? ¿Y si la lanzas lejos del núcleo?
 
@@ -87,13 +89,13 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Lanza partículas a distintas distancias del núcleo y dibuja sus trayectorias.
+**Observa.** Lanza partículas a distintas distancias del núcleo y dibuja sus trayectorias. Mira en «Última α» cuánto se desvían.
 
-| Altura del lanzamiento | ¿Qué hace la partícula? |
-| --- | --- |
-| A la altura del núcleo |  |
-| Un poco por encima del núcleo |  |
-| Lejos del núcleo |  |
+| «Altura del disparo» | ¿Qué hace la partícula? | Ángulo («Última α») |
+| --- | --- | --- |
+| 0,00 (a la altura del núcleo) |  |  |
+| 0,05 (un poco por encima o por debajo) |  |  |
+| 0,80 (lejos del núcleo) |  |  |
 
 **Explica.**
 
@@ -107,7 +109,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 4. Más carga en el núcleo
 
-**Prepara la simulación:** modelo **Rutherford**, vista **Átomo**, Z = 1 (hidrógeno). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=1&lanzamiento=clic&velocidad=10)
+**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Una a una** y elige Z = 1 (hidrógeno) en «Otro elemento». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=1&lanzamiento=clic&velocidad=10)
 
 **Predice.** ¿Se desviará más una partícula α al pasar cerca de un núcleo de hidrógeno o de uno de oro? ¿Por qué?
 
@@ -115,13 +117,13 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Lanza siempre a la altura del núcleo y cambia el número atómico con el deslizador.
+**Observa.** Lanza siempre con «Altura del disparo» 0,00 (a la altura del núcleo). Cambia el número atómico con el deslizador «Número atómico (Z)» de «Otro elemento».
 
-| Número atómico Z | Elemento | ¿Qué hace la partícula? |
-| --- | --- | --- |
-| 1 | Hidrógeno |  |
-| 14 | Silicio |  |
-| 79 | Oro |  |
+| Número atómico Z | Elemento | ¿Qué hace la partícula? | Ángulo («Última α») |
+| --- | --- | --- | --- |
+| 1 | Hidrógeno |  |  |
+| 14 | Silicio |  |  |
+| 79 | Oro |  |  |
 
 **Explica.** ¿Qué relación hay entre el número de protones del núcleo y la desviación de la partícula α?
 
@@ -131,7 +133,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 5. Más rápida, menos desviada
 
-**Prepara la simulación:** modelo **Rutherford**, vista **Átomo**, Z = 79 y velocidad 4. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**, con «Rapidez de las α» 4. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Predice.** Si la partícula α va más deprisa, ¿se desviará más o menos al pasar cerca del núcleo?
 
@@ -139,13 +141,13 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Lanza siempre a la misma altura, justo por encima del núcleo, con tres velocidades distintas.
+**Observa.** Pon la «Altura del disparo» en 0,05 (justo por encima o por debajo del núcleo) y lanza siempre desde esa altura con tres energías distintas. Más energía significa una α más rápida.
 
-| Velocidad («Energía») | Desviación aproximada (mucha, media, poca) |
-| --- | --- |
-| 4 |  |
-| 10 |  |
-| 16 |  |
+| «Rapidez de las α» | Desviación aproximada (mucha, media, poca) | Ángulo («Última α») |
+| --- | --- | --- |
+| 4 |  |  |
+| 10 |  |  |
+| 16 |  |  |
 
 **Explica.** ¿Por qué una partícula más rápida se desvía menos?
 
@@ -155,26 +157,28 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Reto: ¿qué falta en el modelo de Rutherford?
 
-**Prepara la simulación:** modelo **Rutherford**, vista **Átomo**, Z = 14. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=14&lanzamiento=clic)
+**Prepara la simulación:** pulsa **Rutherford** y **Ver un átomo**, y elige Z = 14 (silicio) en «Otro elemento». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=14&lanzamiento=clic)
 
-**Observa.** Describe el átomo de silicio: qué partículas hay en el núcleo, cuántas hay y cómo se colocan los electrones.
+**Observa.** Describe el átomo de silicio: qué partículas ves en el núcleo (mira la leyenda bajo el círculo) y cómo se colocan los electrones. Cuenta cuántos electrones hay en cada capa.
 
-| Núcleo | Corteza |
+| Núcleo | Corteza (electrones por capa) |
 | --- | --- |
 |  |  |
 
-**Explica.** La simulación dibuja los electrones en capas de 2, 8, 18… Rutherford no lo sabía. ¿Qué científico propuso después que los electrones están en niveles de energía? ¿Qué problema del modelo de Rutherford resolvía?
+**Explica.** La simulación dibuja los electrones en capas. Rutherford no lo sabía. ¿Qué científico propuso después que los electrones están en niveles de energía? ¿Qué problema del modelo de Rutherford resolvía?
 
 | Mi explicación |
 | --- |
 |  |
+
+Si te sobra tiempo, abre «★ Retos» (arriba a la derecha) e intenta conseguir los cinco.
 
 ## Aplica lo aprendido
 
 Contesta sin la simulación.
 
 1. Dibuja un átomo según el modelo de Thomson y otro según el de Rutherford. Señala dónde está la carga positiva y dónde están los electrones.
-2. El radio de un átomo es unas 100 000 veces mayor que el de su núcleo. Si el núcleo fuera una canica de 1 cm, ¿qué tamaño tendría el átomo? Compáralo con algo conocido.
+2. El radio de un átomo es unas 100 000 veces mayor que el de su núcleo. Si el núcleo fuera una canica de 1 cm de radio, ¿qué radio tendría el átomo? Compáralo con algo conocido.
 3. Un compañero dice: «Rutherford demostró que Thomson era tonto». Explica qué tiene de incorrecto esta frase.
 4. ¿Qué habría pasado en el experimento si las partículas α tuvieran carga negativa?
 
@@ -196,7 +200,7 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 
 ## Para ampliar (2.º Bachillerato Física)
 
-1. En un choque frontal, la α se detiene a una distancia mínima del núcleo r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si se cuadruplica la energía de la partícula, ¿qué le pasa a r<sub>mín</sub>? Compruébalo en la simulación con velocidad 8 y 16.
+1. En un choque frontal, la α se detiene a una distancia mínima del núcleo r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si se cuadruplica la energía de la partícula, ¿qué le pasa a r<sub>mín</sub>? ¿Cuántas veces hay que aumentar su rapidez? Compruébalo en la simulación con «Rutherford», «Ver un átomo» y «Una a una»: lanza con «Altura del disparo» 0,02 y «Rapidez de las α» 8 y 16, y compara lo cerca que pasa la estela del núcleo.
 2. Calcula la distancia de máximo acercamiento de una α de 5 MeV a un núcleo de oro (Z = 79). Dato: k = 9 · 10⁹ N·m²/C², e = 1,6 · 10⁻¹⁹ C.
 
 | Mis respuestas |

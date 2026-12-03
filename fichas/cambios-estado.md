@@ -6,7 +6,7 @@
 
 ## Qué vas a aprender
 
-Con la simulación de cambios de estado vas a ver a la vez lo que pasa en un recipiente y lo que hacen sus partículas cuando se calienta o se enfría una sustancia. Descubrirás qué le pasa a la temperatura durante un cambio de estado y por qué.
+Con la simulación de cambios de estado vas a ver a la vez lo que pasa en un recipiente y lo que hacen sus partículas cuando se calienta o se enfría una sustancia. Descubrirás qué le pasa a la temperatura durante un cambio de estado y por qué. La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 **Cómo se trabaja.** Cada actividad tiene tres pasos:
 
@@ -18,7 +18,7 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/cambios-estado** y pon lo que dice «Prepara la simulación».
 
-**Controles.** Encima de la simulación están «Reiniciar» (vuelve al principio), la placa (**❄ Enfriar**, **Apagar** o **🔥 Calentar**) y la velocidad (×1, ×2, ×4). «Apagar» congela la temperatura para que puedas mirar con calma. La tarjeta «Tiempo» da los minutos desde el principio.
+**Controles.** Encima del recipiente están el carril «Sustancia» y «Reiniciar» (vuelve al principio). Bajo el recipiente están la placa (**Enfriar**, **Apagar** o **Calentar**) y la «Potencia», de −100 % a +100 %. «Apagar» congela la temperatura para que puedas mirar con calma. El tiempo se lee en el eje de la gráfica de abajo (en minutos) y el botón ⤢ la amplía. En el engranaje ⚙ están las casillas de «Vista de partículas».
 
 ## Antes de empezar
 
@@ -35,16 +35,16 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. Del hielo al vapor
 
-**Prepara la simulación:** modo **Calentar y enfriar**, agua, placa a +50 % y velocidad ×2. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2)
+**Prepara la simulación:** modo **Calentar y enfriar**, agua y placa a +100 %. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
-**Predice.** Empiezas con hielo a −20 °C y lo calientas sin parar. Dibuja a mano cómo crees que será la gráfica de la temperatura frente al tiempo.
+**Predice.** Empiezas con hielo a −30 °C y lo calientas sin parar. Dibuja a mano cómo crees que será la gráfica de la temperatura frente al tiempo.
 
 | Mi predicción (gráfica) |
 | --- |
 |  |
 |  |
 
-**Observa.** Pulsa «Reiniciar» y deja correr la simulación. Apunta el tiempo y la temperatura en cada momento. Puedes pulsar «Apagar» para leer con calma y «Calentar» para seguir.
+**Observa.** Pulsa «Reiniciar» y deja correr la simulación. Apunta el tiempo (lo lees en el eje de la gráfica) y la temperatura en cada momento. Puedes pulsar «Apagar» para leer con calma y «Calentar» para seguir (vuelve a poner la «Potencia» en +100 %).
 
 | Momento | Tiempo (min) | Temperatura (°C) | Estado de la sustancia |
 | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 2. Lo que no vemos: las partículas
 
-**Prepara la simulación:** la misma, con las casillas de atracciones y de velocidad (estelas) activadas. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2&uniones=1&estelas=1)
+**Prepara la simulación:** agua, con la placa apagada y las casillas «Mostrar las atracciones entre partículas» y «Mostrar la velocidad (estelas)» activadas (están en el engranaje ⚙). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&uniones=1&estelas=1)
 
 **Predice.** ¿Cómo crees que se mueven las partículas del hielo? ¿Y las del vapor? ¿Qué hay entre las partículas del vapor?
 
@@ -73,7 +73,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Pulsa «Apagar» en cada estado y mira el panel «LO QUE NO VEMOS».
+**Observa.** Con la placa apagada ves el sólido. Pulsa «Calentar» y, cuando el panel de la derecha diga LÍQUIDO, pulsa «Apagar»; repite con GAS. Mira en cada estado el círculo «Modelo: así imaginamos las moléculas».
 
 | Estado | ¿Cómo están colocadas? | ¿Cómo se mueven? | ¿Hay uniones entre ellas? |
 | --- | --- | --- | --- |
@@ -95,9 +95,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 3. ¿Con más fuego, hierve a más temperatura?
 
-**Prepara la simulación:** agua, placa a **+100 %** y velocidad ×2. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=2)
+**Prepara la simulación:** agua y placa a **+50 %**, la mitad de potencia que en la actividad 1. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=50)
 
-**Predice.** Con el doble de potencia que en la actividad 1, ¿a qué temperatura crees que hervirá el agua? ¿Cuánto durará la ebullición?
+**Predice.** Con la mitad de potencia que en la actividad 1, ¿a qué temperatura crees que hervirá el agua? ¿Cuánto durará la ebullición?
 
 | Mi predicción |
 | --- |
@@ -107,10 +107,10 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 | Potencia | Temperatura de ebullición (°C) | Duración de la ebullición (min) |
 | --- | --- | --- |
-| +50 % (actividad 1) |  |  |
-| +100 % |  |  |
+| +100 % (actividad 1) |  |  |
+| +50 % |  |  |
 
-**Explica.** ¿Qué consigue el fuego más fuerte? ¿Qué no consigue? Usa la barra «¿En qué se ha gastado la energía aportada?» para explicar en qué se gasta la energía durante la ebullición.
+**Explica.** ¿Qué consigue el fuego más fuerte? ¿Qué no consigue? Usa lo que dice el panel de la derecha durante la EBULLICIÓN para explicar en qué se gasta la energía durante la ebullición.
 
 | Mi explicación |
 | --- |
@@ -118,7 +118,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 4. Enfriar
 
-**Prepara la simulación:** agua, placa a +100 % y velocidad ×4. Espera a que toda el agua sea vapor y entonces pulsa **❄ Enfriar**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=4)
+**Prepara la simulación:** agua y placa a +100 %. Espera a que toda el agua sea vapor (el panel dice GAS) y entonces pulsa **Enfriar**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
 **Predice.** Cuando el vapor empiece a enfriarse, ¿qué cambios de estado ocurrirán y en qué orden? ¿A qué temperaturas?
 
@@ -126,14 +126,14 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Apunta los cambios de estado que nombra la franja de arriba.
+**Observa.** Apunta los cambios de estado que nombra el rótulo del panel de la derecha.
 
 | Cambio de estado | Temperatura (°C) | ¿Qué se ve en el recipiente? |
 | --- | --- | --- |
 |  |  |  |
 |  |  |  |
 
-**Explica.** ¿Es correcto decir que al enfriar «añadimos frío»? Fíjate en las flechas de la placa.
+**Explica.** ¿Es correcto decir que al enfriar «añadimos frío»? Fíjate en el rótulo de la placa.
 
 | Mi explicación |
 | --- |
@@ -141,7 +141,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 5. Cada sustancia, sus temperaturas
 
-**Prepara la simulación:** modo **Calentar y enfriar**, sustancia **alcohol (etanol)**, placa a +100 % y velocidad ×4. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100&velocidad=4)
+**Prepara la simulación:** modo **Calentar y enfriar**, sustancia **Alcohol** (etanol) y placa a +100 %. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100)
 
 **Predice.** ¿El alcohol y el nitrógeno funden y hierven a las mismas temperaturas que el agua?
 
@@ -149,7 +149,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Haz la curva de cada sustancia y lee las temperaturas de las mesetas en la gráfica o en el termómetro.
+**Observa.** Cambia de sustancia con el carril «Sustancia», haz la curva de cada una y lee las temperaturas de las mesetas en la gráfica o en el termómetro. Apunta tus datos antes de mirar el texto que hay bajo «Sustancia».
 
 | Sustancia | Temperatura de fusión (°C) | Temperatura de ebullición (°C) | A 20 °C, ¿en qué estado está? |
 | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Reto: el hielo seco
 
-**Prepara la simulación:** sustancia **hielo seco (CO₂)**, placa a +100 % y velocidad ×2. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100&velocidad=2)
+**Prepara la simulación:** sustancia **Hielo seco (CO₂)** y placa a +100 %. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100)
 
 **Predice.** El hielo seco es CO₂ sólido. Al calentarlo, ¿se convertirá en líquido como el hielo de agua?
 
@@ -174,7 +174,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Pulsa «Reiniciar» y mira el recipiente, la gráfica y la franja de arriba.
+**Observa.** Pulsa «Reiniciar» y mira el recipiente, la gráfica y el rótulo del panel de la derecha.
 
 | ¿Cuántas mesetas tiene la gráfica? | ¿A qué temperatura? | ¿Cómo se llama el cambio? | ¿Aparece líquido? |
 | --- | --- | --- | --- |
@@ -215,9 +215,9 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 
 **Prepara la simulación:** modo **Presión y temperatura**, agua, a 1 atm y 20 °C. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/cambios-estado/?modo=fases&sustancia=agua&temperatura=20&presion=1)
 
-1. Pulsa el ejemplo «Cima del Everest» (0,33 atm) y sube la temperatura con el deslizador. ¿A qué temperatura hierve el agua allí? ¿Por qué cuesta cocer pasta en lo alto de una montaña?
-2. Pulsa «Olla a presión» (2 atm). ¿A qué temperatura hierve? ¿Por qué la comida se cocina antes en una olla a presión?
-3. Vuelve a 1 atm y 20 °C y baja solo la presión. ¿A qué presión hierve el agua a 20 °C sin calentarla?
+1. Pulsa el ejemplo «Everest» (0,33 atm) y sube la temperatura con el deslizador «Temperatura». ¿A qué temperatura hierve el agua allí? ¿Por qué cuesta cocer pasta en lo alto de una montaña?
+2. Pulsa el ejemplo «Olla a presión» (2 atm). ¿A qué temperatura hierve? ¿Por qué la comida se cocina antes en una olla a presión?
+3. Vuelve a 1 atm y 20 °C (ejemplo «Nivel del mar») y baja solo la presión con el deslizador «Presión». ¿A qué presión hierve el agua a 20 °C sin calentarla?
 
 | Mis respuestas |
 | --- |

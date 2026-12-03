@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-La simulació reprodueix l’experiment de dispersió de partícules α de Geiger i Marsden i compara les prediccions de Thomson i Rutherford. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, on el currículum situa el desenvolupament històric del model atòmic, amb aplicacions a 4t d’ESO i a Física de 2n de Batxillerat.
+La simulació reprodueix l’experiment de Geiger i Marsden (1909) vist des de dalt: una font llança partícules α contra una làmina de metall i es comparen les prediccions de Thomson i Rutherford amb el que s’observa en una pantalla que espurneja. A Catalunya el seu ús principal és al bloc de 1r a 3r d’ESO, on el currículum situa el desenvolupament històric del model atòmic, amb aplicacions a 4t d’ESO i a Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -12,26 +12,54 @@ La simulació reprodueix l’experiment de dispersió de partícules α de Geige
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
 | Coneixements previs | Àtom format per protons, neutrons i electrons; les càrregues del mateix signe es repel·leixen; al batxillerat, llei de Coulomb i energia potencial elèctrica |
-| Accessibilitat | Tema fosc, clar i d’alt contrast, i mida de la interfície «Tauleta / Pissarra digital» per a pantalles tàctils (botó de la roda dentada) |
+| Accessibilitat | Quatre temes a la roda dentada («SimulaCiencia», «Fosc», «Clar» i «Alt contrast»), pantalla completa, teclat (↑ i ↓ mouen la mira i Intro llança) i missatges que llegeixen els lectors de pantalla |
 
 ## Com funciona la simulació
 
-El tauler esquerre té dues targetes de controls. A «L'àtom» es trien el «Model» (Thomson o Rutherford), la «Vista» («Àtom» o «Làmina») i el «Nombre atòmic (Z)». A «Llançament» es tria com es disparen les partícules α i amb quina velocitat. Al llenç, la «Font α» és a l’esquerra i un arc retolat «Detector» envolta el blanc. L’arc deixa oberta la zona de la font. La configuració inicial és Thomson, vista Àtom, Z = 14 (silici), «Una a una (clic)» i velocitat 10.
+La pantalla és una escena amb tres parts: a l’esquerra, la cambra de buit vista des de dalt, amb la font d’α, la làmina de metall i la pantalla verda que espurneja cada vegada que arriba una α, i a sota els controls de llançament; al centre, el cercle del model, que és el que imaginem que passa dins de la làmina; a la dreta, el tauler que explica què passa. A sota hi ha una tira de paper amb la gràfica «Angle de desviació · quantes α arriben a cada angle». A la capçalera, el carril «Thomson» / «Rutherford» tria el model; a la fila de sota, «Làmina de» tria el metall. La configuració inicial és Rutherford, «Or» (Z = 79), «Veure un àtom», «Pluja» en marxa, «Rapidesa de les α» 10,0 i «Ritme» 20 α/s.
 
-| Mode | Què controla el docent | Què mostra |
+| Control | Què controla el docent | Què mostra |
 | --- | --- | --- |
-| Vista «Àtom», model Thomson | «Nombre atòmic (Z)» d’1 a 118; comença a 14. El rètol indica el nombre i el nom, per exemple «79 – Or» | Una esfera groga de càrrega positiva amb els electrons en anells que giren. Les partícules α amb prou feines es desvien |
-| Vista «Àtom», model Rutherford | El mateix control de Z | Un nucli amb Z protons (vermells) i Z neutrons (grisos). Els electrons van en capes de 2, 8, 18, 32… Les α que passen a prop del nucli es corben i algunes tornen cap a la font |
-| Vista «Làmina», qualsevol model | Model i Z. La làmina té 3 columnes d’àtoms petits al llarg de l’obertura | Moltes partícules alhora sobre molts àtoms. Amb Thomson totes passen gairebé rectes; amb Rutherford la majoria passa recta i unes poques reboten |
-| «Mode d'emissió» | «Una a una (clic)»: cada clic a la zona blava al costat de la font llança una α a aquesta altura. «Pluja contínua»: el botó «Emissió contínua» llança α a altures a l’atzar, amb «Ritme» d’1 a 60 (comença a 20) | «Energia (velocitat α)» va de 4 a 16 en passos de 0,5 i val per als dos modes. Més velocitat, menys desviació |
+| Carril «Thomson» / «Rutherford» (capçalera) | El model de l’àtom. En canviar-lo es reinicia el recompte | «Thomson»: una esfera de càrrega positiva amb els electrons encaixats, en anells que giren, i el rètol «CÀRREGA REPARTIDA». «Rutherford»: un nucli diminut amb els electrons en capes al voltant i el rètol «NUCLI DIMINUT» |
+| «Làmina de» | «Or» (Z = 79), «Plata» (47), «Coure» (29) i «Alumini» (13). «Un altre element» obre el control «Nombre atòmic (Z)», d’1 a 118, que mostra el nombre i el nom, per exemple «79 · Or». En canviar d’element es reinicia el recompte | El nucli canvia de càrrega. Amb Z més gran, l’àtom aïllat es dibuixa més gran (de 80 a 195 unitats de radi) |
+| «Veure la làmina» / «Veure un àtom» | L’ampliació del cercle del model | «Veure un àtom»: un sol àtom ampliat, amb els seus electrons i les trajectòries de les α. «Veure la làmina»: molts àtoms petits en 3 columnes, amb les α passant-hi entre mig. Canviar de vista reinicia el recompte |
+| «Forma de llançar»: «Una a una» | «Altura del tret», de −1,00 a 1,00 (comença a 0,00, l’altura del centre), i el botó «▶ Llança α». També es pot arrossegar la mira sobre el cercle del model, o tocar el cercle per portar-la allà; un toc sobre la mira, sense arrossegar, llança. Amb el llenç seleccionat, ↑ i ↓ mouen la mira (amb Majúscules, a salts més grans) i Intro llança | Cada tret és una α a aquesta altura. El tauler diu quant s’ha desviat («Última α»). L’altura és la distància al centre de l’àtom: −0,30 i 0,30 donen el mateix resultat, una per dalt i l’altra per baix |
+| «Forma de llançar»: «Pluja» | El botó «❚❚ Atura» / «▶ Llança» i el «Ritme», d’1 a 60 α/s (comença a 20) | Pluja d’α a altures a l’atzar. A «Veure la làmina» arriben sobre molts àtoms; a «Veure un àtom», sobre un sol àtom |
+| «Rapidesa de les α» | De 4,0 a 16,0 en passos de 0,5 (comença a 10,0); val per als dos modes | Les α més ràpides, amb més energia cinètica (proporcional al quadrat de la rapidesa), es desvien menys |
+| «↺ Reiniciar» | Esborra les α, el recompte i la gràfica | La gràfica torna a zero |
 
-Tres elements sostenen l’explicació:
+Quatre elements sostenen l’explicació:
 
-- **Les trajectòries que queden dibuixades.** A la vista Àtom es conserven les 6 últimes trajectòries durant uns 5 segons. Es veu que l’α es corba abans d’arribar al nucli, sense tocar-lo.
-- **Les marques al detector.** Cada α detectada deixa un punt a l’arc (es guarden les 40 últimes). Amb Thomson s’agrupen davant de la font; amb Rutherford es reparteixen per tot l’arc. Les que reboten cap a la font surten per l’obertura sense deixar marca, però sí que es compten a la gràfica.
-- **La «Gràfica d'angles».** És una targeta plegable amb 18 barres de 10° entre 0° i 180°. La primera barra és verda, les de fins a 90° són àmbar i les de més de 90° són vermelles. A dalt indica «n=» amb les partícules llançades. En passar el ratolí per una barra, en mostra el recompte i el percentatge.
+- **Les trajectòries i els espurneigs.** Les α no es veuen a l’aparell: només es veu l’espurneig que deixen en arribar a la pantalla verda (fins a 40 alhora, cadascun dura una mica més d’un segon i deixa una marca tènue). Al cercle del model es veuen les α en vol amb la seva estela, i les 8 últimes trajectòries es queden dibuixades uns 9 segons, cada cop més febles. Es veu que l’α es corba abans d’arribar al nucli, sense tocar-lo.
+- **El tauler de la dreta.** A dalt, el rètol del model i una frase que explica l’últim que ha passat. A sota, «Què fan les α», amb el total («n α») i tres files amb recompte i percentatge: «Passen quasi rectes» (menys de 10°), «Es desvien» (de 10° a 90°) i «Tornen enrere» (més de 90°). Al final, «Última α» dóna l’angle de l’última partícula (amb un decimal si és menor de 10°) i si «passa quasi recta», «es desvia» o «torna enrere».
+- **La gràfica.** Té 18 barres de 10° entre 0° i 180°: la primera és blau clar, les de fins a 90° són taronges i les de més de 90° són vermelles. La primera barra es talla quan se surt de l’escala («← primera barra tallada») i el percentatge de dalt s’ajusta sol (10, 20, 50 o 100 %). En passar el ratolí per una barra (o tocar-la) apareix, per exemple, «0°–10° · 436 α · 87 %». El botó «⤢» («Amplia») l’engrandeix sobre l’escena i escriu el percentatge sobre cada barra; «✕» o la tecla Esc la tornen al seu lloc. En canviar de model (amb almenys 20 α comptades), el que ha donat l’altre model es queda com un contorn gris discontinu amb la llegenda «el que va donar Thomson» o «el que va donar Rutherford», per comparar. Canviar d’element esborra aquest contorn.
+- **El moment clau: «TORNA ENRERE!».** Quan una α es desvia més de 90°, apareix un segell vermell amb «TORNA ENRERE!» i «desviada 169°, sense tocar el nucli», s’il·lumina la barra vermella i el tauler explica que la repulsió elèctrica l’ha frenada i l’ha tornada. Amb «Una a una» surt a cada tret que torna; amb «Pluja», a la primera α que torna i una altra vegada si es canvia l’energia.
 
-El botó «Reiniciar» esborra partícules i gràfica; canviar de model o de vista també la reinicia. La targeta «Guia ràpida» resumeix què es veu, els dos models, les dues vistes i com llegir la gràfica.
+La simulació té a més un tauler d’ajuda («?», «Què estem veient?») amb les idees clau i cinc reptes opcionals («★ Reptes»): «Encerta el nucli» (amb «Una a una», una α que torni), «Gairebé de tornada» (una α desviada més de 170°), «Thomson a prova» (500 α amb Thomson sense cap per sobre de 5°), «Lleuger i pesat» (el mateix tret que torna amb or no torna amb hidrogen) i «A tota velocitat» (a la mateixa altura, amb més energia l’α es desvia menys). No hi ha àlbum de segells. El que s’assoleix es desa només en aquest navegador, es pot esborrar amb «↺ Esborra el que has assolit», i els reptes només es compten si algú toca l’escena: un enllaç amb ajustos no els completa. La roda dentada («Ajustos») ofereix «Pantalla completa», «Tema visual» («SimulaCiencia», «Fosc», que és l’inicial, «Clar» i «Alt contrast»), els colors de «Trajectòria α», «Protons», «Neutrons» i «Electrons» i la «Mida dels electrons» (d’1 a 10, inicial 2).
+
+### Valors de referència
+
+Mesurats a l’escena amb «Rutherford», «Veure un àtom» i «Rapidesa de les α» 10,0, tret que s’indiqui una altra cosa. Amb «Una a una» el resultat és sempre el mateix per a la mateixa altura. El control comença a −0,004 (es llegeix 0,00): amb exactament 0,00, l’or tornaria l’α a 180°.
+
+| Situació | Desviació |
+| --- | --- |
+| Or, altura 0,00 / 0,05 / 0,10 / 0,20 / 0,30 / 0,50 / 0,80 | 169° / 76° / 41° / 19° / 12° / 5,5° / 2,2° |
+| Altura 0,00, Z = 1 / 6 / 13 / 14 / 29 / 47 / 79 / 118 | 6° / 58° / 117° / 122° / 151° / 162° / 169° / 172° |
+| Or, altura 0,05, «Rapidesa de les α» 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
+| «Thomson», «Veure un àtom», qualsevol altura | Menys de 2° amb or i energia 10; com a màxim 4,3° (Z = 118, energia 4) |
+
+Amb «Pluja» a «Veure la làmina» i 500 α o més (varien un parell de punts d’una vegada a l’altra):
+
+| Model i situació | «Passen quasi rectes» | «Es desvien» | «Tornen enrere» |
+| --- | --- | --- | --- |
+| «Thomson», qualsevol metall | 100 % | 0 % | 0 % |
+| «Rutherford», or, energia 10 | 88 % | 9 % | 3–4 % |
+| «Rutherford», or, energia 4 | 88 % | 0,4 % | 12 % |
+| «Rutherford», or, energia 16 | 87 % | 11 % | 1,6 % |
+| «Rutherford», Z = 14, energia 10 | 88 % | 9 % | 3 % |
+| «Rutherford», Z = 1, energia 10 | 100 % | 0 % | 0 % |
+
+A la làmina de «Rutherford» les α desviades no es reparteixen per totes les barres: amb or i energia 10 quasi totes cauen a la barra de 70°–80° (un 8–9 %) i la resta, per sobre de 150°. Amb Z = 14 la barra principal és la de 20°–40°. Amb «Veure un àtom» i «Pluja» la majoria també passa recta (80 % amb or), però es desvien més (16 %).
 
 ## Ús a cada curs
 
@@ -55,20 +83,20 @@ El currículum català no anomena els models de Thomson i Rutherford ni compara 
 
 **Seqüència d’explicació, primera part: de Thomson a Rutherford (15–20 min).**
 
-1. Configuració inicial: Thomson, vista Àtom, Z = 14. Descriure el dibuix: una esfera de càrrega positiva amb electrons incrustats, el «púding de panses». Explicar que la font llança partícules α, amb càrrega positiva.
-2. Preguntar què li passarà a una α llançada contra aquest àtom. Fer diversos clics a diferents altures: totes travessen gairebé rectes, amb desviacions d’1° com a màxim.
-3. Pujar Z a 79 («79 – Or»), el metall de la làmina original. Repetir els clics: continuen passant gairebé rectes, amb desviacions d’1° o 2°.
-4. Canviar a la vista Làmina i «Pluja contínua», activar «Emissió contínua» i desplegar «Gràfica d'angles». Amb Thomson totes les partícules cauen a la primera barra (0–10°).
-5. Canviar el model a Rutherford sense tocar res més. Gairebé 9 de cada 10 continuen a la primera barra, però apareixen barres vermelles: unes poques α reboten cap a la font.
-6. Tornar a la vista Àtom i a «Una a una (clic)», amb Rutherford i Z = 79. Fer clic a l’altura del nucli: l’α torna enrere. Fer clic lluny: passa recta. Concloure que hi ha un nucli diminut i positiu i molt espai buit.
+1. Prémer «Thomson» a la capçalera i «Una a una». Es queden «Or» (Z = 79) i «Veure un àtom». Descriure el dibuix: una esfera de càrrega positiva amb electrons incrustats, el «púding de panses». Explicar que la font llança partícules α, amb càrrega positiva, i que no es veuen: només es veu l’espurneig quan arriben a la pantalla verda.
+2. Preguntar què li passarà a una α llançada contra aquest àtom. Canviar l’«Altura del tret» i prémer «▶ Llança α» diverses vegades: totes travessen gairebé rectes, amb desviacions de 2° com a màxim («Última α»). El tauler diu «CÀRREGA REPARTIDA».
+3. Provar amb «Plata», «Coure» i «Alumini», o amb «Un altre element» i Z = 118: continuen passant gairebé rectes, sempre per sota de 5°.
+4. Prémer «Veure la làmina» i «Pluja», pujar el «Ritme» a 60 i esperar unes 500 α (n = 500 a la gràfica). Amb Thomson totes cauen a la primera barra (0°–10°) i el tauler marca 100 % a «Passen quasi rectes».
+5. Prémer «Rutherford» sense tocar res més i esperar unes altres 500 α. Gairebé 9 de cada 10 continuen a la primera barra, però apareixen barres vermelles i el segell «TORNA ENRERE!»: unes poques α reboten cap a la font. El contorn gris discontinu recorda el que va donar Thomson.
+6. Tornar a «Veure un àtom» i «Una a una», amb Rutherford i or. Llançar amb altura 0,00: l’α torna enrere. Llançar amb altura 0,80: passa gairebé recta. Concloure que hi ha un nucli diminut i positiu i molt espai buit.
 
 **Seqüència d’explicació, segona part: estructura atòmica i força elèctrica (15–20 min).**
 
-1. Rutherford, vista Àtom, Z = 14. Assenyalar protons (vermells), neutrons (grisos) i electrons. Recordar que l’α té dos protons i dos neutrons, com es veu al seu dibuix.
-2. Llançar una α una mica per sobre del nucli. Fer notar que la trajectòria es corba abans d’arribar-hi: la força elèctrica actua a distància, sense contacte. Comparar-ho amb la gravetat, que només atrau.
-3. Baixar Z a 1 («1 – Hidrogen») i apuntar al nucli: la desviació no passa d’uns 6°. Pujar a 79: l’α rebota. Més protons, més càrrega, més repulsió.
-4. Amb Z = 79, llançar a la mateixa altura, just per sobre del nucli, amb velocitat 4, 10 i 16. La desviació baixa d’uns 115° a uns 38° i a uns 16°.
-5. Passar a Làmina amb «Pluja contínua» i obrir la gràfica. Comparar Z = 1, Z = 14 i Z = 79 amb «Reiniciar» entremig. Anotar a la pissarra el percentatge de la primera barra i de les vermelles.
+1. «Rutherford», «Veure un àtom» i «Una a una». Prémer «Un altre element» i posar Z = 14 («14 · Silici»). Assenyalar protons (vermells), neutrons (grisos) i electrons a la llegenda sota el cercle. Recordar que l’α té dos protons i dos neutrons, com es veu al seu dibuix. Avisar que el nucli està dibuixat enorme.
+2. Llançar una α amb altura 0,03. Fer notar que la trajectòria es corba abans d’arribar al nucli: la força elèctrica actua a distància, sense contacte (una desviació d’uns 28°). Comparar-ho amb la gravetat, que només atrau.
+3. Baixar Z a 1 («1 · Hidrogen») i llançar amb altura 0,00: la desviació no passa d’uns 6°. Amb Z = 14 es desvia uns 122°; amb «Or» (Z = 79), rebota (uns 169°). Més protons, més càrrega, més repulsió.
+4. Amb or, llançar a la mateixa altura, 0,05, amb «Rapidesa de les α» 4, 10 i 16. La desviació baixa d’uns 148° a uns 76° i a uns 36°.
+5. Passar a «Veure la làmina» amb «Pluja» i comparar Z = 1, Z = 14 i Z = 79 (cada canvi d’element reinicia el recompte). Amb Z = 1 totes cauen a la primera barra. Amb Z = 14 les desviades s’agrupen cap als 20°–40°; amb Z = 79, cap als 70°–80°, i apareixen les vermelles. Anotar a la pissarra el percentatge de la primera barra i la barra principal de les desviades.
 
 ### 4t d’ESO: evolució dels models atòmics
 
@@ -82,12 +110,12 @@ El currículum català no anomena els models de Thomson i Rutherford ni compara 
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Thomson, Z = 79, vista Làmina, «Pluja contínua», «Ritme» al màxim (60) i «Emissió contínua». Formular la hipòtesi: si Thomson té raó, totes les α passaran gairebé rectes.
-2. Desplegar la «Gràfica d'angles» i esperar a unes 500 partícules (n=500). Totes cauen a la barra de 0–10°. Aquesta és la predicció del model.
-3. Canviar a Rutherford. Passar el ratolí per les barres: la primera ronda el 88 % i les vermelles sumen al voltant del 4 %. Explicar que Geiger i Marsden van veure rebots que Thomson no podia explicar, tot i que molts menys: 1 de cada 8000.
-4. Tornar a la vista Àtom amb Rutherford. Explicar que la desviació depèn de com s’acosti l’α al nucli. Així es va deduir que el nucli és diminut.
-5. Moure «Energia (velocitat α)» de 4 a 16 apuntant a prop del nucli. L’energia cinètica creix amb v²: és 16 vegades més gran i l’α es desvia molt menys.
-6. Assenyalar que la simulació ja dibuixa els electrons en capes de 2, 8, 18… Això no era al model de Rutherford: és l’aportació posterior de Bohr i Sommerfeld.
+1. «Thomson», «Veure la làmina», or, «Pluja» i «Ritme» 60. Formular la hipòtesi: si Thomson té raó, totes les α passaran gairebé rectes.
+2. Esperar unes 500 α (n = 500, a dalt a la dreta de la gràfica). Totes cauen a la barra de 0°–10° i el tauler marca 100 % a «Passen quasi rectes». Aquesta és la predicció del model. Amb «⤢» s’amplia la gràfica i es llegeix el percentatge de cada barra.
+3. Prémer «Rutherford». Passar el ratolí per les barres: la primera té al voltant del 88 % i les vermelles sumen al voltant del 4 %. Explicar que Geiger i Marsden van veure rebots que Thomson no podia explicar, tot i que molts menys: 1 de cada 8000 (la mateixa gràfica avisa que aquí en tornen més).
+4. Prémer «Veure un àtom» i «Una a una». Explicar que la desviació depèn de com s’acosti l’α al nucli: amb or, 169° amb altura 0,00, 41° amb 0,10 i 2° amb 0,80. Així es va deduir que el nucli és diminut.
+5. Amb altura 0,05, moure «Rapidesa de les α» de 4 a 16: la desviació passa d’uns 148° a uns 36°. El control fixa la velocitat; l’energia cinètica creix amb v², de manera que amb 16 és 16 vegades més gran que amb 4 i l’α es desvia molt menys.
+6. Assenyalar que la simulació dibuixa els electrons en capes (2, 8, 18, 32, 18 i 1 a l’or). Això no era al model de Rutherford: és l’aportació posterior de Bohr i Sommerfeld.
 
 ### Física de 2n de Batxillerat: camp i potencial elèctrics
 
@@ -103,17 +131,17 @@ El currículum català no anomena el teorema de Gauss; entra en la «interpretac
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Thomson, vista Àtom, Z = 79. Aplicar Gauss a l’esfera carregada: a dins, el camp creix amb r; a fora, cau amb 1/r². El camp màxim és a la superfície i és feble. Les α amb prou feines es desvien.
-2. Canviar a Rutherford amb el mateix Z. Tota la càrrega és en un radi molt menor, i a prop del nucli el camp és enorme. Fer clic a l’altura del nucli: l’α rebota.
-3. Xoc frontal: velocitat 8 i després 16, fent clic a l’altura exacta del nucli. Amb ½ m v² = k q Q / r_mín, quadruplicar l’energia redueix r_mín a la quarta part. A la simulació passa d’uns 19 px a uns 5 px.
-4. Amb velocitat 10, llançar α cada vegada més a prop del nucli. A uns 20 px del centre surt a uns 38°; a 10 px, a uns 71°; a 5 px, a uns 111°. La cotangent de θ/2 es redueix a la meitat cada vegada, com prediu Rutherford.
-5. Comentar que la font α és un emissor radioactiu i que l’α és un nucli d’heli. Si l’α arribés a tocar el nucli actuaria la força nuclear, que la simulació no inclou.
+1. «Thomson», «Veure un àtom», or. Aplicar Gauss a l’esfera carregada: a dins, el camp creix amb r; a fora, cau amb 1/r². El camp màxim és a la superfície i és feble. Les α amb prou feines es desvien (menys de 2°).
+2. Prémer «Rutherford» amb el mateix Z. Tota la càrrega és en un radi molt menor, i a prop del nucli el camp és enorme. Llançar amb altura 0,00: l’α rebota i surt el segell «TORNA ENRERE!».
+3. Xoc frontal: amb ½ m v² = k q Q / r_mín, quadruplicar l’energia redueix r_mín a la quarta part. Per quadruplicar-la cal doblar la velocitat: «Rapidesa de les α» 8 i després 16. Amb altura 0,02 l’estela passa a unes 20 unitats del nucli amb 8 i a unes 9 amb 16 (la unitat és la del dibuix, on l’àtom d’or fa 177). La reducció és una mica menor que 1/4 perquè a la simulació la força s’anul·la més enllà d’1,2 radis atòmics.
+4. Amb energia 10, llançar α cada vegada més a prop del nucli, doblant l’altura cada vegada: 0,20, 0,10 i 0,05. Surten uns 19°, 41° i 76°. La cotangent de θ/2 (5,9, 2,7 i 1,3) es redueix aproximadament a la meitat cada vegada que es redueix a la meitat el paràmetre d’impacte, com prediu Rutherford.
+5. Comentar que la font α és un emissor radioactiu (l’ajuda diu «una font de radi») i que l’α és un nucli d’heli. Si l’α arribés a tocar el nucli actuaria la força nuclear, que la simulació no inclou.
 
 ### Química de 2n de Batxillerat: repàs puntual
 
 *17–18 anys · 12th grade als EUA · Year 13 al Regne Unit*
 
-No hi ha un saber específic de Thomson i Rutherford. La simulació pot obrir la «Caracterització dels espectres atòmics com a evidència experimental responsable de la necessitat de la revisió del model atòmic…» (Enllaç químic i estructura de la matèria › Espectres atòmics i tècniques espectroscòpiques). N’hi ha prou amb la vista Làmina amb Rutherford per recordar el model nuclear. Després es planteja el que no explica: l’estabilitat de l’àtom i els espectres.
+No hi ha un saber específic de Thomson i Rutherford. La simulació pot obrir la «Caracterització dels espectres atòmics com a evidència experimental responsable de la necessitat de la revisió del model atòmic…» (Enllaç químic i estructura de la matèria › Espectres atòmics i tècniques espectroscòpiques). N’hi ha prou amb «Veure la làmina» i «Rutherford» per recordar el model nuclear. Després es planteja el que no explica: l’estabilitat de l’àtom i els espectres.
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -121,31 +149,32 @@ La simulació ataca sobretot la idea d’àtom massís i la idea que les partíc
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «L’àtom és una boleta massissa, plena de matèria» | L’àtom és gairebé tot espai buit, amb un nucli molt petit | Rutherford, Làmina, Z = 79, pluja contínua: gairebé 9 de cada 10 α travessen la làmina sense desviar-se més de 10° |
-| «La partícula α rebota perquè xoca amb el nucli, com una bola de billar» | La repulsió elèctrica actua a distància i corba la trajectòria abans d’arribar-hi | Rutherford, Àtom, Z = 79: llançar una mica per sobre del nucli i veure que la trajectòria es corba lluny d’ell |
-| «Les α es desvien en xocar amb els electrons» | Els electrons tenen molt poca massa i gairebé no desvien l’α | Thomson, Àtom, Z = 118: l’α travessa tots els anells d’electrons i continua gairebé recta |
-| «Si es canvia de model és perquè l’anterior era una ximpleria» | Un model se substitueix quan un experiment en contradiu la predicció | Thomson, Làmina: tot a la primera barra. El mateix experiment amb Rutherford: apareixen barres vermelles que Thomson no explica |
-| «El nucli ocupa bona part de l’àtom» | El nucli és diminut: per això els rebots són rars | Rutherford, Àtom, Z = 79: només reboten les α llançades gairebé a l’altura del nucli; a més de 50 px passen gairebé rectes |
-| «Totes les partícules α es desvien igual, tant se val l’àtom o la seva velocitat» | La desviació creix amb la càrrega del nucli i baixa amb l’energia de l’α | Rutherford, Àtom: apuntar al nucli amb Z = 1 (no passa de 6°) i amb Z = 79 (rebota). Després repetir-ho amb velocitat 4 i 16 |
+| «L’àtom és una boleta massissa, plena de matèria» | L’àtom és gairebé tot espai buit, amb un nucli molt petit | «Rutherford», «Veure la làmina», or, «Pluja»: gairebé 9 de cada 10 α travessen la làmina sense desviar-se més de 10° («Passen quasi rectes») |
+| «La partícula α rebota perquè xoca amb el nucli, com una bola de billar» | La repulsió elèctrica actua a distància i corba la trajectòria abans d’arribar-hi | «Rutherford», «Veure un àtom», or, «Una a una»: llançar amb altura 0,05 i veure que l’estela es corba lluny del nucli. El tauler ho diu: «No ha tocat el nucli» |
+| «Les α es desvien en xocar amb els electrons» | Els electrons tenen molt poca massa i gairebé no desvien l’α | «Thomson», «Veure un àtom», «Un altre element» amb Z = 118: l’α travessa tots els anells d’electrons i continua gairebé recta (menys de 5°) |
+| «Si es canvia de model és perquè l’anterior era una ximpleria» | Un model se substitueix quan un experiment en contradiu la predicció | «Thomson», «Veure la làmina»: tot a la primera barra. Prémer «Rutherford»: apareixen barres vermelles que Thomson no explica, i el contorn discontinu guarda el que va donar Thomson |
+| «El nucli ocupa bona part de l’àtom» | El nucli és diminut: per això els rebots són rars | «Rutherford», «Veure un àtom», or: només reboten les α llançades gairebé a l’altura del nucli; amb altura 0,50 la desviació és d’uns 5° i amb 0,80, d’uns 2° |
+| «Totes les partícules α es desvien igual, tant se val l’àtom o la seva velocitat» | La desviació creix amb la càrrega del nucli i baixa amb l’energia de l’α | «Rutherford», «Veure un àtom», altura 0,00: Z = 1 (uns 6°) i or (rebota). Després, amb or i altura 0,05, «Rapidesa de les α» 4 i 16 |
 | «La partícula α és com un electró» | L’α és un nucli d’heli, amb dos protons i dos neutrons i càrrega positiva | Assenyalar una α en vol: es dibuixa amb dos punts vermells (protons) i dos de grisos (neutrons). Comparar-la amb els electrons blaus de l’àtom |
 
 ## Simplificacions que convé conèixer
 
 La simulació prioritza el contrast qualitatiu entre els dos models i per això exagera mides i freqüències. Convé conèixer aquestes llicències per no reforçar idees incorrectes sense voler.
 
-1. **El nucli és molt engrandit.** A la vista Àtom el nucli fa entre 3 i 15 px de radi. L’àtom fa entre 80 i 195 px. La proporció és d’1 a 12 a l’or, davant d’1 a 100 000 en la realitat. Convé dir-ho sempre que es parli de mides.
-2. **Els rebots són exagerats.** A la Làmina de Rutherford amb Z = 79 i velocitat 10, unes 4 de cada 100 α es desvien més de 90°. Geiger i Marsden en van comptar una de cada 8000; amb aquesta proporció no es veuria cap rebot a classe. La «Guia ràpida» ho avisa.
-3. **La làmina només té 3 àtoms de gruix.** Cada α interacciona només amb l’àtom més proper, si és a menys de dos radis. Una làmina d’or real té milers de capes d’àtoms.
+1. **El nucli és molt engrandit.** Al dibuix el nucli fa unes 15 vegades menys que l’àtom d’or; a la realitat, unes 100 000 vegades menys. El mateix cercle del model ho avisa: «Nucli dibuixat enorme: a escala seria invisible». Convé dir-ho sempre que es parli de mides.
+2. **Els rebots són exagerats.** A la làmina de Rutherford amb or i energia 10, unes 3 o 4 de cada 100 α es desvien més de 90°. Geiger i Marsden en van comptar una de cada 8000; amb aquesta proporció no es veuria cap rebot a classe. La gràfica ho avisa: «Aquí tornen més α que a la realitat (allí, 1 de cada 8000) perquè es vegin».
+3. **La làmina només té 3 àtoms de gruix.** El rètol parla de «més de mil àtoms de gruix», però el càlcul fa servir 3 columnes d’àtoms, i cada α només nota l’àtom més proper. A més, a la làmina de Rutherford la força només actua si l’α passa a una unitat aproximadament del nucli, i per això les desviades no segueixen la corba real de Rutherford (1/sin⁴(θ/2)): s’amunteguen en una barra (70°–80° amb or) i en les vermelles.
 4. **Cada model fa servir una constant de força diferent.** Rutherford fa servir una constant 5 vegades més gran que Thomson (40 000 davant de 8000). Thomson té a més un límit a la força total, que depèn de la velocitat de l’α i assegura desviacions de menys de 5°. Al batxillerat convé dir que la comparació és qualitativa.
-5. **El límit de Thomson és artificial.** Les desviacions són sempre de menys de 5° amb qualsevol Z i velocitat (com a màxim 4,3°, amb Z = 118 i velocitat 4) perquè la força està limitada a propòsit. Al model de Thomson real les desviacions per àtom eren encara més petites, d’una fracció de grau.
-6. **El detector té una obertura.** L’arc deixa oberta la zona de la font, uns 54° per dalt i per baix. Les α desviades més d’uns 125° surten per aquí sense deixar marca, tot i que sí que es compten a la gràfica. A l’experiment real no es mesurava en totes direccions alhora: es movia el detector.
-7. **El nucli és «tou» i no hi ha força nuclear.** La força se suavitza a prop del centre i s’anul·la més enllà d’1,2 radis atòmics. Amb Z = 1 a velocitat 10, o amb Z = 14 a velocitat 16, una α llançada de cara travessa el nucli sense desviar-se.
-8. **Neutrons i capes inventats.** El nucli dibuixa tants neutrons com protons; l’or real en té 118. Els electrons es reparteixen en capes de 2, 8, 18, 32, 32 i 8, que és una idea de Bohr, no de Rutherford. A partir de 4t d’ESO convé assenyalar l’anacronisme.
-9. **Els electrons gairebé mai no xoquen.** La massa de l’α és 7350 vegades la de l’electró, a prop del valor real d’uns 7300. Però el seu radi de xoc és de 0,005 px i els xocs pràcticament no passen. Al model de Rutherford els electrons no fan cap força sobre l’α.
+5. **El límit de Thomson és artificial.** Les desviacions són sempre de menys de 5° amb qualsevol Z i energia (com a màxim 4,3°, amb Z = 118 i energia 4) perquè la força està limitada a propòsit. Al model de Thomson real les desviacions per àtom eren encara més petites, d’una fracció de grau.
+6. **La pantalla té una obertura.** Al costat de la font la pantalla verda queda oberta, uns 16° per dalt i per baix. Una α desviada més d’uns 164° no deixa espurneig ni marca, tot i que sí que es compta al tauler i a la gràfica. A l’experiment real no es mesurava en totes direccions alhora: es movia el microscopi amb què es comptaven els espurneigs.
+7. **El nucli és «tou» i no hi ha força nuclear.** La força se suavitza a prop del centre i s’anul·la més enllà d’1,2 radis atòmics, i l’energia es mesura en unitats de la simulació, no en MeV. Una α llançada exactament al centre d’un àtom amb Z baix i molta energia el travessa sense desviar-se (amb Z = 1 i altura 0,00 exacta, 0°).
+8. **El nucli i les capes no són exactes.** El nucli es dibuixa amb com a màxim 34 nucleons, barrejats a l’atzar entre vermells i grisos, de manera que no es poden comptar Z protons i Z neutrons (l’or real en té 118, de neutrons). Els electrons es reparteixen en capes segons l’ordre real d’emplenament (2, 8, 18, 32, 18 i 1 a l’or), que és una idea de Bohr i de la mecànica quàntica, no de Rutherford. A partir de 4t d’ESO convé assenyalar l’anacronisme.
+9. **Els electrons gairebé mai no xoquen.** La massa de l’α és 7350 vegades la de l’electró, a prop del valor real d’uns 7300. Però el seu radi de xoc és minúscul i els xocs pràcticament no passen. Al model de Rutherford els electrons no fan cap força sobre l’α.
+10. **La rapidesa de les α va sense unitats.** El control va de 4 a 16 i fixa la rapidesa de llançament; l’energia cinètica és proporcional al seu quadrat. Una α real de 5 MeV va a uns 15 000 km/s, però això no es mostra.
 
 ## Fitxa d’activitats de l’alumnat
 
-La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/modelos/) segueix l’esquema prediu, observa i explica. Cada activitat porta un enllaç a la simulació ja preparada, de manera que funciona a l’aula d’informàtica, amb tauletes o com a tasca a casa. Es descarrega en Word i LibreOffice per adaptar-la.
+La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/modelos/) segueix l’esquema prediu, observa i explica. Cada activitat porta un enllaç a la simulació ja preparada, de manera que funciona a l’aula d’informàtica, amb tauletes o com a tasca a casa. Es descarrega en Word i LibreOffice per adaptar-la. L’alumnat llegeix els angles a «Última α» i els percentatges al tauler de la dreta, i fixa l’altura del tret amb «Altura del tret». Si sobra temps, els cinc reptes de «★ Reptes» són un bon tancament.
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
@@ -157,14 +186,16 @@ La taula d’«Abans de començar» recull cinc de les idees prèvies de la taul
 
 ### Solucions
 
+Els angles depenen de l’altura que es faci servir; els d’aquí baix són amb 0,00, 0,05 i 0,80 a l’activitat 3, amb 0,00 a la 4 i amb 0,05 a la 5. Si l’alumnat s’acosta a aquestes altures, els resultats seran semblants.
+
 | Apartat | Solució |
 | --- | --- |
 | Abans de començar | Totes falses. a) L’àtom és gairebé tot buit (activitats 2 i 3). b) La repulsió elèctrica actua a distància i corba la trajectòria abans d’arribar-hi (activitat 3). c) El nucli és diminut (activitat 3). d) Un model es canvia quan un experiment en contradiu la predicció (activitat 2). e) La desviació depèn de la càrrega del nucli i de la velocitat (activitats 4 i 5) |
-| Activitat 1 | Totes travessen l’àtom, amb desviacions d’1° o 2° com a màxim; cap no torna. La càrrega positiva està repartida en una esfera gran i el seu efecte és feble a tot arreu |
-| Activitat 2 | Thomson: el 100 % a la primera barra i cap de vermella. Rutherford: al voltant del 88 % a la primera barra i al voltant del 4 % a les vermelles. Thomson no pot explicar cap rebot; cal una càrrega positiva molt concentrada (a l’experiment real rebotava 1 de cada 8000) |
-| Activitat 3 | A l’altura del nucli torna enrere; una mica per sobre es corba molt; lluny passa recta. No toca el nucli: la desvia la repulsió elèctrica entre càrregues positives, que actua a distància. Gairebé totes passen rectes perquè l’àtom és gairebé tot buit i el nucli és diminut |
-| Activitat 4 | Z = 1: es desvia poc (uns 6° com a màxim). Z = 14: es desvia bastant. Z = 79: rebota. Més protons, més càrrega positiva i més repulsió |
-| Activitat 5 | Velocitat 4: molta (uns 115°). 10: mitjana (uns 38°). 16: poca (uns 16°). Amb més energia cinètica, la repulsió té menys temps i menys efecte per corbar-la |
-| Activitat 6 | Nucli: 14 protons i 14 neutrons. Escorça: 14 electrons en capes de 2, 8 i 4. Bohr (1913): els electrons només poden estar en certes òrbites o nivells d’energia; així l’àtom és estable i s’expliquen els espectres |
-| Aplica el que has après | 1) Thomson: esfera positiva amb electrons incrustats. Rutherford: nucli positiu diminut al centre i electrons girant al voltant. 2) Uns 1000 m (1 km): com una bala de vidre al centre d’un estadi gran. 3) El model de Thomson explicava el que se sabia aleshores; es va substituir quan un experiment nou el va contradir, que és com avança la ciència. 4) Serien atretes pel nucli: també es desviarien a prop seu, però corbant-se cap a ell |
-| Per ampliar | 1) r<sub>mín</sub> es redueix a la quarta part; a la simulació, d’uns 19 px a uns 5 px. 2) r<sub>mín</sub> = 9 · 10⁹ · (2 · 1,6 · 10⁻¹⁹) · (79 · 1,6 · 10⁻¹⁹) / (5 · 10⁶ · 1,6 · 10⁻¹⁹ J) ≈ 4,5 · 10⁻¹⁴ m |
+| Activitat 1 | Totes travessen l’àtom, amb desviacions de menys de 2° (1,4° com a màxim); cap no torna. La càrrega positiva està repartida en una esfera gran i el seu efecte és feble a tot arreu |
+| Activitat 2 | Thomson: 100 % a «Passen quasi rectes» (primera barra) i 0 % a «Tornen enrere». Rutherford: al voltant del 88 % a «Passen quasi rectes», al voltant del 9 % a «Es desvien» i entre el 3 % i el 4 % a «Tornen enrere» (barres vermelles). Thomson no pot explicar cap rebot; cal una càrrega positiva molt concentrada (a l’experiment real rebotava 1 de cada 8000) |
+| Activitat 3 | Amb altura 0,00 torna enrere (uns 169°); amb 0,05 es corba molt (uns 76°); amb 0,80 passa gairebé recta (uns 2°). No toca el nucli: la desvia la repulsió elèctrica entre càrregues positives, que actua a distància. Gairebé totes passen rectes perquè l’àtom és gairebé tot buit i el nucli és diminut |
+| Activitat 4 | Z = 1: es desvia poc (uns 6°). Z = 14: es desvia molt (uns 122°). Z = 79: rebota (uns 169°). Més protons, més càrrega positiva i més repulsió |
+| Activitat 5 | Energia 4: molta (uns 148°). 10: mitjana (uns 76°). 16: poca (uns 36°). Amb més energia cinètica, l’α va més de pressa, la repulsió té menys temps i menys efecte per corbar-la |
+| Activitat 6 | Nucli: protons (vermells) i neutrons (grisos), molt junts; el silici té 14 protons i, el més habitual, 14 neutrons, però el dibuix no deixa comptar-los. Escorça: 14 electrons en tres capes de 2, 8 i 4. Bohr (1913): els electrons només poden estar en certes òrbites o nivells d’energia; així l’àtom és estable i s’expliquen els espectres |
+| Aplica el que has après | 1) Thomson: esfera positiva amb electrons incrustats. Rutherford: nucli positiu diminut al centre i electrons al voltant. 2) Uns 1000 m (1 km) de radi: com una bala de vidre al centre d’un cercle de 2 km d’ample. 3) El model de Thomson explicava el que se sabia aleshores; es va substituir quan un experiment nou el va contradir, que és com avança la ciència. 4) Serien atretes pel nucli: també es desviarien a prop seu, però corbant-se cap a ell |
+| Per ampliar | 1) r<sub>mín</sub> es redueix a la quarta part; per quadruplicar l’energia cal doblar la velocitat (de 8 a 16 al control). A la simulació l’estela passa clarament més a prop del nucli amb 16 que amb 8. 2) r<sub>mín</sub> = 9 · 10⁹ · (2 · 1,6 · 10⁻¹⁹) · (79 · 1,6 · 10⁻¹⁹) / (5 · 10⁶ · 1,6 · 10⁻¹⁹ J) ≈ 4,5 · 10⁻¹⁴ m |

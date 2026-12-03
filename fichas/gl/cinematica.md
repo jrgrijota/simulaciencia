@@ -6,7 +6,7 @@
 
 ## Que vas aprender
 
-Coa simulación Gráficas do movemento vas ver como se move un coche ou unha persoa por unha pista recta e, ao mesmo tempo, como se debuxan as súas gráficas posición–tempo (x‑t), velocidade–tempo (v‑t) e aceleración–tempo (a‑t). Aprenderás a ler unha gráfica do movemento, a construíla e a distinguir o movemento rectilíneo uniforme (MRU) do uniformemente acelerado (MRUA).
+Coa simulación Gráficas do movemento vas ver como se move un coche ou unha persoa por unha rúa recta e, ao mesmo tempo, como se debuxan as súas gráficas posición–tempo (x‑t), velocidade–tempo (v‑t) e aceleración–tempo (a‑t). Aprenderás a ler unha gráfica do movemento, a construíla e a distinguir o movemento rectilíneo uniforme (MRU) do uniformemente acelerado (MRUA). A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
 **Como se traballa.** Cada actividade ten tres pasos:
 
@@ -18,7 +18,7 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/cinematica** e pon o que di «Prepara a simulación».
 
-**Como ler os datos.** A pista é unha regra de −20 a 100 m; o sentido positivo é cara á dereita («x +»). As tres gráficas comparten o tempo e un cursor descontinuo: o punto de cada gráfica corresponde ao móbil nese instante. Co esvarador «Instante» levas o cursor a calquera momento. O despregable «Datos no instante do cursor» dá o tempo (t, en s), a posición (x, en m), a velocidade (v, en m/s), a aceleración (a, en m/s²), a distancia percorrida e o desprazamento.
+**Como ler os datos.** A rúa ten unha cinta métrica na beirarrúa, de −20 a 100 m: a orixe é x = 0 e o sentido positivo é cara á dereita («sentido +»). As tres gráficas comparten o tempo, de 0 a 20 s, e unha liña vertical do instante: o punto de cada gráfica corresponde ao móbil nese instante. Para ir a outro momento, arrastra a liña ou usa os botóns − e + de «Instante» (de 1 s en 1 s); ⏮ e ⏭ avanzan de 0,1 s en 0,1 s. O panel da dereita dá o tempo (t, en s), a posición (x, en m), a velocidade (v, en m/s, co seu signo; ao lado, a rapidez en km/h), a aceleración (a, en m/s²), o «percorrido» (todos os metros andados) e Δx, o desprazamento. «Ecuacións e táboa» dá os valores cada segundo.
 
 ## Antes de comezar
 
@@ -34,7 +34,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 1. Pasear e correr
 
-**Prepara a simulación:** modo **Explorar**, exemplo **Persoa que pasea (1,5 m/s)**, coas marcas cada segundo e a gráfica anterior en gris. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=paseo&marcas=1&anterior=1)
+**Prepara a simulación:** modo **Explorar**, exemplo **Persoa que pasea (1,5 m/s)**, coas marcas na cinta cada segundo e o movemento anterior en gris. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=paseo&marcas=1&anterior=1)
 
 **Predí.** Debuxa como cres que será a gráfica x‑t dunha persoa que pasea sempre ao mesmo ritmo. E a dunha persoa que corre?
 
@@ -43,12 +43,12 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 |  |
 |  |
 
-**Observa.** Preme «Iniciar». Cando remate, escolle o exemplo «Persoa que corre (4 m/s)» e preme «Iniciar» outra vez: a gráfica do paseo queda en gris.
+**Observa.** Preme «Iniciar». Cando remate, escolle o exemplo «Persoa que corre (4 m/s)» en «Exemplo:» e preme «Iniciar» outra vez: a gráfica do paseo queda en gris.
 
 | Pregunta | Paseo | Carreira |
 | --- | --- | --- |
 | Que forma ten a gráfica x‑t? |  |  |
-| Como quedan as marcas de cada segundo na pista? |  |  |
+| Como quedan as marcas de cada segundo na cinta? |  |  |
 | Posición aos 20 s (m) |  |  |
 | Cantos metros avanza en cada segundo? |  |  |
 
@@ -60,15 +60,15 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 2. Parada no quiosco
 
-**Prepara a simulación:** modo **Retos**, reto **3. Parada no quiosco**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?modo=retos&reto=3)
+**Prepara a simulación:** modo **Copia a gráfica**, reto **3. Parada no quiosco**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?modo=copia&reto=3)
 
-**Predí.** Mira a gráfica amarela do reto. Que cres que fai o móbil no tramo horizontal?
+**Predí.** Mira a gráfica descontinua do reto. Que cres que fai o móbil no tramo horizontal?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Le a gráfica por tramos e completa a táboa. Despois constrúe os tramos no panel («+ Engadir tramo») e preme «▶ Comprobar».
+**Observa.** Le a gráfica por tramos e completa a táboa. Despois constrúe os tramos no panel «O teu movemento, por tramos» («+ Tramo») e preme «▶ Comprobar».
 
 | Tramo | De t = … a t = … (s) | De x = … a x = … (m) | Velocidade (m/s) |
 | --- | --- | --- | --- |
@@ -92,12 +92,12 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Preme «Iniciar» e mira a pista, as gráficas e a frecha verde da velocidade.
+**Observa.** Preme «Iniciar» e mira a rúa, as gráficas e a frecha verde da velocidade.
 
 | Pregunta | O que observo |
 | --- | --- |
 | A gráfica x‑t sobe ou baixa? |  |
-| Onde está a gráfica v‑t: por riba ou por debaixo do eixe? Que valor marca? |  |
+| Onde está a gráfica v‑t: enriba ou debaixo do eixe? Que valor marca? |  |
 | Cara a onde apunta a frecha verde? |  |
 | Posición aos 20 s (m) |  |
 
@@ -109,21 +109,21 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 4. Ida e volta
 
-**Prepara a simulación:** modo **Retos**, opción **Libre**, con dous tramos xa construídos: 10 s a 4 m/s e 10 s a −4 m/s. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?modo=retos&reto=libre&tipo=mru&tramos=10:4,10:-4)
+**Prepara a simulación:** modo **Copia a gráfica**, nivel **MRU**, opción **Libre**, con dous tramos xa construídos: 10 s a 4 m/s e 10 s a −4 m/s. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?modo=copia&reto=libre&tipo=mru&tramos=10:4,10:-4)
 
-**Predí.** Vas á casa dun amigo, a 40 m, e volves. Ao final, cantos metros andaches? Canto cambiou a túa posición?
+**Predí.** Vas á casa dun amigo a 40 m e volves. Ao final, cantos metros andaches? Canto cambiou a túa posición?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Preme «Iniciar». Ao final, abre «Datos no instante do cursor».
+**Observa.** Preme «Iniciar». Ao final, le no panel a posición x, o «percorrido» e Δx.
 
 | Magnitude | Valor |
 | --- | --- |
 | Posición final (m) |  |
-| Distancia percorrida (m) |  |
-| Desprazamento (m) |  |
+| Distancia percorrida, «percorrido» (m) |  |
+| Desprazamento Δx (m) |  |
 | Velocidade media = desprazamento / tempo (m/s) |  |
 | Rapidez media = distancia percorrida / tempo (m/s) |  |
 
@@ -135,15 +135,15 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 5. O coche arranca (4.º de ESO)
 
-**Prepara a simulación:** modo **Explorar**, **MRUA**, exemplo **Coche que arranca amodo**, coas marcas cada segundo. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=arranca&marcas=1)
+**Prepara a simulación:** modo **Explorar**, **MRUA**, exemplo **Coche que arranca amodo** (sae parado de x = −20 m), coas marcas na cinta cada segundo. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=arranca&marcas=1)
 
-**Predí.** O coche sae parado e acelera. Como quedarán as marcas de cada segundo na pista? Que forma terán a gráfica x‑t e a v‑t?
+**Predí.** O coche sae parado e acelera. Como quedarán as marcas de cada segundo na cinta? Que forma terán a gráfica x‑t e a v‑t?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Preme «Iniciar». Despois usa «Instante» ou a «Táboa de valores» para completar a táboa.
+**Observa.** Preme «Iniciar». Despois usa «Instante» ou «Ecuacións e táboa» para completar a táboa.
 
 | t (s) | 0 | 2 | 4 | 6 |
 | --- | --- | --- | --- | --- |
@@ -157,21 +157,22 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 6. Frear no semáforo (4.º de ESO)
 
-**Prepara a simulación:** modo **Explorar**, exemplo **Coche que frea nun semáforo** (v₀ = 10 m/s, a = −2 m/s², detense ao chegar a v = 0), coa área baixo a v‑t. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=semaforo&area=1)
+**Prepara a simulación:** modo **Explorar**, exemplo **Frea no semáforo** (v₀ = 10 m/s, a = −2 m/s², párase ao chegar a v = 0; a liña de detención está en x = 32 m), coa área baixo a v‑t. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=semaforo&area=1)
 
-**Predí.** Calcula canto tarda o coche en deterse e cantos metros percorre ata deterse.
+**Predí.** Calcula canto tarda o coche en pararse e cantos metros percorre ata pararse. Chegará á liña de detención?
 
 | A miña predición e os meus cálculos |
 | --- |
 |  |
 
-**Observa.** Preme «Iniciar» e leva o cursor ao instante en que se detén.
+**Observa.** Preme «Iniciar»: a simulación pausase soa cando o coche se para.
 
 | Pregunta | O que observo |
 | --- | --- |
-| En que instante se detén? |  |
+| En que instante se para? |  |
 | Canto vale a área baixo a v‑t ata ese instante? |  |
-| En que posición se detén? |  |
+| En que posición se para? |  |
+| A cantos metros da liña de detención (x = 32 m) queda? |  |
 | Que signos teñen v e a mentres frea? |  |
 
 **Explica.** Que relación hai entre a área baixo a v‑t e a distancia que percorre? Como sabes que está a frear?
@@ -180,26 +181,33 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-## Actividade 7. Avanza, detense e volve (4.º de ESO)
+**Un paso máis.** Cambia v₀ ou a (con «Párase en v = 0» activado) ata que o coche se pare xusto na liña: aparecerá o selo «XUSTO NA LIÑA!». Anota os valores e comproba coa ecuación que saen 32 m.
 
-**Prepara a simulación:** modo **Explorar**, exemplo **Avanza freando e volve** (v₀ = 7 m/s, a = −1 m/s²), con pausa nos momentos clave. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=sube&pausar=1)
+| v₀ (m/s) | a (m/s²) | O meu cálculo da distancia de freada |
+| --- | --- | --- |
+|  |  |  |
 
-**Predí.** No instante en que o coche se detén para dar a volta, canto vale a súa velocidade? E a súa aceleración?
+## Actividade 7. Avanza, párase e volve (4.º de ESO)
+
+**Prepara a simulación:** modo **Explorar**, exemplo **Frea e volve** (unha persoa con v₀ = 3 m/s e a = −0,5 m/s²), con pausa nos momentos clave. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=gira&pausar=1)
+
+**Predí.** No instante en que a persoa se para para dar a volta, canto vale a súa velocidade? E a súa aceleración?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Preme «Iniciar». A simulación pausa soa no momento clave; preme «Seguir» para continuar.
+**Observa.** Preme «Iniciar». A simulación pausase soa no momento clave; preme «Seguir» para continuar.
 
 | Pregunta | O que observo |
 | --- | --- |
 | En que instante e en que posición cambia de sentido? |  |
 | v e a nese instante |  |
 | Despois de dar a volta, vai cada vez máis axiña ou máis amodo? Por que? |  |
-| Que forma ten a gráfica x‑t? Sobe o coche unha montaña? |  |
+| En que instante volve pasar por x = 0? |  |
+| Que forma ten a gráfica x‑t? Sobe a persoa unha montaña? |  |
 
-**Explica.** Por que a aceleración non é cero cando a velocidade si o é? Cando frea un móbil e cando vai cada vez máis axiña?
+**Explica.** Por que a aceleración non é cero cando a velocidade o é? Cando frea un móbil e cando vai cada vez máis axiña?
 
 | A miña explicación |
 | --- |
@@ -207,7 +215,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Os retos
 
-Abre o modo **Retos**. [Abrir os retos](https://simulaciencia.es/gl/simulacions/cinematica/?modo=retos&reto=1) Cada reto mostra unha gráfica que tes que reproducir construíndo o movemento por tramos. Le a historia, constrúe os tramos e preme «▶ Comprobar». Se non sae, le a mensaxe: dite onde e por que se separan as gráficas. Os retos 1 a 5 son de MRU; os 6 a 10, de MRUA (4.º de ESO).
+Abre o modo **Copia a gráfica**. [Abrir os retos](https://simulaciencia.es/gl/simulacions/cinematica/?modo=copia&reto=1) Cada reto mostra unha gráfica que tes que reproducir construíndo o movemento por tramos. Le a historia, escribe x₀ (e v₀ se fai falta), constrúe os tramos e preme «▶ Comprobar». Se non sae, le a mensaxe: dite onde e por que se separan as gráficas. Despois de tres intentos fallidos, «Pista» pasa a «Solución», pero un reto resolto coa solución non conta. Os retos 1 a 5 son de MRU; os 6 a 10, de MRUA (4.º de ESO).
 
 | Reto | Tramos que puxeches (duración e valor) | Intentos | Superado? |
 | --- | --- | --- | --- |
@@ -221,6 +229,15 @@ Abre o modo **Retos**. [Abrir os retos](https://simulaciencia.es/gl/simulacions/
 | 8. A montaña |  |  |  |
 | 9. Acelera e frea |  |  |  |
 | 10. Marcha atrás |  |  |  |
+
+**Retos ★.** O botón «★ Retos» abre os retos da escena. [Abrir o panel de retos](https://simulaciencia.es/gl/simulacions/cinematica/?retos=1) Tres fanse en «Explorar» e o cuarto, en «Móveo ti» ([Abrir «Móveo ti»](https://simulaciencia.es/gl/simulacions/cinematica/?modo=mano&seguir=1)). Anota con que valores ou como o conseguiches.
+
+| Reto ★ | Como o conseguín | Conseguido? |
+| --- | --- | --- |
+| Xusto na liña |  |  |
+| Dá a volta |  |  |
+| Negativa e cada vez máis axiña |  |  |
+| Pulso firme |  |  |
 
 ## Aplica o aprendido
 
@@ -251,8 +268,8 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 
 ## Para ampliar (4.º de ESO)
 
-1. Abre o reto 8 «A montaña» e comproba a súa solución. Activa «Pendente da x‑t (velocidade)» e le a pendente en t = 0, t = 8 s e t = 12 s. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?modo=retos&reto=8&pendiente=1)
-2. No reto 9 «Acelera e frea», activa «Área baixo a v‑t (desprazamento)». Calcula a área de cada tramo da v‑t e súmaas. Coincide coa posición final do tren?
+1. Abre o movemento do reto 8 «A montaña» en «Explorar» (MRUA, x₀ = 0, v₀ = 4 m/s, a = −0,5 m/s², sen «Párase en v = 0»). Con «Pendente da x‑t (a velocidade)» activada, move a liña do instante e le a pendente en t = 0, t = 8 s e t = 12 s. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?ejemplo=gira&v=4&pendiente=1)
+2. Abre o reto 9 «Acelera e frea» coa súa solución xa construída e activa «Área baixo a v‑t (o desprazamento)» en «Axustes». Calcula a área de cada tramo da v‑t e súmaas. Coincide coa posición final do coche? [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cinematica/?modo=copia&reto=9&area=1&tramos=4:2,6:0,4:-2,6:0)
 3. No reto 10 «Marcha atrás», que signos teñen v e a entre t = 8 s e t = 12 s? O coche acelera ou frea? Por que?
 
 | As miñas respostas |
@@ -271,6 +288,7 @@ Marca cun X como te ves ao rematar.
 | Ler a velocidade nunha gráfica x‑t (pendente) e nunha v‑t |  |  |  |
 | Interpretar un tramo horizontal e un tramo que baixa nunha gráfica x‑t |  |  |  |
 | Distinguir distancia percorrida e desprazamento |  |  |  |
+| Distinguir velocidade (con signo) e rapidez (sen signo) |  |  |  |
 | Recoñecer as gráficas do MRU e do MRUA |  |  |  |
 | Saber se un móbil frea ou acelera mirando os signos de v e a |  |  |  |
 | Usar unha predición e unha observación para cambiar unha idea que tiña |  |  |  |

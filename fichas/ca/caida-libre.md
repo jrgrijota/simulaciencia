@@ -18,7 +18,9 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/caida-libre** i posa-hi el que diu «Prepara la simulació».
 
-**Com llegir les dades.** Prem «Llançar» per començar. L’objecte deixa una estela de punts, un cada 0,2 s: si els punts se separen, va cada vegada més de pressa. La fletxa blava és la velocitat i la taronja, l’acceleració. El desplegable «Dades del moviment» dona el temps, la posició, la velocitat i, en acabar, els resultats del llançament. Amb «×0,25» tot va quatre vegades més a poc a poc, i amb els botons − i + d’«Instant» pots avançar o retrocedir punt a punt.
+**Com llegir les dades.** Prem «Llançar» (o la barra espaiadora) per començar. L’objecte deixa una estela de punts, un cada 0,2 s: si els punts se separen, va cada vegada més de pressa. La fletxa verda és la velocitat i la vermella, l’acceleració. El tauler de la dreta dona el temps, la posició i la velocitat, i les dues gràfiques, sota el tauler, sempre són a la vista. La velocitat porta signe (cap amunt és positiva); la rapidesa és el seu valor sense signe. A l’engranatge «Ajustos», «Ritme» ×0,25 fa que tot vagi quatre vegades més a poc a poc, i amb els botons − i + d’«Instant» pots avançar o retrocedir punt a punt.
+
+La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -42,7 +44,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Prem «Llançar». Després desmarca «Amb aire» i torna a llançar. Finalment, sense aire, canvia el lloc a la **Lluna**.
+**Observa.** Prem «Llançar». Després desactiva «Amb aire» i prem «Una altra vegada». Finalment, sense aire, canvia el lloc a la **Lluna** i llança un altre cop. Anota el que diu el tauler a «arriba en» per a cada objecte.
 
 | Cas | Temps de la bola d’acer (s) | Temps de la ploma (s) |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-## Activitat 2. Cau sempre a la mateixa velocitat?
+## Activitat 2. Cau sempre amb la mateixa rapidesa?
 
 **Prepara la simulació:** mode **Vertical**, bola d’acer des de 45 m, sense aire, un punt cada 0,2 s. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=vertical&h=45&v=0&objeto=acero&estela=0.2)
 
@@ -66,17 +68,17 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança i anota les dades finals de «Resultats del llançament». Fes servir els botons − i + per llegir la velocitat en alguns instants.
+**Observa.** Prem «Llançar» i, quan arribi a terra, anota el temps i la rapidesa que diu el tauler. Després, amb els botons − i + d’«Instant» (cada pulsació avança 0,2 s), ves a 1,0 s, 2,0 s i 3,0 s i anota la velocitat v del tauler en cada instant.
 
 | Temps (s) | 0 | 1,0 | 2,0 | 3,0 |
 | --- | --- | --- | --- | --- |
-| Velocitat (m/s) |  |  |  |  |
+| Velocitat v (m/s) |  |  |  |  |
 
-| Temps de caiguda (s) | Velocitat en arribar (m/s) |
+| Temps de caiguda (s) | Rapidesa en arribar (m/s) |
 | --- | --- |
 |  |  |
 
-**Explica.** Quant augmenta la velocitat cada segon? Comprova el temps de caiguda amb h = ½ · g · t² i la velocitat amb v = g · t (g = 9,8 m/s²).
+**Explica.** Què vol dir que v sigui negativa? Quant augmenta la rapidesa cada segon? Comprova el temps de caiguda amb h = ½ · g · t² i la rapidesa amb |v| = g · t (g = 9,8 m/s²).
 
 | La meva explicació i els meus càlculs |
 | --- |
@@ -84,7 +86,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Amunt i un altre cop avall
 
-**Prepara la simulació:** mode **Vertical**, des del terra a 20 m/s cap amunt, amb **Pausar a l’altura màxima**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=vertical&h=0&v=20&vectores=1&pausa=1)
+**Prepara la simulació:** mode **Vertical**, des del terra a 20 m/s cap amunt, amb **Pausar al punt més alt** (a l’engranatge «Ajustos»). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=vertical&h=0&v=20&vectores=1&pausa=1)
 
 **Prediu.** Al punt més alt, quant valen la velocitat i l’acceleració? Amb quina rapidesa tornarà a terra?
 
@@ -92,7 +94,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança. Quan s’aturi a dalt, mira les fletxes i les dades. Després prem «Reprendre».
+**Observa.** Llança. Quan s’aturi a dalt, mira les fletxes, l’anell d’«altura màxima» i les dades del tauler. Després prem «Continua».
 
 | Pregunta | El que observo |
 | --- | --- |
@@ -100,7 +102,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | Velocitat al punt més alt |  |
 | Direcció i sentit de l’acceleració a dalt |  |
 | Direcció de la velocitat i de l’acceleració mentre puja |  |
-| Temps de vol (s) i velocitat en arribar a terra (m/s) |  |
+| Temps de vol (s) i rapidesa en arribar a terra (m/s) |  |
 
 **Explica.** Per què frena la pilota mentre puja? Comprova l’altura màxima amb h = v₀² / (2 · g).
 
@@ -110,7 +112,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 4. Les gràfiques del llançament
 
-**Prepara la simulació:** el mateix llançament, amb les **Gràfiques**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=vertical&h=0&v=20&graficas=1)
+**Prepara la simulació:** el mateix llançament. Les **gràfiques** sempre són a la vista, a la dreta. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=vertical&h=0&v=20)
 
 **Prediu.** Dibuixa com creus que serà la gràfica de la velocitat respecte del temps, des que surt fins que torna a terra.
 
@@ -118,16 +120,16 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança i mira les dues gràfiques.
+**Observa.** Llança i mira les dues gràfiques. Prem ⤢ per ampliar cada una i arrossega la línia vertical de l’instant per llegir els valors.
 
 | Pregunta | El que observo |
 | --- | --- |
-| Forma de la gràfica posició-temps |  |
-| Forma de la gràfica velocitat-temps |  |
+| Forma de la gràfica «Altura en funció del temps» |  |
+| Forma de la gràfica «Velocitat en funció del temps» |  |
 | Instant en què la velocitat val zero (s) |  |
 | Canvia el pendent de la recta en pujar i en baixar? |  |
 
-**Explica.** Calcula el pendent de la gràfica velocitat-temps. Quina magnitud és?
+**Explica.** Calcula el pendent de la gràfica «Velocitat en funció del temps». Quina magnitud és?
 
 | La meva explicació |
 | --- |
@@ -135,7 +137,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Llançada i deixada anar alhora
 
-**Prepara la simulació:** mode **Parabòlic**, tir horitzontal des de 20 m a 10 m/s, amb **Deixar anar una altra bola alhora** i les **Projeccions**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=20&v=10&angulo=0&soltar=1&proyecciones=1)
+**Prepara la simulació:** mode **Parabòlic**, tir horitzontal des de 20 m a 10 m/s, amb **Deixar anar una altra bola alhora** i **Ritme** ×0,25. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=20&v=10&angulo=0&soltar=1&ritmo=0.25)
 
 **Prediu.** Una bola surt en horitzontal i l’altra es deixa anar en el mateix instant. Quina arribarà abans a terra?
 
@@ -143,13 +145,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança amb «×0,25» i mira les dues «ombres» de la bola llançada, una al terra i una altra a l’eix vertical.
+**Observa.** Llança i mira les marques que va deixant la bola llançada a les dues cintes mètriques: l’horitzontal, a terra, i la vertical, a l’esquerra.
 
 | Pregunta | El que observo |
 | --- | --- |
 | Temps de la bola llançada i de la deixada anar (s) |  |
-| Com estan separats els punts de l’ombra del terra? |  |
-| Com estan separats els punts de l’ombra de l’eix vertical? |  |
+| Com estan separades les marques de la cinta horitzontal? |  |
+| Com estan separades les marques de la cinta vertical? |  |
 | Distància a què cau la bola llançada (m) |  |
 
 **Explica.** Quin tipus de moviment fa la bola en horitzontal? I en vertical? Influeix l’un en l’altre?
@@ -160,7 +162,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 6. El punt més alt d’un tir oblic
 
-**Prepara la simulació:** mode **Parabòlic**, des del terra a 20 m/s i 45°, amb **Pausar a l’altura màxima**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=0&v=20&angulo=45&vectores=1&pausa=1)
+**Prepara la simulació:** mode **Parabòlic**, des del terra a 20 m/s i 45°, amb **Pausar al punt més alt**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=0&v=20&angulo=45&vectores=1&pausa=1)
 
 **Prediu.** Quant valdrà la velocitat al punt més alt?
 
@@ -168,7 +170,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança. A la pausa, mira les fletxes i les dades. Després reprèn i anota els resultats.
+**Observa.** Llança. A la pausa, mira les fletxes i les dades del tauler. Després prem «Continua» i anota els resultats: el temps, l’abast (la x del tauler en arribar) i l’altura màxima (anell de la cima).
 
 | vₓ al cim (m/s) | vᵧ al cim (m/s) | Altura màxima (m) | Temps de vol (s) | Abast (m) |
 | --- | --- | --- | --- | --- |
@@ -182,7 +184,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 7. Amb quin angle s’arriba més lluny?
 
-**Prepara la simulació:** mode **Parabòlic**, des del terra a 20 m/s, amb **Conservar les trajectòries anteriors**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=0&v=20&angulo=15&conservar=1)
+**Prepara la simulació:** mode **Parabòlic**, des del terra a 20 m/s, amb **Conservar les trajectòries anteriors** (a l’engranatge «Ajustos»). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=0&v=20&angulo=15&conservar=1)
 
 **Prediu.** Amb quin angle arribarà més lluny? Hi haurà dos angles diferents que arribin al mateix lloc?
 
@@ -190,7 +192,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança amb els angles de la taula. Després marca «Amb aire», tria la pilota de tennis i repeteix amb 35°, 40° i 45°.
+**Observa.** Canvia l’«Angle α» amb el control lliscant i prem «Llançar» (o «Una altra vegada») amb cada angle de la taula; l’abast és la x del tauler en arribar. Després activa «Amb aire», comprova que l’objecte és la pilota de tennis i repeteix amb 35°, 40° i 45°.
 
 | Angle | 15° | 30° | 45° | 60° | 75° |
 | --- | --- | --- | --- | --- | --- |
@@ -208,10 +210,11 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Reptes
 
-Al mode **Repte** la simulació et dona un problema amb dades a l’atzar. Calcula a la llibreta, escriu el teu resultat i prem «Comprovar». Si falles, veuràs on ha caigut i podràs demanar una pista.
+Al mode **Calcula i comprova** la simulació et dona un problema amb dades a l’atzar. Calcula a la llibreta, escriu el teu resultat i prem «Comprovar». Si falles, veuràs on ha caigut i, després del segon error, apareix una pista (a «Quant triga?», la pista i la resposta surten de seguida). Amb «Un altre problema» tens dades noves.
 
 - [Fins al balcó](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=reto&reto=balcon) i [Quant triga?](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=reto&reto=tarda) (4t d’ESO)
 - [A la diana](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=reto&reto=diana) i [Dos angles](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=reto&reto=angulos) (1r de Batxillerat)
+- Si et sobra temps, obre el tauler de [«Reptes»](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=vertical&retos=1) i aconsegueix els cinc (es desen només al teu navegador).
 
 | Repte | Dades | El meu càlcul | L’he encertat? |
 | --- | --- | --- | --- |
@@ -222,7 +225,7 @@ Al mode **Repte** la simulació et dona un problema amb dades a l’atzar. Calcu
 
 Resol sense la simulació (g = 9,8 m/s², sense aire). Escriu la fórmula, l’operació amb les unitats i el resultat. Després ho pots comprovar a la simulació.
 
-1. Es deixa anar una pedra des d’un pont de 80 m. Quant triga a arribar a l’aigua i amb quina velocitat hi arriba?
+1. Es deixa anar una pedra des d’un pont de 80 m. Quant triga a arribar a l’aigua i amb quina rapidesa hi arriba?
 2. Llances una pilota cap amunt a 15 m/s. Fins a quina altura puja i quant de temps és a l’aire?
 3. Un astronauta deixa anar un martell des de 45 m a la Lluna (g = 1,6 m/s²). Quant triga a caure? Compara-ho amb la Terra.
 4. (Batxillerat) Una pilota rodola per una taula d’1,25 m d’altura i cau a 6 m de la taula. Amb quina velocitat va sortir de la taula?
@@ -249,9 +252,9 @@ Torna a la taula d’«Abans de començar». En canviaries alguna resposta? Escr
 
 Llançament des d’un terrat de 20 m a 15 m/s i 30°, amb els resultats amagats. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/caida-libre/?modo=parabolico&h=20&v=15&angulo=30&ocultar=1)
 
-1. Escriu les equacions x(t) i y(t) del moviment. Compara-les amb les d’«Equacions del moviment».
-2. Calcula el temps de vol, l’abast i l’altura màxima. Llança, treu «Amagar els resultats» i comprova-ho.
-3. Calcula la velocitat en arribar a terra amb els seus dos components. Comprova que coincideix amb la que dona la conservació de l’energia mecànica.
+1. Escriu les equacions x(t) i y(t) del moviment. Compara-les amb les del tauler «Equacions».
+2. Calcula el temps de vol, l’abast i l’altura màxima. Llança, treu «Amagar els resultats (per predir-los)» a l’engranatge «Ajustos» i comprova-ho.
+3. Calcula la velocitat en arribar a terra amb els seus dos components i la seva rapidesa. Comprova que la rapidesa coincideix amb la que dona la conservació de l’energia mecànica.
 4. Llança ara a 45°. Arriba més lluny que a 30°? Per què l’angle de 45° ja no és el millor?
 
 | Les meves respostes |
@@ -268,7 +271,7 @@ Marca amb una X com et veus en acabar.
 | Sé… | Sí | Gairebé | Encara no |
 | --- | --- | --- | --- |
 | Explicar per què, sense aire, tots els objectes cauen igual |  |  |  |
-| Calcular el temps de caiguda i la velocitat d’un objecte que es deixa anar |  |  |  |
+| Calcular el temps de caiguda i la rapidesa d’un objecte que es deixa anar |  |  |  |
 | Explicar què passa amb la velocitat i l’acceleració al punt més alt |  |  |  |
 | Interpretar les gràfiques posició-temps i velocitat-temps d’un llançament |  |  |  |
 | Explicar el tir parabòlic com un MRU en horitzontal i un MRUA en vertical |  |  |  |

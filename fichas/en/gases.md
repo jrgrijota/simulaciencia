@@ -18,7 +18,9 @@ If your prediction turns out to be wrong, don't rub it out: getting it wrong and
 
 Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/gases** and set it up as described under “Set up the simulation”. You can change the values with the controls or by typing them in.
 
-**How to read the data.** Pressure (P) is in atmospheres (atm), volume (V) in litres (L) and temperature (T) in kelvin (K). The pressure is the average of the collisions in the last 3 seconds and, in the balloon, the rubber trembles a little because there are only a few molecules: **after each change, wait a few seconds until the pen marks the point on the graph, and then write down the values**.
+**How to read the data.** Pressure (P) is in atmospheres (atm), volume (V) in litres (L) and temperature (T) in kelvin (K). The pressure is the average of the collisions in the last 3 seconds and, in the balloon, the rubber trembles a little because there are only a few molecules: **after each change, wait a few seconds until the pen marks the point on the graph, and then write down the values**. The “⤢” button in the corner of the graph enlarges it and shows the exact value of the last point; “✕” or the Esc key puts it back.
+
+The simulation can also be embedded in the class virtual classroom (Moodle, Google Sites…).
 
 ## Before you start
 
@@ -90,7 +92,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Raise the temperature, wait for the point on the graph and work out the last column.
+**Observe.** Raise the temperature, wait for the point on the graph and work out the last column. With “⤢” you see the graph large, with the exact value of the last point.
 
 | Temperature T (K) | Volume V (L) | Colour of most of the molecules | V / T (L/K) |
 | --- | --- | --- | --- |
@@ -146,7 +148,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Move the piston with the “Volume” control and work out P · V.
+**Observe.** Move the piston with the “Volume” control and work out P · V. With “⤢” you see the graph large, with the exact value of the last point.
 
 | Volume V (L) | Pressure P (atm) | P · V (atm·L) |
 | --- | --- | --- |

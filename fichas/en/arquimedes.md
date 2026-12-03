@@ -16,9 +16,11 @@ With the Archimedes’ principle simulation you will find out which forces act o
 
 If your prediction turns out to be wrong, don't rub it out: getting it wrong and understanding why is the best way to learn.
 
-Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/arquimedes** and set it up as described under “Set up the simulation”.
+Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/arquimedes** and set it up as described under “Set up the simulation”. The mass, the volume and the liquid density are changed with the sliders.
 
-**Data.** The simulation uses g = 9.8 N/kg. Volume is in litres (L), mass in kilograms (kg), density in kg/L and forces in newtons (N). The upthrust is calculated with **E = V<sub>submerged</sub> · ρ<sub>liquid</sub> · g** and the weight with **P = m · g**.
+**Data.** The simulation uses g = 9.8 N/kg. Volume is in litres (L), mass in kilograms (kg), density in kg/L and forces in newtons (N). The upthrust is calculated with **E = V<sub>submerged</sub> · ρ<sub>liquid</sub> · g** and the weight with **P = m · g**. With the “Forces” switch on, the panel on the right gives the weight and the upthrust in newtons. The fall is in slow motion: **after each change, wait for the block to stop** (the label changes to “FLOATS”, “ON THE BOTTOM” or “NEITHER FLOATS NOR SINKS”). If you miss it, press “Drop it again”.
+
+The simulation can also be embedded in the class virtual learning environment (Moodle, Google Sites…).
 
 ## Before you start
 
@@ -34,7 +36,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 1. Why does the block float?
 
-**Set up the simulation:** **Free values** mode, mass 50 kg, volume 100 L, liquid density 1.000 kg/L and **Free-body diagram** switched on. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Set up the simulation:** **Free values** mode, mass 50 kg, volume 100 L, liquid density 1.00 kg/L and the **Forces** switch on. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Predict.** The block is floating still. Which force is greater, its weight or the upthrust from the water? Or are they equal?
 
@@ -42,9 +44,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Wait for the block to stop and write down the data.
+**Observe.** Wait for the block to stop and write down the data from the panel on the right. The litres displaced are in the panel text and on the paper.
 
-| Weight P (N) | Upthrust E (N) | Submerged volume (L) | Label on the diagram |
+| Weight P (N) | Upthrust E (N) | Liquid displaced (L) | Panel label |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -62,7 +64,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 2. More and more mass
 
-**Set up the simulation:** **Free values** mode, mass 50 kg, volume 100 L, water (1.000 kg/L) and the diagram switched on. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Set up the simulation:** **Free values** mode, mass 50 kg, volume 100 L, water (1.00 kg/L) and the **Forces** switch on. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Predict.** If you increase the mass without changing the size of the block, will it sink further? Will there come a point when it goes to the bottom? At what mass?
 
@@ -70,9 +72,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Set the mass to the values in the table and wait for the block to stop each time.
+**Observe.** Move the “Block mass” slider to the values in the table and wait for the block to stop each time. The density of the block is read from the bubble on the density ruler below.
 
-| Mass (kg) | Density of the block (kg/L) | Submerged volume (L) | Upthrust E (N) | Floats or sinks? |
+| Mass (kg) | Density of the block (kg/L) | Liquid displaced (L) | Upthrust E (N) | Panel label |
 | --- | --- | --- | --- | --- |
 | 50 |  |  |  |  |
 | 80 |  |  |  |  |
@@ -82,7 +84,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 **Explain.**
 
 1. While the block floats, how is its density related to the fraction that stays under water?
-2. With 150 kg, why can the upthrust not grow any more? Which force appears on the diagram when the block touches the bottom, and how big is it?
+2. With 150 kg, why can the upthrust not grow any more? Which force appears in the panel when the block touches the bottom, and how big is it?
 
 | My answers |
 | --- |
@@ -91,7 +93,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 3. Deeper means more upthrust?
 
-**Set up the simulation:** **Free values** mode, mass 150 kg, volume 100 L and water. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Set up the simulation:** **Free values** mode, mass 150 kg, volume 100 L, water and the paper on the **Where does upthrust come from?** tab. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1&presion=1)
 
 **Predict.** The block sinks. As it goes down, will the upthrust increase, decrease or stay the same?
 
@@ -99,21 +101,31 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Reload the page to watch it fall again. Look at the “Upthrust (E)” card while the block goes down, already completely covered by water.
+**Observe.** Press “Drop it again”. Look at “Upthrust” in the panel while the block goes down, already completely covered by water. When it is on the bottom, read on the paper the forces of the liquid on the top face and the bottom face.
 
-| Upthrust while going down, covered (N) | Upthrust on the bottom (N) |
+| Upthrust while going down, covered (N) | Upthrust on the bottom (N) | Top face (N) | Bottom face (N) |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+Now grab the block with the mouse or your finger and move it up and down slowly **without taking it out of the water**. Look at “Upthrust” and “Hand” in the panel.
+
+| Upthrust with the block held (N) | Force of the hand (N) |
 | --- | --- |
 |  |  |
 
-**Explain.** What does the upthrust depend on: the depth or the submerged volume? Why?
+**Explain.**
 
-| My explanation |
+1. Calculate “bottom face” − “top face”. Which other value does it match?
+2. What does the upthrust depend on: the depth or the submerged volume? Why?
+
+| My answers |
 | --- |
+|  |
 |  |
 
 ## Activity 4. Change the liquid
 
-**Set up the simulation:** **Free values** mode, mass 150 kg, volume 100 L and water. The block is on the bottom. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Set up the simulation:** **Free values** mode, mass 150 kg, volume 100 L and water. Wait for the block to reach the bottom. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
 
 **Predict.** Without touching the block, what would have to happen to the liquid for the block to float?
 
@@ -121,9 +133,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Raise the density of the liquid to the values in the table.
+**Observe.** Move the “Liquid density” slider to the values in the table and wait for the block to stop each time.
 
-| Liquid density (kg/L) | Floats or sinks? | Submerged volume (L) | Upthrust E (N) |
+| Liquid density (kg/L) | Panel label | Liquid displaced (L) | Upthrust E (N) |
 | --- | --- | --- | --- |
 | 1.00 |  |  |  |
 | 1.50 |  |  |  |
@@ -138,13 +150,13 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 5. Blocks of the same size
 
-**Set up the simulation:** **Real materials** mode, liquid **fresh water**. All the blocks measure 100 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
+**Set up the simulation:** **Real materials** mode, liquid **Fresh water**. All the blocks measure 100 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
 
 **Predict.** Before choosing each material, write down whether you think it will float or sink in fresh water.
 
-**Observe.** Choose each material and write down the data when the block stops.
+**Observe.** Choose each material in the row of buttons at the top and write down the data from the panel when the block stops.
 
-| Material | My prediction | Density (kg/L) | Weight P (N) | Upthrust E (N) | What happens? |
+| Material | My prediction | Density (kg/L) | Weight P (N) | Upthrust E (N) | Panel label |
 | --- | --- | --- | --- | --- | --- |
 | Cork |  |  |  |  |  |
 | Wood |  |  |  |  |  |
@@ -164,7 +176,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 6. Challenge: icebergs, plastic and iron
 
-**Set up the simulation:** **Real materials** mode, a block of **ice** in **fresh water**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
+**Set up the simulation:** **Real materials** mode, a block of **Ice** in **Fresh water**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
 
 **Predict.** Will more of the iceberg stick out in fresh water or in seawater? Will a block of iron float in any liquid?
 
@@ -172,12 +184,13 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Try the combinations in the table.
+**Observe.** Try the combinations in the table with the “Liquid in the tank” buttons and the row of blocks. The panel rounds litres to whole numbers. If you like, open “★ Challenges”: they ask you to make iron float and to find a liquid in which ice sinks.
 
-| Block | Liquid | Floats or sinks? | Submerged volume (L) |
+| Block | Liquid | Floats or sinks? | Liquid displaced (L) |
 | --- | --- | --- | --- |
 | Ice | Fresh water |  |  |
 | Ice | Seawater |  |  |
+| Ice | Petrol |  |  |
 | Plastic | Fresh water |  |  |
 | Plastic | Oil |  |  |
 | Iron | Fresh water |  |  |
@@ -216,8 +229,8 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 ## Going further (Year 12)
 
-1. With 150 kg and 100 L in water, draw the free-body diagram of the block on the bottom and calculate the normal force before looking at the simulation. Check your result.
-2. Find the minimum mass at which a 120 L block sinks in seawater (1.025 kg/L). Check it in the simulation using free values.
+1. With 150 kg and 100 L in water, draw the free-body diagram of the block on the bottom and calculate the normal force before looking at the panel. Then switch “Forces” on and check your result. [Open the simulation with “Forces” switched off](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=0)
+2. Find the minimum mass at which a 120 L block sinks in seawater. The simulation only accepts two decimals: use 1.03 kg/L. Check the result in the simulation. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/arquimedes/?modo=libre&masa=120&volumen=120&densidad=1.03&fuerzas=1)
 
 | My answers |
 | --- |

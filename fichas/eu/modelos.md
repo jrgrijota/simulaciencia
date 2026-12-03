@@ -18,7 +18,9 @@ Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertze
 
 Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/modelos** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena.
 
-**α partikulek** bi protoi eta bi neutroi dituzte: haien karga positiboa da. «Banan-banan (klik)» jaurtiketarekin, iturriaren ondoko zona urdinean egiten duzun klik bakoitzak α bat jaurtitzen du altuera horretan. «Angeluen grafikoa» partikula bakoitza zenbat desbideratzen den zenbatzen du, 0°-tik (zuzen jarraitzen du) 180°-ra (atzera itzultzen da).
+**α partikulek** bi protoi eta bi neutroi dituzte: haien karga positiboa da. Ez dira gailuan ikusten: pantailara iristean egiten duten distira baino ez da ikusten. «Banan-banan» moduan, «Jaurtiketaren altuera» aukeratzen duzu (−1,00etik 1,00ra; 0,00 atomoaren erdiguneko altuera da, eta berdin dio positiboa ala negatiboa den) eta «▶ Jaurti α» sakatzen duzu. Bisorea ere arrasta dezakezu ereduaren zirkuluan zehar. Eskuineko panelak, «Azken α» atalean, eta «Desbideratze-angelua» grafikoak partikula bakoitza zenbat desbideratzen den adierazten dute, 0°-tik (zuzen jarraitzen du) 180°-ra (atzera itzultzen da).
+
+Simulazioa klaseko ikasgela birtualean ere txerta daiteke (Moodle, Google Sites…).
 
 ## Hasi aurretik
 
@@ -34,7 +36,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 1. jarduera. Thomsonen eredua
 
-**Prestatu simulazioa:** **Thomson** eredua, **Atomoa** ikuspegia, Z = 79 (urrea), banan-banako jaurtiketa. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=thomson&vista=atomo&z=79&lanzamiento=clic)
+**Prestatu simulazioa:** sakatu **Thomson**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=thomson&vista=atomo&z=79&lanzamiento=clic)
 
 **Iragarri.** Thomsonen ereduan, karga positiboa atomo osoan banatuta dago eta elektroiak hartan txertatuta daude. α partikulak atomo honen kontra jaurtitzen badituzu, zer gertatuko zaie?
 
@@ -42,7 +44,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Jaurti gutxienez zortzi partikula altuera desberdinetan.
+**Behatu.** Jaurti gutxienez zortzi partikula altuera desberdinetan: aldatu «Jaurtiketaren altuera» eta sakatu «▶ Jaurti α». Irakurri angelua «Azken α» atalean.
 
 | Zenbatek zeharkatzen dute atomoa? | Gehienez zenbat desbideratzen dira? | Bat edo beste atzera itzultzen da? |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 2. jarduera. Urrezko xafla baten esperimentua
 
-**Prestatu simulazioa:** **Thomson** eredua, **Xafla** ikuspegia, Z = 79, etengabeko jarioa, igorpena aktibatuta eta angeluen grafikoa irekita. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=thomson&vista=lamina&z=79&lanzamiento=lluvia&ritmo=60&emision=1&grafico=1)
+**Prestatu simulazioa:** sakatu **Thomson**, **Ikusi xafla**, **Urrea** (Z = 79) eta **Jarioa** martxan, «Erritmoa» 60 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=thomson&vista=lamina&z=79&lanzamiento=lluvia&ritmo=60&emision=1)
 
 **Iragarri.** Orain Rutherforden eredura aldatuko zara: nukleo txiki bat, karga positibo guztia bertan bilduta duena. Zer alde espero duzu grafikoan?
 
@@ -64,9 +66,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Itxaron 500 partikula inguru arte (n = 500) eredu bakoitzarekin. Pasatu sagua barretatik haien ehunekoa irakurtzeko. Aldatu eredua «Eredua» zabalgarrian.
+**Behatu.** Itxaron 500 partikula inguru (n = 500, grafikoaren goiko eskuinean) eredu bakoitzarekin. Idatzi «Zer egiten duten α-k» paneleko ehunekoak. Pasatu sagua grafikoko barretatik haien ehunekoa irakurtzeko. Aldatu eredua goiburuan «Thomson» edo «Rutherford» sakatuz: beste ereduaren grafikoa marra etenezko eduki gris gisa geratzen da.
 
-| Eredua | % lehen barran (0–10°) | Ba al dago barra gorririk (90° baino gehiago)? | Gutxi gorabeherako % barra gorrietan |
+| Eredua | «Ia zuzen pasatzen dira» (10° baino gutxiago) | «Desbideratu egiten dira» (10°-tik 90°-ra) | «Atzera itzultzen dira» (90° baino gehiago, barra gorriak) |
 | --- | --- | --- | --- |
 | Thomson |  |  |  |
 | Rutherford |  |  |  |
@@ -79,7 +81,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 3. jarduera. Nukleo ñimiño bat
 
-**Prestatu simulazioa:** **Rutherford** eredua, **Atomoa** ikuspegia, Z = 79, banan-banako jaurtiketa. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**, «Lastertasuna (α)» 10 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Iragarri.** Zer gertatuko dela uste duzu α bat nukleoaren altueran jaurtitzen baduzu? Eta nukleotik urrun jaurtitzen baduzu?
 
@@ -87,13 +89,13 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Jaurti partikulak nukleotik distantzia desberdinetara eta marraztu haien ibilbideak.
+**Behatu.** Jaurti partikulak nukleotik distantzia desberdinetara eta marraztu haien ibilbideak. Begiratu «Azken α» atalean zenbat desbideratzen diren.
 
-| Jaurtiketaren altuera | Zer egiten du partikulak? |
-| --- | --- |
-| Nukleoaren altueran |  |
-| Nukleotik pixka bat gorago |  |
-| Nukleotik urrun |  |
+| «Jaurtiketaren altuera» | Zer egiten du partikulak? | Angelua («Azken α») |
+| --- | --- | --- |
+| 0,00 (nukleoaren altueran) |  |  |
+| 0,05 (nukleotik pixka bat gorago edo beherago) |  |  |
+| 0,80 (nukleotik urrun) |  |  |
 
 **Azaldu.**
 
@@ -107,7 +109,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 4. jarduera. Karga gehiago nukleoan
 
-**Prestatu simulazioa:** **Rutherford** eredua, **Atomoa** ikuspegia, Z = 1 (hidrogenoa). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=1&lanzamiento=clic&velocidad=10)
+**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat** eta **Banan-banan**, eta aukeratu Z = 1 (hidrogenoa) «Beste elementu bat» atalean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=1&lanzamiento=clic&velocidad=10)
 
 **Iragarri.** α partikula bat gehiago desbideratuko da hidrogeno-nukleo baten ondotik pasatzean ala urre-nukleo baten ondotik? Zergatik?
 
@@ -115,13 +117,13 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Jaurti beti nukleoaren altueran eta aldatu zenbaki atomikoa graduatzailearekin.
+**Behatu.** Jaurti beti «Jaurtiketaren altuera» 0,00 dela (nukleoaren altueran). Aldatu zenbaki atomikoa «Beste elementu bat» ataleko «Zenbaki atomikoa (Z)» graduatzailearekin.
 
-| Z zenbaki atomikoa | Elementua | Zer egiten du partikulak? |
-| --- | --- | --- |
-| 1 | Hidrogenoa |  |
-| 14 | Silizioa |  |
-| 79 | Urrea |  |
+| Zenbaki atomikoa Z | Elementua | Zer egiten du partikulak? | Angelua («Azken α») |
+| --- | --- | --- | --- |
+| 1 | Hidrogenoa |  |  |
+| 14 | Silizioa |  |  |
+| 79 | Urrea |  |  |
 
 **Azaldu.** Zer erlazio dago nukleoko protoi kopuruaren eta α partikularen desbideratzearen artean?
 
@@ -131,7 +133,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 5. jarduera. Azkarrago, gutxiago desbideratuta
 
-**Prestatu simulazioa:** **Rutherford** eredua, **Atomoa** ikuspegia, Z = 79 eta 4ko abiadura. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**, «Lastertasuna (α)» 4 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Iragarri.** α partikula azkarrago badoa, gehiago ala gutxiago desbideratuko da nukleoaren ondotik pasatzean?
 
@@ -139,13 +141,13 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Jaurti beti altuera berean, nukleotik pixka bat gorago, hiru abiadura desberdinekin.
+**Behatu.** Jarri «Jaurtiketaren altuera» 0,05ean (nukleotik justu gorago edo beherago) eta jaurti beti altuera horretatik hiru energia desberdinekin. Energia handiagoa α azkarrago bat da.
 
-| Abiadura («Energia») | Gutxi gorabeherako desbideratzea (handia, ertaina, txikia) |
-| --- | --- |
-| 4 |  |
-| 10 |  |
-| 16 |  |
+| «Lastertasuna (α)» | Gutxi gorabeherako desbideratzea (asko, ertaina, gutxi) | Angelua («Azken α») |
+| --- | --- | --- |
+| 4 |  |  |
+| 10 |  |  |
+| 16 |  |  |
 
 **Azaldu.** Zergatik desbideratzen da gutxiago partikula azkarrago bat?
 
@@ -155,26 +157,28 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 6. jarduera. Erronka: zer falta zaio Rutherforden ereduari?
 
-**Prestatu simulazioa:** **Rutherford** eredua, **Atomoa** ikuspegia, Z = 14. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=14&lanzamiento=clic)
+**Prestatu simulazioa:** sakatu **Rutherford** eta **Ikusi atomo bat**, eta aukeratu Z = 14 (silizioa) «Beste elementu bat» atalean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=14&lanzamiento=clic)
 
-**Behatu.** Deskribatu silizio-atomoa: zer partikula dauden nukleoan, zenbat dauden eta nola kokatzen diren elektroiak.
+**Behatu.** Deskribatu silizio-atomoa: zer partikula ikusten dituzun nukleoan (begiratu zirkuluaren azpiko legenda) eta nola dauden kokatuta elektroiak. Zenbatu zenbat elektroi dauden geruza bakoitzean.
 
-| Nukleoa | Azala |
+| Nukleoa | Elektroiak geruza bakoitzean |
 | --- | --- |
 |  |  |
 
-**Azaldu.** Simulazioak elektroiak 2, 8, 18… elektroiko geruzetan marrazten ditu. Rutherfordek ez zekien hori. Zer zientzialarik proposatu zuen gero elektroiak energia-mailetan daudela? Rutherforden ereduaren zer arazo konpontzen zuen?
+**Azaldu.** Simulazioak elektroiak geruzatan marrazten ditu. Rutherfordek ez zekien hori. Zer zientzialarik proposatu zuen gero elektroiak energia-mailetan daudela? Rutherforden ereduaren zer arazo konpontzen zuen?
 
 | Nire azalpena |
 | --- |
 |  |
+
+Denbora sobera baduzu, ireki «★ Erronkak» (goiko eskuinean) eta saiatu bost erronkak lortzen.
 
 ## Aplikatu ikasitakoa
 
 Erantzun simulaziorik gabe.
 
 1. Marraztu atomo bat Thomsonen ereduaren arabera eta beste bat Rutherforden ereduaren arabera. Adierazi non dagoen karga positiboa eta non dauden elektroiak.
-2. Atomo baten erradioa bere nukleoarena baino 100 000 aldiz handiagoa da, gutxi gorabehera. Nukleoa 1 cm-ko kanika bat balitz, zer tamaina izango luke atomoak? Konparatu ezagutzen duzun zerbaitekin.
+2. Atomo baten erradioa bere nukleoarena baino 100 000 aldiz handiagoa da, gutxi gorabehera. Nukleoa 1 cm-ko erradioko kanika bat balitz, zer erradio izango luke atomoak? Konparatu ezagutzen duzun zerbaitekin.
 3. Ikaskide batek dio: «Rutherfordek frogatu zuen Thomson tontoa zela». Azaldu zer duen okerra esaldi horrek.
 4. Zer gertatuko zatekeen esperimentuan α partikulek karga negatiboa izan balute?
 
@@ -196,7 +200,7 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 
 ## Gehiago jakiteko (Batxilergoko 2. mailako Fisika)
 
-1. Aurrez aurreko talka batean, α nukleotik distantzia minimo batera gelditzen da: r<sub>min</sub> = k · q · Q / E<sub>c</sub>. Partikularen energia laukoizten bada, zer gertatzen zaio r<sub>min</sub>-ri? Egiaztatu simulazioan 8 eta 16ko abiadurekin.
+1. Aurrez aurreko talka batean, α nukleotik distantzia minimo batera gelditzen da: r<sub>min</sub> = k · q · Q / E<sub>c</sub>. Partikularen energia laukoizten bada, zer gertatzen zaio r<sub>min</sub>-ri? Zenbat aldiz handitu behar da haren abiadura? Egiaztatu simulazioan «Rutherford», «Ikusi atomo bat» eta «Banan-banan» erabiliz: jaurti «Jaurtiketaren altuera» 0,02 dela eta «Lastertasuna (α)» 8 eta 16 direla, eta konparatu arrastoa nukleotik zenbat gertu igarotzen den.
 2. Kalkulatu 5 MeV-ko α batek urre-nukleo batera (Z = 79) duen hurbiltze maximoko distantzia. Datua: k = 9 · 10⁹ N·m²/C², e = 1,6 · 10⁻¹⁹ C.
 
 | Nire erantzunak |

@@ -6,7 +6,7 @@
 
 ## Qué vas a aprender
 
-Con la simulación de circuitos vas a montar circuitos con una pila, un interruptor y bombillas, y a medir con un amperímetro y un voltímetro. Descubrirás la ley de Ohm, que relaciona la tensión, la intensidad y la resistencia, y verás qué cambia al conectar las bombillas una tras otra (en serie) o cada una en su rama (en paralelo).
+Con la simulación de circuitos vas a montar circuitos con una fuente de alimentación, un interruptor y bombillas, y a medir con un amperímetro y un voltímetro. Descubrirás la ley de Ohm, que relaciona la tensión, la intensidad y la resistencia, verás cómo se mueven los electrones por dentro del cable y qué cambia al conectar las bombillas una tras otra (en serie) o cada una en su rama (en paralelo). La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 **Cómo se trabaja.** Cada actividad tiene tres pasos:
 
@@ -18,7 +18,7 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/circuitos** y pon lo que dice «Prepara la simulación».
 
-**Cómo leer los datos.** La tensión (V) se mide en voltios (V), la intensidad (I) en amperios (A), la resistencia (R) en ohmios (Ω) y la potencia (P) en vatios (W). La tabla «Receptores» del panel «Medidas del circuito» da R, V, I y P de cada bombilla y del total.
+**Cómo leer los datos.** La tensión (V) se mide en voltios (V), la intensidad (I) en amperios (A), la resistencia (R) en ohmios (Ω) y la potencia (P) en vatios (W). En «Serie» y «Paralelo», junto a cada bombilla aparecen su V, su I y su P; también los tienes en la tabla «Receptores» (pulsa «Tabla»), donde la última fila, «fuente», da los totales.
 
 ## Antes de empezar
 
@@ -27,51 +27,55 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | Afirmación | V o F |
 | --- | --- |
 | a) La corriente se gasta en las bombillas: a la última bombilla llega menos corriente. |  |
-| b) Los electrones salen de la pila y tardan un rato en llegar a la bombilla. |  |
-| c) Una pila da siempre la misma intensidad, conectes lo que conectes. |  |
+| b) Los electrones salen de la fuente y tardan un rato en llegar a la bombilla. |  |
+| c) Una fuente de alimentación da siempre la misma intensidad, conectes lo que conectes. |  |
 | d) Cuantas más bombillas pongas en un circuito, más resistencia tiene. |  |
 | e) Si se funde una bombilla, se apagan todas las del circuito. |  |
 | f) Tensión e intensidad son lo mismo: si hay tensión, hay corriente. |  |
 
 ## Actividad 1. Las partes de un circuito
 
-**Prepara la simulación:** modo **Ley de Ohm**, pila de **6 V** y bombilla de **20 Ω**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&voltaje=6&r=20&interruptor=cerrado)
+**Prepara la simulación:** modo **Ley de Ohm**, «Tensión de la fuente» de **6 V** y «Resistencia R» de **20 Ω** (bombilla). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&voltaje=6&r=20&interruptor=cerrado)
 
-**Predice.** Si abres el interruptor, ¿qué crees que les pasará a los electrones de los cables? ¿Desaparecerán, volverán a la pila o se pararán?
+**Predice.** Si abres el interruptor, ¿qué crees que les pasará a los electrones de los cables? ¿Desaparecerán, volverán a la fuente o se pararán?
 
 | Mi predicción |
 | --- |
 |  |
 
-**Observa.** Identifica cada elemento y lee los aparatos con el interruptor cerrado y abierto.
+**Observa.** Identifica cada elemento y lee los aparatos con el interruptor cerrado y abierto (botones «Cerrar interruptor» y «Abrir interruptor»).
 
 | Elemento | ¿Para qué sirve? | ¿Cómo está conectado? | Lectura con el interruptor cerrado | Lectura con el interruptor abierto |
 | --- | --- | --- | --- | --- |
-| Pila |  | — |  |  |
+| Fuente de alimentación |  | — |  |  |
 | Amperímetro |  |  |  |  |
 | Voltímetro |  |  |  |  |
 
 **Explica.**
 
 1. ¿Qué mide el amperímetro y qué mide el voltímetro? ¿Por qué uno se conecta en serie y el otro en paralelo?
-2. ¿En qué sentido se mueven los electrones? ¿Y la flecha naranja de la corriente? ¿Por qué no coinciden?
+2. ¿En qué sentido se mueven los electrones? ¿Y las flechas naranjas de la corriente? ¿Por qué no coinciden?
+3. Mira «Modelo: así imaginamos el cable por dentro». ¿Qué hacen los iones de cobre y qué hacen los electrones libres? ¿Qué «velocidad real» llevan los electrones con el interruptor cerrado? Si van tan despacio, ¿por qué se enciende la bombilla al instante?
+4. Pulsa «Esquema» en «Vista»: es el mismo circuito con los símbolos del libro. Dibuja en tu cuaderno el símbolo de cada elemento y vuelve a «Montaje».
 
 | Mis respuestas |
 | --- |
 |  |
 |  |
+|  |
+|  |
 
 ## Actividad 2. La ley de Ohm
 
-**Prepara la simulación:** **Ley de Ohm**, bombilla de **20 Ω** y pila de **2 V**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&r=20&voltaje=2)
+**Prepara la simulación:** **Ley de Ohm**, «Resistencia R» de **20 Ω** y «Tensión de la fuente» de **2 V**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&r=20&voltaje=2)
 
-**Predice.** Si duplicas la tensión de la pila, ¿qué crees que le pasará a la intensidad?
+**Predice.** Si duplicas la tensión de la fuente, ¿qué crees que le pasará a la intensidad?
 
 | Mi predicción |
 | --- |
 |  |
 
-**Observa.** Cambia la «Tensión de la pila», pulsa «＋ Anotar medida» en cada valor y completa la tabla.
+**Observa.** Pulsa «Anotar medida» con 2 V; después cambia la «Tensión de la fuente» y pulsa «Anotar medida» en cada valor. Al anotar la quinta medida saldrá un sello. Para completar la tabla, pulsa «Tabla» y amplía con ⤢ para ver todas las filas.
 
 | Tensión V (V) | Intensidad I (A) | V / I (Ω) |
 | --- | --- | --- |
@@ -84,7 +88,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 **Explica.**
 
-1. ¿Qué forma tiene la gráfica intensidad–tensión? ¿Qué relación hay entre V e I?
+1. ¿Qué forma tiene la gráfica «Intensidad I (A) frente a la tensión V»? ¿Qué relación hay entre V e I? ¿Qué sello salió y qué quiere decir?
 2. ¿Qué tiene de especial la última columna? Escribe la ley de Ohm.
 
 | Mis respuestas |
@@ -94,15 +98,15 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 3. Más resistencia, menos corriente
 
-**Prepara la simulación:** **Ley de Ohm**, pila de **6 V** y resistencia de **10 Ω**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&voltaje=6&r=10)
+**Prepara la simulación:** **Ley de Ohm**, «Tensión de la fuente» de **6 V** y «Resistencia R» de **10 Ω**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&voltaje=6&r=10)
 
-**Predice.** Si aumentas la resistencia sin cambiar la pila, ¿qué le pasará a la intensidad? ¿Y al brillo de la bombilla?
+**Predice.** Si aumentas la resistencia sin cambiar la fuente, ¿qué le pasará a la intensidad? ¿Y al brillo de la bombilla?
 
 | Mi predicción |
 | --- |
 |  |
 
-**Observa.** Cambia la «Resistencia (R)» y completa la tabla.
+**Observa.** Cambia la «Resistencia R» y completa la tabla con el panel de estado (V, I, R y P).
 
 | Resistencia R (Ω) | Intensidad I (A) | Potencia P (W) | Brillo de la bombilla |
 | --- | --- | --- | --- |
@@ -111,15 +115,22 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | 30 |  |  |  |
 | 60 |  |  |  |
 
-**Explica.** ¿Da la pila siempre la misma intensidad? ¿De qué depende la intensidad que circula?
+**Explica.** ¿Da la fuente siempre la misma intensidad? ¿De qué depende la intensidad que circula?
 
 | Mi explicación |
 | --- |
 |  |
 
+**Reto.** Abre «★ Retos» y consigue «Exactamente 0,5 A: en Ley de Ohm, consíguelo de dos maneras distintas». Apunta las dos maneras.
+
+| Manera | «Resistencia R» (Ω) | «Tensión de la fuente» (V) |
+| --- | --- | --- |
+| Primera |  |  |
+| Segunda |  |  |
+
 ## Actividad 4. Bombillas en serie
 
-**Prepara la simulación:** modo **Serie**, pila de 6 V y tres bombillas de 10, 20 y 30 Ω. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=serie&voltaje=6&receptores=3&r1=10&r2=20&r3=30)
+**Prepara la simulación:** modo **Serie**, «Tensión» de 6 V y tres bombillas de 10, 20 y 30 Ω. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=serie&voltaje=6&receptores=3&r1=10&r2=20&r3=30)
 
 **Predice.** La corriente pasa por las tres bombillas, una tras otra. ¿Llegará menos corriente a la última? Si quitas la bombilla R₂, ¿qué pasará con las otras?
 
@@ -127,7 +138,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Completa la tabla con la tabla «Receptores». Después quita R₂ con el botón «Receptores conectados».
+**Observa.** Completa la tabla con los valores junto a cada bombilla o con la tabla «Receptores»; el total es la fila «fuente». Después quita R₂ con el botón R₂ de «Conectados» y mira el sello y el panel.
 
 | Bombilla | R (Ω) | V (V) | I (A) | P (W) |
 | --- | --- | --- | --- | --- |
@@ -140,7 +151,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 **Explica.**
 
 1. ¿Cómo es la intensidad en las tres bombillas? ¿Se gasta la corriente?
-2. ¿Cuánto suman las tensiones de las tres bombillas? ¿Cómo se calcula la resistencia equivalente en serie?
+2. ¿Cuánto suman las tensiones de las tres bombillas (mira la barra apilada «fuente» de «Tensiones (V)»)? ¿Cómo se calcula la resistencia equivalente en serie?
 
 | Mis respuestas |
 | --- |
@@ -149,7 +160,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 5. Bombillas en paralelo
 
-**Prepara la simulación:** modo **Paralelo**, pila de 6 V y tres bombillas de 10, 20 y 30 Ω. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=paralelo&voltaje=6&receptores=3&r1=10&r2=20&r3=30)
+**Prepara la simulación:** modo **Paralelo**, «Tensión» de 6 V y tres bombillas de 10, 20 y 30 Ω. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/circuitos/?modo=paralelo&voltaje=6&receptores=3&r1=10&r2=20&r3=30)
 
 **Predice.** Ahora cada bombilla está en su propia rama. ¿Qué tensión tendrá cada una? Si quitas R₂, ¿qué pasará con las otras?
 
@@ -157,7 +168,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Completa la tabla y después quita R₂.
+**Observa.** Completa la tabla (el total es la fila «fuente» de «Receptores») y después quita R₂ con el botón R₂ de «Conectados». La escena da la resistencia equivalente con un decimal: calcúlala tú con dos.
 
 | Bombilla | R (Ω) | V (V) | I (A) | P (W) |
 | --- | --- | --- | --- | --- |
@@ -179,7 +190,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Reto: ¿cómo están conectadas las luces de casa?
 
-**Prepara la simulación:** tres bombillas **iguales** de 20 Ω con una pila de 6 V, primero en serie y después en paralelo. [Abrir en serie](https://simulaciencia.es/simulaciones/circuitos/?modo=serie&voltaje=6&receptores=3&r1=20&r2=20&r3=20) · [Abrir en paralelo](https://simulaciencia.es/simulaciones/circuitos/?modo=paralelo&voltaje=6&receptores=3&r1=20&r2=20&r3=20)
+**Prepara la simulación:** tres bombillas **iguales** de 20 Ω con «Tensión» de 6 V, primero en serie y después en paralelo. [Abrir en serie](https://simulaciencia.es/simulaciones/circuitos/?modo=serie&voltaje=6&receptores=3&r1=20&r2=20&r3=20) · [Abrir en paralelo](https://simulaciencia.es/simulaciones/circuitos/?modo=paralelo&voltaje=6&receptores=3&r1=20&r2=20&r3=20)
 
 **Predice.** ¿En qué montaje crees que brillarán más las bombillas? ¿Cuál se parece más a la instalación de tu casa?
 
@@ -194,6 +205,8 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | Serie |  |  |  |  |  |
 | Paralelo |  |  |  |  |  |
 
+Para la última columna, quita una bombilla en cada montaje y mira el sello que sale.
+
 **Explica.** ¿Cómo están conectados los aparatos y las luces de una casa? Da dos razones con lo que has observado.
 
 | Mi explicación |
@@ -204,8 +217,8 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 Resuelve sin la simulación. Escribe la fórmula, la operación con sus unidades y el resultado.
 
-1. Una bombilla de 30 Ω se conecta a una pila de 9 V. ¿Qué intensidad circula?
-2. ¿Qué resistencia hace pasar 0,240 A con una pila de 12 V? Compruébalo con la simulación.
+1. Una bombilla de 30 Ω se conecta a una fuente de 9 V. ¿Qué intensidad circula?
+2. ¿Qué resistencia hace pasar 0,240 A con una fuente de 12 V?
 3. Dos resistencias de 15 Ω y 45 Ω se conectan en serie a 12 V. Calcula la resistencia equivalente, la intensidad y la tensión de cada una.
 4. Las mismas resistencias se conectan en paralelo a 12 V. Calcula la intensidad de cada rama, la intensidad total y la resistencia equivalente.
 
@@ -215,6 +228,8 @@ Resuelve sin la simulación. Escribe la fórmula, la operación con sus unidades
 | 2 |  |
 | 3 |  |
 | 4 |  |
+
+Después, comprueba tus resultados con la simulación: [problema 1](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&voltaje=9&r=30) · [problema 2](https://simulaciencia.es/simulaciones/circuitos/?modo=ohm&voltaje=12&r=50) · [problema 3](https://simulaciencia.es/simulaciones/circuitos/?modo=serie&voltaje=12&receptores=2&r1=15&r2=45) · [problema 4](https://simulaciencia.es/simulaciones/circuitos/?modo=paralelo&voltaje=12&receptores=2&r1=15&r2=45).
 
 ## Revisa tus ideas
 
@@ -230,9 +245,11 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 1. La bombilla de la actividad 1 consume 1,80 W. ¿Cuánta energía consume en una hora? Usa E = P · t.
 2. En la actividad 6, ¿cuántas veces más potencia consume cada bombilla en paralelo que en serie? Explícalo con P = V · I.
 3. Con los valores de la actividad 4 (serie), ¿qué bombilla brilla más? ¿Y en la actividad 5 (paralelo)? ¿Es verdad que la de más resistencia brilla siempre menos?
+4. Reto: en «Paralelo» con dos receptores, consigue una «R equivalente» de 10 Ω (empieza con [este montaje](https://simulaciencia.es/simulaciones/circuitos/?modo=paralelo&voltaje=6&receptores=2&r1=10&r2=20) y mira «★ Retos»). Apunta los valores de R₁ y R₂ y comprueba con 1 / R = 1 / R₁ + 1 / R₂.
 
 | Mis respuestas |
 | --- |
+|  |
 |  |
 |  |
 |  |
@@ -248,4 +265,5 @@ Marca con una X cómo te ves al terminar.
 | Aplicar la ley de Ohm para calcular V, I o R |  |  |  |
 | Calcular la resistencia equivalente en serie y en paralelo |  |  |  |
 | Explicar cómo se reparten la tensión y la intensidad en serie y en paralelo |  |  |  |
+| Explicar con el modelo del cable por qué la bombilla se enciende al instante |  |  |  |
 | Usar una predicción y una observación para cambiar una idea que tenía |  |  |  |

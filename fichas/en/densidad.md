@@ -16,9 +16,9 @@ With the density simulation you will find out why two objects of the same size c
 
 If your prediction turns out to be wrong, don't rub it out: getting it wrong and understanding why is the best way to learn.
 
-Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/densidad** and set it up as described under “Set up the simulation”.
+Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/densidad** and set it up as described under “Set up the simulation”. Press “Drop into the water” (or the S key) to let the sample fall into the tank, and the “?” button to read what density is.
 
-**Units.** Volume is in litres (L), mass in kilograms (kg) and density in kilograms per litre (kg/L). One litre of water has a mass of 1 kg.
+**Units.** Volume is in litres (L), mass in kilograms (kg) and density in kilograms per litre (kg/L). One litre of water has a mass of 1 kg. The simulation can also be embedded in your class virtual learning environment (Moodle, Google Sites…).
 
 ## Before you start
 
@@ -34,7 +34,7 @@ What do you think now? Write T (true) or F (false). It doesn't matter if you don
 
 ## Activity 1. Two blocks of the same size
 
-**Set up the simulation:** **Compare** mode, **Same volume**, object A made of **wood**, object B made of **iron** and 1 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
+**Set up the simulation:** **Compare** mode, **Same volume**, sample A **Wood**, sample B **Iron** and 1 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
 
 **Predict.** The two blocks take up the same space: 1 L. If you put them on a balance, which way will it tip? Why do you think so?
 
@@ -42,7 +42,7 @@ What do you think now? Write T (true) or F (false). It doesn't matter if you don
 | --- |
 |  |
 
-**Observe.** Write down the mass of each block. Then change the material of object B to each one in the table, without touching the volume.
+**Observe.** Write down the mass of each block (it is under “What the instruments measure”). Then change the material of B in its drop-down list to each one in the table, without touching the volume.
 
 | Material | Volume (L) | Mass (kg) |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ What do you think now? Write T (true) or F (false). It doesn't matter if you don
 | --- |
 |  |
 
-**Observe.** Move the “Sample volume” slider and write down the mass for each volume. Work out the last column yourself: divide the mass by the volume.
+**Observe.** Move the “Volume” slider and write down the mass for each volume. Work out the last column yourself: divide the mass by the volume, and then compare it with the density the panel writes.
 
 | Volume V (L) | Mass m (kg) | m / V (kg/L) |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 
 **Predict.** Before choosing each material in the simulation, write down whether you think it will float or sink in water.
 
-**Observe.** Choose each material from the drop-down list. Write down its density and what the simulation says under the formula.
+**Observe.** Choose each material in the “Material” row and press “Drop into the water”. Write down its density and what the label in the panel says (“FLOATS” or “SINKS”). Also notice where the material sits on the ruler below.
 
 | Material | My prediction (floats / sinks) | Density (kg/L) | What happens in water? |
 | --- | --- | --- | --- |
@@ -112,7 +112,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 **Explain.**
 
 1. What do the materials that float have in common? And the ones that sink?
-2. What number separates the ones that float from the ones that sink? Why do you think it is that number? Hint: choose water from the drop-down list.
+2. What number separates the ones that float from the ones that sink? Why do you think it is that number? Hint: look at the blue line and the “water” label on the ruler below.
 
 | My answers |
 | --- |
@@ -121,7 +121,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 
 ## Activity 4. A kilo of cork and a kilo of lead
 
-**Set up the simulation:** **Compare** mode, **Same mass**, object A made of **cork**, object B made of **lead** and 1 kg. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
+**Set up the simulation:** **Compare** mode, **Same mass**, sample A **Cork**, sample B **Lead** and 1 kg. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
 
 **Predict.** You have 1 kg of cork and 1 kg of lead. Which way will the balance tip? Which of the two will take up more space?
 
@@ -129,7 +129,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 | --- |
 |  |
 
-**Observe.** Write down the volume of each block.
+**Observe.** Write down the volume of each block (it is under “What the instruments measure”). Press “Drop into the water” to see what each one does.
 
 | Material | Mass (kg) | Volume (L) |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 
 ## Activity 5. Ice and water
 
-**Set up the simulation:** **Compare** mode, **Same volume**, object A made of **ice**, object B made of **water** and 1 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
+**Set up the simulation:** **Compare** mode, **Same volume**, sample A **Ice**, sample B **Water** and 1 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
 
 **Predict.** Which has more mass, 1 L of ice or 1 L of liquid water? Or do they have the same mass?
 
@@ -173,7 +173,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 
 ## Activity 6. Challenge: a 15 kg object that floats
 
-**Set up the simulation:** **One object** mode, material **Custom**, a mass of 15 kg and a volume of 10 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
+**Set up the simulation:** **One object** mode, material **Custom**, “Mass” of 15 kg and “Volume” of 10 L. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
 
 **Predict.** This object has a mass of 15 kg and takes up 10 L. Will it float in water? Calculate its density before you look.
 
@@ -181,7 +181,7 @@ What you have calculated in the last column is the **density** (ρ, the Greek le
 | --- |
 |  |
 
-**Observe.** Check your calculation in the simulation. Then, without changing the mass, move the volume slider until the object floats.
+**Observe.** Check your calculation in the simulation. Then, without changing the mass, move the “Volume” slider until the label says “FLOATS”.
 
 | What is the smallest volume at which it floats? | What is its density then? |
 | --- | --- |

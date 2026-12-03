@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-La simulació de gasos mostra partícules que xoquen amb les parets d’un globus elàstic o d’un recipient rígid i tradueix aquests xocs en pressió i volum. A Catalunya el seu ús principal és a 4t d’ESO, on el currículum situa la pressió en líquids i gasos, i al bloc de 1r a 3r d’ESO per presentar la teoria cineticomolecular. Serveix també de repàs qualitatiu a Química de 1r de Batxillerat.
+La simulació de gasos mostra un globus de goma i un cilindre amb èmbol i, al costat, un model amb les molècules que xoquen contra la paret. Aquests xocs són la pressió. A Catalunya el seu ús principal és a 4t d’ESO, on el currículum situa la pressió en líquids i gasos, i al bloc de 1r a 3r d’ESO per presentar la teoria cineticomolecular. Serveix també de repàs qualitatiu a Química de 1r de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -11,26 +11,70 @@ La simulació de gasos mostra partícules que xoquen amb les parets d’un globu
 | Matèria | Física i Química; Química al batxillerat |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
-| Coneixements previs | Idea de partícula, temperatura en K i °C, volum en litres; a 4t d’ESO, pressió com a força per unitat de superfície |
-| Accessibilitat | Només tema fosc. Colors de les partícules i de la membrana configurables i opció «Pantalla completa» a «⚙ Ajustaments Visuals» |
+| Coneixements previs | Idea de molècula, temperatura en K i °C, volum en litres; a 4t d’ESO, pressió com a força per unitat de superfície |
+| Accessibilitat | Quatre temes a «⚙» (SimulaCiencia, Fosc, Clar i Alt contrast), lletra gran per llegir-la des del fons de l’aula, gràfica ampliable, pantalla completa, teclat (barra espaiadora per aturar, R per reiniciar, Esc per tancar la gràfica ampliada) i missatges que llegeixen els lectors de pantalla |
 
 ## Com funciona la simulació
 
-La pantalla té un tauler esquerre de controls i un llenç central amb el gas. El desplegable «Comportament del recipient» tria entre «Membrana Flexible (Globus)», l’opció inicial, i «Paret Rígida (Fixa)». A sobre del llenç hi ha els botons «⏸ Pausa» i «⚙ Ajustaments Visuals», que obre un calaix lateral.
+La pantalla és una escena amb tres parts: a l’esquerra, el recipient amb els seus aparells i els comandaments; al centre, el model de molècules; a la dreta, el tauler que explica què passa i què mesuren els aparells. A sota hi ha una tira de paper amb la gràfica. A la capçalera, el carril «Recipient» tria entre «Globus», l’opció inicial, i «Recipient rígid».
 
-| Mode | Què controla el docent | Què mostra |
+| Recipient | Què controla el docent | Què mostra |
 | --- | --- | --- |
-| Membrana Flexible (Globus) | «Quantitat de partícules», d’1 a 500 (inicial 50, botons de ±5). «Temperatura», de 0 a 500 K (inicial 273 K, botons de ±10), o de −273 a 227 °C amb l’interruptor «Temperatura en °C» | Un globus vermell que es deforma amb cada xoc i una línia verda discontínua amb el seu radi mitjà. La pressió i el volum canvien alhora |
-| Paret Rígida (Fixa) | Els mateixos controls i, a més, els botons de «Volum del recipient», que canvien el radi de 5 en 5 px (de 30 a 210 px) i mostren el volum en litres. El recipient comença amb la mida mitjana que tenia el globus | Un cercle blau clar que només canvia de mida amb aquests botons: amb el radi fix el volum és constant i només canvia la pressió |
-| Ajustaments Visuals | «Mida de partícula» (1–15 px, inicial 3 px), colors, «Color segons la velocitat» (activat), «Mostra la gràfica P-V» (desactivat), «Pantalla completa» | Partícules de blau (lentes) a vermell (ràpides) i una gràfica P-V a la cantonada inferior esquerra, amb P en atm i V en L des de 0 |
+| Globus | «Temperatura», de 0 a 500 K (inicial 273 K), o de −273 a 227 °C amb el carril K · °C. «Molècules», de 0 a 500 (inicial 50). Els dos valors es poden escriure | Un globus de goma lligat a un broquet, amb termòmetre (sonda dins el gas), manòmetre i termòstat. El globus creix o s’encongeix fins que a dins i a fora empenyen igual: la pressió es queda en 1 atm i el que canvia és el volum |
+| Recipient rígid | Els mateixos comandaments i, a més, «Volum», de 0,09 a 4,60 L. Comença amb el volum que tenia el globus (1,20 L) | Un cilindre de vidre amb l’èmbol subjectat i graduat en litres. El volum només canvia amb el comandament: el que canvia és la pressió |
+| ⚙ Ajustos | «Color segons la rapidesa» i «Mostra la velocitat (estela)», activats; «Mida mitjana del globus», desactivat; «Mida de les molècules» (1–15, inicial 2); pantalla completa i tema visual | Molècules de turquesa (lentes) a rosa (ràpides), amb una estela que marca cap on van, i una circumferència discontínua amb la mida mitjana del globus |
 
-Tres elements sostenen l’explicació:
+Quatre elements sostenen l’explicació:
 
-- **Les targetes de «Dades Físiques».** Mostren «Pressió (P)» en atm i «Volum (V)» en L, amb dos decimals. En començar ronden 1,6 atm i 0,8 L; varien una mica d’una càrrega a una altra perquè les velocitats inicials són a l’atzar. La pressió oscil·la perquè es recalcula cada segon.
-- **El «Monitoratge del sistema».** Aquest desplegable mostra la «Freqüència d'impactes» en xocs/s i els «Xocs totals». La pressió suma l’impuls de cada xoc contra la paret (2 · velocitat perpendicular) durant un segon i el divideix pel perímetre: compta quants xocs hi ha i com són de forts. Amb 50 partícules a 273 K surten uns 50 xocs/s.
-- **El color segons la velocitat.** A una mateixa temperatura hi conviuen partícules blaves i vermelles. Les col·lisions entre partícules reparteixen l’energia i eixamplen la gamma de velocitats.
+- **El model de molècules.** És un tall de tot el gas, ampliat. Al globus es veu també l’aire de fora, en gris: són molècules de debò a 273 K que xoquen amb la goma i l’empenyen cap a dins. Cada xoc contra la paret deixa una marca curta.
+- **El tauler de la dreta.** Un rètol diu què passa («EQUILIBRI», «S’INFLA», «ES DESINFLA», «LA GOMA ESTIRA», «AL LÍMIT», «BUIT», «ZERO ABSOLUT», «MOLT FRED», «PUJA LA PRESSIÓ»…) i a sota ho explica en una o dues frases. «El que mesuren els aparells» dona pressió, volum, temperatura i molècules; al costat de cada valor apareix «· 2», «/ 2» o «igual» en comparar-lo amb la situació anterior. Al final, els xocs contra la paret cada segon i V / T (globus) o P · V i P / T (rígid).
+- **La gràfica.** Un carril tria P–V, V–T o P–T. La ploma marca un punt quan el gas s’ha estabilitzat: espera 5 s (rígid) o 7 s (globus) després de cada canvi i anota la mitjana dels 3 s següents. Guarda els 35 últims punts.
+- **La gràfica ampliada.** El botó «⤢» de la cantonada de la tira de paper (al lector de pantalla, «Amplia la gràfica») l’engrandeix sobre el model i el tauler, per projectar-la gran; els comandaments de l’esquerra continuen a mà. La gràfica ampliada porta una quadrícula més fina i, al costat de l’últim punt, dues etiquetes amb el valor exacte de cada eix (per exemple «P = 0,98 atm» i «V = 1,20 L»). Es torna a l’escena amb «✕» o amb la tecla Esc, i també en canviar de recipient. Al mòbil la gràfica guanya alçada al seu lloc i el mateix botó passa a «✕».
+- **El moment clau.** Si, amb la resta igual, es porta un comandament al doble o a la meitat i el gas compleix la llei, apareix un segell («LLEI DE BOYLE», «LLEI DE CHARLES», «LLEI DE GAY-LUSSAC», «LLEI D’AVOGADRO») i el tauler explica la llei amb el model. A 0 K apareix «ZERO ABSOLUT».
 
-La simulació no té tauler d’ajuda ni de conceptes clau: l’explicació va a càrrec del docent.
+Té a més un tauler d’ajuda («?») amb les idees clau i les quatre lleis, i uns reptes opcionals («★ Reptes») amb un àlbum de cinc segells. El que s’aconsegueix es guarda només en aquest navegador, i «↺ Esborra el que has aconseguit» ho buida.
+
+| Repte | Segell | Com s’aconsegueix |
+| --- | --- | --- |
+| «Redueix el volum a la meitat sense canviar la temperatura. I la pressió?» | Llei de Boyle | Recipient rígid: «Volum» a la meitat amb la temperatura fixa |
+| «Fes que el globus dobli el volum sense posar-hi molècules (pista: refreda molt el gas i després escalfa’l)» | Llei de Charles | Globus: duplicar la temperatura en kelvins |
+| «Duplica la pressió del recipient rígid sense moure l’èmbol ni posar-hi gas (pista: refreda molt el gas i després escalfa’l)» | Llei de Gay-Lussac | Recipient rígid: duplicar la temperatura en kelvins |
+| «Duplica el volum del globus sense canviar la temperatura» | Llei d’Avogadro | Globus: duplicar el nombre de molècules |
+| «Porta el gas a 0 K: què queda de la pressió?» | Zero absolut | Baixar la temperatura a 0 K amb el comandament. Un enllaç amb ?temperatura=0 no ho dona per aconseguit |
+
+El tauler de reptes s’obre amb «★ Reptes» o amb ?retos=1 a l’adreça. Cada llei es guanya quan es comprova de veritat: cal esperar que el gas s’assenti després del canvi.
+
+### El globus, de principi a fi
+
+El globus és el recipient més ric per explicar. Amb 50 molècules a 273 K ocupa uns 1,2 L. La goma tremola una mica perquè hi ha poques molècules i els xocs no arriben sempre igual; el tauler ho explica, i un globus real, amb milers de trilions de molècules, no tremola.
+
+| Situació (273 K) | Què passa | Pressió |
+| --- | --- | --- |
+| 0 molècules | «BUIT»: l’aire de fora aixafa el globus, que queda arrugat al broquet | 0 atm |
+| 10 a 200 molècules | «EQUILIBRI»: el volum és proporcional al nombre de molècules (uns 0,3 L amb 10 i uns 4,6 L amb 200) | unes 1,0 atm |
+| Unes 260 o més | «LA GOMA ESTIRA»: la goma, molt estirada, estira cap a dins (fletxes) i el globus gairebé no creix. A dins hi ha més pressió que a fora | 1,3 atm amb 300; 2,1 atm amb 500 |
+| Per sobre de 2,8 atm | «AL LÍMIT»: la goma està a punt de trencar-se | 2,8–3 atm |
+| Més de 3 atm durant 4 s | «HA ESPETEGAT!»: la goma es trenca i les molècules surten a l’aire. «↺ Globus nou» torna a començar | — |
+
+A 273 K el globus no arriba a esclatar ni amb 500 molècules. Esclata si a més s’escalfa: amb 500 molècules aguanta a 400 K (unes 2,9 atm, «AL LÍMIT») i rebenta per sobre d’uns 450 K; a 500 K rebenta amb unes 450 molècules.
+
+### Valors de referència
+
+Mitjanes de 30 s amb 50 molècules de mida 2. Varien unes centèsimes d’una vegada a una altra (al globus, alguna dècima).
+
+| Recipient | Situació | Volum | Pressió | Xocs/s |
+| --- | --- | --- | --- | --- |
+| Globus | 100 K | 0,49 L | 1,07 atm | 43 |
+| Globus | 200 K | 0,90 L | 1,05 atm | 41 |
+| Globus | 273 K | 1,27 L | 1,08 atm | 40 |
+| Globus | 400 K | 1,75 L | 1,04 atm | 38 |
+| Globus | 500 K | 2,52 L | 1,00 atm | 37 |
+| Globus | 25 / 100 / 200 molècules | 0,61 / 2,45 / 4,58 L | 1,04 atm | 28 / 56 / 79 |
+| Rígid | 136 / 200 / 273 / 400 / 500 K | 1,20 L | 0,49 / 0,75 / 1,03 / 1,61 / 1,85 atm | 38 / 46 / 55 / 67 / 72 |
+| Rígid | 0,30 / 0,60 / 2,40 / 4,60 L | — | 4,42 / 2,28 / 0,50 / 0,24 atm | 199 / 102 / 32 / 22 |
+| Rígid | 25 / 100 / 200 molècules | 1,20 L | 0,52 / 1,96 / 4,19 atm | 27 / 105 / 225 |
+
+Al globus, V / T ronda 0,0047 L/K. Al rígid d’1,20 L, P / T ronda 0,0037 atm/K, i P · V es queda entre 1,1 i 1,4 atm·L de 4,6 a 0,3 L.
 
 ## Ús a cada curs
 
@@ -50,15 +94,15 @@ El currículum català d’ESO no anomena les lleis dels gasos. La pressió en g
 
 El currículum no anomena les escales de temperatura; la conversió entre K i °C encaixa en l’ús d’unitats del criteri 3.2.
 
-**Objectius.** Descriure un gas com a partícules en moviment amb espai buit entre elles. Relacionar la temperatura amb la rapidesa de les partícules. Convertir entre K i °C. Explicar la dilatació d’un gas en escalfar-lo.
+**Objectius.** Descriure un gas com a molècules en moviment amb espai buit entre elles. Relacionar la temperatura amb la rapidesa de les molècules. Convertir entre K i °C. Explicar la dilatació d’un gas en escalfar-lo.
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Configuració inicial: globus, 50 partícules, 273 K. Preguntar què hi ha entre les partícules. Prémer «⏸ Pausa» i assenyalar l’espai buit. Reprendre amb «▶ Reprèn».
-2. Activar l’interruptor «Temperatura en °C»: 273 K passa a 0 °C. Escriure a la pissarra T (K) = t (°C) + 273. Els extrems del control lliscant canvien a −273 °C i 227 °C.
-3. Baixar la temperatura fins a 0 K (−273 °C). Les partícules s’aturen i la pressió marca 0,00 atm. Presentar el zero absolut com el límit inferior de l’escala Kelvin.
-4. Pujar a 500 K. Les partícules van més de pressa i n’hi ha més de vermelles. El globus creix i el volum passa d’uns 0,70 L a 0 K a uns 0,90 L.
-5. Tornar a 100 K: el globus s’encongeix fins a uns 0,75 L. Relacionar-ho amb la dilatació: en escalfar, les partícules no creixen, es mouen més i empenyen més la paret.
+1. Configuració inicial: globus, 50 molècules, 273 K. Preguntar què hi ha entre les molècules. Prémer «⏸ Atura»: el tauler recorda que entre elles no hi ha res, ni tan sols aire. Reprendre amb «▶ Reprèn».
+2. Passar el carril a °C: 273 K són 0 °C. Escriure a la pissarra T (K) = t (°C) + 273. Els extrems del comandament canvien a −273 °C i 227 °C.
+3. Pujar a 500 K. Les molècules van més de pressa i passen de turquesa a rosa; el tauler diu «S’INFLA» i el globus creix fins a uns 2,5 L. Les molècules continuen igual de grans: la idea clau de l’ajuda.
+4. Baixar a 100 K: «ES DESINFLA», uns 0,5 L. Relacionar-ho amb la dilatació dels gasos.
+5. Baixar a 0 K: les molècules s’aturen, la pressió marca 0 atm i l’aire de fora aixafa el globus contra elles. Presentar el zero absolut com el límit inferior de l’escala Kelvin.
 
 ### 4t d’ESO: pressió i lleis dels gasos
 
@@ -70,50 +114,54 @@ El currículum no anomena les escales de temperatura; la conversió entre K i °
 
 El currículum no anomena les lleis de Boyle, Charles i Gay-Lussac ni la llei general dels gasos; entren en el concepte de pressió en gasos i en la resolució de problemes sobre sistemes materials comuns.
 
-**Objectius.** Interpretar la pressió com a efecte dels xocs de les partícules amb les parets, repartits per tota la paret. Predir com canvien la pressió i el volum en variar la temperatura i el nombre de partícules. Explicar cada llei dels gasos amb el model cinètic i relacionar alhora pressió, volum, temperatura i quantitat de gas.
+**Objectius.** Interpretar la pressió com a efecte dels xocs de les molècules amb les parets, repartits per tota la paret. Predir com canvien la pressió i el volum en variar la temperatura, el volum i el nombre de molècules. Explicar cada llei dels gasos amb el model cinètic i relacionar alhora pressió, volum, temperatura i quantitat de gas. Distingir la pressió del gas de la força que fa una paret elàstica.
 
-**Seqüència d’explicació (20–25 min).**
+**Seqüència d’explicació (25–30 min).**
 
-1. A «⚙ Ajustaments Visuals», baixar «Mida de partícula» a 2 px: el gas s’acosta més a un gas ideal. Obrir «Monitoratge del sistema» i relacionar la pressió amb la freqüència d’impactes. Mostrar que el globus es deforma igual en totes direccions: la pressió actua sobre tota la paret, no només cap avall.
-2. Amb el globus, baixar a 100 K i després pujar a 500 K. El volum passa d’uns 0,74 L a uns 0,86 L. Llei de Charles, qualitativa: a més temperatura, més volum (vegeu la simplificació 4).
-3. Tornar a 273 K, esperar uns segons i triar «Paret Rígida (Fixa)». El volum queda fix al voltant de 0,8 L i la pressió ronda 1,5 atm. Pujar a 500 K: la pressió puja a unes 2,7 atm. Baixar a 125 K: unes 0,7 atm. Llei de Gay-Lussac: P / T es manté, unes 0,0055 atm/K en els tres casos.
-4. Tornar a 273 K i passar de 50 a 100 partícules. La pressió es duplica, d’unes 1,6 a unes 3,4 atm. Preguntar per què: el doble de partícules dona el doble de xocs per segon.
-5. Tornar a 50 partícules. Calcular P · V ≈ 1,6 atm · 0,8 L ≈ 1,3 atm·L. Amb el botó «+» de «Volum del recipient» pujar fins a uns 2,3 L: la pressió baixa a unes 0,56 atm i P · V torna a donar unes 1,3 atm·L. Amb «−» baixar fins a uns 0,37 L: P ≈ 3,8 atm, amb P · V ≈ 1,4 atm·L. Llei de Boyle: a temperatura constant P · V es manté; les dècimes de diferència són soroll de la mesura.
-6. Escriure P · V / T = constant i tancar amb una taula a la pissarra: quina variable es fixa, quina es canvia i què passa.
+1. Globus a 273 K amb 50 molècules: explicar l’equilibri amb el tauler. A dins, les molècules empenyen la goma; a fora, l’aire empeny igual (1 atm). El globus és rodó perquè els xocs empenyen per igual en totes direccions. Activar «Mida mitjana del globus» per veure que el tremolor és al voltant d’una mida fixa.
+2. Llei de Charles: passar de 200 K a 400 K i esperar. El globus passa d’uns 0,9 L a uns 1,8 L i apareix el segell «LLEI DE CHARLES». Triar la gràfica V–T: els punts queden en una recta que apunta a l’origen.
+3. Llei d’Avogadro: tornar a 273 K i passar de 50 a 100 molècules. El volum es duplica (d’1,2 a 2,4 L) i la pressió torna a 1 atm.
+4. Passar a «Recipient rígid». Llei de Gay-Lussac: de 200 K a 400 K la pressió passa d’unes 0,75 a unes 1,6 atm, amb P / T gairebé constant.
+5. Llei de Boyle amb la gràfica P–V: 0,6, 1,2, 2,4 i 4,6 L. De 1,20 a 0,60 L la pressió passa d’1 a unes 2,3 atm; el tauler marca «· 2» i dibuixa on era l’èmbol. Els punts dibuixen una hipèrbola i P · V es queda entorn d’1,2–1,4 atm·L.
+6. Amb 2,40 L, pujar a 500 K i després a 100 molècules. Escriure P · V / T = constant i raonar cada canvi amb el model: xocs més forts, més xocs.
+7. Tornar al globus i pujar a 500 molècules. A partir d’unes 260, «LA GOMA ESTIRA»: la goma estirada fa una força cap a dins i per això la pressió de dins supera 1 atm (unes 2,1 atm amb 500). Escalfar aquest globus: a 400 K «AL LÍMIT» i a uns 450 K esclata. Relacionar-ho amb per què no s’han d’escalfar recipients tancats.
+8. Tancar amb una taula a la pissarra: quina variable es fixa, quina es canvia i què passa, i amb la idea comuna: més xocs, o xocs més forts, és més pressió.
 
 ### Química de 1r de Batxillerat: repàs qualitatiu
 
 *16–17 anys · 11th grade als EUA · Year 12 al Regne Unit*
 
-La simulació pot servir de repàs en tractar el «Càlcul de quantitats de matèria en sistemes fisicoquímics concrets, com ara gasos ideals o dissolucions, i investigació i interpretació de les seves propietats i de les variables mesurables pròpies del seu estat…» (Reaccions químiques), que és on el currículum català situa les variables d’estat dels gasos. A Física de 1r encaixa amb l’«Anàlisi de les variables termodinàmiques d’un sistema en funció de les condicions…». Serveix per lligar la temperatura amb l’energia cinètica mitjana de les partícules i la pressió amb els xocs. Amb paret rígida i 2 px, P · V es manté i P és proporcional a T, amb unes dècimes de soroll. Però no serveix per a P · V = n · R · T amb nombres: les seves unitats són d’escala.
+La simulació pot servir de repàs en tractar el «Càlcul de quantitats de matèria en sistemes fisicoquímics concrets, com ara gasos ideals o dissolucions, i investigació i interpretació de les seves propietats i de les variables mesurables pròpies del seu estat…» (Reaccions químiques), que és on el currículum català situa les variables d’estat dels gasos. A Física de 1r encaixa amb l’«Anàlisi de les variables termodinàmiques d’un sistema en funció de les condicions…». Serveix per lligar la temperatura amb l’energia cinètica mitjana de les molècules i la pressió amb els xocs, i per parlar de les fluctuacions: amb N molècules, el volum del globus oscil·la de l’ordre d’1/√N (amb 50, al voltant d’un 15 %). Però no serveix per a P · V = n · R · T amb nombres: les seves unitats són d’escala.
 
 ## Concepcions alternatives que ajuda a corregir
 
-La simulació ataca sobretot la idea d’un gas continu i estàtic i la confusió entre propietats del gas i de les seves partícules. Cada fila indica la idea prèvia freqüent i com desmuntar-la amb la simulació.
+La simulació ataca sobretot la idea d’un gas continu i estàtic, la confusió entre propietats del gas i de les seves molècules i la idea que un globus s’infla perquè la goma empeny. Cada fila indica la idea prèvia freqüent i com desmuntar-la amb la simulació.
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Entre les partícules del gas hi ha aire» | Entre les partícules hi ha buit | 10 partícules a 273 K i «⏸ Pausa»: gairebé tot el globus és buit |
-| «En escalfar un gas, les seves partícules es fan més grans» | Les partícules no canvien; es mouen més de pressa i xoquen més | Globus de 100 a 500 K: el globus creix i les partícules continuen amb la mateixa mida |
-| «En comprimir un gas, les partícules s’encongeixen» | Es redueix l’espai entre elles, no la seva mida | Recipient rígid de 2,3 L i després de 0,37 L (seqüència de 4t): la mateixa mida de partícula, més amuntegades |
-| «El gas només empeny cap avall, pel seu pes» | La pressió es deu a xocs en totes direccions | Globus amb 200 partícules: la membrana s’abomba igual en tot el contorn |
-| «Totes les partícules d’un gas van a la mateixa velocitat» | A una temperatura donada hi ha una distribució de velocitats | 100 partícules a 273 K amb «Color segons la velocitat»: hi conviuen blaves i vermelles |
-| «Cada partícula té la seva temperatura» o «les partícules s’escalfen» | La temperatura mesura l’energia cinètica mitjana del conjunt | Fer pausa a 273 K i assenyalar partícules de colors diferents en el mateix gas |
-| «En escalfar un gas hi ha més gas» | La quantitat de partícules no canvia en escalfar | Recipient rígid de 273 a 500 K: el comptador continua a 50 i la pressió puja |
+| «Entre les molècules del gas hi ha aire» | Entre les molècules hi ha buit | 10 molècules i «⏸ Atura»: gairebé tot el globus és buit, i el tauler ho diu |
+| «En escalfar un gas, les seves molècules es fan més grans» | Les molècules no canvien; es mouen més de pressa i xoquen més | Globus de 100 a 500 K: el globus creix i les molècules continuen amb la mateixa mida |
+| «En comprimir un gas, les molècules s’encongeixen» | Es redueix l’espai entre elles, no la seva mida | Recipient rígid de 2,40 a 0,30 L: la mateixa mida de molècula, més amuntegades i més xocs |
+| «El gas només empeny cap avall, pel seu pes» | La pressió es deu a xocs en totes direccions | El globus és rodó i les marques de xoc surten per tot el contorn |
+| «El globus s’infla perquè la goma empeny cap enfora» | La goma estira cap a dins; el que empeny cap enfora és el gas | Globus amb 500 molècules: les fletxes de «LA GOMA ESTIRA» apunten cap al centre |
+| «Dins d’un globus inflat no hi ha més pressió que fora» o «sempre n’hi ha més» | Mentre la goma no està tensa, a dins hi ha la mateixa pressió que a fora (1 atm); només quan la goma estira n’hi ha més | Globus de 50 a 200 molècules: 1 atm; amb 500, unes 2,1 atm |
+| «Un globus buit es queda ple de res i no canvia» | Sense gas a dins, l’aire de fora l’aixafa | Baixar a 0 molècules: «BUIT» |
+| «Totes les molècules d’un gas van a la mateixa velocitat» | A una temperatura donada hi ha molècules lentes i ràpides | «Color segons la rapidesa»: hi conviuen molècules turqueses i roses |
+| «En escalfar un gas hi ha més gas» | La quantitat de molècules no canvia en escalfar | Recipient rígid de 273 a 500 K: continuen sent 50 i la pressió puja |
 
 ## Simplificacions que convé conèixer
 
 La simulació prioritza la relació entre xocs i pressió i, per això, simplifica la geometria, les unitats i el càlcul. Convé conèixer aquestes llicències per no reforçar idees incorrectes sense voler.
 
-1. **El gas és bidimensional.** Les partícules es mouen en un pla i el «volum» és l’àrea del cercle, convertida a litres en proporció directa (5 L per a 220 px de radi). La «pressió» és força per unitat de longitud del contorn. Tot i així, P · V i P / T es comporten com en un gas real.
-2. **La pressió es mesura cada segon.** Se suma l’impuls dels xocs contra la paret durant un segon, així que oscil·la unes dècimes. Amb poques partícules convé llegir diversos valors i quedar-se amb la mitjana.
-3. **Les unitats són d’escala.** El factor de la pressió i la conversió a litres s’han triat perquè donin xifres raonables. Amb 1,6 atm, 0,8 L i 273 K sortirien uns 0,06 mol, no 50 partícules. Els nombres serveixen per comparar, no per aplicar P · V = n · R · T.
-4. **El globus és una molla sense atmosfera exterior.** La membrana són 60 nodes units per molles, amb un radi de repòs de 90 px. A 0 K el globus no es buida: queda en uns 0,70 L. De 100 a 500 K el volum només creix d’uns 0,75 a 0,90 L, mentre que la pressió a dins gairebé es quadruplica: la membrana és molt rígida. La llei de Charles es veu en el seu sentit, no en la seva proporció.
-5. **La temperatura reescala les velocitats.** Cada partícula neix amb una rapidesa a l’atzar entre 1,5 i 3,5 px per fotograma, multiplicada per √(T/300). En canviar T, totes es multipliquen per √(T nova / T anterior). Així l’energia cinètica mitjana és proporcional a T, com al model real. La conversió fa servir 273, no 273,15.
-6. **El zero absolut és clàssic.** A 0 K les partícules s’aturen del tot i la pressió es força a 0,00 atm. N’hi ha prou a l’ESO. Al batxillerat es pot matisar que és un límit inassolible.
-7. **Els xocs amb la paret no refreden ni escalfen.** Les partícules reboten sense perdre rapidesa encara que la membrana es mogui. No hi ha refredament en expandir-se: la temperatura només canvia amb el control. Tots els processos són isoterms tret que el docent mogui la temperatura.
-8. **Les partícules tenen mida.** El radi inicial és 3 px i xoquen entre si. Aquest volum propi fa que la pressió creixi una mica més que el nombre de partícules: amb 3 px i moltes partícules el factor passa de 2. Amb 1 o 2 px, de 50 a 100 partícules es duplica. Per a les lleis dels gasos convé fer servir 2 px.
-9. **La gràfica P-V guarda poc.** Afegeix un punt cada 3 s amb els valors mitjans i guarda els 35 últims. V va de 0 a 5 L i P de 0 al màxim recent, que es reajusta sol. S’esborra en canviar de mode.
+1. **El gas és bidimensional.** Les molècules es mouen en un pla i el «volum» és l’àrea del dibuix, convertida a litres en proporció directa. La «pressió» és força per unitat de longitud de la paret. Tot i així, P · V, V / T i P / T es comporten com en un gas real.
+2. **La pressió és una mitjana.** Se sumen els xocs contra la paret durant els últims 3 s. Després d’un canvi cal esperar uns segons que s’assenti; la gràfica ja ho fa sola. Si la pestanya del navegador queda oculta, la simulació s’atura i continua en tornar.
+3. **Poques molècules, molt de tremolor.** Amb 50 molècules el globus oscil·la al voltant d’un ±15 %. Per això «S’INFLA» i «ES DESINFLA» només surten després de moure un comandament, i els segells de les lleis es comproven amb una mitjana més llarga.
+4. **L’aire de fora és real, però de poques molècules.** Al seu voltant, la vora del visor fa de resta de l’atmosfera: entren o surten molècules perquè a fora hi hagi sempre 1 atm i 273 K. L’aire no s’escalfa en escalfar el gas del globus.
+5. **La goma només estira al final.** Fins a uns 5,5 L la goma no fa força i a dins hi ha 1 atm; un globus real ja estira una mica des del principi. A partir d’aquí estira cada cop més i rebenta amb 3 atm durant 4 s.
+6. **Les unitats són d’escala.** El factor de la pressió i la conversió a litres s’han triat perquè donin xifres raonables: amb 1 atm, 1,2 L i 273 K sortirien uns 0,05 mol, no 50 molècules. Els nombres serveixen per comparar, no per aplicar P · V = n · R · T.
+7. **El termòstat manté la temperatura.** En canviar-la, la rapidesa de totes les molècules es multiplica per √(T nova / T anterior). No hi ha refredament en expandir-se: tots els processos són isoterms tret que es mogui la temperatura. La conversió fa servir 273, no 273,15.
+8. **El zero absolut és clàssic.** A 0 K les molècules s’aturen del tot i la pressió és 0 atm. Per sota de 80 K el tauler avisa que un gas real ja seria líquid: aquest model és un gas ideal. A l’ESO n’hi ha prou; al batxillerat es pot matisar que és un límit inassolible.
+9. **Les molècules tenen mida.** Amb la mida inicial (2) gairebé no importa; amb volums molt petits o molècules grans la pressió puja una mica més del que diu la llei de Boyle (P · V passa d’1,2 a 1,4 atm·L entre 1,2 i 0,3 L). Per mesurar lleis convé no pujar la mida.
 
 ## Fitxa d’activitats de l’alumnat
 
@@ -121,22 +169,24 @@ La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/gases/) segueix l�
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teves idees, Per ampliar i Autoavaluació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
+| 4t d’ESO | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teves idees, Per ampliar i Autoavaluació; les activitats 7 i 8 com a ampliació | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes i les activitats 7 i 8 |
 | 1r a 3r d’ESO | Abans de començar, activitats 1 a 3 i Revisa les teves idees | 25–30 minuts |
-| Química de 1r de Batxillerat | Activitats 4 a 6 i Per ampliar, com a repàs qualitatiu | 20–25 minuts |
+| Química de 1r de Batxillerat | Activitats 5, 7 i 8 i Per ampliar, com a repàs qualitatiu | 20–25 minuts |
 
-La taula d’«Abans de començar» recull cinc idees prèvies sobre els gasos. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees». Els valors de la simulació varien unes dècimes d’una càrrega a una altra i d’un segon a un altre; les solucions donen valors aproximats.
+La taula d’«Abans de començar» recull sis idees prèvies sobre els gasos. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees». Els valors de la simulació varien unes centèsimes (al globus, alguna dècima) d’una vegada a una altra; les solucions donen valors aproximats.
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | Totes falses. a) Entre les partícules hi ha buit (activitat 1). b) Les partícules no canvien de mida; es mouen més de pressa (activitat 3). c) Es redueix l’espai entre elles (activitat 5). d) El gas empeny igual en totes direccions: el globus es deforma cap a tots els costats (activitat 1). e) Les partícules es mouen sense parar (activitat 1) |
-| Activitat 1 | Les partícules ocupen una part molt petita; gairebé tot és buit. Es mouen en línia recta, en totes direccions, fins que xoquen. En xocar amb la paret l’empenyen i reboten. El globus no es desinfla perquè els xocs empenyen la paret des de dins en totes direccions |
-| Activitat 2 | 50 partícules: uns 45–50 xocs/s i unes 1,5 atm. 100: uns 100 xocs/s i unes 3,4 atm. 200: uns 200 xocs/s i unes 6,8 atm. La pressió és proporcional al nombre de xocs per segon (i a la seva força) |
-| Activitat 3 | El volum creix amb la temperatura, d’uns 0,74 L a 100 K a uns 0,86 L a 500 K; les partícules passen de blaves a vermelles. En escalfar, les partícules es mouen més de pressa i empenyen més la paret, que cedeix. Les partícules no canvien de mida |
-| Activitat 4 | El volum no canvia (uns 0,8 L). P ≈ 0,7 atm a 125 K, ≈ 1,5 atm a 273 K i ≈ 2,7 atm a 500 K; P / T ≈ 0,0055 atm/K en els tres casos (llei de Gay-Lussac). El gas que queda al pot augmenta la seva pressió en escalfar-se i el pot fer rebentar |
-| Activitat 5 | P ≈ 3,8 atm amb 0,37 L, ≈ 1,5 atm amb 0,8 L, ≈ 0,85 atm amb 1,5 L i ≈ 0,56 atm amb 2,3 L. P · V es manté en unes 1,3–1,4 atm·L: llei de Boyle. Les partícules no s’encongeixen: hi ha menys espai entre elles i xoquen més sovint amb la paret |
-| Activitat 6 | Inicial ≈ 0,56 atm. A 500 K puja a ≈ 1,0 atm (xocs més forts i freqüents). Amb 100 partícules puja a ≈ 2 atm (el doble de xocs). Amb la meitat de volum puja a ≈ 4 atm (les partícules arriben abans a la paret) |
-| Aplica el que has après | 1) Boyle: P₂ = 1 atm · 4 L / 1 L = 4 atm. 2) Gay-Lussac: P₂ = 1 atm · 450 K / 300 K = 1,5 atm. 3) Charles: V₂ = 2 L · 360 K / 300 K = 2,4 L. 4) El fregament escalfa l’aire de les rodes; les seves partícules es mouen més de pressa i xoquen més i més fort contra les parets, que amb prou feines canvien de volum |
-| Per ampliar | 1) Una hipèrbola: P baixa en augmentar V. 2) P · V / T surt aproximadament igual, amb unes dècimes de soroll |
+| Abans de començar | Totes falses. a) Entre les molècules hi ha buit (activitat 1). b) Les molècules no canvien de mida; es mouen més de pressa (activitat 3). c) Es redueix l’espai entre elles (activitat 5). d) El gas empeny igual en totes direccions: el globus és rodó (activitat 1). e) Les molècules es mouen sense parar (activitat 1). f) La goma estira cap a dins; empeny el gas (activitat 7) |
+| Activitat 1 | Les molècules ocupen una part molt petita; gairebé tot és buit. Es mouen en línia recta, en totes direccions, fins que xoquen. En xocar amb la paret l’empenyen i reboten. El globus no es desinfla perquè els xocs empenyen la goma des de dins igual que l’aire l’empeny des de fora |
+| Activitat 2 | 50 molècules: uns 55 xocs/s i 1,0 atm. 100: uns 105 xocs/s i 2,0 atm. 200: uns 225 xocs/s i 4,2 atm. La pressió és proporcional al nombre de xocs per segon |
+| Activitat 3 | El volum creix amb la temperatura: uns 0,5 L a 100 K, 0,9 L a 200 K, 1,8 L a 400 K. V / T ≈ 0,0045–0,005 L/K: llei de Charles. Les molècules passen de turquesa a rosa: van més de pressa i empenyen més la goma, que cedeix. No canvien de mida |
+| Activitat 4 | El volum no canvia (1,20 L). P ≈ 0,75 atm a 200 K, ≈ 1,0 atm a 273 K i ≈ 1,6 atm a 400 K; P / T ≈ 0,0037–0,004 atm/K (llei de Gay-Lussac). El gas que queda al pot augmenta la seva pressió en escalfar-se i el pot fer rebentar |
+| Activitat 5 | P ≈ 2,3 atm amb 0,6 L, ≈ 1,0 atm amb 1,2 L, ≈ 0,5 atm amb 2,4 L i ≈ 0,24 atm amb 4,6 L. P · V es manté en unes 1,1–1,4 atm·L: llei de Boyle. Les molècules no s’encongeixen: hi ha menys espai entre elles i xoquen més sovint amb la paret |
+| Activitat 6 | Amb 50 molècules, uns 1,2 L; amb 100, uns 2,4 L; amb 25, uns 0,6 L. La pressió es queda en 1 atm: el globus creix fins que a dins hi ha tants xocs per unitat de paret com abans (llei d’Avogadro). Amb 0 molècules, l’aire de fora aixafa el globus: «BUIT» |
+| Activitat 7 | Fins a unes 250 molècules, 1 atm. Amb 300, unes 1,3 atm; amb 500, unes 2,1 atm. Les fletxes apunten cap a dins: la goma estirada estira cap al centre i, juntament amb l’aire de fora, sosté més pressió a dins |
+| Activitat 8 | A 400 K, «AL LÍMIT» (unes 2,9 atm). Per sobre d’uns 450 K el globus esclata. En escalfar, les molècules xoquen més fort; la goma ja no es pot estirar prou i la pressió puja fins a trencar-la (llei de Gay-Lussac en un globus gairebé rígid) |
+| Aplica el que has après | 1) Boyle: P₂ = 1 atm · 4 L / 1 L = 4 atm. 2) Gay-Lussac: P₂ = 1 atm · 450 K / 300 K = 1,5 atm. 3) Charles: V₂ = 2 L · 360 K / 300 K = 2,4 L. 4) El fregament escalfa l’aire de les rodes; les seves molècules es mouen més de pressa i xoquen més i més fort contra les parets, que amb prou feines canvien de volum |
+| Per ampliar | 1) Una hipèrbola: P baixa en augmentar V. 2) P · V / T surt aproximadament igual, amb unes centèsimes de diferència. 3) Boyle: es manté T i es canvia V (a la meitat, la pressió es duplica). Charles: es mantenen N i la pressió (1 atm) i es duplica T, amb la qual cosa V es duplica. Gay-Lussac: es mantenen N i V i es duplica T, amb la qual cosa P es duplica. Avogadro: es mantenen T i la pressió i es duplica N, amb la qual cosa V es duplica. Zero absolut: es baixa T a 0 K i P passa a 0 atm |

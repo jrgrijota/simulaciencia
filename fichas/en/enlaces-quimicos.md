@@ -18,7 +18,9 @@ If your prediction turns out to be wrong, don't rub it out: getting it wrong and
 
 Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/enlaces-quimicos** and set it up as described under “Set up the simulation”.
 
-**How to read the data.** Under the drawing there are three slots, “Atom A”, “Atom B” and “Atom C”. Each one shows the charge of the atom and how many electrons it has in its outer shell, for example “Valence e⁻: 7 / 8”. An atom is stable when it reaches 8 electrons in its outer shell (octet), or 2 if it is hydrogen (duet).
+**How to read the data.** In the circle, each atom shows under it how many electrons it has in its outer shell, for example “7 e⁻” and, if it is an ion, its charge next to the symbol (Na⁺, Cl⁻). The panel on the right repeats those data (“Cl · charge 0”, “7 e⁻ in the outer shell”) and its label says what is happening: “NO BOND YET”, “HALF WAY”, “IONIC BOND”… An atom is stable when it reaches 8 electrons in its outer shell (octet), or 2 if it is hydrogen (duet).
+
+The simulation can also be embedded in the class virtual classroom (Moodle, Google Sites…).
 
 ## Before you start
 
@@ -35,7 +37,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 1. What holds sodium and chlorine together?
 
-**Set up the simulation:** **Ionic Bonding** mode with Atom A = Na (sodium) and Atom B = Cl (chlorine). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
+**Set up the simulation:** **Ionic** mode with slot A = Na (sodium) and slot B = Cl (chlorine), which is how the simulation starts. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
 
 **Predict.** Look at how many electrons each atom has in its outer shell. Which of the two do you think will give away an electron and which will gain it? Why?
 
@@ -43,9 +45,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Write down the data in each slot before and after pressing “Give an electron to B”. Also look at the message that appears between the two atoms.
+**Observe.** Write down the data of each atom before and after pressing “Na → Cl”. Also look at the panel label and at what appears between the two atoms.
 
-| Moment | Charge of Na | Valence e⁻ of Na | Charge of Cl | Valence e⁻ of Cl | Message between the atoms |
+| Moment | Charge of Na | e⁻ in the outer shell of Na | Charge of Cl | e⁻ in the outer shell of Cl | Panel label and what appears between the atoms |
 | --- | --- | --- | --- | --- | --- |
 | Before giving |  |  |  |  |  |
 | After giving |  |  |  |  |  |
@@ -53,7 +55,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 **Explain.**
 
 1. What is a cation? And an anion? Which is which here?
-2. What holds Na and Cl together: the electron that has moved from one to the other, or something else? Use the message you wrote down.
+2. What holds Na and Cl together: the electron that has moved from one to the other, or something else? Use what you have written down.
 
 | My answers |
 | --- |
@@ -62,13 +64,13 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 2. When more electrons are needed
 
-**Set up the simulation:** build each compound with the links. Start with magnesium chloride: A = Cl, B = Mg, C = Cl. [Open with Cl, Mg and Cl](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=cl&b=mg&c=cl) · [Open with Na, O and Na](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=o&c=na) · [Open with Ca and O](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=ca&b=o&c=vacio)
+**Set up the simulation:** build each compound by passing electrons with the buttons of each join (the arrow points to the atom that receives the electron). Start with magnesium chloride: A = Cl, B = Mg, C = Cl. [Open with Cl, Mg and Cl](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=cl&b=mg&c=cl) · [Open with Na, O and Na](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=o&c=na) · [Open with Ca and O](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=ca&b=o&c=vacio)
 
 **Predict.** Before pressing any button, look at the valence electrons and fill in the prediction columns.
 
-**Observe.** Give electrons with the buttons until all three atoms (or both) reach an octet. Write down the ions and the formula shown on the “Bond formed” card.
+**Observe.** Pass electrons with the buttons until all the atoms reach an octet and the panel says “IONIC BOND”. If you overdo it, the panel says “GONE TOO FAR”: give the electron back with the other arrow. Write down the ions and the formula shown in the panel.
 
-| Atoms | How many e⁻ will each metal give? (prediction) | Formula I expect | Ions formed | Formula on the card |
+| Atoms | How many e⁻ will each metal give? (prediction) | Formula I expect | Ions formed | Formula in the panel |
 | --- | --- | --- | --- | --- |
 | Cl, Mg, Cl |  |  |  |  |
 | Na, O, Na |  |  |  |  |
@@ -86,7 +88,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 3. Do salt molecules exist?
 
-**Set up the simulation:** **Ionic Bonding** with A = Na and B = Cl. Press “Give an electron to B” and then the “View crystal lattice →” button that appears on the drawing. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
+**Set up the simulation:** **Ionic** with A = Na and B = Cl. Press “Na → Cl” and then, under “View”, choose “The unit cell”. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
 
 **Predict.** In a grain of salt, how many Cl⁻ ions do you think surround each Na⁺ ion? Is each Na⁺ joined only to “its own” Cl⁻?
 
@@ -94,21 +96,21 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** In the “3D unit cell” view, click on an Na⁺ and then on a Cl⁻: their neighbours are highlighted. Then switch to “2D layer” and do the experiments in the table. Remove the voltage before applying the force.
+**Observe.** In “The unit cell”, drag to rotate it and tap an Na⁺ and then a Cl⁻: their neighbours are highlighted (the “Surroundings” row of the panel says how many). Then switch to “One layer” and do the experiments in the table. When you move “Push” the battery removes itself; to repeat, press “↺ Restore”.
 
-| Experiment | What happens (copy the message) |
+| Experiment | What happens (copy the panel label) |
 | --- | --- |
 | Click on an Na⁺: how many Cl⁻ neighbours does it have? |  |
 | Click on a Cl⁻: how many Na⁺ neighbours does it have? |  |
-| “Apply voltage” |  |
-| “Applied sideways force” at 80 % |  |
-| “Applied sideways force” at 120 % |  |
+| “⚡ Conduct” |  |
+| “Push” at 80 % |  |
+| “Push” at 120 % |  |
 
 **Explain.**
 
 1. Are there NaCl molecules in salt? What does the formula NaCl mean, then?
 2. Why does solid salt not conduct electricity even though it is made of ions?
-3. Tick “Forces between the two blocks”, press “Restore the crystal” and raise the force again. Why does the crystal break when a layer slides?
+3. Check in “Settings” that “Forces between the two blocks (when pushing the salt)” is ticked, press “↺ Restore” and raise the force again. Why does the crystal break when a layer slides? Look at the red arrows.
 
 | My answers |
 | --- |
@@ -118,7 +120,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 4. Sharing instead of giving
 
-**Set up the simulation:** **Covalent Bonding** mode. Build each molecule and press “Share” between neighbouring slots until all the atoms reach an octet or a duet. [Open with H and H](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=h&b=h&c=vacio) · [Open with H, O and H](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=h&b=o&c=h) · [Open with N and N](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=n&b=n&c=vacio)
+**Set up the simulation:** **Covalent** mode. Build each molecule and press “Share” between neighbouring atoms until all of them reach an octet or a duet and the panel says “COVALENT BOND”. [Open with H and H](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=h&b=h&c=vacio) · [Open with H, O and H](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=h&b=o&c=h) · [Open with N and N](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=n&b=n&c=vacio)
 
 **Predict.** In this mode there are only non-metals. Why do you think two chlorine atoms or two oxygen atoms cannot form an ionic bond with each other?
 
@@ -128,7 +130,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 **Observe.** Before sharing, predict how many times you will have to press “Share”. Then check it.
 
-| Atoms | Effective e⁻ at the start | Presses of “Share” (prediction) | Presses needed | “Bonds formed” of atom B | Formula |
+| Atoms | e⁻ in the outer shell at the start | Presses of “Share” (prediction) | Presses needed | Shared pairs (“covalent bond · …” line of the panel) | Formula |
 | --- | --- | --- | --- | --- | --- |
 | H, H |  |  |  |  |  |
 | H, O, H |  |  |  |  |  |
@@ -146,7 +148,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 5. A sea of electrons
 
-**Set up the simulation:** **Metallic Bonding** mode with the metal Na. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=metalico&metal=na)
+**Set up the simulation:** **Metallic** mode with the metal Na. To change metal, press its button in “Metals in the table”. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=metalico&metal=na)
 
 **Predict.** If you hit a piece of metal, it gets dented but does not break; if you hit a salt crystal, it splits. What do you think will happen in the metal lattice if you slide one layer over another?
 
@@ -154,9 +156,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Press “Apply voltage” and then “Deform lattice”. Then change the metal and fill in the table using the “Bond status” card.
+**Observe.** Press “⚡ Conduct” and then “Deform” (when you deform, the battery removes itself). Then change the metal and fill in the table with the data from the panel.
 
-| Metal | Valence electrons | e⁻ in the sea | Melting point (°C) |
+| Metal | Valency (e⁻ per atom) | Cation left | Melting point (°C) |
 | --- | --- | --- | --- |
 | Na |  |  |  |
 | Mg |  |  |  |
@@ -164,9 +166,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 | Experiment with Na | What happens |
 | --- | --- |
-| No voltage: how do the electrons move? |  |
-| “Apply voltage” |  |
-| “Deform lattice” |  |
+| No battery: how do the electrons move? |  |
+| “⚡ Conduct” |  |
+| “Deform” |  |
 
 **Explain.**
 
@@ -182,7 +184,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 6. Diamond, graphite and dry ice
 
-**Set up the simulation:** **Covalent Bonding** mode, “View covalent crystals” button. [Open diamond](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=diamante) · [Open graphite](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=grafito) · [Open dry ice](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=hielo-seco)
+**Set up the simulation:** **Covalent** mode, “Solids” row. [Open diamond](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=diamante) · [Open graphite](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=grafito) · [Open dry ice](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=hielo-seco)
 
 **Predict.** Diamond and dry ice (solid CO₂) both have covalent bonds. Which of the two do you think can stand a higher temperature without changing state? Why?
 
@@ -190,7 +192,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** For each crystal, write down the type shown on the “Structure” card, move the “🌡 Temperature” slider until it changes state and press “Apply voltage”.
+**Observe.** For each crystal, write down the panel label (“COVALENT NETWORK” or “MOLECULAR CRYSTAL”) and which particles make up the lattice (“Surroundings” or “Molecule” row). Move “Heat” until it changes state (the panel says “MELTS” or “SUBLIMES”) and press “⚡ Conduct”. When you conduct, the temperature goes back to the initial one.
 
 | Crystal | Type of crystal | Which particles make up the lattice? | Temperature at which it changes state | Does it conduct? |
 | --- | --- | --- | --- | --- |
@@ -237,12 +239,14 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 ## Going further (Year 12)
 
-1. Build Na₂O (A = Na, B = O, C = Na), form the bond and open “View crystal lattice →”. How many O²⁻ surround each Na⁺, and how many Na⁺ surround each O²⁻? Why is it not 6 : 6 as in NaCl?
-2. Build SO₂ (A = O, B = S, C = O): press “Share” twice between A and B and “Dative” once between B and C. What is special about the dative bond? Which atom provides the two electrons?
-3. In “View covalent crystals”, choose “Silica” and take it above 1713 °C. Compare what breaks with what broke in dry ice.
+1. Build Na₂O (A = Na, B = O, C = Na), form the bond and switch to “The unit cell”. How many O²⁻ surround each Na⁺, and how many Na⁺ surround each O²⁻ (“Surroundings” row)? Why is it not 6 : 6 as in NaCl? [Open with Na, O and Na](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=ionico&a=na&b=o&c=na)
+2. Build SO₂ (A = O, B = S, C = O): press “Share” twice at the join of A and B and “Dative” once at the join of B and C. What is special about the dative bond? Which atom provides the two electrons? [Open with O, S and O](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&a=o&b=s&c=o)
+3. In “Solids”, choose “Silica” and take it above 1713 °C with “Heat”. Compare what breaks with what broke in dry ice. [Open silica](https://simulaciencia.es/en/simulations/enlaces-quimicos/?modo=covalente&cristal=silice)
+4. Open “★ Challenges” and complete the five challenges. How many compounds of the “Compound album” have you formed? [Open the challenges](https://simulaciencia.es/en/simulations/enlaces-quimicos/?retos=1)
 
 | My answers |
 | --- |
+|  |
 |  |
 |  |
 |  |

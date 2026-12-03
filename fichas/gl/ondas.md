@@ -18,7 +18,9 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/ondas** e pon o que di «Prepara a simulación».
 
-**Como ler os datos.** Á esquerda está o foco, que produce a onda. Se fas clic nunha partícula do medio, queda marcada en vermello como P. O recadro «Magnitudes da onda» dá a amplitude (A, en m), a lonxitude de onda (λ, en m), o período (T, en s), a frecuencia (f, en Hz) e a velocidade (v, en m/s). Con «×0,25» todo vai catro veces máis amodo e é máis doado mirar.
+**Como ler os datos.** Abaixo á esquerda están os controis do foco, que produce a onda, e os do medio. No centro, o panel di que está pasando e dá a amplitude (A, en m), a lonxitude de onda (λ, en m), o período (T, en s), a frecuencia (f, en Hz) e a velocidade (v, en m/s). Á dereita está «Enerxía, si; materia, non». Se arrastras a cinta P pola corda (ou a espira P polo resorte), escolles que punto segues. Para ir máis amodo, abre a roda dentada «Axustes» e escolle «Ritmo» «cuarta parte»: o cronómetro da escena marca entón o tempo da onda, non o teu.
+
+A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
 ## Antes de comezar
 
@@ -34,15 +36,15 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 1. Que viaxa coa onda?
 
-**Prepara a simulación:** modo **Transversal**, tipo **Un pulso cada vez**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
+**Prepara a simulación:** modo **Transversal**, foco **Un pulso**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
 
-**Predí.** Marca cun clic unha partícula no centro da corda. Cando chegue o pulso, cres que a partícula viaxará con el ata o final da corda?
+**Predí.** Arrastra a cinta P ata o centro da corda (a marca 2 da regra). Cando chegue o pulso, cres que a cinta viaxará con el ata o final da corda?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Preme «〰 Emitir un pulso» varias veces e segue a partícula P. Mira a fila «A partícula P desprazouse» do recadro «Enerxía, si; materia, non».
+**Observa.** Ao abrir a simulación xa sae un pulso; preme «Emitir pulso» varias veces e segue a cinta P. Mira as filas «O pulso avanzou» e «A cinta P moveuse cara á dereita» do recadro «Enerxía, si; materia, non». Cando o pulso pasa por P aparece o selo «ENERXÍA SI, MATERIA NON».
 
 | Pregunta | O que observo |
 | --- | --- |
@@ -67,7 +69,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 |  |
 |  |
 
-**Observa.** Preme «↺ Reiniciar» e mira avanzar a fronte. Despois le as cotas do debuxo. Para medir o período, pon «×0,25», marca unha partícula e conta o que tarda en facer unha oscilación completa (lembra que o tempo vai catro veces máis amodo).
+**Observa.** Preme «Reiniciar» e mira avanzar a fronte; o cronómetro da escena marca cando chega ao final da regra. Despois le as cotas do debuxo e os valores do panel. Para medir o período, abre «Axustes», escolle «Ritmo» «cuarta parte» e, co cronómetro, mira canto tarda a cinta P en subir, baixar e volver subir (o cronómetro conta o tempo da onda, non o real).
 
 | Magnitude | Valor | Como a mediches? |
 | --- | --- | --- |
@@ -93,7 +95,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Cambia a «Frecuencia (f)» e agarda a que a onda nova encha a corda.
+**Observa.** Cambia a «Frecuencia f» e agarda a que a onda nova encha a corda. Le λ, T e v no panel do centro; a cota λ do debuxo só se ve cando caben dúas cristas na regra.
 
 | Frecuencia f (Hz) | Período T (s) | Lonxitude de onda λ (m) | Velocidade v (m/s) | λ · f (m/s) |
 | --- | --- | --- | --- | --- |
@@ -121,13 +123,15 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Cambia a «Velocidade de propagación (v)».
+**Observa.** Cambia a «Velocidade v». Cada cambio é como poñer outra corda: a onda volve comezar desde o vibrador. Le λ no panel do centro.
 
 | Velocidade v (m/s) | Frecuencia f (Hz) | Lonxitude de onda λ (m) |
 | --- | --- | --- |
 | 1,0 | 1,00 |  |
 | 1,5 | 1,00 |  |
 | 3,0 | 1,00 |  |
+
+**Reto (opcional).** Abre «Retos» e consegue «Consegue unha onda de λ = 0,50 m.» Cambia a frecuencia e a velocidade ata que o panel marque λ = 0,50 m e apunta os valores que usaches.
 
 **Explica.** Que depende do foco e que depende do medio? Pon un exemplo da vida real no que unha onda cambie de medio.
 
@@ -145,14 +149,16 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Cambia a amplitude e a frecuencia e le a barra de enerxía, que compara coa onda inicial (A = 0,20 m e f = 1,00 Hz).
+**Observa.** Cambia a «Amplitude A» e a «Frecuencia f» e le «Enerxía que transporta a onda», que compara con E₀, a enerxía da onda inicial (A = 0,20 m e f = 1,00 Hz).
 
-| Amplitude A (m) | Frecuencia f (Hz) | Velocidade v (m/s) | λ (m) | Enerxía (× a inicial) |
+| Amplitude A (m) | Frecuencia f (Hz) | Velocidade v (m/s) | λ (m) | Enerxía (en E₀) |
 | --- | --- | --- | --- | --- |
 | 0,10 | 1,00 |  |  |  |
 | 0,20 | 1,00 |  |  |  |
 | 0,30 | 1,00 |  |  |  |
 | 0,20 | 2,00 |  |  |  |
+
+**Reto (opcional).** En «Retos» está «Cuadruplica a enerxía sen tocar a frecuencia.» Pista: comeza cunha amplitude pequena. Por que factor ten que crecer a amplitude?
 
 **Explica.**
 
@@ -174,7 +180,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Marca unha partícula na corda e outra no resorte e compara.
+**Observa.** Mira a cinta P da corda e a espira P do resorte, e compara.
 
 | | Corda (transversal) | Resorte (lonxitudinal) |
 | --- | --- | --- |
@@ -184,7 +190,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | Que se ve en lugar de vales? |  |  |
 | Lonxitude de onda λ (m) |  |  |
 
-**Explica.** Clasifica estas ondas en transversais ou lonxitudinais: o son, a luz, unha onda nunha corda de saltar, un resorte que se estira e se comprime. Abre «Fórmulas esenciais» se precisas axuda.
+**Explica.** Clasifica estas ondas en transversais ou lonxitudinais: o son, a luz, unha onda nunha corda de saltar, un resorte que se estira e se comprime. Abre «?» («Que é unha onda?») se precisas axuda.
 
 | A miña explicación |
 | --- |
@@ -217,11 +223,11 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 
 ## Para ampliar (2.º de Bacharelato)
 
-Marca a caixa «Ver a ecuación, as gráficas e a fase». [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
+Preme «Bacharelato» (a ligazón xa o deixa elixido). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
 
-1. Con A = 0,20 m, f = 1,00 Hz e v = 1,50 m/s, calcula ω, k e λ e escribe a ecuación y(x, t). Compáraa coa de «Ecuación e fase».
-2. Calcula a velocidade máxima de vibración, A · ω. É igual á velocidade de propagación? Sube a amplitude a 0,30 m: cal das dúas cambia?
-3. Preme «Δx = λ/2» e «Δx = λ». Canto vale o desfase Δφ entre P e Q en cada caso? Como se ven as súas curvas na gráfica «Elongación – tempo»?
+1. Con A = 0,20 m, f = 1,00 Hz e v = 1,50 m/s, calcula ω, k e λ e escribe a ecuación y(x, t). Compáraa coa de «Ecuación (SI)».
+2. Calcula a velocidade máxima de vibración, A · ω e compárala con «máx. A · ω» da gráfica «Elongación – tempo». É igual á velocidade de propagación? Sube a amplitude a 0,30 m: cal das dúas cambia?
+3. Preme «λ / 2» e «λ». Canto vale o desfase Δφ entre P e Q en cada caso (mira «Desfase P–Q»)? Como se ven as súas curvas na gráfica «Elongación – tempo»?
 
 | As miñas respostas |
 | --- |

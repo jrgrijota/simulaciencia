@@ -18,7 +18,9 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/ondas** y pon lo que dice «Prepara la simulación».
 
-**Cómo leer los datos.** A la izquierda está el foco, que produce la onda. Si haces clic en una partícula del medio, queda marcada en rojo como P. El recuadro «Magnitudes de la onda» da la amplitud (A, en m), la longitud de onda (λ, en m), el período (T, en s), la frecuencia (f, en Hz) y la velocidad (v, en m/s). Con «×0,25» todo va cuatro veces más despacio y es más fácil mirar.
+**Cómo leer los datos.** Abajo a la izquierda están los mandos del foco, que produce la onda, y los del medio. En el centro, el panel dice qué está pasando y da la amplitud (A, en m), la longitud de onda (λ, en m), el período (T, en s), la frecuencia (f, en Hz) y la velocidad (v, en m/s). A la derecha está «Energía, sí; materia, no». Si arrastras la cinta P por la cuerda (o la espira P por el muelle), eliges qué punto sigues. Para ir más despacio, abre el engranaje «Ajustes» y elige «Ritmo» «cuarta parte»: el cronómetro de la escena marca entonces el tiempo de la onda, no el tuyo.
+
+La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 ## Antes de empezar
 
@@ -34,15 +36,15 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. ¿Qué viaja con la onda?
 
-**Prepara la simulación:** modo **Transversal**, tipo **Un pulso cada vez**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
+**Prepara la simulación:** modo **Transversal**, foco **Un pulso**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
 
-**Predice.** Marca con un clic una partícula en el centro de la cuerda. Cuando llegue el pulso, ¿crees que la partícula viajará con él hasta el final de la cuerda?
+**Predice.** Arrastra la cinta P hasta el centro de la cuerda (la marca 2 de la regla). Cuando llegue el pulso, ¿crees que la cinta viajará con él hasta el final de la cuerda?
 
 | Mi predicción |
 | --- |
 |  |
 
-**Observa.** Pulsa «〰 Emitir pulso» varias veces y sigue a la partícula P. Mira la fila «La partícula P se ha desplazado» del recuadro «Energía, sí; materia, no».
+**Observa.** Al abrir la simulación ya sale un pulso; pulsa «Emitir pulso» varias veces y sigue la cinta P. Mira las filas «El pulso ha avanzado» y «La cinta P se ha movido hacia la derecha» del recuadro «Energía, sí; materia, no». Cuando el pulso pasa por P aparece el sello «ENERGÍA SÍ, MATERIA NO».
 
 | Pregunta | Lo que observo |
 | --- | --- |
@@ -67,7 +69,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 |  |
 |  |
 
-**Observa.** Pulsa «↺ Reiniciar» y mira avanzar el frente. Después lee las cotas del dibujo. Para medir el período, pon «×0,25», marca una partícula y cuenta lo que tarda en hacer una oscilación completa (recuerda que el tiempo va cuatro veces más despacio).
+**Observa.** Pulsa «Reiniciar» y mira avanzar el frente; el cronómetro de la escena marca cuándo llega al final de la regla. Después lee las cotas del dibujo y los valores del panel. Para medir el período, abre «Ajustes», elige «Ritmo» «cuarta parte» y, con el cronómetro, mira cuánto tarda la cinta P en subir, bajar y volver a subir (el cronómetro cuenta el tiempo de la onda, no el real).
 
 | Magnitud | Valor | ¿Cómo la has medido? |
 | --- | --- | --- |
@@ -93,7 +95,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Cambia la «Frecuencia (f)» y espera a que la onda nueva llene la cuerda.
+**Observa.** Cambia «Frecuencia f» y espera a que la onda nueva llene la cuerda. Lee λ, T y v en el panel del centro; la cota λ del dibujo solo se ve cuando caben dos crestas en la regla.
 
 | Frecuencia f (Hz) | Período T (s) | Longitud de onda λ (m) | Velocidad v (m/s) | λ · f (m/s) |
 | --- | --- | --- | --- | --- |
@@ -121,13 +123,15 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Cambia la «Velocidad de propagación (v)».
+**Observa.** Cambia «Velocidad v». Cada cambio es como poner otra cuerda: la onda vuelve a empezar desde el vibrador. Lee λ en el panel del centro.
 
 | Velocidad v (m/s) | Frecuencia f (Hz) | Longitud de onda λ (m) |
 | --- | --- | --- |
 | 1,0 | 1,00 |  |
 | 1,5 | 1,00 |  |
 | 3,0 | 1,00 |  |
+
+**Reto (opcional).** Abre «Retos» y consigue «Consigue una onda de λ = 0,50 m.» Cambia la frecuencia y la velocidad hasta que el panel marque λ = 0,50 m y apunta los valores que has usado.
 
 **Explica.** ¿Qué depende del foco y qué depende del medio? Pon un ejemplo de la vida real en el que una onda cambie de medio.
 
@@ -145,14 +149,16 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Cambia la amplitud y la frecuencia y lee la barra de energía, que compara con la onda inicial (A = 0,20 m y f = 1,00 Hz).
+**Observa.** Cambia «Amplitud A» y «Frecuencia f» y lee «Energía que transporta la onda», que compara con E₀, la energía de la onda inicial (A = 0,20 m y f = 1,00 Hz).
 
-| Amplitud A (m) | Frecuencia f (Hz) | Velocidad v (m/s) | λ (m) | Energía (× la inicial) |
+| Amplitud A (m) | Frecuencia f (Hz) | Velocidad v (m/s) | λ (m) | Energía (en E₀) |
 | --- | --- | --- | --- | --- |
 | 0,10 | 1,00 |  |  |  |
 | 0,20 | 1,00 |  |  |  |
 | 0,30 | 1,00 |  |  |  |
 | 0,20 | 2,00 |  |  |  |
+
+**Reto (opcional).** En «Retos» está «Cuadruplica la energía sin tocar la frecuencia.» Pista: empieza con una amplitud pequeña. ¿Por qué factor tiene que crecer la amplitud?
 
 **Explica.**
 
@@ -174,7 +180,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Marca una partícula en la cuerda y otra en el muelle y compara.
+**Observa.** Mira la cinta P de la cuerda y la espira P del muelle, y compara.
 
 | | Cuerda (transversal) | Muelle (longitudinal) |
 | --- | --- | --- |
@@ -184,7 +190,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | ¿Qué se ve en lugar de valles? |  |  |
 | Longitud de onda λ (m) |  |  |
 
-**Explica.** Clasifica estas ondas en transversales o longitudinales: el sonido, la luz, una ola en una cuerda de saltar, un muelle que se estira y se comprime. Abre «Fórmulas esenciales» si necesitas ayuda.
+**Explica.** Clasifica estas ondas en transversales o longitudinales: el sonido, la luz, una ola en una cuerda de saltar, un muelle que se estira y se comprime. Abre «?» («¿Qué es una onda?») si necesitas ayuda.
 
 | Mi explicación |
 | --- |
@@ -217,11 +223,11 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 
 ## Para ampliar (2.º Bachillerato)
 
-Marca la casilla «Ver la ecuación, las gráficas y la fase». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
+Pulsa «Bachillerato» (el enlace ya lo deja elegido). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
 
-1. Con A = 0,20 m, f = 1,00 Hz y v = 1,50 m/s, calcula ω, k y λ y escribe la ecuación y(x, t). Compárala con la de «Ecuación y fase».
-2. Calcula la velocidad máxima de vibración, A · ω. ¿Es igual que la velocidad de propagación? Sube la amplitud a 0,30 m: ¿cuál de las dos cambia?
-3. Pulsa «Δx = λ/2» y «Δx = λ». ¿Cuánto vale el desfase Δφ entre P y Q en cada caso? ¿Cómo se ven sus curvas en la gráfica «Elongación – tiempo»?
+1. Con A = 0,20 m, f = 1,00 Hz y v = 1,50 m/s, calcula ω, k y λ y escribe la ecuación y(x, t). Compárala con la de «Ecuación (SI)».
+2. Calcula la velocidad máxima de vibración, A · ω, y compárala con «máx. A · ω» de la gráfica «Elongación – tiempo». ¿Es igual que la velocidad de propagación? Sube la amplitud a 0,30 m: ¿cuál de las dos cambia?
+3. Pulsa «λ / 2» y «λ». ¿Cuánto vale el desfase Δφ entre P y Q en cada caso (mira «Desfase P–Q»)? ¿Cómo se ven sus curvas en la gráfica «Elongación – tiempo»?
 
 | Mis respuestas |
 | --- |

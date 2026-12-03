@@ -18,7 +18,9 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/ondas** i posa-hi el que diu «Prepara la simulació».
 
-**Com llegir les dades.** A l’esquerra hi ha el focus, que produeix l’ona. Si fas clic en una partícula del medi, queda marcada en vermell com a P. El requadre «Magnituds de l’ona» dona l’amplitud (A, en m), la longitud d’ona (λ, en m), el període (T, en s), la freqüència (f, en Hz) i la velocitat (v, en m/s). Amb «×0,25» tot va quatre vegades més a poc a poc i és més fàcil mirar.
+**Com llegir les dades.** A baix a l’esquerra hi ha els controls del focus, que produeix l’ona, i els del medi. Al centre, el tauler diu què està passant i dona l’amplitud (A, en m), la longitud d’ona (λ, en m), el període (T, en s), la freqüència (f, en Hz) i la velocitat (v, en m/s). A la dreta hi ha «Energia, sí; matèria, no». Si arrossegues la cinta P per la corda (o l’espira P per la molla), tries quin punt segueixes. Per anar més a poc a poc, obre l’engranatge «Configuració» i tria «Ritme» «quarta part»: el cronòmetre de l’escena marca aleshores el temps de l’ona, no el teu.
+
+La simulació també es pot inserir a l’aula virtual de la classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -34,15 +36,15 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 1. Què viatja amb l’ona?
 
-**Prepara la simulació:** mode **Transversal**, tipus **Un pols cada vegada**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
+**Prepara la simulació:** mode **Transversal**, focus **Un pols**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
 
-**Prediu.** Marca amb un clic una partícula al centre de la corda. Quan arribi el pols, creus que la partícula viatjarà amb ell fins al final de la corda?
+**Prediu.** Arrossega la cinta P fins al centre de la corda (la marca 2 de la regla). Quan arribi el pols, creus que la cinta viatjarà amb ell fins al final de la corda?
 
 | La meva predicció |
 | --- |
 |  |
 
-**Observa.** Prem «〰 Emet un pols» diverses vegades i segueix la partícula P. Mira la fila «La partícula P s’ha desplaçat» del requadre «Energia, sí; matèria, no».
+**Observa.** En obrir la simulació ja surt un pols; prem «Emet un pols» diverses vegades i segueix la cinta P. Mira les files «El pols ha avançat» i «La cinta P s’ha mogut cap a la dreta» del requadre «Energia, sí; matèria, no». Quan el pols passa per P apareix el segell «ENERGIA SÍ, MATÈRIA NO».
 
 | Pregunta | El que observo |
 | --- | --- |
@@ -67,7 +69,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 |  |
 |  |
 
-**Observa.** Prem «↺ Reinicia» i mira com avança el front. Després llegeix les cotes del dibuix. Per mesurar el període, posa «×0,25», marca una partícula i compta el que triga a fer una oscil·lació completa (recorda que el temps va quatre vegades més a poc a poc).
+**Observa.** Prem «Reinicia» i mira com avança el front; el cronòmetre de l’escena marca quan arriba al final de la regla. Després llegeix les cotes del dibuix i els valors del tauler. Per mesurar el període, obre «Configuració», tria «Ritme» «quarta part» i, amb el cronòmetre, mira quant triga la cinta P a pujar, baixar i tornar a pujar (el cronòmetre compta el temps de l’ona, no el real).
 
 | Magnitud | Valor | Com l’has mesurada? |
 | --- | --- | --- |
@@ -93,7 +95,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Canvia la «Freqüència (f)» i espera que l’ona nova ompli la corda.
+**Observa.** Canvia la «Freqüència f» i espera que l’ona nova ompli la corda. Llegeix λ, T i v al tauler del centre; la cota λ del dibuix només es veu quan caben dues crestes a la regla.
 
 | Freqüència f (Hz) | Període T (s) | Longitud d’ona λ (m) | Velocitat v (m/s) | λ · f (m/s) |
 | --- | --- | --- | --- | --- |
@@ -121,13 +123,15 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Canvia la «Velocitat de propagació (v)».
+**Observa.** Canvia la «Velocitat v». Cada canvi és com posar una altra corda: l’ona torna a començar des del vibrador. Llegeix λ al tauler del centre.
 
 | Velocitat v (m/s) | Freqüència f (Hz) | Longitud d’ona λ (m) |
 | --- | --- | --- |
 | 1,0 | 1,00 |  |
 | 1,5 | 1,00 |  |
 | 3,0 | 1,00 |  |
+
+**Repte (opcional).** Obre «Reptes» i aconsegueix «Aconsegueix una ona de λ = 0,50 m.» Canvia la freqüència i la velocitat fins que el tauler marqui λ = 0,50 m i anota els valors que has fet servir.
 
 **Explica.** Què depèn del focus i què depèn del medi? Posa un exemple de la vida real en què una ona canviï de medi.
 
@@ -145,14 +149,16 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Canvia l’amplitud i la freqüència i llegeix la barra d’energia, que compara amb l’ona inicial (A = 0,20 m i f = 1,00 Hz).
+**Observa.** Canvia l’«Amplitud A» i la «Freqüència f» i llegeix «Energia que transporta l’ona», que compara amb E₀, l’energia de l’ona inicial (A = 0,20 m i f = 1,00 Hz).
 
-| Amplitud A (m) | Freqüència f (Hz) | Velocitat v (m/s) | λ (m) | Energia (× la inicial) |
+| Amplitud A (m) | Freqüència f (Hz) | Velocitat v (m/s) | λ (m) | Energia (en E₀) |
 | --- | --- | --- | --- | --- |
 | 0,10 | 1,00 |  |  |  |
 | 0,20 | 1,00 |  |  |  |
 | 0,30 | 1,00 |  |  |  |
 | 0,20 | 2,00 |  |  |  |
+
+**Repte (opcional).** A «Reptes» hi ha «Quadruplica l’energia sense tocar la freqüència.» Pista: comença amb una amplitud petita. Per quin factor ha de créixer l’amplitud?
 
 **Explica.**
 
@@ -174,7 +180,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Marca una partícula a la corda i una altra a la molla i compara-les.
+**Observa.** Mira la cinta P de la corda i l’espira P de la molla, i compara-les.
 
 | | Corda (transversal) | Molla (longitudinal) |
 | --- | --- | --- |
@@ -184,7 +190,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | Què es veu en lloc de valls? |  |  |
 | Longitud d’ona λ (m) |  |  |
 
-**Explica.** Classifica aquestes ones en transversals o longitudinals: el so, la llum, una onada en una corda de saltar, una molla que s’estira i es comprimeix. Obre «Fórmules essencials» si necessites ajuda.
+**Explica.** Classifica aquestes ones en transversals o longitudinals: el so, la llum, una onada en una corda de saltar, una molla que s’estira i es comprimeix. Obre «?» («Què és una ona?») si necessites ajuda.
 
 | La meva explicació |
 | --- |
@@ -217,11 +223,11 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 ## Per ampliar (2n de Batxillerat)
 
-Marca la casella «Mostra l’equació, les gràfiques i la fase». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
+Prem «Batxillerat» (l’enllaç ja el deixa triat). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
 
-1. Amb A = 0,20 m, f = 1,00 Hz i v = 1,50 m/s, calcula ω, k i λ i escriu l’equació y(x, t). Compara-la amb la d’«Equació i fase».
-2. Calcula la velocitat màxima de vibració, A · ω. És igual que la velocitat de propagació? Puja l’amplitud a 0,30 m: quina de les dues canvia?
-3. Prem «Δx = λ/2» i «Δx = λ». Quant val el desfasament Δφ entre P i Q en cada cas? Com es veuen les seves corbes a la gràfica «Elongació – temps»?
+1. Amb A = 0,20 m, f = 1,00 Hz i v = 1,50 m/s, calcula ω, k i λ i escriu l’equació y(x, t). Compara-la amb la d’«Equació (SI)».
+2. Calcula la velocitat màxima de vibració, A · ω, i compara-la amb «màx. A · ω» de la gràfica «Elongació – temps». És igual que la velocitat de propagació? Puja l’amplitud a 0,30 m: quina de les dues canvia?
+3. Prem «λ / 2» i «λ». Quant val el desfasament Δφ entre P i Q en cada cas (mira «Desfasament P–Q»)? Com es veuen les seves corbes a la gràfica «Elongació – temps»?
 
 | Les meves respostes |
 | --- |

@@ -16,9 +16,9 @@ Con la simulación de densidad vas a descubrir por qué dos objetos del mismo ta
 
 Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es la mejor manera de aprender.
 
-Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/densidad** y pon lo que dice «Prepara la simulación».
+Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/densidad** y pon lo que dice «Prepara la simulación». Pulsa «Soltar en el agua» (o la tecla S) para dejar caer la muestra en la cubeta, y el botón «?» para leer qué es la densidad.
 
-**Unidades.** El volumen va en litros (L), la masa en kilogramos (kg) y la densidad en kilogramos por litro (kg/L). Un litro de agua tiene una masa de 1 kg.
+**Unidades.** El volumen va en litros (L), la masa en kilogramos (kg) y la densidad en kilogramos por litro (kg/L). Un litro de agua tiene una masa de 1 kg. La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 ## Antes de empezar
 
@@ -34,7 +34,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. Dos bloques del mismo tamaño
 
-**Prepara la simulación:** modo **Comparar**, **Mismo volumen**, objeto A de **madera**, objeto B de **hierro** y 1 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
+**Prepara la simulación:** modo **Comparar**, **Mismo volumen**, muestra A de **Madera**, muestra B de **Hierro** y 1 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
 
 **Predice.** Los dos bloques ocupan lo mismo: 1 L. Si los pones en una balanza, ¿hacia qué lado se inclinará? ¿Por qué lo crees?
 
@@ -42,7 +42,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Apunta la masa de cada bloque. Después cambia el material del objeto B por los de la tabla, sin tocar el volumen.
+**Observa.** Apunta la masa de cada bloque (la tienes en «Lo que miden los aparatos»). Después cambia el material de B en su desplegable por los de la tabla, sin tocar el volumen.
 
 | Material | Volumen (L) | Masa (kg) |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Mueve el deslizador «Volumen de la muestra» y apunta la masa para cada volumen. Calcula tú la última columna: divide la masa entre el volumen.
+**Observa.** Mueve el deslizador «Volumen» y apunta la masa para cada volumen. Calcula tú la última columna: divide la masa entre el volumen, y después compara con la densidad que escribe el panel.
 
 | Volumen V (L) | Masa m (kg) | m / V (kg/L) |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 
 **Predice.** Antes de elegir cada material en la simulación, escribe si crees que flotará o se hundirá en agua.
 
-**Observa.** Elige cada material en el desplegable. Apunta su densidad y lo que dice la simulación debajo de la fórmula.
+**Observa.** Elige cada material en la fila «Material» y pulsa «Soltar en el agua». Apunta su densidad y lo que dice el rótulo del panel («FLOTA» o «SE HUNDE»). Fíjate también dónde queda el material en la regla de abajo.
 
 | Material | Mi predicción (flota / se hunde) | Densidad (kg/L) | ¿Qué pasa en agua? |
 | --- | --- | --- | --- |
@@ -112,7 +112,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 **Explica.**
 
 1. ¿Qué tienen en común los materiales que flotan? ¿Y los que se hunden?
-2. ¿Qué número separa los que flotan de los que se hunden? ¿Por qué crees que es justo ese número? Pista: elige el agua en el desplegable.
+2. ¿Qué número separa los que flotan de los que se hunden? ¿Por qué crees que es justo ese número? Pista: mira la línea azul de la regla de abajo y el rótulo «agua».
 
 | Mis respuestas |
 | --- |
@@ -121,7 +121,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 
 ## Actividad 4. Un kilo de corcho y un kilo de plomo
 
-**Prepara la simulación:** modo **Comparar**, **Misma masa**, objeto A de **corcho**, objeto B de **plomo** y 1 kg. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
+**Prepara la simulación:** modo **Comparar**, **Misma masa**, muestra A de **Corcho**, muestra B de **Plomo** y 1 kg. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
 
 **Predice.** Tienes 1 kg de corcho y 1 kg de plomo. ¿Hacia dónde se inclinará la balanza? ¿Cuál de los dos ocupará más?
 
@@ -129,7 +129,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 | --- |
 |  |
 
-**Observa.** Apunta el volumen de cada bloque.
+**Observa.** Apunta el volumen de cada bloque (está en «Lo que miden los aparatos»). Pulsa «Soltar en el agua» para ver qué hace cada uno.
 
 | Material | Masa (kg) | Volumen (L) |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 
 ## Actividad 5. Hielo y agua
 
-**Prepara la simulación:** modo **Comparar**, **Mismo volumen**, objeto A de **hielo**, objeto B de **agua** y 1 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
+**Prepara la simulación:** modo **Comparar**, **Mismo volumen**, muestra A de **Hielo**, muestra B de **Agua** y 1 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
 
 **Predice.** ¿Qué tiene más masa, 1 L de hielo o 1 L de agua líquida? ¿O tienen la misma?
 
@@ -173,7 +173,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 
 ## Actividad 6. Reto: un objeto de 15 kg que flote
 
-**Prepara la simulación:** modo **Un objeto**, material **Personalizado**, masa de 15 kg y volumen de 10 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
+**Prepara la simulación:** modo **Un objeto**, material **Personalizado**, «Masa» de 15 kg y «Volumen» de 10 L. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
 
 **Predice.** Este objeto tiene una masa de 15 kg y ocupa 10 L. ¿Flotará en agua? Calcula su densidad antes de mirar.
 
@@ -181,7 +181,7 @@ Lo que has calculado en la última columna es la **densidad** (ρ, la letra grie
 | --- |
 |  |
 
-**Observa.** Comprueba tu cálculo en la simulación. Después, sin cambiar la masa, mueve el deslizador del volumen hasta que el objeto flote.
+**Observa.** Comprueba tu cálculo en la simulación. Después, sin cambiar la masa, mueve el deslizador «Volumen» hasta que el rótulo diga «FLOTA».
 
 | ¿Cuál es el volumen más pequeño con el que flota? | ¿Qué densidad tiene entonces? |
 | --- | --- |

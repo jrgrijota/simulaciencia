@@ -18,7 +18,9 @@ Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertze
 
 Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/gases** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena. Balioak kontrolekin edo idatziz alda daitezke.
 
-**Nola irakurri datuak.** Presioa (P) atmosferatan (atm) adierazten da, bolumena (V) litrotan (L) eta tenperatura (T) kelvinetan (K). Presioa azken 3 segundoetako talken batez bestekoa da eta, puxikan, gomak dardara pixka bat egiten du molekula gutxi daudelako: **aldaketa bakoitzaren ondoren, itxaron segundo batzuk lumak grafikoan puntua markatu arte, eta idatzi orduan balioak**.
+**Nola irakurri datuak.** Presioa (P) atmosferatan (atm) adierazten da, bolumena (V) litrotan (L) eta tenperatura (T) kelvinetan (K). Presioa azken 3 segundoetako talken batez bestekoa da eta, puxikan, gomak dardara pixka bat egiten du molekula gutxi daudelako: **aldaketa bakoitzaren ondoren, itxaron segundo batzuk lumak grafikoan puntua markatu arte, eta idatzi orduan balioak**. Grafikoaren izkinako «⤢» botoiak handitu egiten du eta azken puntuaren balio zehatza erakusten du; «✕» edo Esc tekla sakatuta, bere tokira itzultzen da.
+
+Simulazioa klaseko gela birtualean ere txerta daiteke (Moodle, Google Sites…).
 
 ## Hasi aurretik
 
@@ -90,7 +92,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Igo tenperatura, itxaron grafikoko puntuari eta kalkulatu azken zutabea.
+**Behatu.** Igo tenperatura, itxaron grafikoko puntuari eta kalkulatu azken zutabea. «⤢» botoiarekin grafikoa handi ikusiko duzu, azken puntuaren balio zehatzarekin.
 
 | Tenperatura T (K) | Bolumena V (L) | Molekula gehienen kolorea | V / T (L/K) |
 | --- | --- | --- | --- |
@@ -146,7 +148,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Mugitu enboloa «Bolumena» kontrolarekin eta kalkulatu P · V.
+**Behatu.** Mugitu enboloa «Bolumena» kontrolarekin eta kalkulatu P · V. «⤢» botoiarekin grafikoa handi ikusiko duzu, azken puntuaren balio zehatzarekin.
 
 | Bolumena V (L) | Presioa P (atm) | P · V (atm·L) |
 | --- | --- | --- |

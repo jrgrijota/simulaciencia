@@ -18,7 +18,9 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/gases** e pon o que di «Prepara a simulación». Os valores pódense cambiar cos mandos ou escribíndoos.
 
-**Como ler os datos.** A presión (P) vai en atmosferas (atm), o volume (V) en litros (L) e a temperatura (T) en kelvin (K). A presión é a media dos choques dos últimos 3 segundos e, no globo, a goma treme un pouco porque hai poucas moléculas: **despois de cada cambio, agarda uns segundos a que a pluma marque o punto na gráfica e anota entón os valores**.
+**Como ler os datos.** A presión (P) vai en atmosferas (atm), o volume (V) en litros (L) e a temperatura (T) en kelvin (K). A presión é a media dos choques dos últimos 3 segundos e, no globo, a goma treme un pouco porque hai poucas moléculas: **despois de cada cambio, agarda uns segundos a que a pluma marque o punto na gráfica e anota entón os valores**. O botón «⤢» da esquina da gráfica amplíaa e mostra o valor exacto do último punto; «✕» ou a tecla Esc devólvea ao seu sitio.
+
+A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
 ## Antes de comezar
 
@@ -90,7 +92,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Sobe a temperatura, agarda polo punto da gráfica e calcula a última columna.
+**Observa.** Sobe a temperatura, agarda polo punto da gráfica e calcula a última columna. Con «⤢» ves a gráfica grande e o valor exacto do último punto.
 
 | Temperatura T (K) | Volume V (L) | Cor da maioría das moléculas | V / T (L/K) |
 | --- | --- | --- | --- |
@@ -146,7 +148,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Move o émbolo co mando «Volume» e calcula P · V.
+**Observa.** Move o émbolo co mando «Volume» e calcula P · V. Con «⤢» ves a gráfica grande e o valor exacto do último punto.
 
 | Volume V (L) | Presión P (atm) | P · V (atm·L) |
 | --- | --- | --- |

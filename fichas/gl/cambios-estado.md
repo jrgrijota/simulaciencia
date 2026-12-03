@@ -6,7 +6,7 @@
 
 ## Que vas aprender
 
-Coa simulación de cambios de estado vas ver á vez o que pasa nun recipiente e o que fan as súas partículas cando se quenta ou se arrefría unha substancia. Descubrirás que lle pasa á temperatura durante un cambio de estado e por que.
+Coa simulación de cambios de estado vas ver á vez o que pasa nun recipiente e o que fan as súas partículas cando se quenta ou se arrefría unha substancia. Descubrirás que lle pasa á temperatura durante un cambio de estado e por que. A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
 **Como se traballa.** Cada actividade ten tres pasos:
 
@@ -18,7 +18,7 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/cambios-estado** e pon o que di «Prepara a simulación».
 
-**Controis.** Enriba da simulación están «Reiniciar» (volve ao principio), a placa (**❄ Arrefriar**, **Apagar** ou **🔥 Quentar**) e a velocidade (×1, ×2, ×4). «Apagar» conxela a temperatura para que poidas mirar con calma. A tarxeta «Tempo» dá os minutos desde o principio.
+**Controis.** Enriba do recipiente están o carril «Substancia» e «Reiniciar» (volve ao principio). Debaixo do recipiente están a placa (**Arrefriar**, **Apagar** ou **Quentar**) e a «Potencia», de −100 % a +100 %. «Apagar» conxela a temperatura para que poidas mirar con calma. O tempo lese no eixe da gráfica de abaixo (en minutos) e o botón ⤢ amplíaa. Na roda dentada ⚙ están as caixas de «Vista de partículas».
 
 ## Antes de comezar
 
@@ -35,16 +35,16 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 1. Do xeo ao vapor
 
-**Prepara a simulación:** modo **Quentar e arrefriar**, auga, placa a +50 % e velocidade ×2. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2)
+**Prepara a simulación:** modo **Quentar e arrefriar**, auga e placa a +100 %. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
-**Predí.** Comezas con xeo a −20 °C e quéntalo sen parar. Debuxa a man como cres que será a gráfica da temperatura fronte ao tempo.
+**Predí.** Comezas con xeo a −30 °C e quéntalo sen parar. Debuxa a man como cres que será a gráfica da temperatura fronte ao tempo.
 
 | A miña predición (gráfica) |
 | --- |
 |  |
 |  |
 
-**Observa.** Preme «Reiniciar» e deixa correr a simulación. Anota o tempo e a temperatura en cada momento. Podes premer «Apagar» para ler con calma e «Quentar» para seguir.
+**Observa.** Preme «Reiniciar» e deixa correr a simulación. Anota o tempo (lelo no eixe da gráfica) e a temperatura en cada momento. Podes premer «Apagar» para ler con calma e «Quentar» para seguir (volve poñer a «Potencia» en +100 %).
 
 | Momento | Tempo (min) | Temperatura (°C) | Estado da substancia |
 | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 2. O que non vemos: as partículas
 
-**Prepara a simulación:** a mesma, coas caixas de atraccións e de velocidade (estelas) activadas. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2&uniones=1&estelas=1)
+**Prepara a simulación:** auga, coa placa apagada e as caixas «Amosar as atraccións entre partículas» e «Amosar a velocidade (estelas)» activadas (están na roda dentada ⚙). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&uniones=1&estelas=1)
 
 **Predí.** Como cres que se moven as partículas do xeo? E as do vapor? Que hai entre as partículas do vapor?
 
@@ -73,7 +73,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Preme «Apagar» en cada estado e mira o panel «O QUE NON VEMOS».
+**Observa.** Coa placa apagada ves o sólido. Preme «Quentar» e, cando o panel da dereita diga LÍQUIDO, preme «Apagar»; repite con GAS. En cada estado, mira o círculo «Modelo: así imaxinamos as moléculas».
 
 | Estado | Como están colocadas? | Como se moven? | Hai unións entre elas? |
 | --- | --- | --- | --- |
@@ -95,9 +95,9 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 3. Con máis lume, ferve a máis temperatura?
 
-**Prepara a simulación:** auga, placa a **+100 %** e velocidade ×2. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=2)
+**Prepara a simulación:** auga e placa a **+50 %**, a metade de potencia ca na actividade 1. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=50)
 
-**Predí.** Co dobre de potencia que na actividade 1, a que temperatura cres que ferverá a auga? Canto durará a ebulición?
+**Predí.** Coa metade de potencia ca na actividade 1, a que temperatura cres que ferverá a auga? Canto durará a ebulición?
 
 | A miña predición |
 | --- |
@@ -107,10 +107,10 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 | Potencia | Temperatura de ebulición (°C) | Duración da ebulición (min) |
 | --- | --- | --- |
-| +50 % (actividade 1) |  |  |
-| +100 % |  |  |
+| +100 % (actividade 1) |  |  |
+| +50 % |  |  |
 
-**Explica.** Que consegue o lume máis forte? Que non consegue? Usa a barra «En que se gastou a enerxía achegada?» para explicar en que se gasta a enerxía durante a ebulición.
+**Explica.** Que consegue o lume máis forte? Que non consegue? Usa o que di o panel da dereita durante a EBULICIÓN para explicar en que se gasta a enerxía durante a ebulición.
 
 | A miña explicación |
 | --- |
@@ -118,7 +118,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 4. Arrefriar
 
-**Prepara a simulación:** auga, placa a +100 % e velocidade ×4. Agarda a que toda a auga sexa vapor e entón preme **❄ Arrefriar**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=4)
+**Prepara a simulación:** auga e placa a +100 %. Agarda a que toda a auga sexa vapor (o panel di GAS) e entón preme **Arrefriar**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
 **Predí.** Cando o vapor comece a arrefriar, que cambios de estado ocorrerán e en que orde? A que temperaturas?
 
@@ -126,14 +126,14 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Anota os cambios de estado que nomea a franxa de arriba.
+**Observa.** Anota os cambios de estado que nomea o rótulo do panel da dereita.
 
 | Cambio de estado | Temperatura (°C) | Que se ve no recipiente? |
 | --- | --- | --- |
 |  |  |  |
 |  |  |  |
 
-**Explica.** É correcto dicir que ao arrefriar «engadimos frío»? Fíxate nas frechas da placa.
+**Explica.** É correcto dicir que ao arrefriar «engadimos frío»? Fíxate no rótulo da placa.
 
 | A miña explicación |
 | --- |
@@ -141,7 +141,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 5. Cada substancia, as súas temperaturas
 
-**Prepara a simulación:** modo **Quentar e arrefriar**, substancia **alcohol (etanol)**, placa a +100 % e velocidade ×4. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100&velocidad=4)
+**Prepara a simulación:** modo **Quentar e arrefriar**, substancia **Alcohol** (etanol) e placa a +100 %. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100)
 
 **Predí.** O alcohol e o nitróxeno funden e ferven ás mesmas temperaturas ca a auga?
 
@@ -149,7 +149,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Fai a curva de cada substancia e le as temperaturas das mesetas na gráfica ou no termómetro.
+**Observa.** Cambia de substancia co carril «Substancia», fai a curva de cada unha e le as temperaturas das mesetas na gráfica ou no termómetro. Anota os teus datos antes de ler o texto que hai baixo «Substancia».
 
 | Substancia | Temperatura de fusión (°C) | Temperatura de ebulición (°C) | A 20 °C, en que estado está? |
 | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 ## Actividade 6. Reto: o xeo seco
 
-**Prepara a simulación:** substancia **xeo seco (CO₂)**, placa a +100 % e velocidade ×2. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100&velocidad=2)
+**Prepara a simulación:** substancia **Xeo seco (CO₂)** e placa a +100 %. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100)
 
 **Predí.** O xeo seco é CO₂ sólido. Ao quentalo, converterase en líquido coma o xeo de auga?
 
@@ -174,7 +174,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Preme «Reiniciar» e mira o recipiente, a gráfica e a franxa de arriba.
+**Observa.** Preme «Reiniciar» e mira o recipiente, a gráfica e o rótulo do panel da dereita.
 
 | Cantas mesetas ten a gráfica? | A que temperatura? | Como se chama o cambio? | Aparece líquido? |
 | --- | --- | --- | --- |
@@ -215,9 +215,9 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 
 **Prepara a simulación:** modo **Presión e temperatura**, auga, a 1 atm e 20 °C. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/cambios-estado/?modo=fases&sustancia=agua&temperatura=20&presion=1)
 
-1. Preme o exemplo «Cume do Everest» (0,33 atm) e sobe a temperatura co control desprazable. A que temperatura ferve a auga alí? Por que custa cocer pasta no alto dunha montaña?
-2. Preme «Ola a presión» (2 atm). A que temperatura ferve? Por que a comida se cociña antes nunha ola a presión?
-3. Volve a 1 atm e 20 °C e baixa só a presión. A que presión ferve a auga a 20 °C sen quentala?
+1. Preme o exemplo «Everest» (0,33 atm) e sobe a temperatura co deslizador «Temperatura». A que temperatura ferve a auga alí? Por que custa cocer pasta no alto dunha montaña?
+2. Preme o exemplo «Ola a presión» (2 atm). A que temperatura ferve? Por que a comida se cociña antes nunha ola a presión?
+3. Volve a 1 atm e 20 °C (exemplo «Nivel do mar») e baixa só a presión co deslizador «Presión». A que presión ferve a auga a 20 °C sen quentala?
 
 | As miñas respostas |
 | --- |

@@ -16,9 +16,11 @@ Amb la simulació del principi d’Arquimedes descobriràs quines forces actuen 
 
 Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre per què és la millor manera d’aprendre.
 
-Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/arquimedes** i posa-hi el que diu «Prepara la simulació».
+Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/arquimedes** i posa-hi el que diu «Prepara la simulació». Les masses, els volums i la densitat del líquid es canvien amb els lliscadors.
 
-**Dades.** La simulació fa servir g = 9,8 N/kg. El volum va en litres (L), la massa en quilograms (kg), la densitat en kg/L i les forces en newtons (N). L’empenta es calcula amb **E = V<sub>submergit</sub> · ρ<sub>líquid</sub> · g** i el pes amb **P = m · g**.
+**Dades.** La simulació fa servir g = 9,8 N/kg. El volum va en litres (L), la massa en quilograms (kg), la densitat en kg/L i les forces en newtons (N). L’empenta es calcula amb **E = V<sub>submergit</sub> · ρ<sub>líquid</sub> · g** i el pes amb **P = m · g**. Amb l’interruptor «Forces» encès, el tauler de la dreta dona el pes i l’empenta en newtons. La caiguda va a càmera lenta: **després de cada canvi, espera que el bloc s’aturi** (el rètol passa a «SURA», «AL FONS» o «NI SURA NI S'ENFONSA»). Si te’l perds, prem «Deixa-la caure de nou».
+
+La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -34,7 +36,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 1. Per què sura el bloc?
 
-**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, densitat del líquid 1,000 kg/L i **Diagrama de cos lliure** activat. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, densitat del líquid 1,00 kg/L i l’interruptor **Forces** encès. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Prediu.** El bloc sura quiet. Quina força és més gran, el seu pes o l’empenta de l’aigua? O són iguals?
 
@@ -42,9 +44,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Espera que el bloc s’aturi i anota les dades.
+**Observa.** Espera que el bloc s’aturi i anota les dades del tauler de la dreta. Els litres desplaçats són al text del tauler i al paper.
 
-| Pes P (N) | Empenta E (N) | Volum submergit (L) | Rètol del diagrama |
+| Pes P (N) | Empenta E (N) | Líquid desplaçat (L) | Rètol del tauler |
 | --- | --- | --- | --- |
 |  |  |  |  |
 
@@ -62,7 +64,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 2. Cada vegada més massa
 
-**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, aigua (1,000 kg/L) i diagrama activat. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulació:** mode **Valors lliures**, massa 50 kg, volum 100 L, aigua (1,00 kg/L) i l’interruptor **Forces** encès. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=50&volumen=100&densidad=1&fuerzas=1)
 
 **Prediu.** Si puges la massa sense canviar la mida del bloc, s’enfonsarà més? Arribarà un moment en què se’n vagi al fons? Amb quina massa?
 
@@ -70,9 +72,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Mou la massa als valors de la taula i espera que el bloc s’aturi cada vegada.
+**Observa.** Mou el lliscador «Massa del bloc» als valors de la taula i espera que el bloc s’aturi cada vegada. La densitat del bloc es llegeix a la bombolla de la regla de densitats de sota.
 
-| Massa (kg) | Densitat del bloc (kg/L) | Volum submergit (L) | Empenta E (N) | Sura o s’enfonsa? |
+| Massa (kg) | Densitat del bloc (kg/L) | Líquid desplaçat (L) | Empenta E (N) | Rètol del tauler |
 | --- | --- | --- | --- | --- |
 | 50 |  |  |  |  |
 | 80 |  |  |  |  |
@@ -82,7 +84,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 **Explica.**
 
 1. Mentre el bloc sura, quina relació hi ha entre la seva densitat i la fracció que queda submergida?
-2. Amb 150 kg, per què l’empenta no pot créixer més? Quina força apareix al diagrama quan el bloc toca el fons i quant val?
+2. Amb 150 kg, per què l’empenta no pot créixer més? Quina força apareix al tauler quan el bloc toca el fons i quant val?
 
 | Les meves respostes |
 | --- |
@@ -91,7 +93,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Més endins, més empenta?
 
-**Prepara la simulació:** mode **Valors lliures**, massa 150 kg, volum 100 L i aigua. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulació:** mode **Valors lliures**, massa 150 kg, volum 100 L, aigua i el paper a la pestanya **D'on surt l'empenta?** [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1&presion=1)
 
 **Prediu.** El bloc s’enfonsa. Mentre baixa, l’empenta augmentarà, disminuirà o es quedarà igual?
 
@@ -99,21 +101,31 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Torna a carregar la pàgina per veure’l caure una altra vegada. Fixa’t en la targeta «Empenta (E)» mentre el bloc baixa ja totalment cobert per l’aigua.
+**Observa.** Prem «Deixa-la caure de nou». Fixa’t en «Empenta» del tauler mentre el bloc baixa ja totalment cobert per l’aigua. Quan sigui al fons, llegeix al paper les forces del líquid sobre la cara de dalt i la de baix.
 
-| Empenta mentre baixa cobert (N) | Empenta al fons (N) |
+| Empenta mentre baixa cobert (N) | Empenta al fons (N) | Cara de dalt (N) | Cara de baix (N) |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+Ara agafa el bloc amb el ratolí o el dit i puja’l i baixa’l a poc a poc **sense treure’l de l’aigua**. Mira «Empenta» i «Mà» al tauler.
+
+| Empenta amb el bloc subjectat (N) | Força de la mà (N) |
 | --- | --- |
 |  |  |
 
-**Explica.** De què depèn l’empenta: de la profunditat o del volum submergit? Per què?
+**Explica.**
 
-| La meva explicació |
+1. Calcula «cara de baix» − «cara de dalt». Amb quin altre valor coincideix?
+2. De què depèn l’empenta: de la profunditat o del volum submergit? Per què?
+
+| Les meves respostes |
 | --- |
+|  |
 |  |
 
 ## Activitat 4. Canvia el líquid
 
-**Prepara la simulació:** mode **Valors lliures**, massa 150 kg, volum 100 L i aigua. El bloc és al fons. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
+**Prepara la simulació:** mode **Valors lliures**, massa 150 kg, volum 100 L i aigua. Espera que el bloc arribi al fons. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=1)
 
 **Prediu.** Sense tocar el bloc, què hauria de passar amb el líquid perquè el bloc surés?
 
@@ -121,9 +133,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Puja la densitat del líquid als valors de la taula.
+**Observa.** Mou el lliscador «Densitat del líquid» als valors de la taula i espera que el bloc s’aturi cada vegada.
 
-| Densitat del líquid (kg/L) | Sura o s’enfonsa? | Volum submergit (L) | Empenta E (N) |
+| Densitat del líquid (kg/L) | Rètol del tauler | Líquid desplaçat (L) | Empenta E (N) |
 | --- | --- | --- | --- |
 | 1,00 |  |  |  |
 | 1,50 |  |  |  |
@@ -138,13 +150,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Blocs de la mateixa mida
 
-**Prepara la simulació:** mode **Materials reals**, líquid **aigua dolça**. Tots els blocs fan 100 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
+**Prepara la simulació:** mode **Materials reals**, líquid **Aigua dolça**. Tots els blocs fan 100 L. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=materiales&material=madera&liquido=aguadulce&fuerzas=1)
 
 **Prediu.** Abans de triar cada material, escriu si creus que surarà o s’enfonsarà en aigua dolça.
 
-**Observa.** Tria cada material i anota les dades quan el bloc s’aturi.
+**Observa.** Tria cada material a la fila de botons de dalt i anota les dades del tauler quan el bloc s’aturi.
 
-| Material | La meva predicció | Densitat (kg/L) | Pes P (N) | Empenta E (N) | Què passa? |
+| Material | La meva predicció | Densitat (kg/L) | Pes P (N) | Empenta E (N) | Rètol del tauler |
 | --- | --- | --- | --- | --- | --- |
 | Suro |  |  |  |  |  |
 | Fusta |  |  |  |  |  |
@@ -164,7 +176,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 6. Repte: icebergs, plàstic i ferro
 
-**Prepara la simulació:** mode **Materials reals**, bloc de **gel** en **aigua dolça**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
+**Prepara la simulació:** mode **Materials reals**, bloc de **Gel** en **Aigua dolça**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=materiales&material=hielo&liquido=aguadulce&fuerzas=1)
 
 **Prediu.** Traurà el cap més part de l’iceberg en aigua dolça o en aigua de mar? Surarà un bloc de ferro en algun líquid?
 
@@ -172,12 +184,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Prova les combinacions de la taula.
+**Observa.** Prova les combinacions de la taula amb els botons «Líquid del dipòsit» i la fila de blocs. El tauler arrodoneix els litres a unitats. Si vols, obre «★ Reptes»: et demanen fer surar ferro i trobar un líquid on el gel s’enfonsi.
 
-| Bloc | Líquid | Sura o s’enfonsa? | Volum submergit (L) |
+| Bloc | Líquid | Sura o s’enfonsa? | Líquid desplaçat (L) |
 | --- | --- | --- | --- |
 | Gel | Aigua dolça |  |  |
 | Gel | Aigua de mar |  |  |
+| Gel | Gasolina |  |  |
 | Plàstic | Aigua dolça |  |  |
 | Plàstic | Oli |  |  |
 | Ferro | Aigua dolça |  |  |
@@ -216,8 +229,8 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 ## Per ampliar (1r de Batxillerat)
 
-1. Amb 150 kg i 100 L en aigua, dibuixa el diagrama de cos lliure del bloc al fons i calcula la normal abans de mirar la simulació. Comprova el teu resultat.
-2. Busca la massa mínima amb què un bloc de 120 L s’enfonsa en aigua de mar (1,025 kg/L). Comprova-ho a la simulació amb valors lliures.
+1. Amb 150 kg i 100 L en aigua, dibuixa el diagrama de cos lliure del bloc al fons i calcula la normal abans de mirar el tauler. Després encén «Forces» i comprova el teu resultat. [Obre la simulació amb «Forces» apagat](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=150&volumen=100&densidad=1&fuerzas=0)
+2. Busca la massa mínima amb què un bloc de 120 L s’enfonsa en aigua de mar. La simulació només admet dos decimals: fes servir 1,03 kg/L. Comprova el resultat a la simulació. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/arquimedes/?modo=libre&masa=120&volumen=120&densidad=1.03&fuerzas=1)
 
 | Les meves respostes |
 | --- |

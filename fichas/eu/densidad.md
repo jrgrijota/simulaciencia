@@ -16,9 +16,9 @@ Dentsitatearen simulazioarekin ikusiko duzu zergatik izan dezaketen tamaina bere
 
 Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertzea da ikasteko modurik onena.
 
-Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/densidad** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena.
+Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/densidad** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena. Sakatu «Bota uretara» (edo S tekla) lagina ontzira botatzeko, eta «?» botoia dentsitatea zer den irakurtzeko.
 
-**Unitateak.** Bolumena litrotan (L) adierazten da, masa kilogramotan (kg) eta dentsitatea kilogramo litroko (kg/L). Litro bat urak 1 kg-ko masa du.
+**Unitateak.** Bolumena litrotan (L) adierazten da, masa kilogramotan (kg) eta dentsitatea kilogramo litroko (kg/L). Litro bat urak 1 kg-ko masa du. Simulazioa klaseko ikasgela birtualean ere txerta daiteke (Moodle, Google Sites…).
 
 ## Hasi aurretik
 
@@ -34,7 +34,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Ez dakizu? Ez da ezer gert
 
 ## 1. jarduera. Tamaina bereko bi bloke
 
-**Prestatu simulazioa:** **Alderatu** modua, **Bolumen bera**, A objektua **egurrezkoa**, B objektua **burdinazkoa** eta 1 L. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
+**Prestatu simulazioa:** **Alderatu** modua, **Bolumen bera**, A lagina **Egurra**, B lagina **Burdina** eta 1 L. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=comparar&comparar=volumen&a=madera&b=hierro&valor=1)
 
 **Iragarri.** Bi blokeek leku bera hartzen dute: 1 L. Balantza batean jartzen badituzu, zein aldetara makurtuko da? Zergatik uste duzu hori?
 
@@ -42,7 +42,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Ez dakizu? Ez da ezer gert
 | --- |
 |  |
 
-**Behatu.** Idatzi bloke bakoitzaren masa. Ondoren, aldatu B objektuaren materiala taulakoengatik, bolumena ukitu gabe.
+**Behatu.** Idatzi bloke bakoitzaren masa («Tresnek neurtzen dutena» atalean dago). Ondoren, aldatu B-ren materiala bere zabalgarrian taulakoengatik, bolumena ukitu gabe.
 
 | Materiala | Bolumena (L) | Masa (kg) |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Ez dakizu? Ez da ezer gert
 | --- |
 |  |
 
-**Behatu.** Mugitu «Laginaren bolumena» graduatzailea eta idatzi bolumen bakoitzeko masa. Kalkulatu zuk azken zutabea: zatitu masa bolumenaren artean.
+**Behatu.** Mugitu «Bolumena» graduatzailea eta idatzi bolumen bakoitzeko masa. Kalkulatu zuk azken zutabea: zatitu masa bolumenaren artean, eta gero alderatu panelak idazten duen dentsitatearekin.
 
 | V bolumena (L) | m masa (kg) | m / V (kg/L) |
 | --- | --- | --- |
@@ -98,7 +98,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 
 **Iragarri.** Simulazioan material bakoitza aukeratu aurretik, idatzi uretan flotatuko duela ala hondoratuko dela uste duzun.
 
-**Behatu.** Aukeratu material bakoitza zabalgarrian. Idatzi haren dentsitatea eta simulazioak formularen azpian esaten duena.
+**Behatu.** Aukeratu material bakoitza «Materiala» errenkadan eta sakatu «Bota uretara». Idatzi haren dentsitatea eta panelaren etiketak esaten duena («FLOTATZEN DU» edo «HONDORATZEN DA»). Begiratu ere materiala non geratzen den beheko erregelan.
 
 | Materiala | Nire iragarpena (flotatzen du / hondoratzen da) | Dentsitatea (kg/L) | Zer gertatzen da uretan? |
 | --- | --- | --- | --- |
@@ -112,7 +112,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 **Azaldu.**
 
 1. Zer dute komunean flotatzen duten materialek? Eta hondoratzen direnek?
-2. Zer zenbakik bereizten ditu flotatzen dutenak hondoratzen direnetatik? Zergatik uste duzu dela hain zuzen zenbaki hori? Pista: aukeratu ura zabalgarrian.
+2. Zer zenbakik bereizten ditu flotatzen dutenak hondoratzen direnetatik? Zergatik uste duzu dela hain zuzen zenbaki hori? Pista: begiratu beheko erregelako lerro urdinari eta «ura» etiketari.
 
 | Nire erantzunak |
 | --- |
@@ -121,7 +121,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 
 ## 4. jarduera. Kilo bat kortxo eta kilo bat berun
 
-**Prestatu simulazioa:** **Alderatu** modua, **Masa bera**, A objektua **kortxozkoa**, B objektua **berunezkoa** eta 1 kg. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
+**Prestatu simulazioa:** **Alderatu** modua, **Masa bera**, A lagina **Kortxoa**, B lagina **Beruna** eta 1 kg. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=comparar&comparar=masa&a=corcho&b=plomo&valor=1)
 
 **Iragarri.** 1 kg kortxo eta 1 kg berun dituzu. Nora makurtuko da balantza? Bietako zeinek hartuko du leku gehiago?
 
@@ -129,7 +129,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 | --- |
 |  |
 
-**Behatu.** Idatzi bloke bakoitzaren bolumena.
+**Behatu.** Idatzi bloke bakoitzaren bolumena («Tresnek neurtzen dutena» atalean dago). Sakatu «Bota uretara» bakoitzak zer egiten duen ikusteko.
 
 | Materiala | Masa (kg) | Bolumena (L) |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 
 ## 5. jarduera. Izotza eta ura
 
-**Prestatu simulazioa:** **Alderatu** modua, **Bolumen bera**, A objektua **izotza**, B objektua **ura** eta 1 L. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
+**Prestatu simulazioa:** **Alderatu** modua, **Bolumen bera**, A lagina **Izotza**, B lagina **Ura** eta 1 L. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=comparar&comparar=volumen&a=hielo&b=agua&valor=1)
 
 **Iragarri.** Zerk du masa handiagoa, 1 L izotzek ala 1 L ur likidok? Ala masa bera dute?
 
@@ -173,7 +173,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 
 ## 6. jarduera. Erronka: flotatzen duen 15 kg-ko objektu bat
 
-**Prestatu simulazioa:** **Objektu bat** modua, **Pertsonalizatua** materiala, 15 kg-ko masa eta 10 L-ko bolumena. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
+**Prestatu simulazioa:** **Objektu bat** modua, **Pertsonalizatua** materiala, «Masa» 15 kg eta «Bolumena» 10 L. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/densidad/?modo=objeto&material=personalizado&masa=15&volumen=10)
 
 **Iragarri.** Objektu honek 15 kg-ko masa du eta 10 L hartzen ditu. Uretan flotatuko du? Kalkulatu haren dentsitatea begiratu aurretik.
 
@@ -181,7 +181,7 @@ Azken zutabean kalkulatu duzuna **dentsitatea** da (ρ, «ro» letra grekoa):
 | --- |
 |  |
 
-**Behatu.** Egiaztatu zure kalkulua simulazioan. Ondoren, masa aldatu gabe, mugitu bolumenaren graduatzailea objektuak flotatu arte.
+**Behatu.** Egiaztatu zure kalkulua simulazioan. Ondoren, masa aldatu gabe, mugitu «Bolumena» graduatzailea etiketak «FLOTATZEN DU» esan arte.
 
 | Zein da flotatzeko bolumenik txikiena? | Zer dentsitate du orduan? |
 | --- | --- |

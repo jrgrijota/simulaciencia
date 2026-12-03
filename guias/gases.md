@@ -12,7 +12,8 @@ La simulación de gases muestra un globo de goma y un cilindro con émbolo y, a 
 | Duración orientativa | 15–20 minutos de explicación con la simulación proyectada |
 | Material | Proyector o pizarra digital; funciona en navegador, también en móvil y tableta, sin instalar nada |
 | Conocimientos previos | Idea de molécula, temperatura en K y °C, volumen en litros; en 4.º ESO, presión como fuerza por unidad de superficie |
-| Accesibilidad | Cuatro temas en «⚙» (SimulaCiencia, Oscuro, Claro y Alto contraste), pantalla completa, teclado (barra espaciadora para pausar, R para reiniciar) y mensajes que leen los lectores de pantalla |
+| Accesibilidad | Cuatro temas en «⚙» (SimulaCiencia, Oscuro, Claro y Alto contraste), letra grande para leerla desde el fondo del aula, gráfica ampliable, pantalla completa, teclado (barra espaciadora para pausar, R para reiniciar, Esc para cerrar la gráfica ampliada) y mensajes que leen los lectores de pantalla |
+| Aula virtual | Insértala en tu aula virtual: [pasos para Moodle, Google Sites, Teams y más](https://simulaciencia.es/insertar-en-tu-aula/) |
 
 ## Cómo funciona la simulación
 
@@ -29,9 +30,20 @@ Cuatro elementos sostienen la explicación:
 - **El modelo de moléculas.** Es un corte de todo el gas, ampliado. En el globo se ve también el aire de fuera, en gris: son moléculas de verdad a 273 K que chocan con la goma y la empujan hacia dentro. Cada choque contra la pared deja una marca corta.
 - **El panel de la derecha.** Un rótulo dice qué está pasando («EQUILIBRIO», «SE INFLA», «SE DESINFLA», «LA GOMA TIRA», «AL LÍMITE», «VACÍO», «CERO ABSOLUTO», «MUY FRÍO», «SUBE LA PRESIÓN»…) y debajo lo explica en una o dos frases. «Lo que miden los aparatos» da presión, volumen, temperatura y moléculas; junto a cada valor aparece «· 2», «/ 2» o «igual» al compararlo con la situación anterior. Al final, los choques contra la pared cada segundo y V / T (globo) o P · V y P / T (rígido).
 - **La gráfica.** Un carril elige P–V, V–T o P–T. La plumilla marca un punto cuando el gas se ha estabilizado: espera 5 s (rígido) o 7 s (globo) tras cada cambio y apunta la media de los 3 s siguientes. Guarda los 35 últimos puntos.
+- **La gráfica ampliada.** El botón «⤢» de la esquina de la tira de papel (en el lector de pantalla, «Ampliar la gráfica») la agranda sobre el modelo y el panel, para proyectarla grande; los mandos de la izquierda siguen a mano. La gráfica ampliada lleva una cuadrícula más fina y, junto al último punto, dos etiquetas con el valor exacto de cada eje (por ejemplo «P = 0,98 atm» y «V = 1,20 L»). Se vuelve a la escena con «✕» o con la tecla Esc, y también al cambiar de recipiente. En el móvil la gráfica gana altura en su sitio y el mismo botón pasa a «✕».
 - **El momento clave.** Si, con lo demás igual, se lleva un mando al doble o a la mitad y el gas cumple la ley, aparece un sello («LEY DE BOYLE», «LEY DE CHARLES», «LEY DE GAY-LUSSAC», «LEY DE AVOGADRO») y el panel explica la ley con el modelo. A 0 K aparece «CERO ABSOLUTO».
 
-Tiene además un panel de ayuda («?») con las ideas clave y las cuatro leyes, y unos retos opcionales («★ Retos») con un álbum de cinco sellos. Lo conseguido se guarda solo en ese navegador.
+Tiene además un panel de ayuda («?») con las ideas clave y las cuatro leyes, y unos retos opcionales («★ Retos») con un álbum de cinco sellos. Lo conseguido se guarda solo en ese navegador, y «↺ Borrar lo conseguido» lo vacía.
+
+| Reto | Sello | Cómo se consigue |
+| --- | --- | --- |
+| «Reduce el volumen a la mitad sin cambiar la temperatura. ¿Y la presión?» | Ley de Boyle | Recipiente rígido: «Volumen» a la mitad con la temperatura fija |
+| «Haz que el globo doble su volumen sin meterle moléculas (pista: enfría mucho el gas y luego caliéntalo)» | Ley de Charles | Globo: duplicar la temperatura en kelvin |
+| «Duplica la presión del recipiente rígido sin mover el émbolo ni meter gas (pista: enfría mucho el gas y luego caliéntalo)» | Ley de Gay-Lussac | Recipiente rígido: duplicar la temperatura en kelvin |
+| «Duplica el volumen del globo sin cambiar la temperatura» | Ley de Avogadro | Globo: duplicar el número de moléculas |
+| «Lleva el gas a 0 K: ¿qué queda de la presión?» | Cero absoluto | Bajar la temperatura a 0 K con el mando. Un enlace con ?temperatura=0 no lo da por conseguido |
+
+El panel de retos se abre con «★ Retos» o con ?retos=1 en la dirección. Cada ley se gana al comprobarla de verdad: hay que esperar a que el gas se asiente tras el cambio.
 
 ### El globo, de principio a fin
 
@@ -144,7 +156,7 @@ La simulación ataca sobre todo la idea de un gas continuo y estático, la confu
 La simulación prioriza la relación entre choques y presión, y para ello simplifica la geometría, las unidades y el cálculo. Conviene conocer estas licencias para no reforzar ideas incorrectas sin querer.
 
 1. **El gas es bidimensional.** Las moléculas se mueven en un plano y el «volumen» es el área del dibujo, convertida a litros en proporción directa. La «presión» es fuerza por unidad de longitud de la pared. Aun así, P · V, V / T y P / T se comportan como en un gas real.
-2. **La presión es una media.** Se suman los choques contra la pared durante los últimos 3 s. Tras un cambio hay que esperar unos segundos a que se asiente; la gráfica ya lo hace sola.
+2. **La presión es una media.** Se suman los choques contra la pared durante los últimos 3 s. Tras un cambio hay que esperar unos segundos a que se asiente; la gráfica ya lo hace sola. Si la pestaña del navegador queda oculta, la simulación se detiene y sigue al volver.
 3. **Pocas moléculas, mucho temblor.** Con 50 moléculas el globo oscila alrededor de un ±15 %. Por eso «SE INFLA» y «SE DESINFLA» solo salen después de mover un mando, y los sellos de las leyes se comprueban con una media más larga.
 4. **El aire de fuera es real, pero de pocas moléculas.** A su alrededor, el borde del visor hace de resto de la atmósfera: entran o salen moléculas para que fuera haya siempre 1 atm y 273 K. El aire no se calienta al calentar el gas del globo.
 5. **La goma solo tira al final.** Hasta unos 5,5 L la goma no hace fuerza y dentro hay 1 atm; un globo real ya tira algo desde el principio. A partir de ahí tira cada vez más y revienta con 3 atm durante 4 s.
@@ -179,4 +191,4 @@ La tabla de «Antes de empezar» recoge seis ideas previas sobre los gases. Conv
 | Actividad 7 | Hasta unas 250 moléculas, 1 atm. Con 300, unos 1,3 atm; con 500, unos 2,1 atm. Las flechas apuntan hacia dentro: la goma estirada tira hacia el centro y, junto con el aire de fuera, sostiene más presión dentro |
 | Actividad 8 | A 400 K, «AL LÍMITE» (unas 2,9 atm). Por encima de unos 450 K el globo explota. Al calentar, las moléculas chocan más fuerte; la goma ya no puede estirarse lo bastante y la presión sube hasta romperla (ley de Gay-Lussac en un globo casi rígido) |
 | Aplica lo aprendido | 1) Boyle: P₂ = 1 atm · 4 L / 1 L = 4 atm. 2) Gay-Lussac: P₂ = 1 atm · 450 K / 300 K = 1,5 atm. 3) Charles: V₂ = 2 L · 360 K / 300 K = 2,4 L. 4) El rozamiento calienta el aire de las ruedas; sus moléculas se mueven más deprisa y chocan más y más fuerte contra las paredes, que apenas cambian de volumen |
-| Para ampliar | 1) Una hipérbola: P baja al aumentar V. 2) P · V / T sale aproximadamente igual, con unas centésimas de diferencia |
+| Para ampliar | 1) Una hipérbola: P baja al aumentar V. 2) P · V / T sale aproximadamente igual, con unas centésimas de diferencia. 3) Boyle: se mantiene T y se cambia V (a la mitad, la presión se duplica). Charles: se mantienen N y la presión (1 atm) y se duplica T, con lo que V se duplica. Gay-Lussac: se mantienen N y V y se duplica T, con lo que P se duplica. Avogadro: se mantienen T y la presión y se duplica N, con lo que V se duplica. Cero absoluto: se baja T a 0 K y P pasa a 0 atm |

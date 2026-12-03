@@ -295,18 +295,6 @@ export function renderCatalog(root) {
               ${courses.map((c) => courseCard(c, lang, c.id.endsWith('ESO') ? 'lg:col-span-2' : 'lg:col-span-3')).join('')}
             </div>
           </section>
-          ${lang === 'es' ? `<section class="pt-12" aria-labelledby="recursos-titulo">
-            <a href="${pagePath('recursos', lang)}" data-route class="group flex flex-col gap-5 rounded-2xl border border-[#e2e8f0] bg-white p-5 shadow-sm transition hover:border-[#7dd3fc] hover:shadow-md md:flex-row md:items-center md:p-6">
-              <div class="md:w-80 md:shrink-0">
-                <h2 id="recursos-titulo" class="text-xl font-bold text-[#0f172a] group-hover:text-[#0369a1]">Recursos recomendados</h2>
-                <p class="mt-1 leading-relaxed text-[#334155]">Webs, canales y pódcast que recomiendo para preparar las clases de Física y Química.</p>
-              </div>
-              <ul class="flex flex-1 flex-wrap items-center justify-center gap-x-6 gap-y-4 md:flex-nowrap md:justify-center" aria-hidden="true">
-                ${['phet.webp', 'educaplus.webp', 'quimitube.webp', 'fisiquimicamente.webp', 'procomun.webp'].map((f) => `<li><img src="/recursos/${f}" alt="" loading="lazy" class="h-8 max-w-24 object-contain lg:h-9 lg:max-w-28"></li>`).join('')}
-              </ul>
-              <span class="inline-flex items-center gap-1.5 self-start font-bold text-[#0369a1] md:self-center">Ver recursos<i data-lucide="arrow-right" class="h-4 w-4"></i></span>
-            </a>
-          </section>` : ''}
         </div>
 
         <section id="all" class="hidden pt-8" aria-labelledby="todas-titulo">

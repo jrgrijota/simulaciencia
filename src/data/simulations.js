@@ -21,7 +21,7 @@ export const simulations = [
     id: 'sim-arquimedes',
     title: 'Principio de Arquímedes',
     description:
-      'Flotabilidad y empuje: con valores libres o con materiales y líquidos reales, observa cuándo un cuerpo flota, se hunde o queda en equilibrio, y sus fuerzas.',
+      "Suelta un bloque en un depósito: mira cuánto líquido aparta, de dónde sale el empuje y por qué flota o se hunde, con valores libres o con materiales y líquidos reales.",
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-arquimedes/',
     responsive: true,
@@ -30,22 +30,22 @@ export const simulations = [
     en: {
       title: "Archimedes' Principle",
       description:
-        'Buoyancy and upthrust: with free values or real materials and liquids, see when an object floats, sinks or stays in equilibrium, and the forces on it.',
+      "Drop a block into a tank: see how much liquid it displaces, where upthrust comes from and why it floats or sinks, with free values or real materials and liquids.",
     },
     ca: {
       title: "Principi d'Arquimedes",
       description:
-        "Flotabilitat i empenyiment: amb valors lliures o materials i líquids reals, observa quan un cos sura, s'enfonsa o queda en equilibri, i les seves forces.",
+      "Deixa caure un bloc en un dipòsit: mira quant líquid desplaça, d'on surt l'empenta i per què sura o s'enfonsa, amb valors lliures o amb materials i líquids reals.",
     },
     eu: {
       title: 'Arkimedesen printzipioa',
       description:
-        'Flotagarritasuna eta bultzada: balio libreekin edo benetako material eta likidoekin, ikusi noiz flotatzen, hondoratzen edo orekan geratzen den gorputz bat.',
+      "Bota bloke bat depositu batera: ikusi zenbat likido desplazatzen duen, nondik datorren bultzada eta zergatik flotatzen edo hondoratzen den, balio libreekin edo benetako material eta likidoekin.",
     },
     gl: {
       title: 'Principio de Arquímedes',
       description:
-        'Flotabilidade e empuxe: con valores libres ou con materiais e líquidos reais, observa cando un corpo flota, se afunde ou queda en equilibrio, e as súas forzas.',
+      "Solta un bloque nun depósito: mira canto líquido despraza, de onde sae o empuxe e por que flota ou se afunde, con valores libres ou con materiais e líquidos reais.",
     },
   },
   {
@@ -83,7 +83,7 @@ export const simulations = [
     id: 'sim-espectros',
     title: 'Espectros Atómicos',
     description:
-      'Visualización e interacción con los espectros de emisión y absorción de diferentes elementos químicos y sus transiciones electrónicas.',
+      "Una lámpara, un cañón de electrones y un tubo de gas con prisma y espectroscopio: descubre cómo el átomo de Bohr absorbe y emite solo unos colores, la huella de cada elemento.",
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-espectros/',
     responsive: true,
@@ -92,29 +92,29 @@ export const simulations = [
     en: {
       title: 'Atomic Spectra',
       description:
-        'Explore the emission and absorption spectra of different chemical elements and the electron transitions behind them.',
+      "A lamp, an electron gun and a gas tube with a prism and spectroscope: see how Bohr's atom absorbs and emits only certain colours, the fingerprint of each element.",
     },
     ca: {
       title: 'Espectres Atòmics',
       description:
-        "Visualització i interacció amb els espectres d'emissió i d'absorció de diferents elements químics i les seves transicions electròniques.",
+      "Una làmpada, un canó d’electrons i un tub de gas amb prisma i espectroscopi: descobreix com l’àtom de Bohr absorbeix i emet només uns colors, l’empremta de cada element.",
     },
     eu: {
       title: 'Espektro atomikoak',
       description:
-        'Elementu kimiko desberdinen igorpen- eta xurgapen-espektroak eta haien trantsizio elektronikoak ikusi eta haiekin jardun.',
+      "Lanpara bat, elektroi-kanoi bat eta gas-hodi bat, prismarekin eta espektroskopioarekin: ikusi nola xurgatzen eta igortzen dituen Bohrren atomoak kolore jakin batzuk bakarrik, elementu bakoitzaren hatz-marka.",
     },
     gl: {
       title: 'Espectros atómicos',
       description:
-        'Visualización e interacción cos espectros de emisión e absorción de diferentes elementos químicos e as súas transicións electrónicas.',
+      "Unha lámpada, un canón de electróns e un tubo de gas con prisma e espectroscopio: descubre como o átomo de Bohr absorbe e emite só unhas cores, a pegada de cada elemento.",
     },
   },
   {
     id: 'sim-gases',
     title: 'Cinética de Gases',
     description:
-      'Modelo de partículas que relaciona presión, temperatura y volumen según la teoría cinético-molecular: comprueba las leyes de Boyle y de Gay-Lussac.',
+      "Mira por dentro un globo y un cilindro con émbolo: las moléculas chocan contra las paredes y esos choques son la presión. Comprueba las leyes de Boyle, Charles, Gay-Lussac y Avogadro.",
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-gases/',
     responsive: true,
@@ -123,29 +123,29 @@ export const simulations = [
     en: {
       title: 'Kinetic Theory of Gases',
       description:
-        "A particle model linking pressure, temperature and volume through kinetic molecular theory: test Boyle's law and Gay-Lussac's law.",
+      "Look inside a balloon and a cylinder with a piston: the molecules hit the walls and those collisions are the pressure. Test Boyle's, Charles's, Gay-Lussac's and Avogadro's laws.",
     },
     ca: {
       title: 'Cinètica dels Gasos',
       description:
-        'Model de partícules que relaciona pressió, temperatura i volum segons la teoria cineticomolecular: comprova les lleis de Boyle i de Gay-Lussac.',
+      "Mira per dins un globus i un cilindre amb èmbol: les molècules xoquen contra les parets i aquests xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
     },
     eu: {
       title: 'Gasen zinetika',
       description:
-        'Presioa, tenperatura eta bolumena teoria zinetiko-molekularraren arabera lotzen dituen partikula-eredua: egiaztatu Boyleren eta Gay-Lussacen legeak.',
+      "Begiratu puxika baten eta enbolodun zilindro baten barrura: molekulek hormen kontra egiten dute talka eta talka horiek dira presioa. Egiaztatu Boyle, Charles, Gay-Lussac eta Avogadroren legeak.",
     },
     gl: {
       title: 'Cinética dos gases',
       description:
-        'Modelo de partículas que relaciona presión, temperatura e volume segundo a teoría cinético-molecular: comproba as leis de Boyle e de Gay-Lussac.',
+      "Mira por dentro un globo e un cilindro con émbolo: as moléculas chocan contra as paredes e eses choques son a presión. Comproba as leis de Boyle, Charles, Gay-Lussac e Avogadro.",
     },
   },
   {
     id: 'sim-modelos',
     title: 'Modelos Atómicos',
     description:
-      'Experimento de dispersión de Rutherford frente al modelo de Thomson: cómo una observación obligó a reescribir el modelo del átomo.',
+      "Repite el experimento de Geiger y Marsden: lanza partículas α contra una lámina de metal y mira cómo sus destellos obligaron a pasar del modelo de Thomson al de Rutherford.",
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-modelos/',
     responsive: true,
@@ -154,29 +154,29 @@ export const simulations = [
     en: {
       title: 'Atomic Models',
       description:
-        "Rutherford's scattering experiment versus Thomson's model: how one observation forced scientists to rewrite the model of the atom.",
+      "Repeat Geiger and Marsden's experiment: fire α particles at a metal foil and see how their flashes forced scientists to move from Thomson's model to Rutherford's.",
     },
     ca: {
       title: 'Models Atòmics',
       description:
-        "Experiment de dispersió de Rutherford davant del model de Thomson: com una observació va obligar a reescriure el model de l'àtom.",
+      "Repeteix l'experiment de Geiger i Marsden: llança partícules α contra una làmina de metall i mira com els seus espurneigs van obligar a passar del model de Thomson al de Rutherford.",
     },
     eu: {
       title: 'Eredu atomikoak',
       description:
-        'Rutherforden sakabanatze-esperimentua Thomsonen ereduaren aurrean: behaketa batek nola behartu zuen atomoaren eredua berridaztera.',
+      "Errepikatu Geigerren eta Marsdenen esperimentua: jaurti α partikulak metalezko xafla baten kontra eta ikusi nola behartu zuten haien distirek Thomsonen ereditik Rutherforden eredura igarotzera.",
     },
     gl: {
       title: 'Modelos atómicos',
       description:
-        'Experimento de dispersión de Rutherford fronte ao modelo de Thomson: como unha observación obrigou a reescribir o modelo do átomo.',
+      "Repite o experimento de Geiger e Marsden: lanza partículas α contra unha lámina de metal e mira como os seus chiscos obrigaron a pasar do modelo de Thomson ao de Rutherford.",
     },
   },
   {
     id: 'sim-velocidad-reaccion',
     title: 'Velocidad de Reacción',
     description:
-      'Cómo afectan temperatura, concentración y catalizador a la rapidez de una reacción, con un modo choque que muestra por qué hacen falta energía y orientación.',
+      "Cómo afectan temperatura, concentración, catalizador y forma de las moléculas a la rapidez de una reacción, con carreras de comparación y un modo choque que muestra por qué hacen falta energía y orientación.",
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-velocidad-reaccion/',
     responsive: true,
@@ -185,22 +185,22 @@ export const simulations = [
     en: {
       title: 'Reaction Rate',
       description:
-        'How temperature, concentration and catalysts change reaction rate, with a collision mode showing why particles need enough energy and the right orientation.',
+      "How temperature, concentration, catalysts and molecule shape change reaction rate, with comparison races and a collision mode showing why particles need enough energy and the right orientation.",
     },
     ca: {
       title: 'Velocitat de Reacció',
       description:
-        "Com afecten la temperatura, la concentració i el catalitzador a la rapidesa d'una reacció, amb un mode xoc que mostra per què calen energia i orientació.",
+      "Com afecten la temperatura, la concentració, el catalitzador i la forma de les molècules a la rapidesa d'una reacció, amb curses de comparació i un mode xoc que mostra per què calen energia i orientació.",
     },
     eu: {
       title: 'Erreakzio-abiadura',
       description:
-        'Tenperaturak, kontzentrazioak eta katalizatzaileak erreakzio-abiaduran duten eragina, eta talka-modua: zergatik behar diren energia eta orientazio egokia.',
+      "Tenperaturak, kontzentrazioak, katalizatzaileak eta molekulen formak erreakzio-abiaduran duten eragina, konparazio-lasterketekin eta talka-moduarekin: zergatik behar diren energia eta orientazio egokia.",
     },
     gl: {
       title: 'Velocidade de reacción',
       description:
-        'Como afectan a temperatura, a concentración e o catalizador á rapidez dunha reacción, cun modo choque que amosa por que fan falta enerxía e orientación.',
+      "Como afectan a temperatura, a concentración, o catalizador e a forma das moléculas á rapidez dunha reacción, con carreiras de comparación e un modo choque que amosa por que fan falta enerxía e orientación.",
     },
   },
   {
@@ -238,7 +238,7 @@ export const simulations = [
     id: 'sim-enlaces-quimicos',
     title: 'Enlaces Químicos',
     description:
-      'Enlace iónico, covalente y metálico: cómo los átomos ganan, comparten o deslocalizan electrones, con redes iónicas, cristales covalentes y metales maleables.',
+      "Enlace iónico, covalente y metálico: forma enlaces átomo a átomo, mira la red del cristal y pon a prueba la sustancia: conducir, empujar, deformar o calentar. Con retos y álbum de compuestos.",
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-enlaces-quimicos/',
     responsive: true,
@@ -247,29 +247,29 @@ export const simulations = [
     en: {
       title: 'Chemical Bonding',
       description:
-        'Ionic, covalent and metallic bonding: how atoms gain, share or delocalise electrons, with ionic lattices, covalent crystals and malleable metals.',
+      "Ionic, covalent and metallic bonding: build bonds atom by atom, look at the crystal lattice and test the substance by conducting, pushing, deforming or heating it. With challenges and a compound album.",
     },
     ca: {
       title: 'Enllaços Químics',
       description:
-        'Enllaç iònic, covalent i metàl·lic: com els àtoms guanyen, comparteixen o deslocalitzen electrons, amb xarxes iòniques, cristalls covalents i metalls.',
+      "Enllaç iònic, covalent i metàl·lic: forma enllaços àtom a àtom, mira la xarxa del cristall i posa a prova la substància: conduir, empènyer, deformar o escalfar. Amb reptes i àlbum de compostos.",
     },
     eu: {
       title: 'Lotura kimikoak',
       description:
-        'Lotura ionikoa, kobalentea eta metalikoa: atomoek elektroiak nola irabazten, partekatzen edo deslokalizatzen dituzten, sareekin, kristalekin eta metalekin.',
+      "Lotura ionikoa, kobalentea eta metalikoa: sortu loturak atomoz atomo, ikusi kristalaren sarea eta probatu substantzia: eroan, bultzatu, deformatu edo berotu. Erronkekin eta konposatuen albumarekin.",
     },
     gl: {
       title: 'Enlaces químicos',
       description:
-        'Enlace iónico, covalente e metálico: como os átomos gañan, comparten ou deslocalizan electróns, con redes iónicas, cristais covalentes e metais maleables.',
+      "Enlace iónico, covalente e metálico: forma enlaces átomo a átomo, mira a rede do cristal e pon a proba a substancia: conducir, empurrar, deformar ou quentar. Con retos e álbum de compostos.",
     },
   },
   {
     id: 'sim-orbitas',
     title: 'Órbitas y Gravitación',
     description:
-      'Mecánica orbital con la bala de cañón de Newton, el Sistema Solar, las leyes de Kepler y las estrellas binarias en una misma simulación.',
+      "Dispara la bala de Newton hasta ponerla en órbita y recorre las leyes de Kepler, el Sistema Solar y las estrellas dobles, con gráficas, ritmo de tiempo y retos.",
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-orbitas/',
     responsive: true,
@@ -278,22 +278,22 @@ export const simulations = [
     en: {
       title: 'Orbits and Gravitation',
       description:
-        "Orbital mechanics with Newton's cannonball, the Solar System, Kepler's laws and binary stars in a single simulation.",
+      "Fire Newton's cannonball until it orbits, then explore Kepler's laws, the Solar System and binary stars, with graphs, a time rate control and challenges.",
     },
     ca: {
       title: 'Òrbites i Gravitació',
       description:
-        'Mecànica orbital amb la bala de canó de Newton, el Sistema Solar, les lleis de Kepler i les estrelles binàries en una mateixa simulació.',
+      "Dispara la bala de Newton fins a posar-la en òrbita i recorre les lleis de Kepler, el Sistema Solar i les estrelles binàries, amb gràfiques, ritme de temps i reptes.",
     },
     eu: {
       title: 'Orbitak eta grabitazioa',
       description:
-        'Mekanika orbitala Newtonen kanoi-balarekin, Eguzki-sistemarekin, Keplerren legeekin eta izar bitarrekin, simulazio bakar batean.',
+      "Jaurti Newtonen bala orbitan jarri arte eta ibili Keplerren legeetatik, Eguzki Sistematik eta izar bitarretatik, grafikoekin, denbora-erritmoarekin eta erronkekin.",
     },
     gl: {
       title: 'Órbitas e gravitación',
       description:
-        'Mecánica orbital coa bala de canón de Newton, o Sistema Solar, as leis de Kepler e as estrelas binarias nunha mesma simulación.',
+      "Dispara a bala de Newton ata poñela en órbita e percorre as leis de Kepler, o Sistema Solar e as estrelas binarias, con gráficas, ritmo de tempo e retos.",
     },
   },
   {
@@ -393,7 +393,7 @@ export const simulations = [
     id: 'sim-circuitos',
     title: 'Circuitos Eléctricos',
     description:
-      'Pila, interruptor y bombillas o resistencias: mide tensión e intensidad, comprueba la ley de Ohm y compara los receptores en serie y en paralelo.',
+      "Fuente de alimentación, bombillas o resistencias, amperímetros y voltímetro: comprueba la ley de Ohm, compara serie y paralelo y mira cómo se mueven los electrones dentro del cable.",
     tags: ['Física', 'ESO'],
     url: 'https://jrgrijota.github.io/simulacion-circuitos/',
     responsive: true,
@@ -402,29 +402,29 @@ export const simulations = [
     en: {
       title: 'Electric Circuits',
       description:
-        "Battery, switch and bulbs or resistors: measure voltage and current, check Ohm's law and compare components in series and in parallel.",
+      "Power supply, bulbs or resistors, ammeters and a voltmeter: check Ohm's law, compare series and parallel and watch how the electrons move inside the wire.",
     },
     ca: {
       title: 'Circuits Elèctrics',
       description:
-        "Pila, interruptor i bombetes o resistències: mesura tensió i intensitat, comprova la llei d'Ohm i compara els receptors en sèrie i en paral·lel.",
+      "Font d'alimentació, bombetes o resistències, amperímetres i voltímetre: comprova la llei d'Ohm, compara sèrie i paral·lel i mira com es mouen els electrons dins del cable.",
     },
     eu: {
       title: 'Zirkuitu elektrikoak',
       description:
-        'Pila, etengailua eta bonbillak edo erresistentziak: neurtu tentsioa eta intentsitatea, egiaztatu Ohm-en legea eta konparatu hartzaileak seriean eta paraleloan.',
+      "Elikadura-iturria, bonbillak edo erresistentziak, amperemetroak eta voltmetroa: egiaztatu Ohm-en legea, konparatu seriea eta paraleloa eta ikusi nola mugitzen diren elektroiak kablearen barruan.",
     },
     gl: {
       title: 'Circuítos eléctricos',
       description:
-        'Pila, interruptor e lámpadas ou resistencias: mide tensión e intensidade, comproba a lei de Ohm e compara os receptores en serie e en paralelo.',
+      "Fonte de alimentación, lámpadas ou resistencias, amperímetros e voltímetro: comproba a lei de Ohm, compara serie e paralelo e mira como se moven os electróns dentro do cable.",
     },
   },
   {
     id: 'sim-ondas',
     title: 'Ondas',
     description:
-      'Cuerda y muelle: distingue ondas transversales y longitudinales, mide amplitud, longitud de onda y período, y comprueba que transporta energía, no materia.',
+      "Cuerda y muelle: distingue ondas transversales y longitudinales, mide amplitud, longitud de onda y período con regla y cronómetro, y comprueba que la onda transporta energía, no materia.",
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-ondas/',
     responsive: true,
@@ -433,22 +433,22 @@ export const simulations = [
     en: {
       title: 'Waves',
       description:
-        'String and spring: tell transverse from longitudinal waves, measure amplitude, wavelength and period, and check that a wave carries energy, not matter.',
+      "A string and a spring: tell transverse from longitudinal waves, measure amplitude, wavelength and period with the ruler and the stopwatch, and check that a wave carries energy, not matter.",
     },
     ca: {
       title: 'Ones',
       description:
-        "Corda i molla: distingeix ones transversals i longitudinals, mesura amplitud, longitud d'ona i període, i comprova que l'ona transporta energia, no matèria.",
+      "Corda i molla: distingeix ones transversals i longitudinals, mesura amplitud, longitud d'ona i període amb la regla i el cronòmetre, i comprova que l'ona transporta energia, no matèria.",
     },
     eu: {
       title: 'Uhinak',
       description:
-        'Soka eta malgukia: bereizi zeharkako eta luzetarako uhinak, neurtu anplitudea, uhin-luzera eta periodoa, eta egiaztatu uhinak energia daramala, ez materia.',
+      "Soka eta malgukia: bereizi zeharkako eta luzetarako uhinak, neurtu anplitudea, uhin-luzera eta periodoa erreglarekin eta kronometroarekin, eta egiaztatu uhinak energia daramala, ez materia.",
     },
     gl: {
       title: 'Ondas',
       description:
-        'Corda e resorte: distingue ondas transversais e lonxitudinais, mide amplitude, lonxitude de onda e período, e comproba que a onda leva enerxía, non materia.',
+      "Corda e resorte: distingue ondas transversais e lonxitudinais, mide amplitude, lonxitude de onda e período coa regra e o cronómetro, e comproba que a onda leva enerxía, non materia.",
     },
   },
   {
@@ -486,7 +486,7 @@ export const simulations = [
     id: 'sim-caida-libre',
     title: 'Caída Libre y Tiro Parabólico',
     description:
-      'Caída libre, tiro vertical y parabólico con estela y vectores: comprueba que sin aire todo cae igual y que los dos movimientos del tiro son independientes.',
+      "Lanza objetos en la Tierra, la Luna, Marte o Júpiter, con y sin aire: estela, vectores, gráficas siempre a la vista y problemas para calcular y comprobar el resultado.",
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-caida-libre/',
     responsive: true,
@@ -495,22 +495,22 @@ export const simulations = [
     en: {
       title: 'Free Fall and Projectile Motion',
       description:
-        'Free fall, vertical throws and projectiles with a trail and vectors: check that without air everything falls alike and that the two motions of a projectile are independent.',
+      "Launch objects on Earth, the Moon, Mars or Jupiter, with and without air: trail, vectors, graphs always in view and problems to work out and check your answer.",
     },
     ca: {
       title: 'Caiguda Lliure i Tir Parabòlic',
       description:
-        'Caiguda lliure, tir vertical i parabòlic amb estela i vectors: comprova que sense aire tot cau igual i que els dos moviments del tir són independents.',
+      "Llança objectes a la Terra, la Lluna, Mart o Júpiter, amb aire i sense: estela, vectors, gràfiques sempre a la vista i problemes per calcular i comprovar el resultat.",
     },
     eu: {
       title: 'Erorketa askea eta jaurtiketa parabolikoa',
       description:
-        'Erorketa askea, jaurtiketa bertikala eta parabolikoa, arrasto eta bektoreekin: egiaztatu airerik gabe dena berdin erortzen dela eta jaurtiketaren bi mugimenduak independenteak direla.',
+      "Jaurti objektuak Lurrean, Ilargian, Martetan edo Jupiterren, airearekin eta airerik gabe: arrastoa, bektoreak, beti ikusgai dauden grafikoak eta emaitza kalkulatu eta egiaztatzeko problemak.",
     },
     gl: {
       title: 'Caída Libre e Tiro Parabólico',
       description:
-        'Caída libre, tiro vertical e parabólico con estela e vectores: comproba que sen aire todo cae igual e que os dous movementos do tiro son independentes.',
+      "Lanza obxectos na Terra, na Lúa, en Marte ou en Xúpiter, con aire e sen el: estela, vectores, gráficas sempre á vista e problemas para calcular e comprobar o resultado.",
     },
   },
   {

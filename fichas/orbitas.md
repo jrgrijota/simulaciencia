@@ -126,9 +126,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Elige cada planeta con los botones de «Planeta» (o tocándolo en el cielo). El panel da la distancia media al Sol (a, en unidades astronómicas, UA), el periodo (T, en años), T²/a³ y la rapidez media. Para ver dar una vuelta a Neptuno, sube el «Ritmo» a 20.
+**Observa.** Elige cada planeta con los botones de «Planeta» (o tocándolo en el cielo). El panel da la distancia media al Sol (a, en unidades astronómicas, ua), el periodo (T, en años), T²/a³ y la rapidez media. Para ver dar una vuelta a Neptuno, sube el «Ritmo» a 20.
 
-| Planeta | a (UA) | T (años) | T²/a³ | Rapidez media (km/s) |
+| Planeta | a (ua) | T (años) | T²/a³ | Rapidez media (km/s) |
 | --- | --- | --- | --- | --- |
 | Mercurio |  |  |  |  |
 | Tierra |  |  |  |  |
@@ -174,7 +174,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Dos estrellas que se atraen
 
-**Prepara la simulación:** modo **Estrellas dobles** con «Masa de la naranja» 2,0 y «Masa de la azul» 1,0 masas solares (M☉) y «Separación» 1,6 UA. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/orbitas/?modo=binarias&m1=2&m2=1&separacion=1.6)
+**Prepara la simulación:** modo **Estrellas dobles** con «Masa de la naranja» 2,0 y «Masa de la azul» 1,0 masas solares (M☉) y «Separación» 1,6 ua. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/orbitas/?modo=binarias&m1=2&m2=1&separacion=1.6)
 
 **Predice.** Si una estrella tiene el doble de masa que la otra, ¿cuál se moverá? ¿Alrededor de qué punto girarán?
 
@@ -182,9 +182,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Mira las órbitas de las dos estrellas y el punto «centro de masas». Cambia las masas con los deslizadores y lee r₁ y r₂ (el radio de la órbita de cada estrella, en UA) en el panel.
+**Observa.** Mira las órbitas de las dos estrellas y el punto «centro de masas». Cambia las masas con los deslizadores y lee r₁ y r₂ (el radio de la órbita de cada estrella, en ua) en el panel.
 
-| Naranja (M☉) | Azul (M☉) | ¿Cuál hace la órbita más grande? | r₁ (UA) | r₂ (UA) | ¿Dónde queda el centro de masas? |
+| Naranja (M☉) | Azul (M☉) | ¿Cuál hace la órbita más grande? | r₁ (ua) | r₂ (ua) | ¿Dónde queda el centro de masas? |
 | --- | --- | --- | --- | --- | --- |
 | 2,0 | 1,0 |  |  |  |  |
 | 3,0 | 3,0 |  |  |  |  |
@@ -205,7 +205,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 Resuelve sin la simulación. Escribe la ley, la operación con sus unidades y el resultado. Datos: g en la superficie = 9,8 m/s², radio de la Tierra = 6371 km.
 
 1. Calcula el peso de un astronauta de 70 kg en la superficie de la Tierra y en la Estación Espacial, a 400 km de altura, donde g ≈ 8,7 m/s². ¿Es cierto que allí «no pesa»?
-2. Un planeta tarda 8 años en dar una vuelta al Sol. Con la tercera ley de Kepler (T² = a³, con T en años y a en UA), calcula su distancia media al Sol.
+2. Un planeta tarda 8 años en dar una vuelta al Sol. Con la tercera ley de Kepler (T² = a³, con T en años y a en ua), calcula su distancia media al Sol.
 3. La bala de la actividad 2 recorre una circunferencia de radio 8388 km en unos 127 minutos. Calcula su rapidez en km/s y compárala con la del panel.
 4. Explica por qué la Luna no se cae sobre la Tierra aunque la Tierra la atrae.
 
@@ -229,7 +229,7 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 
 1. Iguala el peso a la fuerza centrípeta, GMm/r² = mv²/r, y calcula la rapidez de la órbita circular para r = 8388 km, con GM = 3,986·10⁵ km³/s². Compárala con el botón «Circular».
 2. Comprueba que la rapidez de escape, la de la marca «escapa» del deslizador, es √2 veces la circular. ¿Qué signo tiene la energía/kg justo por debajo y justo por encima de la rapidez de escape? Prueba con 9,66 y 9,78 km/s.
-3. En «Leyes de Kepler», [3.ª · periodo](https://simulaciencia.es/simulaciones/orbitas/?modo=kepler&ley=3), cambia el «Semieje mayor a» de 0,40 a 1,30 UA y apunta T y T²/a³. ¿Cambia el periodo si solo cambias la excentricidad?
+3. En «Leyes de Kepler», [3.ª · periodo](https://simulaciencia.es/simulaciones/orbitas/?modo=kepler&ley=3), cambia el «Semieje mayor a» de 0,40 a 1,30 ua y apunta T y T²/a³. ¿Cambia el periodo si solo cambias la excentricidad?
 
 | Mis respuestas |
 | --- |

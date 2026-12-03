@@ -11,7 +11,7 @@ A simulación de gases mostra un globo de goma e un cilindro con émbolo e, ao c
 | Materia | Física e Química |
 | Duración orientativa | 15–20 minutos de explicación coa simulación proxectada |
 | Material | Proxector ou encerado dixital; funciona no navegador, tamén no móbil e na tableta, sen instalar nada |
-| Coñecementos previos | Idea de molécula, temperatura en K e ºC, volume en litros; en 4.º de ESO, presión como forza por unidade de superficie |
+| Coñecementos previos | Idea de molécula, temperatura en K e °C, volume en litros; en 4.º de ESO, presión como forza por unidade de superficie |
 | Accesibilidade | Catro temas en «⚙» (SimulaCiencia, Escuro, Claro e Alto contraste), letra grande para lela desde o fondo da aula, gráfica ampliable, pantalla completa, teclado (barra espazadora para pausar, R para reiniciar, Esc para pechar a gráfica ampliada) e mensaxes que len os lectores de pantalla |
 
 ## Como funciona a simulación
@@ -20,7 +20,7 @@ A pantalla é unha escena con tres partes: á esquerda, o recipiente cos seus ap
 
 | Recipiente | Que controla o docente | Que mostra |
 | --- | --- | --- |
-| Globo | «Temperatura», de 0 a 500 K (inicial 273 K), ou de −273 a 227 ºC co carril K · ºC. «Moléculas», de 0 a 500 (inicial 50). Os dous valores pódense escribir | Un globo de goma atado a unha boquilla, con termómetro (sonda no gas), manómetro e termóstato. O globo crece ou encolle ata que dentro e fóra empurran igual: a presión queda en 1 atm e o que cambia é o volume |
+| Globo | «Temperatura», de 0 a 500 K (inicial 273 K), ou de −273 a 227 °C co carril K · °C. «Moléculas», de 0 a 500 (inicial 50). Os dous valores pódense escribir | Un globo de goma atado a unha boquilla, con termómetro (sonda no gas), manómetro e termóstato. O globo crece ou encolle ata que dentro e fóra empurran igual: a presión queda en 1 atm e o que cambia é o volume |
 | Recipiente ríxido | Os mesmos mandos e, ademais, «Volume», de 0,09 a 4,60 L. Empeza co volume que tiña o globo (1,20 L) | Un cilindro de vidro co émbolo suxeito e graduado en litros. O volume só cambia co mando: o que cambia é a presión |
 | ⚙ Axustes | «Cor segundo a rapidez» e «Amosar a velocidade (estelas)», activados; «Tamaño medio do globo», desactivado; «Tamaño das moléculas» (1–15, inicial 2); pantalla completa e tema visual | Moléculas de turquesa (lentas) a rosa (rápidas), cunha estela que marca cara a onde van, e unha circunferencia descontinua co tamaño medio do globo |
 
@@ -90,14 +90,14 @@ A diferenza doutras comunidades, o currículo galego de 3.º de ESO non inclúe 
 
 **Criterios de avaliación.** CA2.1 (explicar fenómenos relacionados coa composición e coa estrutura dos sistemas materiais) e CA3.1 (explicar fenómenos cotiáns relacionados coa enerxía).
 
-O currículo non nomea as escalas de temperatura; a conversión entre K e ºC encaixa no uso de unidades do bloque 1 (CA1.3).
+O currículo non nomea as escalas de temperatura; a conversión entre K e °C encaixa no uso de unidades do bloque 1 (CA1.3).
 
-**Obxectivos.** Describir un gas como moléculas en movemento con espazo baleiro entre elas. Relacionar a temperatura coa rapidez das moléculas. Converter entre K e ºC. Explicar a dilatación dun gas ao quentalo.
+**Obxectivos.** Describir un gas como moléculas en movemento con espazo baleiro entre elas. Relacionar a temperatura coa rapidez das moléculas. Converter entre K e °C. Explicar a dilatación dun gas ao quentalo.
 
 **Secuencia de explicación (15–20 min).**
 
 1. Configuración inicial: globo, 50 moléculas, 273 K. Preguntar que hai entre as moléculas. Premer «⏸ Pausar»: o panel lembra que entre elas non hai nada, nin sequera aire. Retomar con «▶ Continuar».
-2. Pasar o carril a ºC: 273 K son 0 ºC. Escribir no encerado T (K) = t (ºC) + 273. Os extremos do mando cambian a −273 ºC e 227 ºC.
+2. Pasar o carril a °C: 273 K son 0 °C. Escribir no encerado T (K) = t (°C) + 273. Os extremos do mando cambian a −273 °C e 227 °C.
 3. Subir a 500 K. As moléculas van máis rápidas e pasan de turquesa a rosa; o panel di «ÍNCHASE» e o globo crece ata uns 2,5 L. As moléculas seguen igual de grandes: a idea clave da axuda.
 4. Baixar a 100 K: «DESÍNCHASE», uns 0,5 L. Relacionalo coa dilatación dos gases.
 5. Baixar a 0 K: as moléculas páranse, a presión marca 0 atm e o aire de fóra aplasta o globo contra elas. Presentar o cero absoluto como o límite inferior da escala Kelvin.

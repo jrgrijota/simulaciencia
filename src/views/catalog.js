@@ -227,12 +227,12 @@ export function renderCatalog(root) {
       <section class="paper border-b border-[#e2e8f0]">
         <div class="mx-auto max-w-6xl px-4 py-8 md:py-14">
           <div class="text-center">
-            <h1 class="text-4xl font-extrabold leading-[1.05] text-balance text-[#0f172a] sm:text-5xl md:text-6xl xl:whitespace-nowrap">${L(
-              'La física y la química, <span class="text-[#0369a1]">para tocarlas.</span>',
-              'Physics and chemistry <span class="text-[#0369a1]">you can touch.</span>',
-              'La física i la química, <span class="text-[#0369a1]">per tocar-les.</span>',
-              'Fisika eta kimika, <span class="text-[#0369a1]">ukitzeko moduan.</span>',
-              'A física e a química, <span class="text-[#0369a1]">para tocalas.</span>',
+            <h1 class="text-4xl font-extrabold leading-[1.05] text-balance text-[#0f172a] sm:text-5xl md:text-6xl xl:whitespace-nowrap xl:text-[3.375rem]">${L(
+              'La física y la química, <span class="text-[#0369a1]">para ver lo invisible.</span>',
+              'Physics and chemistry, <span class="text-[#0369a1]">made visible.</span>',
+              'La física i la química, <span class="text-[#0369a1]">per veure l’invisible.</span>',
+              'Fisika eta kimika, <span class="text-[#0369a1]">ikusezina ikusteko.</span>',
+              'A física e a química, <span class="text-[#0369a1]">para ver o invisible.</span>',
             )}</h1>
           </div>
         </div>

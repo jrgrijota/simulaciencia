@@ -18,7 +18,9 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/modelos** i posa-hi el que diu «Prepara la simulació».
 
-**Les partícules α** tenen dos protons i dos neutrons: la seva càrrega és positiva. Amb el llançament «Una a una (clic)», cada clic a la zona blava al costat de la font llança una α a aquella altura. La «Gràfica d'angles» compta quant es desvia cada partícula, de 0° (continua recta) a 180° (torna enrere).
+**Les partícules α** tenen dos protons i dos neutrons: la seva càrrega és positiva. No es veuen a l’aparell: només es veu l’espurneig que deixen en arribar a la pantalla. Amb «Una a una», tries l’«Altura del tret» (d’−1,00 a 1,00; 0,00 és l’altura del centre de l’àtom, i tant se val que sigui positiva o negativa) i prems «▶ Llança α». També pots arrossegar la mira sobre el cercle del model. El tauler de la dreta, a «Última α», i la gràfica «Angle de desviació» diuen quant es desvia cada partícula, de 0° (continua recta) a 180° (torna enrere).
+
+La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -34,7 +36,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 1. El model de Thomson
 
-**Prepara la simulació:** model **Thomson**, vista **Àtom**, Z = 79 (or), llançament una a una. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=thomson&vista=atomo&z=79&lanzamiento=clic)
+**Prepara la simulació:** prem **Thomson**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=thomson&vista=atomo&z=79&lanzamiento=clic)
 
 **Prediu.** En el model de Thomson, la càrrega positiva està repartida per tot l’àtom i els electrons hi estan incrustats. Si llances partícules α contra aquest àtom, què els passarà?
 
@@ -42,7 +44,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança almenys vuit partícules a altures diferents.
+**Observa.** Llança almenys vuit partícules a diferents altures: canvia l’«Altura del tret» i prem «▶ Llança α». Llegeix l’angle a «Última α».
 
 | Quantes travessen l’àtom? | Quant es desvien com a màxim? | Alguna torna enrere? |
 | --- | --- | --- |
@@ -56,7 +58,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 2. L’experiment amb una làmina d’or
 
-**Prepara la simulació:** model **Thomson**, vista **Làmina**, Z = 79, pluja contínua amb l’emissió activada i la gràfica d’angles oberta. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=thomson&vista=lamina&z=79&lanzamiento=lluvia&ritmo=60&emision=1&grafico=1)
+**Prepara la simulació:** prem **Thomson**, **Veure la làmina**, **Or** (Z = 79) i **Pluja** en marxa, amb «Ritme» 60. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=thomson&vista=lamina&z=79&lanzamiento=lluvia&ritmo=60&emision=1)
 
 **Prediu.** Ara canviaràs al model de Rutherford, amb un nucli petit i tota la càrrega positiva concentrada en ell. Quina diferència esperes a la gràfica?
 
@@ -64,9 +66,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Espera fins a unes 500 partícules (n = 500) amb cada model. Passa el ratolí per les barres per llegir-ne el percentatge. Canvia de model al desplegable «Model».
+**Observa.** Espera unes 500 partícules (n = 500, a dalt a la dreta de la gràfica) amb cada model. Apunta els percentatges del tauler «Què fan les α». Passa el ratolí per les barres de la gràfica per llegir-ne el percentatge. Canvia de model prement «Thomson» o «Rutherford» a la capçalera: la gràfica de l’altre model es queda com un contorn gris discontinu.
 
-| Model | % a la primera barra (0–10°) | Hi ha barres vermelles (més de 90°)? | % aproximat a les barres vermelles |
+| Model | «Passen quasi rectes» (menys de 10°) | «Es desvien» (de 10° a 90°) | «Tornen enrere» (més de 90°, barres vermelles) |
 | --- | --- | --- | --- |
 | Thomson |  |  |  |
 | Rutherford |  |  |  |
@@ -79,7 +81,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Un nucli diminut
 
-**Prepara la simulació:** model **Rutherford**, vista **Àtom**, Z = 79, llançament una a una. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Prepara la simulació:** prem **Rutherford**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**, amb «Energia de les α» 10. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Prediu.** Què creus que passarà si llances una α just a l’altura del nucli? I si la llances lluny del nucli?
 
@@ -87,13 +89,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança partícules a distàncies diferents del nucli i dibuixa’n les trajectòries.
+**Observa.** Llança partícules a diferents distàncies del nucli i dibuixa-ne les trajectòries. Mira a «Última α» quant es desvien.
 
-| Altura del llançament | Què fa la partícula? |
-| --- | --- |
-| A l’altura del nucli |  |
-| Una mica per sobre del nucli |  |
-| Lluny del nucli |  |
+| «Altura del tret» | Què fa la partícula? | Angle («Última α») |
+| --- | --- | --- |
+| 0,00 (a l’altura del nucli) |  |  |
+| 0,05 (una mica per sobre o per sota del nucli) |  |  |
+| 0,80 (lluny del nucli) |  |  |
 
 **Explica.**
 
@@ -107,7 +109,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 4. Més càrrega al nucli
 
-**Prepara la simulació:** model **Rutherford**, vista **Àtom**, Z = 1 (hidrogen). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=1&lanzamiento=clic&velocidad=10)
+**Prepara la simulació:** prem **Rutherford**, **Veure un àtom** i **Una a una**, i tria Z = 1 (hidrogen) a «Un altre element». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=1&lanzamiento=clic&velocidad=10)
 
 **Prediu.** Es desviarà més una partícula α en passar a prop d’un nucli d’hidrogen o d’un d’or? Per què?
 
@@ -115,13 +117,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança sempre a l’altura del nucli i canvia el nombre atòmic amb el control lliscant.
+**Observa.** Llança sempre amb «Altura del tret» 0,00 (a l’altura del nucli). Canvia el nombre atòmic amb el control «Nombre atòmic (Z)» de «Un altre element».
 
-| Nombre atòmic Z | Element | Què fa la partícula? |
-| --- | --- | --- |
-| 1 | Hidrogen |  |
-| 14 | Silici |  |
-| 79 | Or |  |
+| Nombre atòmic Z | Element | Què fa la partícula? | Angle («Última α») |
+| --- | --- | --- | --- |
+| 1 | Hidrogen |  |  |
+| 14 | Silici |  |  |
+| 79 | Or |  |  |
 
 **Explica.** Quina relació hi ha entre el nombre de protons del nucli i la desviació de la partícula α?
 
@@ -131,7 +133,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Més ràpida, menys desviada
 
-**Prepara la simulació:** model **Rutherford**, vista **Àtom**, Z = 79 i velocitat 4. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Prepara la simulació:** prem **Rutherford**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**, amb «Energia de les α» 4. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Prediu.** Si la partícula α va més de pressa, es desviarà més o menys en passar a prop del nucli?
 
@@ -139,13 +141,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llança sempre a la mateixa altura, just per sobre del nucli, amb tres velocitats diferents.
+**Observa.** Posa l’«Altura del tret» a 0,05 (just per sobre o per sota del nucli) i llança sempre des d’aquesta altura amb tres energies diferents. Més energia vol dir una α més ràpida.
 
-| Velocitat («Energia») | Desviació aproximada (molta, mitjana, poca) |
-| --- | --- |
-| 4 |  |
-| 10 |  |
-| 16 |  |
+| «Energia de les α» | Desviació aproximada (molta, mitjana, poca) | Angle («Última α») |
+| --- | --- | --- |
+| 4 |  |  |
+| 10 |  |  |
+| 16 |  |  |
 
 **Explica.** Per què una partícula més ràpida es desvia menys?
 
@@ -155,26 +157,28 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 6. Repte: què falta al model de Rutherford?
 
-**Prepara la simulació:** model **Rutherford**, vista **Àtom**, Z = 14. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=14&lanzamiento=clic)
+**Prepara la simulació:** prem **Rutherford** i **Veure un àtom**, i tria Z = 14 (silici) a «Un altre element». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=14&lanzamiento=clic)
 
-**Observa.** Descriu l’àtom de silici: quines partícules hi ha al nucli, quantes n’hi ha i com es col·loquen els electrons.
+**Observa.** Descriu l’àtom de silici: quines partícules veus al nucli (mira la llegenda sota el cercle) i com es col·loquen els electrons. Compta quants electrons hi ha a cada capa.
 
-| Nucli | Escorça |
+| Nucli | Electrons per capa |
 | --- | --- |
 |  |  |
 
-**Explica.** La simulació dibuixa els electrons en capes de 2, 8, 18… Rutherford no ho sabia. Quin científic va proposar després que els electrons són en nivells d’energia? Quin problema del model de Rutherford resolia?
+**Explica.** La simulació dibuixa els electrons en capes. Rutherford no ho sabia. Quin científic va proposar després que els electrons són en nivells d’energia? Quin problema del model de Rutherford resolia?
 
 | La meva explicació |
 | --- |
 |  |
+
+Si et sobra temps, obre «★ Reptes» (a dalt a la dreta) i intenta aconseguir-los els cinc.
 
 ## Aplica el que has après
 
 Contesta sense la simulació.
 
 1. Dibuixa un àtom segons el model de Thomson i un altre segons el de Rutherford. Assenyala on és la càrrega positiva i on són els electrons.
-2. El radi d’un àtom és unes 100 000 vegades més gran que el del seu nucli. Si el nucli fos una bala de vidre d’1 cm, quina mida tindria l’àtom? Compara-ho amb alguna cosa coneguda.
+2. El radi d’un àtom és unes 100 000 vegades més gran que el del seu nucli. Si el nucli fos una bala de vidre d’1 cm de radi, quin radi tindria l’àtom? Compara-ho amb alguna cosa coneguda.
 3. Un company diu: «Rutherford va demostrar que Thomson era ximple». Explica què té d’incorrecte aquesta frase.
 4. Què hauria passat en l’experiment si les partícules α tinguessin càrrega negativa?
 
@@ -196,7 +200,7 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 ## Per ampliar (Física de 2n de Batxillerat)
 
-1. En un xoc frontal, l’α s’atura a una distància mínima del nucli r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si es quadruplica l’energia de la partícula, què passa amb r<sub>mín</sub>? Comprova-ho a la simulació amb velocitat 8 i 16.
+1. En un xoc frontal, l’α s’atura a una distància mínima del nucli r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si es quadruplica l’energia de la partícula, què passa amb r<sub>mín</sub>? Quantes vegades has d’augmentar-ne la velocitat? Comprova-ho a la simulació amb «Rutherford», «Veure un àtom» i «Una a una»: llança amb «Altura del tret» 0,02 i «Energia de les α» 8 i 16, i compara com de a prop passa l’estela del nucli.
 2. Calcula la distància de màxim acostament d’una α de 5 MeV a un nucli d’or (Z = 79). Dada: k = 9 · 10⁹ N·m²/C², e = 1,6 · 10⁻¹⁹ C.
 
 | Les meves respostes |

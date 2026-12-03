@@ -94,7 +94,7 @@ Un enllaç amb paràmetres obre la simulació en l’estat que es vulgui. Cada p
 
 Exemple: `?p=11&n=12&e=10` obre el sodi-23 amb 10 electrons, és a dir, l’ió Na⁺. Un valor que no s’entén s’ignora.
 
-**Enllaços i insercions antigues.** Els paràmetres de la versió anterior continuen funcionant: `elemento` (amb nom o símbol, amb o sense accent: `elemento=oro`, `elemento=Na`) posa l’àtom neutre del seu isòtop més abundant, i `zoom=1` a `zoom=4` obre la vista «A escala real» amb augment 10, 100, 1000 i 10 000. Hi ha dues diferències: `zoom=0` i els enllaços amb només `elemento` ja no s’obren a escala natural, sinó a la vista «Òrbites» (per veure l’àtom a escala real cal afegir `escala=1`), i `intermedias` s’ignora perquè ja no existeixen les línies de zoom intermèdies.
+**Enllaços i insercions antigues.** Els paràmetres de la versió anterior continuen funcionant: `elemento` (amb nom o símbol, amb o sense accent: `elemento=oro`, `elemento=Na`) posa l’àtom neutre del seu isòtop més abundant, i `zoom=1` a `zoom=4` obre la vista «A escala real» amb augment 10, 100, 1000 i 10 000. Els enllaços amb només `elemento` o amb `zoom=0` continuen obrint-se a escala real amb augment 1, com abans. L’única diferència és que `intermedias` s’ignora perquè ja no existeixen les línies de zoom intermèdies.
 
 ## Ús a cada curs
 

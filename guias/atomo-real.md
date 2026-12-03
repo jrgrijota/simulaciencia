@@ -95,7 +95,7 @@ Un enlace con parámetros abre la simulación en el estado que se quiera. Cada p
 
 Ejemplo: `?p=11&n=12&e=10` abre el sodio-23 con 10 electrones, es decir, el ion Na⁺. Un valor que no se entiende se ignora.
 
-**Enlaces e inserciones antiguas.** Los parámetros de la versión anterior siguen funcionando: `elemento` (con nombre o símbolo, con o sin tilde: `elemento=oro`, `elemento=Na`) pone el átomo neutro de su isótopo más abundante, y `zoom=1` a `zoom=4` abre la vista «A escala real» con aumento 10, 100, 1000 y 10 000. Hay dos diferencias: `zoom=0` y los enlaces con solo `elemento` ya no abren a escala natural, sino en la vista «Órbitas» (para ver el átomo a escala real hay que añadir `escala=1`), y `intermedias` se ignora porque ya no existen las líneas de zoom intermedias.
+**Enlaces e inserciones antiguas.** Los parámetros de la versión anterior siguen funcionando: `elemento` (con nombre o símbolo, con o sin tilde: `elemento=oro`, `elemento=Na`) pone el átomo neutro de su isótopo más abundante, y `zoom=1` a `zoom=4` abre la vista «A escala real» con aumento 10, 100, 1000 y 10 000. Los enlaces con solo `elemento` o con `zoom=0` siguen abriendo a escala real con aumento 1, como antes. La única diferencia es que `intermedias` se ignora porque ya no existen las líneas de zoom intermedias.
 
 ## Uso en cada curso
 

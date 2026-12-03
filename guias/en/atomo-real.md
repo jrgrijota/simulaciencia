@@ -94,7 +94,7 @@ A link with parameters opens the simulation in whatever state you want. Each par
 
 Example: `?p=11&n=12&e=10` opens sodium-23 with 10 electrons, that is, the Na⁺ ion. A value that is not understood is ignored.
 
-**Old links and embeds.** The parameters of the previous version still work: `elemento` (by name or symbol, with or without accents: `elemento=oro`, `elemento=Na`) sets the neutral atom of its most abundant isotope, and `zoom=1` to `zoom=4` opens the “Real scale” view at zoom 10, 100, 1000 and 10 000. There are two differences: `zoom=0` and links with only `elemento` no longer open at natural scale but in the “Orbits” view (to see the atom at real scale you have to add `escala=1`), and `intermedias` is ignored because the intermediate zoom lines no longer exist.
+**Old links and embeds.** The parameters of the previous version still work: `elemento` (by name or symbol, with or without accents: `elemento=oro`, `elemento=Na`) sets the neutral atom of its most abundant isotope, and `zoom=1` to `zoom=4` opens the “Real scale” view at zoom 10, 100, 1000 and 10 000. Links with only `elemento` or with `zoom=0` still open at real scale with zoom 1, as before. The only difference is that `intermedias` is ignored because the intermediate zoom lines no longer exist.
 
 ## Use in each year group
 

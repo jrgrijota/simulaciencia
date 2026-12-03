@@ -94,7 +94,7 @@ Unha ligazón con parámetros abre a simulación no estado que se queira. Cada p
 
 Exemplo: `?p=11&n=12&e=10` abre o sodio-23 con 10 electróns, é dicir, o ión Na⁺. Un valor que non se entende ignórase.
 
-**Ligazóns e insercións antigas.** Os parámetros da versión anterior seguen funcionando: `elemento` (con nome ou símbolo, con ou sen acento: `elemento=oro`, `elemento=Na`) pon o átomo neutro do seu isótopo máis abundante, e `zoom=1` a `zoom=4` abre a vista «A escala real» con aumento 10, 100, 1000 e 10 000. Hai dúas diferenzas: `zoom=0` e as ligazóns só con `elemento` xa non se abren a escala natural, senón na vista «Órbitas» (para ver o átomo a escala real hai que engadir `escala=1`), e `intermedias` ignórase porque xa non existen as liñas de zoom intermedias.
+**Ligazóns e insercións antigas.** Os parámetros da versión anterior seguen funcionando: `elemento` (con nome ou símbolo, con ou sen acento: `elemento=oro`, `elemento=Na`) pon o átomo neutro do seu isótopo máis abundante, e `zoom=1` a `zoom=4` abre a vista «A escala real» con aumento 10, 100, 1000 e 10 000. As ligazóns só con `elemento` ou con `zoom=0` seguen abríndose a escala real con aumento 1, coma antes. A única diferenza é que `intermedias` ignórase porque xa non existen as liñas de zoom intermedias.
 
 ## Uso en cada curso
 

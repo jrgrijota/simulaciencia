@@ -96,7 +96,7 @@ Parametroak dituen esteka batek simulazioa nahi den egoeran irekitzen du. Parame
 
 Adibidea: `?p=11&n=12&e=10` sodio-23 irekitzen du 10 elektroirekin, hau da, Na⁺ ioia. Ulertzen ez den balioa alde batera uzten da.
 
-**Esteka eta txertaketa zaharrak.** Aurreko bertsioko parametroek funtzionatzen jarraitzen dute: `elemento` (izenarekin edo sinboloarekin, azentuarekin edo gabe: `elemento=oro`, `elemento=Na`) haren isotopo ugarienaren atomo neutroa jartzen du, eta `zoom=1`etik `zoom=4`ra «Eskala errealean» ikuspegia irekitzen du 10, 100, 1000 eta 10 000 zoomekin. Bi desberdintasun daude: `zoom=0` eta `elemento` bakarrik duten estekak ez dira jada eskala naturalean irekitzen, «Orbitak» ikuspegian baizik (atomoa benetako eskalan ikusteko `escala=1` gehitu behar da), eta `intermedias` alde batera uzten da, tarteko zoom-lerroak ez direlako existitzen.
+**Esteka eta txertaketa zaharrak.** Aurreko bertsioko parametroek funtzionatzen jarraitzen dute: `elemento` (izenarekin edo sinboloarekin, azentuarekin edo gabe: `elemento=oro`, `elemento=Na`) haren isotopo ugarienaren atomo neutroa jartzen du, eta `zoom=1`etik `zoom=4`ra «Eskala errealean» ikuspegia irekitzen du 10, 100, 1000 eta 10 000 zoomekin. `elemento` bakarrik edo `zoom=0` duten estekak eskala errealean irekitzen dira oraindik, 1 zoomarekin, lehen bezala. Desberdintasun bakarra da `intermedias` alde batera uzten dela, tarteko zoom-lerroak ez direlako existitzen.
 
 ## Maila bakoitzean nola erabili
 

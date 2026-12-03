@@ -5,7 +5,7 @@
 import { simulationsIn, COURSES, TOPICS, courseLabel, simTitle, isPractical } from '../data/simulations.js';
 import { topicSims, courseSims, topicPath, coursePath, simPath, pagePath, PAGE_PATHS } from '../paths.js';
 import { cardMarkup } from '../components/card.js';
-import { thumbMarkup } from '../components/thumbs.js';
+import { thumbSvgMarkup as thumbMarkup } from '../components/thumbs.js';
 import { footerMarkup } from '../components/footer.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 import { saveCatalogPlace, takeCatalogPlace } from '../catalog-place.js';

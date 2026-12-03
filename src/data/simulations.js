@@ -25,7 +25,7 @@ export const simulations = [
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-arquimedes/',
     responsive: true,
-    params: ['modo', 'masa', 'volumen', 'densidad', 'material', 'liquido', 'fuerzas'],
+    params: ['modo', 'masa', 'volumen', 'densidad', 'material', 'liquido', 'fuerzas', 'presion', 'retos', 'tema'],
     courses: ['3ESO', '4ESO'],
     en: {
       title: "Archimedes' Principle",
@@ -56,7 +56,7 @@ export const simulations = [
     tags: ['Física', 'Química', 'ESO'],
     url: 'https://jrgrijota.github.io/simulacion-densidad/',
     responsive: true,
-    params: ['modo', 'material', 'volumen', 'masa', 'comparar', 'a', 'b', 'valor'],
+    params: ['modo', 'material', 'volumen', 'masa', 'comparar', 'a', 'b', 'valor', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
     en: {
       title: 'Density',
@@ -87,7 +87,7 @@ export const simulations = [
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-espectros/',
     responsive: true,
-    params: ['modo', 'elemento', 'luz', 'onda', 'fotones', 'flujo', 'energia', 'disparo', 'voltaje', 'densidad'],
+    params: ['modo', 'elemento', 'luz', 'onda', 'fotones', 'flujo', 'energia', 'disparo', 'voltaje', 'densidad', 'retos', 'tema'],
     courses: ['4ESO', '1BACH', '2BACH'],
     en: {
       title: 'Atomic Spectra',
@@ -118,7 +118,7 @@ export const simulations = [
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-gases/',
     responsive: true,
-    params: ['moleculas', 'particulas', 'temperatura', 'recipiente', 'volumen', 'grafica', 'retos'],
+    params: ['recipiente', 'moleculas', 'particulas', 'temperatura', 'volumen', 'grafica', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
     en: {
       title: 'Kinetic Theory of Gases',
@@ -149,7 +149,7 @@ export const simulations = [
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-modelos/',
     responsive: true,
-    params: ['modelo', 'vista', 'z', 'lanzamiento', 'ritmo', 'velocidad', 'emision', 'grafico'],
+    params: ['modelo', 'vista', 'z', 'lanzamiento', 'ritmo', 'velocidad', 'emision', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO', '2BACH'],
     en: {
       title: 'Atomic Models',
@@ -180,7 +180,7 @@ export const simulations = [
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-velocidad-reaccion/',
     responsive: true,
-    params: ['modo', 'comparar', 'temperatura', 'a', 'b', 'catalizador', 'izquierda', 'derecha', 'energia'],
+    params: ['modo', 'comparar', 'temperatura', 'catalizador', 'a', 'b', 'izquierda', 'derecha', 'energia', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '2BACH'],
     en: {
       title: 'Reaction Rate',
@@ -242,7 +242,7 @@ export const simulations = [
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-enlaces-quimicos/',
     responsive: true,
-    params: ['modo', 'a', 'b', 'c', 'metal', 'cristal'],
+    params: ['modo', 'a', 'b', 'c', 'metal', 'cristal', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '1BACH'],
     en: {
       title: 'Chemical Bonding',
@@ -273,7 +273,7 @@ export const simulations = [
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-orbitas/',
     responsive: true,
-    params: ['modo', 'velocidad', 'ley', 'a', 'e', 'm1', 'm2', 'separacion', 'planeta'],
+    params: ['modo', 'velocidad', 'ejemplo', 'estela', 'ley', 'a', 'e', 'tierra', 'planeta', 'zoom', 'm1', 'm2', 'separacion', 'flechas', 'ritmo', 't', 'pausa', 'vectores', 'rotulos', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '1BACH', '2BACH'],
     en: {
       title: 'Orbits and Gravitation',
@@ -304,7 +304,7 @@ export const simulations = [
     tags: ['Física', 'Química', 'ESO'],
     url: 'https://jrgrijota.github.io/simulacion-cambios-estado/',
     responsive: true,
-    params: ['modo', 'sustancia', 'potencia', 'placa', 'velocidad', 'uniones', 'estelas', 'temperatura', 'presion'],
+    params: ['modo', 'sustancia', 'potencia', 'placa', 'uniones', 'estelas', 'temperatura', 'presion', 'retos', 'tema'],
     courses: ['2ESO', '3ESO', '4ESO'],
     en: {
       title: 'Changes of State',
@@ -397,7 +397,7 @@ export const simulations = [
     tags: ['Física', 'ESO'],
     url: 'https://jrgrijota.github.io/simulacion-circuitos/',
     responsive: true,
-    params: ['modo', 'voltaje', 'interruptor', 'receptor', 'r', 'receptores', 'r1', 'r2', 'r3', 'quitar', 'electrones'],
+    params: ['modo', 'voltaje', 'r', 'receptores', 'r1', 'r2', 'r3', 'quitar', 'interruptor', 'receptor', 'vista', 'electrones', 'tema', 'retos'],
     courses: ['2ESO', '3ESO'],
     en: {
       title: 'Electric Circuits',
@@ -428,7 +428,7 @@ export const simulations = [
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-ondas/',
     responsive: true,
-    params: ['modo', 'onda', 'amplitud', 'f', 'v', 'ritmo', 'rotulos', 'bach', 'dx'],
+    params: ['modo', 'onda', 'amplitud', 'f', 'v', 'ritmo', 'rotulos', 'bach', 'dx', 'retos', 'tema'],
     courses: ['4ESO', '2BACH'],
     en: {
       title: 'Waves',
@@ -490,7 +490,7 @@ export const simulations = [
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-caida-libre/',
     responsive: true,
-    params: ['modo', 'h', 'v', 'angulo', 'objeto', 'lugar', 'aire', 'comparar', 'objeto2', 'soltar', 'conservar', 'vectores', 'proyecciones', 'estela', 'pausa', 'ocultar', 'graficas', 'velocidad', 'reto'],
+    params: ['modo', 'h', 'v', 'angulo', 'objeto', 'lugar', 'aire', 'comparar', 'objeto2', 'soltar', 'conservar', 'vectores', 'componentes', 'estela', 'pausa', 'ocultar', 'velocidad', 'ritmo', 'reto', 'retos', 'tema'],
     courses: ['4ESO', '1BACH'],
     en: {
       title: 'Free Fall and Projectile Motion',

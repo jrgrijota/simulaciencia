@@ -13,6 +13,7 @@ La simulació de densitat relaciona massa, volum i densitat (ρ = m / V) amb nou
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
 | Coneixements previs | Concepte de massa i de volum, unitats kg i L, divisió senzilla |
 | Accessibilitat | Quatre temes al botó de la roda dentada, «Ajustos» (SimulaCiencia, Fosc, Clar i Alt contrast; comença en Fosc), i pantalla completa. Els controls lliscants es mouen amb el teclat (fletxes, Re Pàg / Av Pàg, Inici i Fi), les opcions de cada fila amb les fletxes i la tecla S deixa caure la mostra. Els missatges del tauler els llegeixen els lectors de pantalla |
+| Versió anterior | La versió clàssica continua disponible des de l’avís «Versió renovada · obre l’anterior» fins a l’1 de març de 2027; les fitxes d’activitats fan servir l’escena nova |
 
 ## Com funciona la simulació
 

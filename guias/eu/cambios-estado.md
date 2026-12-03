@@ -13,6 +13,7 @@ Simulazioak substantzia bat berotu edo hozten du, eta aldi berean ontzia, haren 
 | Materiala | Proiektorea edo arbel digitala; nabigatzailean dabil, baita mugikorrean eta tabletan ere (mugikorrean eszena bertikalean jartzen da), ezer instalatu gabe. Diagramako puntua hatzarekin arrasta daiteke |
 | Aurretiko ezagutzak | Agregazio-egoerak maila intuitiboan, tenperatura °C-tan, grafiko baten irakurketa. DBHko 4. mailan, presioa atm-tan |
 | Irisgarritasuna | Lau gai engranajean ⚙ («SimulaCiencia», «Iluna», «Argia» eta «Kontraste handia»), R tekla berrabiarazteko, teklatuko geziak talde bateko aukeren artean mugitzeko, eta egoera-paneleko mezuak, pantaila-irakurgailuek irakurtzen dituztenak |
+| Aurreko bertsioa | Bertsio klasikoak eskuragarri jarraitzen du «Bertsio berritua · ireki aurrekoa» oharretik, 2027ko martxoaren 1era arte; jarduera-fitxek eszena berria erabiltzen dute |
 
 ## Nola dabil simulazioa
 

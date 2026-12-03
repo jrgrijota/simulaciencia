@@ -13,6 +13,7 @@ La simulació escalfa o refreda una substància i mostra alhora el recipient, un
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta (al mòbil l’escena es col·loca en vertical), sense instal·lar res. El punt del diagrama es pot arrossegar amb el dit |
 | Coneixements previs | Estats d’agregació a nivell intuïtiu, temperatura en °C, lectura d’una gràfica. A 4t d’ESO, pressió en atm |
 | Accessibilitat | Quatre temes a la roda dentada ⚙ («SimulaCiencia», «Fosc», «Clar» i «Alt contrast»), tecla R per reiniciar, fletxes del teclat per passar d’una opció a una altra dins d’un grup i missatges del plafó d’estat que llegeixen els lectors de pantalla |
+| Versió anterior | La versió clàssica continua disponible des de l’avís «Versió renovada · obre l’anterior» fins a l’1 de març de 2027; les fitxes d’activitats fan servir l’escena nova |
 
 ## Com funciona la simulació
 

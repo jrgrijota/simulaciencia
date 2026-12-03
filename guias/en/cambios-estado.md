@@ -13,6 +13,7 @@ The simulation heats or cools a substance and shows the container, a model of it
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets (on a phone the scene is laid out vertically), with nothing to install. The point on the diagram can be dragged with a finger |
 | Prior knowledge | States of matter at an intuitive level, temperature in °C, reading a graph. In ESO 4, pressure in atm |
 | Accessibility | Four themes in the gear ⚙ (“SimulaCiencia”, “Dark”, “Light” and “High contrast”), R key to restart, keyboard arrows to move between the options of a group, and state-panel messages that screen readers read out |
+| Previous version | The classic version is still available from the “Redesigned version · open the previous one” notice until 1 March 2027; the activity worksheets use the new scene |
 
 ## How the simulation works
 

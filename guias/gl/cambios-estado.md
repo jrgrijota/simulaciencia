@@ -13,6 +13,7 @@ A simulación quenta ou arrefría unha substancia e mostra á vez o recipiente, 
 | Material | Proxector ou encerado dixital; funciona no navegador, tamén no móbil e na tableta (no móbil a escena colócase en vertical), sen instalar nada. O punto do diagrama pódese arrastrar co dedo |
 | Coñecementos previos | Estados de agregación a nivel intuitivo, temperatura en °C, lectura dunha gráfica. En 4.º de ESO, presión en atm |
 | Accesibilidade | Catro temas na roda dentada ⚙ («SimulaCiencia», «Escuro», «Claro» e «Alto contraste»), tecla R para reiniciar, frechas do teclado para pasar dunha opción a outra dentro dun grupo e mensaxes do panel de estado que len os lectores de pantalla |
+| Versión anterior | A versión clásica segue dispoñible desde o aviso «Versión renovada · abrir a anterior» ata o 1 de marzo de 2027; as fichas de actividades usan a escena nova |
 
 ## Como funciona a simulación
 

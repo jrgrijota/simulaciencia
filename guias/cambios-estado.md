@@ -14,6 +14,7 @@ La simulación calienta o enfría una sustancia y muestra a la vez el recipiente
 | Conocimientos previos | Estados de agregación a nivel intuitivo, temperatura en °C, lectura de una gráfica. En 4.º ESO, presión en atm |
 | Accesibilidad | Cuatro temas en el engranaje ⚙ («SimulaCiencia», «Oscuro», «Claro» y «Alto contraste»), tecla R para reiniciar, flechas del teclado para pasar de una opción a otra en los carriles, y mensajes del panel de estado que leen los lectores de pantalla |
 | Aula virtual | Insértala en tu aula virtual: [pasos para Moodle, Google Sites, Teams y más](https://simulaciencia.es/insertar-en-tu-aula/) |
+| Versión anterior | La versión clásica sigue disponible desde el aviso «Versión renovada · abrir la anterior» hasta el 1 de marzo de 2027; las fichas de actividades usan la escena nueva |
 
 ## Cómo funciona la simulación
 

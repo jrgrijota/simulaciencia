@@ -13,6 +13,7 @@ A simulación de densidade relaciona masa, volume e densidade (ρ = m / V) con n
 | Material | Proxector ou encerado dixital; funciona no navegador, tamén no móbil e na tableta, sen instalar nada |
 | Coñecementos previos | Concepto de masa e de volume, unidades kg e L, división sinxela |
 | Accesibilidade | Catro temas no botón da roda dentada, «Axustes» (SimulaCiencia, Escuro, Claro e Alto contraste; comeza en Escuro), e pantalla completa. Os controis deslizantes móvense co teclado (frechas, Re Páx / Av Páx, Inicio e Fin), as opcións de cada fila coas frechas e a tecla S solta a mostra. As mensaxes do panel lénas os lectores de pantalla |
+| Versión anterior | A versión clásica segue dispoñible desde o aviso «Versión renovada · abrir a anterior» ata o 1 de marzo de 2027; as fichas de actividades usan a escena nova |
 
 ## Como funciona a simulación
 

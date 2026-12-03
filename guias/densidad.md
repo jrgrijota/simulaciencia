@@ -14,6 +14,7 @@ La simulación de densidad relaciona masa, volumen y densidad (ρ = m / V) con n
 | Conocimientos previos | Concepto de masa y volumen, unidades kg y L, división sencilla |
 | Accesibilidad | Cuatro temas en el botón del engranaje, «Ajustes» (SimulaCiencia, Oscuro, Claro y Alto contraste; empieza en Oscuro), y pantalla completa. Los deslizadores se mueven con el teclado (flechas, Re Pág / Av Pág, Inicio y Fin), las opciones de cada fila con las flechas y la tecla S suelta la muestra. Los mensajes del panel los leen los lectores de pantalla |
 | Aula virtual | Insértala en tu aula virtual: [pasos para Moodle, Google Sites, Teams y más](https://simulaciencia.es/insertar-en-tu-aula/) |
+| Versión anterior | La versión clásica sigue disponible desde el aviso «Versión renovada · abrir la anterior» hasta el 1 de marzo de 2027; las fichas de actividades usan la escena nueva |
 
 ## Cómo funciona la simulación
 

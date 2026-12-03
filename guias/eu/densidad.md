@@ -13,6 +13,7 @@ Dentsitatearen simulazioak masa, bolumena eta dentsitatea (ρ = m / V) erlaziona
 | Materiala | Proiektorea edo arbel digitala; nabigatzailean dabil, baita mugikorrean eta tabletan ere, ezer instalatu gabe |
 | Aurretiko ezagutzak | Masaren eta bolumenaren kontzeptua, kg eta L unitateak, zatiketa erraza |
 | Irisgarritasuna | Lau gai engranajearen botoian, «Doikuntzak» (SimulaCiencia, Iluna, Argia eta Kontraste handia; Iluna gaiarekin hasten da), eta pantaila osoa. Graduatzaileak teklatuarekin mugitzen dira (geziak, Re Pág / Av Pág, Inicio eta Fin teklak), errenkada bakoitzeko aukerak geziekin eta S teklak lagina botatzen du. Panelaren mezuak pantaila-irakurgailuek irakurtzen dituzte |
+| Aurreko bertsioa | Bertsio klasikoak eskuragarri jarraitzen du «Bertsio berritua · ireki aurrekoa» oharretik, 2027ko martxoaren 1era arte; jarduera-fitxek eszena berria erabiltzen dute |
 
 ## Nola dabil simulazioa
 

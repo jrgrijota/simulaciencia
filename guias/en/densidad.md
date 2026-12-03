@@ -13,6 +13,7 @@ The density simulation relates mass, volume and density (ρ = m / V) using nine 
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
 | Prior knowledge | The ideas of mass and volume, the units kg and L, simple division |
 | Accessibility | Four themes under the gear button, “Settings” (SimulaCiencia, Dark, Light and High contrast; it starts in Dark), and full screen. The sliders can be moved with the keyboard (arrow keys, Page Up / Page Down, Home and End), the options in each row with the arrow keys, and the S key drops the sample. The messages in the panel are read by screen readers |
+| Previous version | The classic version is still available from the “Redesigned version · open the previous one” notice until 1 March 2027; the activity worksheets use the new scene |
 
 ## How the simulation works
 

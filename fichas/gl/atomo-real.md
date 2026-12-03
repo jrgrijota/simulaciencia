@@ -1,4 +1,4 @@
-# Ficha de actividades: o átomo a escala real
+# Ficha de actividades: o átomo por dentro
 
 | Nome e apelidos | Grupo | Data |
 | --- | --- | --- |
@@ -6,7 +6,7 @@
 
 ## Que vas aprender
 
-Coa simulación do átomo a escala real vas facer unha viaxe desde o átomo completo ata o seu núcleo, ampliando a imaxe 10 veces en cada salto. Descubrirás o diminuto que é o núcleo, como se escriben estes tamaños en notación científica e que partículas forman cada átomo.
+Coa simulación «O átomo por dentro» vas construír átomos con protóns, neutróns e electróns. Descubrirás que decide o elemento, que é un isótopo e que é un ión, como de pequeno é o núcleo a escala real e que lle pasa a un núcleo radioactivo. A simulación tamén se pode inserir na aula virtual da clase (Moodle, Google Sites…).
 
 **Como se traballa.** Cada actividade ten tres pasos:
 
@@ -16,7 +16,9 @@ Coa simulación do átomo a escala real vas facer unha viaxe desde o átomo comp
 
 Se a túa predición non se cumpre, non a borres: equivocarse e entender por que é a mellor maneira de aprender.
 
-Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/atomo-real** e pon o que di «Prepara a simulación».
+Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/atomo-real** e pon o que di «Prepara a simulación»: preme unha casa da táboa periódica ou cambia as partículas con «−» e «+». A ligazón só prepara o punto de partida; o que se pide en «Observa» fasio ti cos botóns.
+
+**Como se escribe un átomo.** O número atómico **Z** é o número de protóns. O número másico **A** é protóns + neutróns. A carga é protóns − electróns. O carbono-12 escríbese ¹²₆C: A arriba á esquerda, Z abaixo á esquerda e, se hai carga, arriba á dereita (por exemplo, Na⁺).
 
 **Unidades moi pequenas.** 1 picómetro (pm) = 10⁻¹² m. 1 femtómetro (fm) = 10⁻¹⁵ m. Un picómetro ten 1000 femtómetros.
 
@@ -26,157 +28,219 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 | Afirmación | V ou F |
 | --- | --- |
-| a) O núcleo ocupa máis ou menos a metade do átomo. |  |
-| b) Se debuxamos un átomo nun folio, o núcleo pódese ver a simple vista. |  |
-| c) Os electróns son boliñas do tamaño dos puntos cos que se debuxan. |  |
-| d) Canto máis protóns ten un átomo, máis grande é. |  |
-| e) Todos os átomos dun mesmo elemento teñen o mesmo número de protóns. |  |
+| a) Se a un átomo de carbono lle engadimos un protón, segue sendo carbono. |  |
+| b) Os isótopos dun mesmo elemento teñen distinto número de neutróns. |  |
+| c) Un ión positivo é un átomo que gañou protóns. |  |
+| d) Os electróns xiran arredor do núcleo coma os planetas arredor do Sol. |  |
+| e) A escala real, o núcleo ocupa máis ou menos a metade do átomo. |  |
+| f) Un núcleo radioactivo cunha semivida de 20 minutos desintégrase exactamente aos 20 minutos. |  |
 
-## Actividade 1. Onde está o núcleo?
+## Actividade 1. Que decide o elemento?
 
-**Prepara a simulación:** elemento **hidróxeno**, a escala natural. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?elemento=hidrogeno)
+**Prepara a simulación:** carbono-12 neutro (6 protóns, 6 neutróns e 6 electróns). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?p=6&n=6)
 
-**Predí.** Debuxa como cres que se verá o núcleo do átomo de hidróxeno se o ampliamos 10, 100, 1000 e 10 000 veces. En que salto o empezarás a ver?
+**Predí.** Se lle engades un protón ao carbono sen tocar nada máis, seguirá sendo carbono? E se lle engades un neutrón?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Preme «Achegar →» salto a salto e anota o que ves e o que mide a cota verde.
+**Observa.** Fai os pasos da táboa un detrás doutro (sen reiniciar) e anota o que ves en «Protóns», «Neutróns», «Electróns», na «Casa da táboa periódica» e no rótulo do panel.
 
-| Salto | Ampliación | Vese o núcleo? | Lonxitude que mide a cota (D) |
+| Paso | Protóns | Neutróns | Electróns | Elemento | Carga (protóns − electróns) | Rótulo do panel |
+| --- | --- | --- | --- | --- | --- | --- |
+| Inicio |  |  |  |  |  |  |
+| «+» de «Protóns» unha vez |  |  |  |  |  |  |
+| «+» de «Protóns» outra vez |  |  |  |  |  |  |
+| «+» de «Electróns» dúas veces |  |  |  |  |  |  |
+| «+» de «Neutróns» dúas veces |  |  |  |  |  |  |
+
+**Explica.**
+
+1. Que partícula decide de que elemento é o átomo? Que cambia cando engades electróns? E cando engades neutróns?
+2. Despois de engadir un protón, o panel di que é un ión. Por que?
+
+| As miñas respostas |
+| --- |
+|  |
+|  |
+
+## Actividade 2. Os isótopos do hidróxeno
+
+**Prepara a simulación:** hidróxeno-1 (1 protón, 0 neutróns e 1 electrón). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?p=1&n=0)
+
+**Predí.** Se lle engades un neutrón ao hidróxeno, seguirá sendo hidróxeno? Que cambiará: a súa masa, a súa carga ou o seu número de protóns?
+
+| A miña predición |
+| --- |
+|  |
+
+**Observa.** Preme «+» de «Neutróns» dúas veces. En cada paso le o rótulo do panel e a liña do isótopo (debaixo do mapa de núcleos).
+
+| Neutróns | Nome | A | Como se escribe | Estable ou radioactivo? | Abundancia ou semivida |
+| --- | --- | --- | --- | --- | --- |
+| 0 |  |  |  |  |  |
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
+
+**Explica.**
+
+1. Que teñen en común os tres isótopos e que cambia de un a outro?
+2. Para que se usa o hidróxeno-3 segundo a simulación?
+
+| As miñas respostas |
+| --- |
+|  |
+|  |
+
+## Actividade 3. Ións: sodio e cloro
+
+**Prepara a simulación:** sodio-23 neutro. [Abrir o sodio](https://simulaciencia.es/gl/simulacions/atomo-real/?p=11&n=12) Para o cloro: cloro-35 neutro. [Abrir o cloro](https://simulaciencia.es/gl/simulacions/atomo-real/?p=17&n=18)
+
+**Predí.** Para que o sodio se converta no ión Na⁺, hai que quitarlle protóns ou poñerlle? E electróns? Que lle pasará á última capa?
+
+| A miña predición |
+| --- |
+|  |
+
+**Observa.** No sodio preme «−» de «Electróns» unha vez. No cloro preme «+» de «Electróns» unha vez. Para cada átomo ou ión anota os datos antes e despois. As capas aparecen no debuxo como «K · 2», «L · 8»…
+
+| Partícula | Protóns | Neutróns | Electróns | Carga | Rótulo do panel | Electróns por capa (K · L · M) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sodio (átomo) |  |  |  |  |  |  |
+| Na⁺ |  |  |  |  |  |  |
+| Cloro (átomo) |  |  |  |  |  |  |
+| Cl⁻ |  |  |  |  |  |  |
+
+**Explica.**
+
+1. Un ión positivo gañou protóns ou perdeu electróns? Como o sabes?
+2. Que teñen en común o ión Na⁺ e o átomo de neón (preme «Ne» na táboa periódica)?
+
+| As miñas respostas |
+| --- |
+|  |
+|  |
+
+## Actividade 4. Órbitas ou nube?
+
+**Prepara a simulación:** ferro-56 neutro, na vista «Órbitas». [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?p=26&n=30)
+
+**Predí.** Cres que os electróns xiran arredor do núcleo en circunferencias, coma os planetas?
+
+| A miña predición |
+| --- |
+|  |
+
+**Observa.** Le a etiqueta das capas en «Órbitas». Despois preme «Nube» e mira uns segundos como se moven os electróns.
+
+| Capa | K | L | M | N |
+| --- | --- | --- | --- | --- |
+| Electróns |  |  |  |  |
+
+| Vista | Como se moven os electróns? | Hai traxectoria? | Que di a lenda baixo o debuxo |
 | --- | --- | --- | --- |
-| 0 | Escala natural |  |  |
-| 1 | ×10 |  |  |
-| 2 | ×100 |  |  |
-| 3 | ×1000 |  |  |
-| 4 | ×10 000 |  |  |
+| «Órbitas» |  |  |  |
+| «Nube» |  |  |  |
 
-**Explica.** Por que non se ve o núcleo na escala natural se está no centro do átomo?
+**Explica.** Por que se di que as órbitas son un modelo e que a nube é o modelo actual? Que teñen en común os dous?
 
 | A miña explicación |
 | --- |
 |  |
 
-## Actividade 2. Cantas veces máis grande?
+## Actividade 5. O núcleo a escala real
 
-**Prepara a simulación:** elemento **hidróxeno**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?elemento=hidrogeno)
+**Prepara a simulación:** carbono-12 na vista «A escala real», con aumento 1. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?p=6&n=6&escala=1&aumento=1)
 
-**Predí.** Cantas veces cres que é máis grande o átomo ca o seu núcleo: 2, 100, 25 000?
+**Predí.** Con 1000 aumentos, verase xa o núcleo? E con 10 000? Cantas veces cres que é máis ancho o átomo que o seu núcleo: 2, 100, 24 000?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Le a ficha do elemento.
+**Observa.** Preme cada valor de «Aumento». A barra branca de medida di canto mide de verdade. Despois le «Átomo», «Núcleo» e «Masa no núcleo» no panel.
 
-| Diámetro do núcleo | En metros | Diámetro do átomo | En metros | O átomo é maior ca o seu núcleo |
+| Aumento | Vese o núcleo? | Lonxitude que representa a barra |
+| --- | --- | --- |
+| 1 |  |  |
+| 10 |  |  |
+| 100 |  |  |
+| 1000 |  |  |
+| 10 000 |  |  |
+
+| Átomo (diámetro) | En metros | Núcleo (diámetro) | En metros | Masa no núcleo |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
 **Explica.**
 
-1. Divide o diámetro do átomo entre o do núcleo, en metros e con notación científica. Sáeche o mesmo número que dá a simulación?
-2. Se o núcleo fose unha bóla de vidro de 1 cm, canto mediría o átomo? Compárao con algo do teu barrio.
+1. Divide o diámetro do átomo entre o do núcleo, con notación científica. Sáeche o que di o panel («unhas … veces máis ancho»)?
+2. Se o núcleo fose unha bóla de 1 cm, canto mediría o átomo? Compara isto cun campo de fútbol.
+3. Por que se di que o átomo está «case baleiro» se no núcleo hai case toda a masa?
 
 | As miñas respostas |
 | --- |
 |  |
 |  |
+|  |
 
-## Actividade 3. Unha viaxe en potencias de 10
+## Actividade 6. Un núcleo que se transforma
 
-**Prepara a simulación:** elemento **ouro**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?elemento=oro)
+**Prepara a simulación:** carbono-14 neutro (6 protóns e 8 neutróns). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?p=6&n=8)
 
-**Predí.** A cota mide 272 pm a escala natural. Que medirá despois dun salto de ×10? E despois de dous?
+**Predí.** O carbono-14 é radioactivo. Cando se desintegre, que cres que pasará no núcleo? Seguirá sendo carbono?
 
 | A miña predición |
 | --- |
 |  |
 
-**Observa.** Preme «Achegar →» e escribe a cota en notación científica en cada salto. Cando o núcleo xa se ve, a cota pasa a medir o núcleo («Núcleo de Ouro»): anótao tamén.
+**Observa.** Le a liña do isótopo (semivida). Preme «▶ Agardar» e non toques nada ata que o núcleo se transforme. Anota o que ves. Para repetilo, volve abrir a ligazón.
 
-| Salto | Que mide a cota? | Cota (D) en notación científica |
-| --- | --- | --- |
-| 0 | O átomo |  |
-| 1 |  |  |
-| 2 |  |  |
-| 4 |  |  |
-
-**Explica.**
-
-1. Mentres a cota mide o átomo, que lle pasa ao expoñente de 10 en cada salto? Por que?
-2. Cantas veces é maior o átomo de ouro ca o seu núcleo? Compróbao coa ficha do elemento.
-
-| As miñas respostas |
-| --- |
-|  |
-|  |
-
-## Actividade 4. Protóns, neutróns e electróns
-
-**Prepara a simulación:** elemento **sodio**, no último salto de zoom. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?elemento=sodio&zoom=4)
-
-**Predí.** O sodio ten número atómico Z = 11. Cantos protóns ten? E electróns?
-
-| A miña predición |
-| --- |
-|  |
-
-**Observa.** Cambia de elemento no despregable e completa a táboa coa ficha do elemento.
-
-| Elemento | Protóns (Z) | Neutróns (N) | Número másico (A = Z + N) | Electróns | Capas electrónicas |
-| --- | --- | --- | --- | --- | --- |
-| Carbono |  |  |  |  |  |
-| Osíxeno |  |  |  |  |  |
-| Sodio |  |  |  |  |  |
-| Ferro |  |  |  |  |  |
-
-**Explica.**
-
-1. Por que o átomo é electricamente neutro?
-2. Que número identifica un elemento: Z, N ou A?
-
-| As miñas respostas |
-| --- |
-|  |
-|  |
-
-## Actividade 5. Máis protóns, máis grande?
-
-**Prepara a simulación:** elemento **sodio**, a escala natural. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?elemento=sodio)
-
-**Predí.** O ouro ten 79 protóns e o sodio 11. Que átomo cres que é máis grande? E que núcleo?
-
-| A miña predición |
-| --- |
-|  |
-
-**Observa.**
-
-| Elemento | Z | Diámetro do núcleo (fm) | Diámetro do átomo (pm) |
-| --- | --- | --- | --- |
-| Sodio | 11 |  |  |
-| Ouro | 79 |  |  |
-| Uranio | 92 |  |  |
-
-**Explica.** O tamaño do núcleo medra con Z? E o do átomo? Que cres que inflúe no tamaño do átomo ademais do número de protóns?
-
-| A miña explicación |
-| --- |
-|  |
-
-## Actividade 6. Reto: son así os electróns?
-
-**Prepara a simulación:** elemento **ouro**. [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?elemento=oro)
-
-**Observa.** Le o recadro azul do debuxo e as capas electrónicas do ouro.
-
-| Que di o recadro azul? | Capas do ouro e electróns en cada unha |
+| Intento | Tempo que marca o reloxo ao desintegrarse |
 | --- | --- |
-|  |  |
+| 1 |  |
+| 2 |  |
+| 3 |  |
 
-**Explica.** Un compañeiro di que os electróns son boliñas que xiran en círculos, como se ven no debuxo. Que lle dirías?
+| Antes | Protóns | Neutróns | A | Elemento |
+| --- | --- | --- | --- | --- |
+| Carbono-14 |  |  |  |  |
+
+| Despois | Protóns | Neutróns | A | Elemento | Rótulo do panel |
+| --- | --- | --- | --- | --- | --- |
+| Despois da desintegración |  |  |  |  |  |
+
+**Explica.**
+
+1. Que pasou dentro do núcleo? Cambiou Z? E A?
+2. A semivida é de 5730 anos, pero o núcleo desintegrouse en uns segundos. Hai contradición?
+3. Mira «Carga eléctrica» despois da desintegración. Vale 0? Por que?
+
+| As miñas respostas |
+| --- |
+|  |
+|  |
+|  |
+
+## Actividade 7. O mapa de núcleos: cara a onde se desintegra?
+
+**Prepara a simulación:** carbono-11 neutro (6 protóns e 5 neutróns). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/atomo-real/?p=6&n=5) Para o carbono-15: [abrir o carbono-15](https://simulaciencia.es/gl/simulacions/atomo-real/?p=6&n=9)
+
+**Predí.** O carbono-11 ten menos neutróns que o carbono-12 (o estable). Desintegrarase coma o carbono-14, cun neutrón que pasa a protón, ou ao revés?
+
+| A miña predición |
+| --- |
+|  |
+
+**Observa.** Preme «⤢» para ampliar o mapa de núcleos e busca «o teu núcleo»: anota se está por riba ou por debaixo da franxa verde de núcleos estables. Pecha o mapa con «✕». Preme «▶ Agardar» e anota o rótulo do panel e o novo elemento. Repite isto co carbono-15.
+
+| Isótopo | Neutróns | Por riba ou por debaixo da franxa verde? | Rótulo ao desintegrarse | Novo núcleo |
+| --- | --- | --- | --- | --- |
+| Carbono-11 |  |  |  |  |
+| Carbono-15 |  |  |  |  |
+
+**Explica.** Relaciona a posición no mapa co tipo de desintegración: que pasa se sobran neutróns? E se faltan?
 
 | A miña explicación |
 | --- |
@@ -186,10 +250,11 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 Contesta sen a simulación.
 
-1. Escribe en metros e en notación científica: 62 pm, 2,4 fm e 0,15 nm.
-2. Un átomo de carbono mide 152 pm e o seu núcleo 5,49 fm. Cantas veces é maior o átomo? Fai a operación en notación científica.
-3. O aluminio ten Z = 13 e A = 27. Cantos protóns, neutróns e electróns ten?
-4. Por que dicimos que a materia está «case baleira»?
+1. Cantos protóns, neutróns e electróns ten o ²³₁₁Na⁺?
+2. Un átomo ten 17 protóns, 20 neutróns e 18 electróns. Que elemento é? Escríbeo con A, Z e a carga. É un ión?
+3. O carbono-14 (¹⁴₆C) e o nitróxeno-14 (¹⁴₇N) son isótopos? Explica por que.
+4. O átomo de ferro mide 310 pm e o seu núcleo 9,2 fm. Cantas veces é máis ancho o átomo? Escribe a operación con notación científica.
+5. Un compañeiro di: «O sodio convértese en Na⁺ porque perde protóns». Corríxeo en dúas frases.
 
 | Pregunta | Resposta |
 | --- | --- |
@@ -197,10 +262,11 @@ Contesta sen a simulación.
 | 2 |  |
 | 3 |  |
 | 4 |  |
+| 5 |  |
 
 ## Revisa as túas ideas
 
-Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe cal e explica por que con algo que viches na simulación.
+Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe cal e explica por que con algo que vises na simulación.
 
 | O que cambiou nas miñas ideas |
 | --- |
@@ -209,11 +275,15 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 
 ## Para ampliar (4.º de ESO e Bacharelato)
 
-1. O uranio da simulación é uranio-238. Escribe o seu símbolo con A e Z. Que cambiaría no uranio-235?
-2. Activa na roda dentada «Amosar liñas de zoom intermedias» e mira a franxa inferior. Cantas barras de «1/10 do átomo» caben no átomo? E cantos núcleos?
+1. Abre o ouro en «A escala real» ([abrir o ouro](https://simulaciencia.es/gl/simulacions/atomo-real/?p=79&n=118&escala=1)) e preme o aumento 10 000: anota o diámetro do átomo, o do núcleo e cantas veces é máis ancho o átomo.
+2. Constrúe a man átomos neutros de dous elementos distintos co mesmo número másico (por exemplo, carbono-14 e nitróxeno-14), cambiando partículas con «+» e «−». Mira en «★ Retos» se se marca o reto.
+3. Abre o uranio-238 ([abrir o uranio-238](https://simulaciencia.es/gl/simulacions/atomo-real/?p=92&n=146)) e preme «▶ Agardar» en cada núcleo radioactivo que vaia saíndo. Anota polo menos catro desintegracións (isótopo, tipo e novo núcleo). Onde remata a serie e cantas α e β⁻ hai?
+4. Pasa a «A escala real» e preme na táboa litio, sodio e potasio, e despois de litio a neón. Anota o «Átomo» de cada un. Que tendencia ves nun grupo e nun período?
 
 | As miñas respostas |
 | --- |
+|  |
+|  |
 |  |
 |  |
 
@@ -223,8 +293,9 @@ Marca cun X como te ves ao rematar.
 
 | Sei… | Si | Case | Aínda non |
 | --- | --- | --- | --- |
-| Explicar que o núcleo é moitísimo máis pequeno ca o átomo |  |  |  |
-| Escribir tamaños moi pequenos en notación científica |  |  |  |
-| Calcular protóns, neutróns e electróns a partir de Z e A |  |  |  |
-| Explicar que representa e que non o debuxo dun átomo |  |  |  |
+| Explicar que decide o elemento, que é un isótopo e que é un ión |  |  |  |
+| Escribir un átomo con A, Z e a carga e calcular os seus protóns, neutróns e electróns |  |  |  |
+| Explicar por que as órbitas son un modelo e os electróns forman unha nube |  |  |  |
+| Explicar como de pequeno é o núcleo a escala real e escribilo en notación científica |  |  |  |
+| Explicar que lle pasa a un núcleo radioactivo e por que non se sabe cando pasará |  |  |  |
 | Usar unha predición e unha observación para cambiar unha idea que tiña |  |  |  |

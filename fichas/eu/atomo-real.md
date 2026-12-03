@@ -1,4 +1,4 @@
-# Jarduera-fitxa: atomoa benetako eskalan
+# Jarduera-fitxa: atomoa barrutik
 
 | Izen-abizenak | Taldea | Data |
 | --- | --- | --- |
@@ -6,7 +6,7 @@
 
 ## Zer ikasiko duzu
 
-Atomoa benetako eskalan simulazioarekin bidaia bat egingo duzu atomo osotik haren nukleoraino, irudia 10 aldiz handituz jauzi bakoitzean. Nukleoa zein ñimiñoa den ikusiko duzu, tamaina horiek idazkera zientifikoan nola idazten diren eta atomo bakoitza zer partikulek osatzen duten.
+«Atomoa barrutik» simulazioarekin atomoak eraikiko dituzu protoiekin, neutroiekin eta elektroiekin. Aurkituko duzu zerk zehazten duen elementua, zer den isotopo bat eta zer den ioi bat, nukleoa zein txikia den benetako eskalan eta zer gertatzen zaion nukleo erradioaktibo bati. Simulazioa klaseko ikasgela birtualean ere txerta daiteke (Moodle, Google Sites…).
 
 **Nola egiten da lan.** Jarduera bakoitzak hiru urrats ditu:
 
@@ -16,7 +16,9 @@ Atomoa benetako eskalan simulazioarekin bidaia bat egingo duzu atomo osotik hare
 
 Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertzea da ikasteko modurik onena.
 
-Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/atomo-real** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena.
+Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/atomo-real** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena: sakatu taula periodikoko lauki bat edo aldatu partikulak «−» eta «+» botoiekin. Estekak abiapuntua baino ez du prestatzen; «Behatu» atalean eskatzen dena zuk egiten duzu botoiekin.
+
+**Nola idazten da atomo bat.** **Z** zenbaki atomikoa protoi kopurua da. **A** zenbaki masikoa protoiak + neutroiak da. Karga protoiak − elektroiak da. Karbono-12 ¹²₆C idazten da: A goian ezkerrean, Z behean ezkerrean eta, kargarik badago, goian eskuinean (adibidez, Na⁺).
 
 **Unitate oso txikiak.** 1 pikometro (pm) = 10⁻¹² m. 1 femtometro (fm) = 10⁻¹⁵ m. Pikometro batek 1000 femtometro ditu.
 
@@ -26,157 +28,219 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 | Baieztapena | E edo G |
 | --- | --- |
-| a) Nukleoak atomoaren erdia hartzen du, gutxi gorabehera. |  |
-| b) Atomo bat orri batean marrazten badugu, nukleoa begi hutsez ikus daiteke. |  |
-| c) Elektroiak marrazteko erabiltzen diren puntuen tamainako bola txikiak dira. |  |
-| d) Zenbat eta protoi gehiago izan atomo batek, orduan eta handiagoa da. |  |
-| e) Elementu bereko atomo guztiek protoi kopuru bera dute. |  |
+| a) Karbono-atomo bati protoi bat gehitzen badiogu, karbono izaten jarraitzen du. |  |
+| b) Elementu bereko isotopoek neutroi kopuru desberdina dute. |  |
+| c) Ioi positibo bat protoiak irabazi dituen atomo bat da. |  |
+| d) Elektroiak nukleoaren inguruan biratzen dira planetak Eguzkiaren inguruan bezala. |  |
+| e) Benetako eskalan, nukleoak atomoaren erdia hartzen du, gutxi gorabehera. |  |
+| f) 20 minutuko erdibizitza duen nukleo erradioaktibo bat zehazki 20 minutura desintegratzen da. |  |
 
-## 1. jarduera. Non dago nukleoa?
+## 1. jarduera. Zerk zehazten du elementua?
 
-**Prestatu simulazioa:** **hidrogeno** elementua, eskala naturalean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?elemento=hidrogeno)
+**Prestatu simulazioa:** karbono-12 neutroa (6 protoi, 6 neutroi eta 6 elektroi). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=6&n=6)
 
-**Iragarri.** Marraztu nola ikusiko dela uste duzun hidrogeno-atomoaren nukleoa 10, 100, 1000 eta 10 000 aldiz handitzen badugu. Zein jauzitan hasiko zara ikusten?
+**Iragarri.** Karbonoari protoi bat gehitzen badiozu beste ezer ukitu gabe, karbono izaten jarraituko du? Eta neutroi bat gehitzen baduzu?
 
 | Nire iragarpena |
 | --- |
 |  |
 
-**Behatu.** Sakatu «Hurbildu →» jauziz jauzi eta idatzi zer ikusten duzun eta zer neurtzen duen kota berdeak.
+**Behatu.** Egin taulako urratsak banan-banan (berrabiarazi gabe) eta idatzi «Protoiak», «Neutroiak» eta «Elektroiak» atalean, «Taula periodikoko laukia» atalean eta panelaren etiketan ikusten duzuna.
 
-| Jauzia | Handitzea | Ikusten da nukleoa? | Kotak neurtzen duen luzera (D) |
+| Urratsa | Protoiak | Neutroiak | Elektroiak | Elementua | Karga (protoiak − elektroiak) | Panelaren etiketa |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hasiera |  |  |  |  |  |  |
+| «Protoiak» atalaren «+» behin |  |  |  |  |  |  |
+| «Protoiak» atalaren «+» beste behin |  |  |  |  |  |  |
+| «Elektroiak» atalaren «+» birritan |  |  |  |  |  |  |
+| «Neutroiak» atalaren «+» birritan |  |  |  |  |  |  |
+
+**Azaldu.**
+
+1. Zein partikulak zehazten du atomoa zein elementutakoa den? Zer aldatzen da elektroiak gehitzean? Eta neutroiak gehitzean?
+2. Protoi bat gehitu ondoren, panelak ioi bat dela dio. Zergatik?
+
+| Nire erantzunak |
+| --- |
+|  |
+|  |
+
+## 2. jarduera. Hidrogenoaren isotopoak
+
+**Prestatu simulazioa:** hidrogeno-1 (protoi 1, neutroi 0 eta elektroi 1). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=1&n=0)
+
+**Iragarri.** Hidrogenoari neutroi bat gehitzen badiozu, hidrogeno izaten jarraituko du? Zer aldatuko da: masa, karga edo protoi kopurua?
+
+| Nire iragarpena |
+| --- |
+|  |
+
+**Behatu.** Sakatu «Neutroiak» atalaren «+» birritan. Urrats bakoitzean irakurri panelaren etiketa eta isotopoaren lerroa (nukleoen mapa azpian).
+
+| Neutroiak | Izena | A | Nola idazten da | Egonkorra edo erradioaktiboa? | Ugaritasuna edo erdibizitza |
+| --- | --- | --- | --- | --- | --- |
+| 0 |  |  |  |  |  |
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
+
+**Azaldu.**
+
+1. Zer dute amankomunean hiru isotopoek eta zer aldatzen da batetik bestera?
+2. Zertarako erabiltzen da hidrogeno-3 simulazioaren arabera?
+
+| Nire erantzunak |
+| --- |
+|  |
+|  |
+
+## 3. jarduera. Ioiak: sodioa eta kloroa
+
+**Prestatu simulazioa:** sodio-23 neutroa. [Ireki sodioa](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=11&n=12) Kloroarentzat: kloro-35 neutroa. [Ireki kloroa](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=17&n=18)
+
+**Iragarri.** Sodioa Na⁺ ioi bihurtzeko, protoiak kendu behar zaizkio edo gehitu? Eta elektroiak? Zer gertatuko zaio azken geruzari?
+
+| Nire iragarpena |
+| --- |
+|  |
+
+**Behatu.** Sodioan sakatu «Elektroiak» atalaren «−» behin. Kloroan sakatu «Elektroiak» atalaren «+» behin. Atomo edo ioi bakoitzarentzat idatzi datuak aurretik eta ondoren. Geruzak marrazkian «K · 2», «L · 8»… gisa agertzen dira.
+
+| Partikula | Protoiak | Neutroiak | Elektroiak | Karga | Panelaren etiketa | Elektroiak geruzako (K · L · M) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sodioa (atomoa) |  |  |  |  |  |  |
+| Na⁺ |  |  |  |  |  |  |
+| Kloroa (atomoa) |  |  |  |  |  |  |
+| Cl⁻ |  |  |  |  |  |  |
+
+**Azaldu.**
+
+1. Ioi positibo batek protoiak irabazi ditu edo elektroiak galdu ditu? Nola dakizu?
+2. Zer dute amankomunean Na⁺ ioiak eta neon-atomoak (sakatu «Ne» taula periodikoan)?
+
+| Nire erantzunak |
+| --- |
+|  |
+|  |
+
+## 4. jarduera. Orbitak ala hodeia?
+
+**Prestatu simulazioa:** burdina-56 neutroa, «Orbitak» ikuspegian. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=26&n=30)
+
+**Iragarri.** Uste duzu elektroiak nukleoaren inguruan biratzen direla zirkunferentzietan, planetak bezala?
+
+| Nire iragarpena |
+| --- |
+|  |
+
+**Behatu.** Irakurri geruzen etiketa «Orbitak» ikuspegian. Gero sakatu «Hodeia» eta begiratu segundo batzuetan nola mugitzen diren elektroiak.
+
+| Geruza | K | L | M | N |
+| --- | --- | --- | --- | --- |
+| Elektroiak |  |  |  |  |
+
+| Ikuspegia | Nola mugitzen dira elektroiak? | Ibilbiderik badago? | Zer dioen marrazkiaren azpiko azpitituluak |
 | --- | --- | --- | --- |
-| 0 | Eskala naturala |  |  |
-| 1 | ×10 |  |  |
-| 2 | ×100 |  |  |
-| 3 | ×1000 |  |  |
-| 4 | ×10 000 |  |  |
+| «Orbitak» |  |  |  |
+| «Hodeia» |  |  |  |
 
-**Azaldu.** Zergatik ez da nukleoa ikusten eskala naturalean atomoaren erdian badago?
+**Azaldu.** Zergatik esaten da orbitak eredu bat direla eta hodeia egungo eredua dela? Zer dute amankomunean biek?
 
 | Nire azalpena |
 | --- |
 |  |
 
-## 2. jarduera. Zenbat aldiz handiagoa?
+## 5. jarduera. Nukleoa benetako eskalan
 
-**Prestatu simulazioa:** **hidrogeno** elementua. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?elemento=hidrogeno)
+**Prestatu simulazioa:** karbono-12 «Eskala errealean» ikuspegian, 1 zoomarekin. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=6&n=6&escala=1&aumento=1)
 
-**Iragarri.** Zenbat aldiz uste duzu dela atomoa bere nukleoa baino handiagoa: 2, 100, 25 000?
+**Iragarri.** 1000 handipenekin ikusiko da nukleoa? Eta 10 000rekin? Zenbat aldiz uste duzu zabalagoa dela atomoa bere nukleoa baino: 2, 100, 24 000?
 
 | Nire iragarpena |
 | --- |
 |  |
 
-**Behatu.** Irakurri elementuaren fitxa.
+**Behatu.** Sakatu «Zoom» hautatzaileko balio bakoitza. Neurri-barra zuriak benetan zenbat neurtzen duen esaten du. Gero irakurri «Atomoa», «Nukleoa» eta «Masa nukleoan» panelean.
 
-| Nukleoaren diametroa | Metrotan | Atomoaren diametroa | Metrotan | Atomoa nukleoa baino handiagoa da |
+| Zoom | Nukleoa ikusten da? | Barrak adierazten duen luzera |
+| --- | --- | --- |
+| 1 |  |  |
+| 10 |  |  |
+| 100 |  |  |
+| 1000 |  |  |
+| 10 000 |  |  |
+
+| Atomoa (diametroa) | Metrotan | Nukleoa (diametroa) | Metrotan | Masa nukleoan |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
 **Azaldu.**
 
-1. Zatitu atomoaren diametroa nukleoarenaren artean, metrotan eta idazkera zientifikoan. Simulazioak ematen duen zenbaki bera ateratzen zaizu?
-2. Nukleoa 1 cm-ko kanika bat balitz, zenbat neurtuko luke atomoak? Konparatu zure auzoko zerbaitekin.
+1. Zatitu atomoaren diametroa nukleoarenaz, idazkera zientifikoan. Panelak dioena ateratzen zaizu («… aldiz zabalagoa, gutxi gorabehera»)?
+2. Nukleoa 1 cm-ko kanika bat balitz, zenbat neurtuko luke atomoak? Konparatu futbol-zelai batekin.
+3. Zergatik esaten da atomoa «ia hutsik» dagoela, nukleoak masa ia guztia badu?
 
 | Nire erantzunak |
 | --- |
 |  |
 |  |
+|  |
 
-## 3. jarduera. Bidaia bat 10en berreturetan
+## 6. jarduera. Eraldatzen den nukleoa
 
-**Prestatu simulazioa:** **urre** elementua. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?elemento=oro)
+**Prestatu simulazioa:** karbono-14 neutroa (6 protoi eta 8 neutroi). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=6&n=8)
 
-**Iragarri.** Kotak 272 pm neurtzen ditu eskala naturalean. Zer neurtuko du ×10eko jauzi baten ondoren? Eta biren ondoren?
+**Iragarri.** Karbono-14 erradioaktiboa da. Desintegratzen denean, zer uste duzu gertatuko dela nukleoan? Karbono izaten jarraituko du?
 
 | Nire iragarpena |
 | --- |
 |  |
 
-**Behatu.** Sakatu «Hurbildu →» eta idatzi kota idazkera zientifikoan jauzi bakoitzean. Nukleoa ikusten denean, kotak nukleoa neurtzen du: idatzi hori ere.
+**Behatu.** Irakurri isotopoaren lerroa (erdibizitza). Sakatu «▶ Itxaron» eta ez ukitu ezer nukleoa eraldatu arte. Idatzi ikusten duzuna. Errepikatzeko, ireki berriro esteka.
 
-| Jauzia | Zer neurtzen du kotak? | Kota (D) idazkera zientifikoan |
-| --- | --- | --- |
-| 0 | Atomoa |  |
-| 1 |  |  |
-| 2 |  |  |
-| 4 |  |  |
-
-**Azaldu.**
-
-1. Kotak atomoa neurtzen duen bitartean, zer gertatzen zaio 10en berretzaileari jauzi bakoitzean? Zergatik?
-2. Zenbat aldiz da urre-atomoa bere nukleoa baino handiagoa? Egiaztatu elementuaren fitxarekin.
-
-| Nire erantzunak |
-| --- |
-|  |
-|  |
-
-## 4. jarduera. Protoiak, neutroiak eta elektroiak
-
-**Prestatu simulazioa:** **sodio** elementua, azken zoom-jauzian. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?elemento=sodio&zoom=4)
-
-**Iragarri.** Sodioaren zenbaki atomikoa Z = 11 da. Zenbat protoi ditu? Eta elektroi?
-
-| Nire iragarpena |
-| --- |
-|  |
-
-**Behatu.** Aldatu elementua zabalgarrian eta osatu taula elementuaren fitxarekin.
-
-| Elementua | Protoiak (Z) | Neutroiak (N) | Masa-zenbakia (A = Z + N) | Elektroiak | Geruza elektronikoak |
-| --- | --- | --- | --- | --- | --- |
-| Karbonoa |  |  |  |  |  |
-| Oxigenoa |  |  |  |  |  |
-| Sodioa |  |  |  |  |  |
-| Burdina |  |  |  |  |  |
-
-**Azaldu.**
-
-1. Zergatik da atomoa elektrikoki neutroa?
-2. Zer zenbakik identifikatzen du elementu bat: Z, N ala A?
-
-| Nire erantzunak |
-| --- |
-|  |
-|  |
-
-## 5. jarduera. Protoi gehiago, handiagoa?
-
-**Prestatu simulazioa:** **sodio** elementua, eskala naturalean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?elemento=sodio)
-
-**Iragarri.** Urreak 79 protoi ditu eta sodioak 11. Zein atomo uste duzu dela handiagoa? Eta zein nukleo?
-
-| Nire iragarpena |
-| --- |
-|  |
-
-**Behatu.**
-
-| Elementua | Z | Nukleoaren diametroa (fm) | Atomoaren diametroa (pm) |
-| --- | --- | --- | --- |
-| Sodioa | 11 |  |  |
-| Urrea | 79 |  |  |
-| Uranioa | 92 |  |  |
-
-**Azaldu.** Nukleoaren tamaina handitzen da Z-rekin? Eta atomoarena? Protoi kopuruaz gain, zerk eragiten duela uste duzu atomoaren tamainan?
-
-| Nire azalpena |
-| --- |
-|  |
-
-## 6. jarduera. Erronka: horrelakoak al dira elektroiak?
-
-**Prestatu simulazioa:** **urre** elementua. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?elemento=oro)
-
-**Behatu.** Irakurri marrazkiko koadro urdina eta urrearen geruza elektronikoak.
-
-| Zer dio koadro urdinak? | Urrearen geruzak eta bakoitzeko elektroiak |
+| Saiakera | Desintegratzean erlojuak markatzen duen denbora |
 | --- | --- |
-|  |  |
+| 1 |  |
+| 2 |  |
+| 3 |  |
 
-**Azaldu.** Ikaskide batek dio elektroiak zirkuluetan biraka dabiltzan bola txikiak direla, marrazkian ikusten den bezala. Zer esango zenioke?
+| Aurretik | Protoiak | Neutroiak | A | Elementua |
+| --- | --- | --- | --- | --- |
+| Karbono-14 |  |  |  |  |
+
+| Ondoren | Protoiak | Neutroiak | A | Elementua | Panelaren etiketa |
+| --- | --- | --- | --- | --- | --- |
+| Desintegrazioaren ondoren |  |  |  |  |  |
+
+**Azaldu.**
+
+1. Zer gertatu da nukleoaren barruan? Z aldatu da? Eta A?
+2. Erdibizitza 5730 urtekoa da, baina nukleoa segundo gutxitan desintegratu da. Kontraesanik dago?
+3. Begiratu «Karga elektrikoa» desintegrazioaren ondoren. 0 da? Zergatik?
+
+| Nire erantzunak |
+| --- |
+|  |
+|  |
+|  |
+
+## 7. jarduera. Nukleoen mapa: nora desintegratzen da?
+
+**Prestatu simulazioa:** karbono-11 neutroa (6 protoi eta 5 neutroi). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=6&n=5) Karbono-15erako: [ireki karbono-15](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=6&n=9)
+
+**Iragarri.** Karbono-11k karbono-12k (egonkorrak) baino neutroi gutxiago ditu. Karbono-14k bezala desintegratuko da, neutroi bat protoi bihurtuz, ala alderantziz?
+
+| Nire iragarpena |
+| --- |
+|  |
+
+**Behatu.** Sakatu «⤢» nukleoen mapa handitzeko eta bilatu «zure nukleoa»: idatzi nukleo egonkorren banda berdearen gainean ala azpian dagoen. Itxi mapa «✕»-rekin. Sakatu «▶ Itxaron» eta idatzi panelaren etiketa eta elementu berria. Errepikatu karbono-15ekin.
+
+| Isotopoa | Neutroiak | Banda berdearen gainean ala azpian? | Etiketa desintegratzean | Nukleo berria |
+| --- | --- | --- | --- | --- |
+| Karbono-11 |  |  |  |  |
+| Karbono-15 |  |  |  |  |
+
+**Azaldu.** Erlazionatu mapako posizioa desintegrazio motarekin: zer gertatzen da neutroiak soberan badaude? Eta falta badira?
 
 | Nire azalpena |
 | --- |
@@ -186,10 +250,11 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 Erantzun simulaziorik gabe.
 
-1. Idatzi metrotan eta idazkera zientifikoan: 62 pm, 2,4 fm eta 0,15 nm.
-2. Karbono-atomo batek 152 pm neurtzen ditu eta haren nukleoak 5,49 fm. Zenbat aldiz da handiagoa atomoa? Egin eragiketa idazkera zientifikoan.
-3. Aluminioak Z = 13 eta A = 27 ditu. Zenbat protoi, neutroi eta elektroi ditu?
-4. Zergatik esaten dugu materia «ia hutsik» dagoela?
+1. Zenbat protoi, neutroi eta elektroi ditu ²³₁₁Na⁺ ioiak?
+2. Atomo batek 17 protoi, 20 neutroi eta 18 elektroi ditu. Zein elementu da? Idatzi A, Z eta kargarekin. Ioi bat da?
+3. Karbono-14 (¹⁴₆C) eta nitrogeno-14 (¹⁴₇N) isotopoak dira? Azaldu zergatik.
+4. Burdina-atomoak 310 pm neurtzen ditu eta haren nukleoak 9,2 fm. Zenbat aldiz da zabalagoa atomoa? Idatzi eragiketa idazkera zientifikoan.
+5. Lagun batek dio: «Sodioa Na⁺ bihurtzen da protoiak galtzen dituelako». Zuzendu bi esalditan.
 
 | Galdera | Erantzuna |
 | --- | --- |
@@ -197,6 +262,7 @@ Erantzun simulaziorik gabe.
 | 2 |  |
 | 3 |  |
 | 4 |  |
+| 5 |  |
 
 ## Berrikusi zure ideiak
 
@@ -209,11 +275,15 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 
 ## Gehiago jakiteko (DBHko 4. maila eta Batxilergoa)
 
-1. Simulazioko uranioa uranio-238 da. Idatzi haren ikurra A eta Z-rekin. Zer aldatuko litzateke uranio-235ean?
-2. Aktibatu engranajean «Erakutsi tarteko zoom-lerroak» eta begiratu beheko zerrendari. «Atomoaren 1/10» barretatik zenbat sartzen dira atomoan? Eta zenbat nukleo?
+1. Ireki urrea «Eskala errealean» ikuspegian ([ireki urrea](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=79&n=118&escala=1)) eta sakatu 10 000 zoom-a: idatzi atomoaren diametroa, nukleoarena eta atomoa zenbat aldiz den zabalagoa.
+2. Eraiki eskuz bi elementu desberdinen atomo neutroak zenbaki masiko berarekin (adibidez, karbono-14 eta nitrogeno-14), partikulak «+» eta «−» botoiekin aldatuz. Begiratu «★ Erronkak» atalean erronka markatzen den.
+3. Ireki uranio-238 ([ireki uranio-238](https://simulaciencia.es/eu/simulazioak/atomo-real/?p=92&n=146)) eta sakatu «▶ Itxaron» agertzen den nukleo erradioaktibo bakoitzean. Idatzi gutxienez lau desintegrazio (isotopoa, mota eta nukleo berria). Non amaitzen da seriea eta zenbat α eta β⁻ daude?
+4. Pasa «Eskala errealean» ikuspegira eta sakatu taulan litioa, sodioa eta potasioa, eta gero litiotik neonera. Idatzi bakoitzaren «Atomoa». Zer joera ikusten duzu talde batean eta periodo batean?
 
 | Nire erantzunak |
 | --- |
+|  |
+|  |
 |  |
 |  |
 
@@ -223,8 +293,9 @@ Markatu X batez nola ikusten duzun zeure burua amaitzean.
 
 | Badakit… | Bai | Ia | Oraindik ez |
 | --- | --- | --- | --- |
-| Nukleoa atomoa baino askoz txikiagoa dela azaltzen |  |  |  |
-| Tamaina oso txikiak idazkera zientifikoan idazten |  |  |  |
-| Protoiak, neutroiak eta elektroiak Z eta A-tik abiatuta kalkulatzen |  |  |  |
-| Atomo baten marrazkiak zer adierazten duen eta zer ez azaltzen |  |  |  |
+| Zerk zehazten duen elementua, zer den isotopo bat eta zer den ioi bat azaltzen |  |  |  |
+| Atomo bat A, Z eta kargarekin idazten eta haren protoiak, neutroiak eta elektroiak kalkulatzen |  |  |  |
+| Zergatik diren orbitak eredu bat eta elektroiek hodei bat osatzen duten azaltzen |  |  |  |
+| Nukleoa benetako eskalan zein txikia den azaltzen eta idazkera zientifikoan idazten |  |  |  |
+| Nukleo erradioaktibo bati zer gertatzen zaion eta zergatik ez den noiz jakiten azaltzen |  |  |  |
 | Iragarpen bat eta behaketa bat erabiltzen nuen ideia bat aldatzeko |  |  |  |

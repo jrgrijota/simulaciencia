@@ -18,7 +18,9 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/enlaces-quimicos** i posa-hi el que diu «Prepara la simulació».
 
-**Com llegir les dades.** Sota el dibuix hi ha tres ranures, «Àtom A», «Àtom B» i «Àtom C». Cadascuna mostra la càrrega de l’àtom i quants electrons té a l’última capa, per exemple «e⁻ valència: 7 / 8». Un àtom és estable quan arriba a 8 electrons a l’última capa (octet) o a 2 si és hidrogen (duet).
+**Com llegir les dades.** Al cercle, cada àtom mostra sota seu quants electrons té a la capa externa, per exemple «7 e⁻» i, si és un ió, la seva càrrega al costat del símbol (Na⁺, Cl⁻). El panell de la dreta repeteix aquestes dades («Cl · càrrega 0», «7 e⁻ a la capa externa») i el seu rètol diu què passa: «ENCARA SENSE ENLLAÇ», «A MITJES», «ENLLAÇ IÒNIC»… Un àtom és estable quan arriba a 8 electrons a la capa externa (octet) o a 2 si és hidrogen (duet).
+
+La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -35,7 +37,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 1. Què uneix el sodi i el clor?
 
-**Prepara la simulació:** mode **Enllaç Iònic** amb Àtom A = Na (sodi) i Àtom B = Cl (clor). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
+**Prepara la simulació:** mode **Iònic** amb el forat A = Na (sodi) i el forat B = Cl (clor), que és com comença la simulació. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
 
 **Prediu.** Mira quants electrons té cada àtom a l’última capa. Quin dels dos creus que cedirà un electró i quin el guanyarà? Per què?
 
@@ -43,9 +45,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Anota les dades de cada ranura abans i després de prémer «Cedeix un electró a B». Fixa’t també en el missatge que apareix entre els dos àtoms.
+**Observa.** Apunta les dades de cada àtom abans i després de prémer «Na → Cl». Fixa’t també en el rètol del panell i en el que apareix entre els dos àtoms.
 
-| Moment | Càrrega del Na | e⁻ valència del Na | Càrrega del Cl | e⁻ valència del Cl | Missatge entre els àtoms |
+| Moment | Càrrega del Na | e⁻ a la capa externa del Na | Càrrega del Cl | e⁻ a la capa externa del Cl | Rètol del panell i el que apareix entre els àtoms |
 | --- | --- | --- | --- | --- | --- |
 | Abans de cedir |  |  |  |  |  |
 | Després de cedir |  |  |  |  |  |
@@ -53,7 +55,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 **Explica.**
 
 1. Què és un catió? I un anió? Quin és cadascun aquí?
-2. Què manté units el Na i el Cl: l’electró que ha passat de l’un a l’altre o una altra cosa? Fes servir el missatge que has anotat.
+2. Què manté units el Na i el Cl: l’electró que ha passat de l’un a l’altre o una altra cosa? Fes servir el que has apuntat.
 
 | Les meves respostes |
 | --- |
@@ -62,13 +64,13 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 2. Quan calen més electrons
 
-**Prepara la simulació:** obre cada compost amb aquests enllaços. Comença pel clorur de magnesi: A = Cl, B = Mg, C = Cl. [Obre amb Cl, Mg i Cl](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=cl&b=mg&c=cl) · [Obre amb Na, O i Na](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=o&c=na) · [Obre amb Ca i O](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=ca&b=o&c=vacio)
+**Prepara la simulació:** munta cada compost passant electrons amb els botons de cada unió (la fletxa apunta a l’àtom que rep l’electró). Comença pel clorur de magnesi: A = Cl, B = Mg, C = Cl. [Obre amb Cl, Mg i Cl](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=cl&b=mg&c=cl) · [Obre amb Na, O i Na](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=o&c=na) · [Obre amb Ca i O](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=ca&b=o&c=vacio)
 
 **Prediu.** Abans de prémer cap botó, mira els electrons de valència i completa les columnes de predicció.
 
-**Observa.** Cedeix electrons amb els botons fins que els tres àtoms (o els dos) arribin a l’octet. Anota els ions i la fórmula que apareix a la targeta «Enllaç format».
+**Observa.** Passa electrons amb els botons fins que tots els àtoms arribin a l’octet i el panell digui «ENLLAÇ IÒNIC». Si te’n passes, el panell diu «S’HA PASSAT»: retorna l’electró amb l’altra fletxa. Apunta els ions i la fórmula que apareixen al panell.
 
-| Àtoms | Quants e⁻ cedirà cada metall? (predicció) | Fórmula que espero | Ions que es formen | Fórmula de la targeta |
+| Àtoms | Quants e⁻ cedirà cada metall? (predicció) | Fórmula que espero | Ions que es formen | Fórmula del panell |
 | --- | --- | --- | --- | --- |
 | Cl, Mg, Cl |  |  |  |  |
 | Na, O, Na |  |  |  |  |
@@ -86,7 +88,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Existeixen les molècules de sal?
 
-**Prepara la simulació:** **Enllaç Iònic** amb A = Na i B = Cl. Prem «Cedeix un electró a B» i després el botó «Mostra la xarxa cristal·lina →» que apareix al dibuix. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
+**Prepara la simulació:** **Iònic** amb A = Na i B = Cl. Prem «Na → Cl» i després, a «Vista», tria «La cel·la». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=cl&c=vacio)
 
 **Prediu.** En un gra de sal, quants ions Cl⁻ creus que envolten cada ió Na⁺? Cada Na⁺ està unit només «al seu» Cl⁻?
 
@@ -94,21 +96,21 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** A la vista «Cel·la 3D», fes clic en un Na⁺ i després en un Cl⁻: se’n ressalten els veïns. Després passa a «Capa 2D» i fes els experiments de la taula. Treu el voltatge abans d’aplicar la força.
+**Observa.** A «La cel·la», arrossega per girar-la i toca un Na⁺ i després un Cl⁻: es ressalten els seus veïns (la fila «Entorn» del panell diu quants). Després passa a «Una capa» i fes els experiments de la taula. En moure «Empeny» la pila se’n treu sola; si vols repetir, prem «↺ Recompon».
 
-| Experiment | El que passa (copia el missatge) |
+| Experiment | El que passa (copia el rètol del panell) |
 | --- | --- |
 | Clic en un Na⁺: quants Cl⁻ veïns té? |  |
 | Clic en un Cl⁻: quants Na⁺ veïns té? |  |
-| «Aplica voltatge» |  |
-| «Força lateral aplicada» al 80 % |  |
-| «Força lateral aplicada» al 120 % |  |
+| «⚡ Condueix» |  |
+| «Empeny» al 80 % |  |
+| «Empeny» al 120 % |  |
 
 **Explica.**
 
 1. Hi ha molècules de NaCl a la sal? Què vol dir, doncs, la fórmula NaCl?
 2. Per què la sal sòlida no condueix l’electricitat encara que estigui feta d’ions?
-3. Marca «Forces entre els dos blocs», prem «Recompon el cristall» i torna a pujar la força. Per què es trenca el cristall quan llisca una capa?
+3. Comprova a «Ajustos» que «Forces entre els dos blocs (en empènyer la sal)» està marcada, prem «↺ Recompon» i torna a pujar la força. Per què es trenca el cristall en lliscar una capa? Fixa’t en les fletxes vermelles.
 
 | Les meves respostes |
 | --- |
@@ -118,7 +120,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 4. Compartir en lloc de cedir
 
-**Prepara la simulació:** mode **Enllaç Covalent**. Munta cada molècula i prem «Compartir» entre les ranures veïnes fins que tots els àtoms arribin a l’octet o al duet. [Obre amb H i H](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=h&b=h&c=vacio) · [Obre amb H, O i H](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=h&b=o&c=h) · [Obre amb N i N](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=n&b=n&c=vacio)
+**Prepara la simulació:** mode **Covalent**. Munta cada molècula i prem «Compartir» entre els àtoms veïns fins que tots arribin a l’octet o al duet i el panell digui «ENLLAÇ COVALENT». [Obre amb H i H](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=h&b=h&c=vacio) · [Obre amb H, O i H](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=h&b=o&c=h) · [Obre amb N i N](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=n&b=n&c=vacio)
 
 **Prediu.** En aquest mode només hi ha no-metalls. Per què creus que dos àtoms de clor o d’oxigen no poden formar un enllaç iònic entre ells?
 
@@ -128,7 +130,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 **Observa.** Abans de compartir, prediu quantes vegades hauràs de prémer «Compartir». Després comprova-ho.
 
-| Àtoms | e⁻ efectius al principi | Vegades que premeràs «Compartir» (predicció) | Vegades necessàries | «Enllaços formats» de l’àtom B | Fórmula |
+| Àtoms | e⁻ a la capa externa al principi | Pulsacions de «Compartir» (predicció) | Pulsacions necessàries | Parells compartits (línia «enllaç covalent · …» del panell) | Fórmula |
 | --- | --- | --- | --- | --- | --- |
 | H, H |  |  |  |  |  |
 | H, O, H |  |  |  |  |  |
@@ -146,7 +148,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Un mar d’electrons
 
-**Prepara la simulació:** mode **Enllaç Metàl·lic** amb el metall Na. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=metalico&metal=na)
+**Prepara la simulació:** mode **Metàl·lic** amb el metall Na. Per canviar de metall, prem el seu botó a «Metalls de la taula». [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=metalico&metal=na)
 
 **Prediu.** Si colpeges un tros de metall, s’abonyega però no es trenca; si colpeges un cristall de sal, es parteix. Què creus que passarà a la xarxa del metall si fas lliscar una capa sobre una altra?
 
@@ -154,9 +156,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Prem «Aplica voltatge» i després «Deforma la xarxa». Després canvia de metall i completa la taula amb la targeta «Estat de l'enllaç».
+**Observa.** Prem «⚡ Condueix» i després «Deforma» (en deformar, la pila se’n treu sola). Després canvia de metall i completa la taula amb les dades del panell.
 
-| Metall | Electrons de valència | e⁻ al mar | Temperatura de fusió (°C) |
+| Metall | València (e⁻ per àtom) | Catió que queda | Temperatura de fusió (°C) |
 | --- | --- | --- | --- |
 | Na |  |  |  |
 | Mg |  |  |  |
@@ -164,9 +166,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 | Experiment amb el Na | El que passa |
 | --- | --- |
-| Sense voltatge: com es mouen els electrons? |  |
-| «Aplica voltatge» |  |
-| «Deforma la xarxa» |  |
+| Sense pila: com es mouen els electrons? |  |
+| «⚡ Condueix» |  |
+| «Deforma» |  |
 
 **Explica.**
 
@@ -182,7 +184,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 6. Diamant, grafit i gel sec
 
-**Prepara la simulació:** mode **Enllaç Covalent**, botó «Mostra cristalls covalents». [Obre el diamant](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=diamante) · [Obre el grafit](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=grafito) · [Obre el gel sec](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=hielo-seco)
+**Prepara la simulació:** mode **Covalent**, fila «Sòlids». [Obre el diamant](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=diamante) · [Obre el grafit](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=grafito) · [Obre el gel sec](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=hielo-seco)
 
 **Prediu.** El diamant i el gel sec (CO₂ sòlid) tenen enllaços covalents. Quin dels dos creus que aguanta més temperatura sense canviar d’estat? Per què?
 
@@ -190,7 +192,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** En cada cristall, anota el tipus que indica la targeta «Estructura», mou el control lliscant «🌡 Temperatura» fins que canviï d’estat i prem «Aplica voltatge».
+**Observa.** En cada cristall, apunta el rètol del panell («XARXA COVALENT» o «CRISTALL MOLECULAR») i quines partícules formen la xarxa (fila «Entorn» o «Molècula»). Mou «Escalfa» fins que canviï d’estat (el panell diu «FON» o «SUBLIMA») i prem «⚡ Condueix». En conduir, la temperatura torna a la inicial.
 
 | Cristall | Tipus de cristall | Quines partícules formen la xarxa? | Temperatura a què canvia d’estat | Condueix? |
 | --- | --- | --- | --- | --- |
@@ -237,12 +239,14 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 ## Per ampliar (1r de Batxillerat)
 
-1. Munta el Na₂O (A = Na, B = O, C = Na), forma l’enllaç i entra a «Mostra la xarxa cristal·lina →». Quants O²⁻ envolten cada Na⁺ i quants Na⁺ cada O²⁻? Per què no és 6 : 6 com en el NaCl?
-2. Munta el SO₂ (A = O, B = S, C = O): prem dues vegades «Compartir» entre A i B i una vegada «Datiu» entre B i C. Què té d’especial l’enllaç datiu? Quin àtom aporta els dos electrons?
-3. A «Mostra cristalls covalents», tria «Sílice» i puja-la per sobre de 1713 °C. Compara el que es trenca amb el que es trencava en el gel sec.
+1. Munta el Na₂O (A = Na, B = O, C = Na), forma l’enllaç i passa a «La cel·la». Quants O²⁻ envolten cada Na⁺ i quants Na⁺ cada O²⁻ (fila «Entorn»)? Per què no és 6 : 6 com al NaCl? [Obre amb Na, O i Na](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=ionico&a=na&b=o&c=na)
+2. Munta el SO₂ (A = O, B = S, C = O): prem dues vegades «Compartir» a la unió d’A i B i una vegada «Datiu» a la unió de B i C. Què té d’especial l’enllaç datiu? Quin àtom aporta els dos electrons? [Obre amb O, S i O](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&a=o&b=s&c=o)
+3. A «Sòlids», tria «Sílice» i puja-la per sobre de 1713 °C amb «Escalfa». Compara el que es trenca amb el que es trencava al gel sec. [Obre la sílice](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?modo=covalente&cristal=silice)
+4. Obre «★ Reptes» i aconsegueix els cinc reptes. Quants compostos de l’«Àlbum de compostos» has format? [Obre els reptes](https://simulaciencia.es/ca/simulacions/enlaces-quimicos/?retos=1)
 
 | Les meves respostes |
 | --- |
+|  |
 |  |
 |  |
 |  |

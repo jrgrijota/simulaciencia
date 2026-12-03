@@ -102,16 +102,16 @@ export const SIM_SEO = {
   },
   'sim-atomo-real': {
     es: {
-      title: 'Átomo interactivo a escala: el tamaño del átomo y del núcleo',
-      description: 'Átomo interactivo a escala real: haz zoom ×10 desde el átomo entero hasta su núcleo y comprueba lo diminuto que es el núcleo. Gratis, para ESO.',
-      guideTitle: 'El átomo a escala: guía didáctica con simulación para ESO',
-      guideDescription: 'Cómo hacer ver en clase lo pequeño que es el núcleo frente al átomo con una simulación a escala: secuencia e ideas previas. En PDF y Word.',
+      title: 'Átomo interactivo: construye átomos, isótopos e iones',
+      description: 'Simulador de átomo interactivo: une protones, neutrones y electrones, descubre isótopos e iones, mira desintegrarse un núcleo y compáralo a escala real. Para ESO.',
+      guideTitle: 'Estructura del átomo: guía didáctica con simulación para ESO',
+      guideDescription: 'Cómo explicar número atómico, isótopos, iones y el tamaño del núcleo con una simulación interactiva: secuencia de clase e ideas previas. En PDF y Word.',
     },
     en: {
-      title: 'Interactive Atom to Scale: How Small Is the Nucleus?',
-      description: 'Free interactive atom to scale: zoom ×10 at a time from the whole atom down to its nucleus and see how tiny the nucleus really is. For ages 13–16.',
-      guideTitle: 'Teaching the Size of the Atom: Simulation Guide for Ages 13–16',
-      guideDescription: 'How to show students how tiny the nucleus is compared with the atom using a free scale simulation: lesson sequence and misconceptions. PDF and Word.',
+      title: 'Build an Atom Simulation: Isotopes, Ions and the Nucleus',
+      description: 'Free build-an-atom simulation: add protons, neutrons and electrons, discover isotopes and ions, watch a nucleus decay and compare it to scale. Ages 13–16.',
+      guideTitle: 'Teaching Atomic Structure: Simulation Guide for Ages 13–16',
+      guideDescription: 'How to teach atomic number, isotopes, ions and the size of the nucleus with a free interactive simulation: lesson sequence and misconceptions. PDF and Word.',
     },
   },
   'sim-enlaces-quimicos': {

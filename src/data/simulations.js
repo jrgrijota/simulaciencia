@@ -205,33 +205,33 @@ export const simulations = [
   },
   {
     id: 'sim-atomo-real',
-    title: 'El Átomo a Escala',
+    title: 'El Átomo por Dentro',
     description:
-      'Viaje de zoom ×10 desde el átomo completo hasta su núcleo: hace tangible lo pequeño que es el núcleo frente al tamaño real del átomo.',
+      "Construye átomos con protones, neutrones y electrones: descubre qué es un elemento, un isótopo o un ion, mira un núcleo radiactivo transformarse y compara el núcleo con el átomo a escala real.",
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-atomo-real/',
     responsive: true,
-    params: ['elemento', 'zoom', 'intermedias'],
-    courses: ['2ESO', '3ESO', '4ESO'],
+    params: ['p', 'n', 'e', 'a', 'escala', 'aumento', 'electrones', 'vista', 'elemento', 'zoom', 'retos', 'tema'],
+    courses: ['2ESO', '3ESO', '4ESO', '2BACH'],
     en: {
-      title: 'The Atom to Scale',
+      title: 'Inside the Atom',
       description:
-        'A ×10 zoom journey from the whole atom down to its nucleus: makes it tangible how tiny the nucleus is compared with the real size of the atom.',
+      "Build atoms from protons, neutrons and electrons: find out what makes an element, an isotope or an ion, watch a radioactive nucleus transform and compare the nucleus with the atom at real scale.",
     },
     ca: {
-      title: "L'Àtom a Escala",
+      title: "L'Àtom per Dins",
       description:
-        "Viatge de zoom ×10 des de l'àtom sencer fins al seu nucli: fa tangible com n'és de petit el nucli davant de la mida real de l'àtom.",
+      "Construeix àtoms amb protons, neutrons i electrons: descobreix què és un element, un isòtop o un ió, mira com es transforma un nucli radioactiu i compara el nucli amb l'àtom a escala real.",
     },
     eu: {
-      title: 'Atomoa eskalan',
+      title: 'Atomoa barrutik',
       description:
-        '×10eko zoom-bidaia atomo osotik bere nukleoraino: ukigarri bihurtzen du nukleoa zein txikia den atomoaren benetako tamainaren aldean.',
+      "Eraiki atomoak protoiekin, neutroiekin eta elektroiekin: aurkitu zer den elementu, isotopo edo ioi bat, ikusi nola eraldatzen den nukleo erradioaktibo bat eta konparatu nukleoa atomoarekin benetako eskalan.",
     },
     gl: {
-      title: 'O átomo a escala',
+      title: 'O átomo por dentro',
       description:
-        'Viaxe de zoom ×10 desde o átomo completo ata o seu núcleo: fai tanxible o pequeno que é o núcleo fronte ao tamaño real do átomo.',
+      "Constrúe átomos con protóns, neutróns e electróns: descubre que é un elemento, un isótopo ou un ión, mira como se transforma un núcleo radioactivo e compara o núcleo co átomo a escala real.",
     },
   },
   {

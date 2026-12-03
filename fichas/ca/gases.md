@@ -18,7 +18,9 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/gases** i posa-hi el que diu «Prepara la simulació». Els valors es poden canviar amb els comandaments o escrivint-los.
 
-**Com llegir les dades.** La pressió (P) va en atmosferes (atm), el volum (V) en litres (L) i la temperatura (T) en kelvin (K). La pressió és la mitjana dels xocs dels últims 3 segons i, al globus, la goma tremola una mica perquè hi ha poques molècules: **després de cada canvi, espera uns segons que la ploma marqui el punt a la gràfica i anota llavors els valors**.
+**Com llegir les dades.** La pressió (P) va en atmosferes (atm), el volum (V) en litres (L) i la temperatura (T) en kelvin (K). La pressió és la mitjana dels xocs dels últims 3 segons i, al globus, la goma tremola una mica perquè hi ha poques molècules: **després de cada canvi, espera uns segons que la ploma marqui el punt a la gràfica i anota llavors els valors**. El botó «⤢» de la cantonada de la gràfica l’amplia i mostra el valor exacte de l’últim punt; «✕» o la tecla Esc la tornen al seu lloc.
+
+La simulació també es pot inserir a l’aula virtual de classe (Moodle, Google Sites…).
 
 ## Abans de començar
 
@@ -90,7 +92,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Puja la temperatura, espera el punt de la gràfica i calcula l’última columna.
+**Observa.** Puja la temperatura, espera el punt de la gràfica i calcula l’última columna. Amb «⤢» veus la gràfica gran i el valor exacte de l’últim punt.
 
 | Temperatura T (K) | Volum V (L) | Color de la majoria de les molècules | V / T (L/K) |
 | --- | --- | --- | --- |
@@ -146,7 +148,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Mou l’èmbol amb el comandament «Volum» i calcula P · V.
+**Observa.** Mou l’èmbol amb el comandament «Volum» i calcula P · V. Amb «⤢» veus la gràfica gran i el valor exacte de l’últim punt.
 
 | Volum V (L) | Pressió P (atm) | P · V (atm·L) |
 | --- | --- | --- |

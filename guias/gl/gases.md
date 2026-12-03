@@ -2,7 +2,7 @@
 
 ## Ficha rápida
 
-A simulación de gases mostra partículas que chocan coas paredes dun globo elástico ou dun recipiente ríxido e traduce eses choques en presión e volume. En Galicia o seu uso principal é en 4.º de ESO, onde o currículo sitúa os gases, e en 2.º de ESO para presentar a teoría cinético-molecular. Serve tamén de repaso cualitativo en 1.º de Bacharelato.
+A simulación de gases mostra un globo de goma e un cilindro con émbolo e, ao carón, un modelo coas moléculas que chocan contra a parede. Eses choques son a presión. En Galicia o seu uso principal é en 4.º de ESO, onde o currículo sitúa os gases, e en 2.º de ESO para presentar a teoría cinético-molecular. Serve tamén de repaso cualitativo en 1.º de Bacharelato.
 
 | Dato | Detalle |
 | --- | --- |
@@ -11,26 +11,70 @@ A simulación de gases mostra partículas que chocan coas paredes dun globo elá
 | Materia | Física e Química |
 | Duración orientativa | 15–20 minutos de explicación coa simulación proxectada |
 | Material | Proxector ou encerado dixital; funciona no navegador, tamén no móbil e na tableta, sen instalar nada |
-| Coñecementos previos | Idea de partícula, temperatura en K e ºC, volume en litros; en 4.º de ESO, presión como forza por unidade de superficie |
-| Accesibilidade | Só tema escuro. Cores das partículas e da membrana configurables e opción «Pantalla completa» en «⚙ Axustes Visuais» |
+| Coñecementos previos | Idea de molécula, temperatura en K e ºC, volume en litros; en 4.º de ESO, presión como forza por unidade de superficie |
+| Accesibilidade | Catro temas en «⚙» (SimulaCiencia, Escuro, Claro e Alto contraste), letra grande para lela desde o fondo da aula, gráfica ampliable, pantalla completa, teclado (barra espazadora para pausar, R para reiniciar, Esc para pechar a gráfica ampliada) e mensaxes que len os lectores de pantalla |
 
 ## Como funciona a simulación
 
-A pantalla ten un panel esquerdo de controis e un lenzo central co gas. O despregable «Comportamento do recipiente» escolle entre «Membrana Flexible (Globo)», a opción inicial, e «Parede Ríxida (Fixa)». Enriba do lenzo están os botóns «⏸ Pausa» e «⚙ Axustes Visuais», que abre un caixón lateral.
+A pantalla é unha escena con tres partes: á esquerda, o recipiente cos seus aparellos e os mandos; no centro, o modelo de moléculas; á dereita, o panel que explica o que pasa e o que miden os aparellos. Debaixo hai unha tira de papel coa gráfica. Na cabeceira, o carril «Recipiente» escolle entre «Globo», a opción inicial, e «Recipiente ríxido».
 
-| Modo | Que controla o docente | Que mostra |
+| Recipiente | Que controla o docente | Que mostra |
 | --- | --- | --- |
-| Membrana Flexible (Globo) | «Cantidade de partículas», de 1 a 500 (inicial 50, botóns de ±5). «Temperatura», de 0 a 500 K (inicial 273 K, botóns de ±10), ou de −273 a 227 ºC co interruptor K/ºC | Un globo vermello que se deforma con cada choque e unha liña verde descontinua co seu raio medio. A presión e o volume cambian á vez |
-| Parede Ríxida (Fixa) | Os mesmos controis e, ademais, os botóns de «Volume do recipiente», que cambian o raio de 5 en 5 px (de 30 a 210 px) e mostran o volume en litros. O recipiente empeza co tamaño medio que tiña o globo | Un círculo azul claro que só cambia de tamaño con eses botóns: a raio fixo o volume é constante e só cambia a presión |
-| Axustes Visuais | «Tamaño da partícula» (1–15 px, inicial 3 px), cores, «Cor segundo a velocidade» (activado), «Amosar a gráfica P-V» (desactivado), «Pantalla completa» | Partículas de azul (lentas) a vermello (rápidas) e unha gráfica P-V na esquina inferior esquerda, con P en atm e V en L desde 0 |
+| Globo | «Temperatura», de 0 a 500 K (inicial 273 K), ou de −273 a 227 ºC co carril K · ºC. «Moléculas», de 0 a 500 (inicial 50). Os dous valores pódense escribir | Un globo de goma atado a unha boquilla, con termómetro (sonda no gas), manómetro e termóstato. O globo crece ou encolle ata que dentro e fóra empurran igual: a presión queda en 1 atm e o que cambia é o volume |
+| Recipiente ríxido | Os mesmos mandos e, ademais, «Volume», de 0,09 a 4,60 L. Empeza co volume que tiña o globo (1,20 L) | Un cilindro de vidro co émbolo suxeito e graduado en litros. O volume só cambia co mando: o que cambia é a presión |
+| ⚙ Axustes | «Cor segundo a rapidez» e «Amosar a velocidade (estelas)», activados; «Tamaño medio do globo», desactivado; «Tamaño das moléculas» (1–15, inicial 2); pantalla completa e tema visual | Moléculas de turquesa (lentas) a rosa (rápidas), cunha estela que marca cara a onde van, e unha circunferencia descontinua co tamaño medio do globo |
 
-Tres elementos sosteñen a explicación:
+Catro elementos sosteñen a explicación:
 
-- **As tarxetas de «Datos Físicos».** Mostran «Presión (P)» en atm e «Volume (V)» en L, con dous decimais. Ao inicio andan arredor de 1,6 atm e 0,8 L; varían algo dunha carga a outra porque as velocidades iniciais son ao chou. A presión oscila porque se recalcula cada segundo.
-- **A «Monitorización do sistema».** Este despregable mostra a «Frecuencia de impactos» en choques/s e os «Choques totais». A presión suma o impulso de cada choque contra a parede (2 · velocidade perpendicular) durante un segundo e divídeo polo perímetro: conta cantos choques hai e o fortes que son. Con 50 partículas a 273 K saen uns 50 choques/s.
-- **A cor segundo a velocidade.** A unha mesma temperatura conviven partículas azuis e vermellas. As colisións entre partículas reparten a enerxía e ensanchan a gama de velocidades.
+- **O modelo de moléculas.** É un corte de todo o gas, ampliado. No globo vese tamén o aire de fóra, en gris: son moléculas de verdade a 273 K que chocan coa goma e a empurran cara a dentro. Cada choque contra a parede deixa unha marca curta.
+- **O panel da dereita.** Un rótulo di que está pasando («EQUILIBRIO», «ÍNCHASE», «DESÍNCHASE», «A GOMA TIRA», «NO LÍMITE», «BALEIRO», «CERO ABSOLUTO», «MOI FRÍO», «SUBE A PRESIÓN»…) e debaixo explícao nunha ou dúas frases. «O que miden os aparellos» dá presión, volume, temperatura e moléculas; ao lado de cada valor aparece «· 2», «/ 2» ou «igual» ao compararo coa situación anterior. Ao final, os choques contra a parede cada segundo e V / T (globo) ou P · V e P / T (ríxido).
+- **A gráfica.** Un carril escolle P–V, V–T ou P–T. A pluma marca un punto cando o gas se estabilizou: agarda 5 s (ríxido) ou 7 s (globo) despois de cada cambio e anota a media dos 3 s seguintes. Garda os 35 últimos puntos.
+- **A gráfica ampliada.** O botón «⤢» da esquina da tira de papel (no lector de pantalla, «Ampliar a gráfica») agrándaa sobre o modelo e o panel, para proxectala grande; os mandos da esquerda seguen á man. A gráfica ampliada leva unha cuadrícula máis fina e, xunto ao último punto, dúas etiquetas co valor exacto de cada eixe (por exemplo «P = 0,98 atm» e «V = 1,20 L»). Volve á escena con «✕» ou coa tecla Esc, e tamén ao cambiar de recipiente. No móbil a gráfica gaña altura no seu sitio e o mesmo botón pasa a «✕».
+- **O momento clave.** Se, co demais igual, se leva un mando ao dobre ou á metade e o gas cumpre a lei, aparece un selo («LEI DE BOYLE», «LEI DE CHARLES», «LEI DE GAY-LUSSAC», «LEI DE AVOGADRO») e o panel explica a lei co modelo. A 0 K aparece «CERO ABSOLUTO».
 
-A simulación non ten panel de axuda nin de conceptos clave: a explicación corre a cargo do docente.
+Ten ademais un panel de axuda («?») coas ideas clave e as catro leis, e uns retos opcionais («★ Retos») cun álbum de cinco selos. O que se consegue gárdase só nese navegador, e «↺ Borrar o conseguido» baleiráo.
+
+| Reto | Selo | Como se consegue |
+| --- | --- | --- |
+| «Reduce o volume á metade sen cambiar a temperatura. E a presión?» | Lei de Boyle | Recipiente ríxido: «Volume» á metade coa temperatura fixa |
+| «Fai que o globo duplique o seu volume sen meterlle moléculas (pista: arrefría moito o gas e despois quéntao)» | Lei de Charles | Globo: duplicar a temperatura en kelvin |
+| «Duplica a presión do recipiente ríxido sen mover o émbolo nin meter gas (pista: arrefría moito o gas e despois quéntao)» | Lei de Gay-Lussac | Recipiente ríxido: duplicar a temperatura en kelvin |
+| «Duplica o volume do globo sen cambiar a temperatura» | Lei de Avogadro | Globo: duplicar o número de moléculas |
+| «Leva o gas a 0 K: que queda da presión?» | Cero absoluto | Baixar a temperatura a 0 K co mando. Unha ligazón con ?temperatura=0 non o dá por conseguido |
+
+O panel de retos ábrese con «★ Retos» ou con ?retos=1 no enderezo. Cada lei gáñase ao comprobala de verdade: hai que agardar a que o gas se asente despois do cambio.
+
+### O globo, de principio a fin
+
+O globo é o recipiente máis rico para explicar. Con 50 moléculas a 273 K ocupa uns 1,2 L. A goma treme un pouco porque hai poucas moléculas e os choques non chegan sempre igual; o panel explícao, e un globo real, con miles de trillóns de moléculas, non treme.
+
+| Situación (273 K) | Que pasa | Presión |
+| --- | --- | --- |
+| 0 moléculas | «BALEIRO»: o aire de fóra aplasta o globo, que queda engurrado na boquilla | 0 atm |
+| 10 a 200 moléculas | «EQUILIBRIO»: o volume é proporcional ao número de moléculas (uns 0,3 L con 10 e uns 4,6 L con 200) | unhas 1,0 atm |
+| Unhas 260 ou máis | «A GOMA TIRA»: a goma, moi estirada, tira cara a dentro (frechas) e o globo case non crece. Dentro hai máis presión ca fóra | 1,3 atm con 300; 2,1 atm con 500 |
+| Por riba de 2,8 atm | «NO LÍMITE»: a goma está a piques de romper | 2,8–3 atm |
+| Máis de 3 atm durante 4 s | «ESTOUROU!»: a goma rompe e as moléculas saen ao aire. «↺ Globo novo» volve empezar | — |
+
+A 273 K o globo non chega a estoupar nin con 500 moléculas. Estoupa se ademais se quenta: con 500 moléculas aguanta a 400 K (unhas 2,9 atm, «NO LÍMITE») e rebenta por riba duns 450 K; a 500 K rebenta con unhas 450 moléculas.
+
+### Valores de referencia
+
+Medias de 30 s con 50 moléculas de tamaño 2. Varían unhas centésimas dunha vez a outra (no globo, algunha décima).
+
+| Recipiente | Situación | Volume | Presión | Choques/s |
+| --- | --- | --- | --- | --- |
+| Globo | 100 K | 0,49 L | 1,07 atm | 43 |
+| Globo | 200 K | 0,90 L | 1,05 atm | 41 |
+| Globo | 273 K | 1,27 L | 1,08 atm | 40 |
+| Globo | 400 K | 1,75 L | 1,04 atm | 38 |
+| Globo | 500 K | 2,52 L | 1,00 atm | 37 |
+| Globo | 25 / 100 / 200 moléculas | 0,61 / 2,45 / 4,58 L | 1,04 atm | 28 / 56 / 79 |
+| Ríxido | 136 / 200 / 273 / 400 / 500 K | 1,20 L | 0,49 / 0,75 / 1,03 / 1,61 / 1,85 atm | 38 / 46 / 55 / 67 / 72 |
+| Ríxido | 0,30 / 0,60 / 2,40 / 4,60 L | — | 4,42 / 2,28 / 0,50 / 0,24 atm | 199 / 102 / 32 / 22 |
+| Ríxido | 25 / 100 / 200 moléculas | 1,20 L | 0,52 / 1,96 / 4,19 atm | 27 / 105 / 225 |
+
+No globo, V / T anda polos 0,0047 L/K. No ríxido de 1,20 L, P / T anda polos 0,0037 atm/K, e P · V queda entre 1,1 e 1,4 atm·L de 4,6 a 0,3 L.
 
 ## Uso en cada curso
 
@@ -48,21 +92,21 @@ A diferenza doutras comunidades, o currículo galego de 3.º de ESO non inclúe 
 
 O currículo non nomea as escalas de temperatura; a conversión entre K e ºC encaixa no uso de unidades do bloque 1 (CA1.3).
 
-**Obxectivos.** Describir un gas como partículas en movemento con espazo baleiro entre elas. Relacionar a temperatura coa rapidez das partículas. Converter entre K e ºC. Explicar a dilatación dun gas ao quentalo.
+**Obxectivos.** Describir un gas como moléculas en movemento con espazo baleiro entre elas. Relacionar a temperatura coa rapidez das moléculas. Converter entre K e ºC. Explicar a dilatación dun gas ao quentalo.
 
 **Secuencia de explicación (15–20 min).**
 
-1. Configuración inicial: globo, 50 partículas, 273 K. Preguntar que hai entre as partículas. Premer «⏸ Pausa» e sinalar o espazo baleiro. Retomar con «▶ Continuar».
-2. Activar o interruptor K/ºC: 273 K pasa a 0 ºC. Escribir no encerado T (K) = t (ºC) + 273. Os extremos do control deslizante cambian a −273 ºC e 227 ºC.
-3. Baixar a temperatura ata 0 K (−273 ºC). As partículas páranse e a presión marca 0,00 atm. Presentar o cero absoluto como o límite inferior da escala Kelvin.
-4. Subir a 500 K. As partículas van máis rápidas e hai máis vermellas. O globo crece e o volume pasa de uns 0,70 L a 0 K a uns 0,90 L.
-5. Volver a 100 K: o globo encolle ata uns 0,75 L. Relacionalo coa dilatación: ao quentar, as partículas non crecen, móvense máis e empurran máis a parede.
+1. Configuración inicial: globo, 50 moléculas, 273 K. Preguntar que hai entre as moléculas. Premer «⏸ Pausar»: o panel lembra que entre elas non hai nada, nin sequera aire. Retomar con «▶ Continuar».
+2. Pasar o carril a ºC: 273 K son 0 ºC. Escribir no encerado T (K) = t (ºC) + 273. Os extremos do mando cambian a −273 ºC e 227 ºC.
+3. Subir a 500 K. As moléculas van máis rápidas e pasan de turquesa a rosa; o panel di «ÍNCHASE» e o globo crece ata uns 2,5 L. As moléculas seguen igual de grandes: a idea clave da axuda.
+4. Baixar a 100 K: «DESÍNCHASE», uns 0,5 L. Relacionalo coa dilatación dos gases.
+5. Baixar a 0 K: as moléculas páranse, a presión marca 0 atm e o aire de fóra aplasta o globo contra elas. Presentar o cero absoluto como o límite inferior da escala Kelvin.
 
 ### 3.º de ESO: sen contido específico
 
 *14–15 anos · 9th grade nos EUA · Year 10 no Reino Unido*
 
-O currículo galego de 3.º non trata os gases. A simulación só ten cabida como repaso breve do modelo cinético ao estudar os cambios físicos (bloque 4, «Os sistemas materiais: análise dos diferentes tipos de cambios que experimentan…»), con pasos 1 e 4 da secuencia de 2.º.
+O currículo galego de 3.º non trata os gases. A simulación só ten cabida como repaso breve do modelo cinético ao estudar os cambios físicos (bloque 4, «Os sistemas materiais: análise dos diferentes tipos de cambios que experimentan…»), cos pasos 1 e 3 da secuencia de 2.º.
 
 ### 4.º de ESO: leis dos gases e presión
 
@@ -74,73 +118,79 @@ O currículo galego de 3.º non trata os gases. A simulación só ten cabida com
 
 O currículo non nomea as leis de Boyle, Charles e Gay-Lussac nin a lei xeral dos gases; son o contido habitual dos problemas «sobre gases» do bloque 2.
 
-**Obxectivos.** Interpretar a presión como efecto dos choques das partículas coas paredes, repartidos por toda a parede. Predicir como cambian a presión e o volume ao variar a temperatura e o número de partículas. Explicar cada lei dos gases co modelo cinético e relacionar á vez presión, volume, temperatura e cantidade de gas.
+**Obxectivos.** Interpretar a presión como efecto dos choques das moléculas coas paredes, repartidos por toda a parede. Predicir como cambian a presión e o volume ao variar a temperatura, o volume e o número de moléculas. Explicar cada lei dos gases co modelo cinético e relacionar á vez presión, volume, temperatura e cantidade de gas. Distinguir a presión do gas da forza que fai unha parede elástica.
 
-**Secuencia de explicación (20–25 min).**
+**Secuencia de explicación (25–30 min).**
 
-1. En «⚙ Axustes Visuais», baixar «Tamaño da partícula» a 2 px: o gas achégase máis a un gas ideal. Abrir «Monitorización do sistema» e relacionar a presión coa frecuencia de impactos. Mostrar que o globo se deforma por igual en todas as direccións: a presión actúa sobre toda a parede, non só cara abaixo.
-2. Co globo, baixar a 100 K e logo subir a 500 K. O volume pasa de uns 0,74 L a uns 0,86 L. Lei de Charles, cualitativa: a máis temperatura, máis volume (ver simplificación 4).
-3. Volver a 273 K, agardar uns segundos e escoller «Parede Ríxida (Fixa)». O volume queda fixo arredor de 0,8 L e a presión anda nas 1,5 atm. Subir a 500 K: a presión sobe a unhas 2,7 atm. Baixar a 125 K: unhas 0,7 atm. Lei de Gay-Lussac: P / T mantense, unhas 0,0055 atm/K nos tres casos.
-4. Volver a 273 K e pasar de 50 a 100 partículas. A presión duplícase, de unhas 1,6 a unhas 3,4 atm. Preguntar por que: o dobre de partículas dá o dobre de choques por segundo.
-5. Volver a 50 partículas. Calcular P · V ≈ 1,6 atm · 0,8 L ≈ 1,3 atm·L. Co botón «+» de «Volume do recipiente» subir ata uns 2,3 L: a presión baixa a unhas 0,56 atm e P · V volve dar unhas 1,3 atm·L. Con «−» baixar ata uns 0,37 L: P ≈ 3,8 atm, con P · V ≈ 1,4 atm·L. Lei de Boyle: a temperatura constante P · V mantense; as décimas de diferenza son ruído da medida.
-6. Escribir P · V / T = constante e pechar cunha táboa no encerado: que variable se fixa, cal se cambia e que ocorre.
+1. Globo a 273 K con 50 moléculas: explicar o equilibrio co panel. Dentro, as moléculas empurran a goma; fóra, o aire empurra igual (1 atm). O globo é redondo porque os choques empurran por igual en todas as direccións. Activar «Tamaño medio do globo» para ver que o tremor é arredor dun tamaño fixo.
+2. Lei de Charles: pasar de 200 K a 400 K e agardar. O globo pasa duns 0,9 L a uns 1,8 L e aparece o selo «LEI DE CHARLES». Escoller a gráfica V–T: os puntos quedan nunha recta que apunta á orixe.
+3. Lei de Avogadro: volver a 273 K e pasar de 50 a 100 moléculas. O volume duplícase (de 1,2 a 2,4 L) e a presión volve a 1 atm.
+4. Pasar a «Recipiente ríxido». Lei de Gay-Lussac: de 200 K a 400 K a presión pasa de unhas 0,75 a unhas 1,6 atm, con P / T case constante.
+5. Lei de Boyle coa gráfica P–V: 0,6, 1,2, 2,4 e 4,6 L. De 1,20 a 0,60 L a presión pasa de 1 a unhas 2,3 atm; o panel marca «· 2» e debuxa onde estaba o émbolo. Os puntos debuxan unha hipérbole e P · V queda arredor de 1,2–1,4 atm·L.
+6. Con 2,40 L, subir a 500 K e logo a 100 moléculas. Escribir P · V / T = constante e razoar cada cambio co modelo: choques máis fortes, máis choques.
+7. Volver ao globo e subir a 500 moléculas. A partir de unhas 260, «A GOMA TIRA»: a goma estirada fai unha forza cara a dentro e por iso a presión de dentro supera 1 atm (unhas 2,1 atm con 500). Quentar ese globo: a 400 K «NO LÍMITE» e a uns 450 K estoupa. Relacionalo con por que non se deben quentar recipientes pechados.
+8. Pechar cunha táboa no encerado: que variable se fixa, cal se cambia e que ocorre, e coa idea común: máis choques, ou choques máis fortes, é máis presión.
 
 ### 1.º de Bacharelato: repaso cualitativo
 
 *16–17 anos · 11th grade nos EUA · Year 12 no Reino Unido*
 
-A simulación pode servir de repaso ao tratar o bloque 3, «Cálculo de cantidades de materia en sistemas fisicoquímicos concretos, como gases ideais ou disolucións, así como o estudo das súas propiedades e variables de estado en situacións da vida cotiá», e o bloque 7, «Variables termodinámicas dun sistema para relacionar as variacións de temperatura que experimenta coas transferencias de enerxía que se producen coa súa contorna». Serve para ligar a temperatura coa enerxía cinética media das partículas e a presión cos choques. Con parede ríxida e 2 px, P · V mantense e P é proporcional a T, con unhas décimas de ruído. Pero non serve para P · V = n · R · T con números: as súas unidades son de escala.
+A simulación pode servir de repaso ao tratar o bloque 3, «Cálculo de cantidades de materia en sistemas fisicoquímicos concretos, como gases ideais ou disolucións, así como o estudo das súas propiedades e variables de estado en situacións da vida cotiá», e o bloque 7, «Variables termodinámicas dun sistema para relacionar as variacións de temperatura que experimenta coas transferencias de enerxía que se producen coa súa contorna». Serve para ligar a temperatura coa enerxía cinética media das moléculas e a presión cos choques, e para falar das flutuacións: con N moléculas, o volume do globo oscila da orde de 1/√N (con 50, arredor dun 15 %). Pero non serve para P · V = n · R · T con números: as súas unidades son de escala.
 
 ## Concepcións alternativas que axuda a corrixir
 
-A simulación ataca sobre todo a idea dun gas continuo e estático e a confusión entre propiedades do gas e das súas partículas. Cada fila indica a idea previa frecuente e como desmontala coa simulación.
+A simulación ataca sobre todo a idea dun gas continuo e estático, a confusión entre propiedades do gas e das súas moléculas e a idea de que un globo se enche porque a goma empurra. Cada fila indica a idea previa frecuente e como desmontala coa simulación.
 
 | Idea do alumnado | Idea correcta | Como mostralo |
 | --- | --- | --- |
-| «Entre as partículas do gas hai aire» | Entre as partículas hai baleiro | 10 partículas a 273 K e «⏸ Pausa»: case todo o globo está baleiro |
-| «Ao quentar un gas, as súas partículas fanse máis grandes» | As partículas non cambian; móvense máis rápido e chocan máis | Globo de 100 a 500 K: o globo crece e as partículas seguen co mesmo tamaño |
-| «Ao comprimir un gas, as partículas encóllense» | Redúcese o espazo entre elas, non o seu tamaño | Recipiente ríxido de 2,3 L e despois de 0,37 L (secuencia de 4.º): mesmo tamaño de partícula, máis amoreadas |
-| «O gas empurra só cara abaixo, polo seu peso» | A presión débese a choques en todas as direccións | Globo con 200 partículas: a membrana abómbase por igual en todo o contorno |
-| «Todas as partículas dun gas van á mesma velocidade» | A unha temperatura dada hai unha distribución de velocidades | 100 partículas a 273 K con «Cor segundo a velocidade»: conviven azuis e vermellas |
-| «Cada partícula ten a súa temperatura» ou «as partículas quéntanse» | A temperatura mide a enerxía cinética media do conxunto | Pausar a 273 K e sinalar partículas de cores distintas no mesmo gas |
-| «Ao quentar un gas hai máis gas» | A cantidade de partículas non cambia ao quentar | Recipiente ríxido de 273 a 500 K: o contador segue en 50 e a presión sobe |
+| «Entre as moléculas do gas hai aire» | Entre as moléculas hai baleiro | 10 moléculas e «⏸ Pausar»: case todo o globo está baleiro, e o panel dío |
+| «Ao quentar un gas, as súas moléculas fanse máis grandes» | As moléculas non cambian; móvense máis rápido e chocan máis | Globo de 100 a 500 K: o globo crece e as moléculas seguen co mesmo tamaño |
+| «Ao comprimir un gas, as moléculas encóllense» | Redúcese o espazo entre elas, non o seu tamaño | Recipiente ríxido de 2,40 a 0,30 L: mesmo tamaño de molécula, máis amoreadas e máis choques |
+| «O gas empurra só cara abaixo, polo seu peso» | A presión débese a choques en todas as direccións | O globo é redondo e as marcas de choque saen por todo o contorno |
+| «O globo énchese porque a goma empurra cara a fóra» | A goma tira cara a dentro; o que empurra cara a fóra é o gas | Globo con 500 moléculas: as frechas de «A GOMA TIRA» apuntan cara ao centro |
+| «Dentro dun globo inchado non hai máis presión ca fóra» ou «sempre hai máis» | Mentres a goma non está tensa, dentro hai a mesma presión ca fóra (1 atm); só cando a goma tira hai máis | Globo de 50 a 200 moléculas: 1 atm; con 500, unhas 2,1 atm |
+| «Un globo baleiro queda cheo de nada e non cambia» | Sen gas dentro, o aire de fóra aplástao | Baixar a 0 moléculas: «BALEIRO» |
+| «Todas as moléculas dun gas van á mesma velocidade» | A unha temperatura dada hai moléculas lentas e rápidas | «Cor segundo a rapidez»: conviven moléculas turquesa e rosas |
+| «Ao quentar un gas hai máis gas» | A cantidade de moléculas non cambia ao quentar | Recipiente ríxido de 273 a 500 K: seguen sendo 50 e a presión sobe |
 
 ## Simplificacións que convén coñecer
 
 A simulación prioriza a relación entre choques e presión e, para iso, simplifica a xeometría, as unidades e o cálculo. Convén coñecer estas licenzas para non reforzar ideas incorrectas sen querer.
 
-1. **O gas é bidimensional.** As partículas móvense nun plano e o «volume» é a área do círculo, convertida a litros en proporción directa (5 L para 220 px de raio). A «presión» é forza por unidade de lonxitude do contorno. Aínda así, P · V e P / T compórtanse como nun gas real.
-2. **A presión mídese en cada segundo.** Súmase o impulso dos choques contra a parede durante un segundo, así que oscila unhas décimas. Con poucas partículas convén ler varios valores e quedar coa media.
-3. **As unidades son de escala.** O factor da presión e a conversión a litros están escollidos para dar cifras razoables. Con 1,6 atm, 0,8 L e 273 K sairían uns 0,06 mol, non 50 partículas. Os números serven para comparar, non para aplicar P · V = n · R · T.
-4. **O globo é un resorte sen atmosfera exterior.** A membrana son 60 nodos unidos por resortes, cun raio de repouso de 90 px. A 0 K o globo non se baleira: queda nuns 0,70 L. De 100 a 500 K o volume só crece de uns 0,75 a 0,90 L, mentres a presión dentro case se cuadriplica: a membrana é moi ríxida. A lei de Charles vese no seu sentido, non na súa proporción.
-5. **A temperatura reescala as velocidades.** Cada partícula nace cunha rapidez ao chou entre 1,5 e 3,5 px por fotograma, multiplicada por √(T/300). Ao cambiar T, todas se multiplican por √(T nova / T anterior). Así a enerxía cinética media é proporcional a T, como no modelo real. A conversión usa 273, non 273,15.
-6. **O cero absoluto é clásico.** A 0 K as partículas páranse de todo e a presión fórzase a 0,00 atm. Abonda en ESO. En Bacharelato pódese matizar que é un límite inalcanzable.
-7. **Os choques coa parede non arrefrían nin quentan.** As partículas rebotan sen perder rapidez aínda que a membrana se mova. Non hai arrefriamento ao expandirse: a temperatura só cambia co control. Todos os procesos son isotermos salvo que o docente mova a temperatura.
-8. **As partículas teñen tamaño.** O raio inicial é 3 px e chocan entre si. Ese volume propio fai que a presión creza algo máis ca o número de partículas: con 3 px e moitas partículas o factor pasa de 2. Con 1 ou 2 px, de 50 a 100 partículas duplícase. Para as leis dos gases convén usar 2 px.
-9. **A gráfica P-V garda pouco.** Engade un punto cada 3 s cos valores medios e garda os 35 últimos. V vai de 0 a 5 L e P de 0 ao máximo recente, que se reaxusta só. Bórrase ao cambiar de modo.
+1. **O gas é bidimensional.** As moléculas móvense nun plano e o «volume» é a área do debuxo, convertida a litros en proporción directa. A «presión» é forza por unidade de lonxitude da parede. Aínda así, P · V, V / T e P / T compórtanse como nun gas real.
+2. **A presión é unha media.** Súmanse os choques contra a parede durante os últimos 3 s. Despois dun cambio hai que agardar uns segundos a que se asente; a gráfica xa o fai soa. Se a lapela do navegador queda oculta, a simulación detense e segue ao volver.
+3. **Poucas moléculas, moito tremor.** Con 50 moléculas o globo oscila arredor dun ±15 %. Por iso «ÍNCHASE» e «DESÍNCHASE» só saen despois de mover un mando, e os selos das leis compróbanse cunha media máis longa.
+4. **O aire de fóra é real, pero de poucas moléculas.** Arredor del, o bordo do visor fai de resto da atmosfera: entran ou saen moléculas para que fóra haxa sempre 1 atm e 273 K. O aire non se quenta ao quentar o gas do globo.
+5. **A goma só tira ao final.** Ata uns 5,5 L a goma non fai forza e dentro hai 1 atm; un globo real xa tira algo desde o principio. A partir de aí tira cada vez máis e rebenta con 3 atm durante 4 s.
+6. **As unidades son de escala.** O factor da presión e a conversión a litros están escollidos para dar cifras razoables: con 1 atm, 1,2 L e 273 K sairían uns 0,05 mol, non 50 moléculas. Os números serven para comparar, non para aplicar P · V = n · R · T.
+7. **O termóstato mantén a temperatura.** Ao cambiala, a rapidez de todas as moléculas multiplícase por √(T nova / T anterior). Non hai arrefriamento ao expandirse: todos os procesos son isotermos salvo que se mova a temperatura. A conversión usa 273, non 273,15.
+8. **O cero absoluto é clásico.** A 0 K as moléculas páranse de todo e a presión é 0 atm. Por debaixo de 80 K o panel avisa de que un gas real xa sería líquido: este modelo é un gas ideal. Abonda en ESO; en Bacharelato pódese matizar que é un límite inalcanzable.
+9. **As moléculas teñen tamaño.** Co tamaño inicial (2) apenas importa; con volumes moi pequenos ou moléculas grandes a presión sobe algo máis do que di a lei de Boyle (P · V pasa de 1,2 a 1,4 atm·L entre 1,2 e 0,3 L). Para medir leis convén non subir o tamaño.
 
 ## Ficha de actividades do alumnado
 
-A [ficha de actividades](https://simulaciencia.es/gl/fichas/gases/) segue o esquema predí, observa e explica. Cada actividade leva unha ligazón á simulación xa preparada, así que funciona na aula de informática, con tabletas ou como tarefa na casa. Descárgase en Word e LibreOffice para adaptala.
+A [ficha de actividades](https://simulaciencia.es/gl/fichas/gases/) segue o esquema predice, observa e explica. Cada actividade leva unha ligazón á simulación xa preparada, de maneira que funciona na aula de informática, con tabletas ou como tarefa na casa. Descárgase en Word e LibreOffice para adaptala.
 
 | Curso | Actividades | Duración orientativa |
 | --- | --- | --- |
-| 4.º de ESO | Antes de comezar, actividades 1 a 6, Aplica o aprendido, Revisa as túas ideas, Para ampliar e Autoavaliación | Unha sesión de 50–55 minutos, ou dúas se se fan na clase os problemas |
+| 4.º de ESO | Antes de comezar, actividades 1 a 6, Aplica o aprendido, Revisa as túas ideas, Para ampliar e Autoavaliación; as actividades 7 e 8 como ampliación | Unha sesión de 50–55 minutos, ou dúas se se fan na clase os problemas e as actividades 7 e 8 |
 | 2.º de ESO | Antes de comezar, actividades 1 a 3 e Revisa as túas ideas | 25–30 minutos |
-| 1.º de Bacharelato | Actividades 4 a 6 e Para ampliar, como repaso cualitativo | 20–25 minutos |
+| 1.º de Bacharelato | Actividades 5, 7 e 8 e Para ampliar, como repaso cualitativo | 20–25 minutos |
 
-A táboa de «Antes de comezar» recolle cinco ideas previas sobre os gases. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas». Os valores da simulación varían unhas décimas dunha carga a outra e dun segundo a outro; as solucións dan valores aproximados.
+A táboa de «Antes de comezar» recolle seis ideas previas sobre os gases. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas». Os valores da simulación varían unhas centésimas (no globo, algunha décima) dunha vez a outra; as solucións dan valores aproximados.
 
 ### Solucións
 
 | Apartado | Solución |
 | --- | --- |
-| Antes de comezar | Todas falsas. a) Entre as partículas hai baleiro (actividade 1). b) As partículas non cambian de tamaño; móvense máis axiña (actividade 3). c) Redúcese o espazo entre elas (actividade 5). d) O gas empurra por igual en todas as direccións: o globo defórmase cara a todos os lados (actividade 1). e) As partículas móvense sen parar (actividade 1) |
-| Actividade 1 | As partículas ocupan unha parte moi pequena; case todo é baleiro. Móvense en liña recta, en todas as direccións, ata que chocan. Ao chocar coa parede empúrrana e rebotan. O globo non se desinfla porque os choques empurran a parede desde dentro en todas as direccións |
-| Actividade 2 | 50 partículas: uns 45–50 choques/s e unhas 1,5 atm. 100: uns 100 choques/s e unhas 3,4 atm. 200: uns 200 choques/s e unhas 6,8 atm. A presión é proporcional ao número de choques por segundo (e á súa forza) |
-| Actividade 3 | O volume crece coa temperatura, de uns 0,74 L a 100 K a uns 0,86 L a 500 K; as partículas pasan de azuis a vermellas. Ao quentar, as partículas móvense máis axiña e empurran máis a parede, que cede. As partículas non cambian de tamaño |
-| Actividade 4 | O volume non cambia (uns 0,8 L). P ≈ 0,7 atm a 125 K, ≈ 1,5 atm a 273 K e ≈ 2,7 atm a 500 K; P / T ≈ 0,0055 atm/K nos tres casos (lei de Gay-Lussac). O gas que queda no bote aumenta a súa presión ao quentarse e pode rebentalo |
-| Actividade 5 | P ≈ 3,8 atm con 0,37 L, ≈ 1,5 atm con 0,8 L, ≈ 0,85 atm con 1,5 L e ≈ 0,56 atm con 2,3 L. P · V mantense nunhas 1,3–1,4 atm·L: lei de Boyle. As partículas non se encollen: hai menos espazo entre elas e chocan máis a miúdo coa parede |
-| Actividade 6 | Inicial ≈ 0,56 atm. A 500 K sobe a ≈ 1,0 atm (choques máis fortes e frecuentes). Con 100 partículas sobe a ≈ 2 atm (o dobre de choques). Coa metade de volume sobe a ≈ 4 atm (as partículas chegan antes á parede) |
-| Aplica o aprendido | 1) Boyle: P₂ = 1 atm · 4 L / 1 L = 4 atm. 2) Gay-Lussac: P₂ = 1 atm · 450 K / 300 K = 1,5 atm. 3) Charles: V₂ = 2 L · 360 K / 300 K = 2,4 L. 4) O rozamento quenta o aire das rodas; as súas partículas móvense máis axiña e chocan máis e máis forte contra as paredes, que apenas cambian de volume |
-| Para ampliar | 1) Unha hipérbole: P baixa ao aumentar V. 2) P · V / T sae aproximadamente igual, con unhas décimas de ruído |
+| Antes de comezar | Todas falsas. a) Entre as moléculas hai baleiro (actividade 1). b) As moléculas non cambian de tamaño; móvense máis rápido (actividade 3). c) Redúcese o espazo entre elas (actividade 5). d) O gas empurra por igual en todas as direccións: o globo é redondo (actividade 1). e) As moléculas móvense sen parar (actividade 1). f) A goma tira cara a dentro; empurra o gas (actividade 7) |
+| Actividade 1 | As moléculas ocupan unha parte moi pequena; case todo é baleiro. Móvense en liña recta, en todas as direccións, ata que chocan. Ao chocar coa parede empúrrana e rebotan. O globo non se desincha porque os choques empurran a goma desde dentro igual que o aire a empurra desde fóra |
+| Actividade 2 | 50 moléculas: uns 55 choques/s e 1,0 atm. 100: uns 105 choques/s e 2,0 atm. 200: uns 225 choques/s e 4,2 atm. A presión é proporcional ao número de choques por segundo |
+| Actividade 3 | O volume crece coa temperatura: uns 0,5 L a 100 K, 0,9 L a 200 K, 1,8 L a 400 K. V / T ≈ 0,0045–0,005 L/K: lei de Charles. As moléculas pasan de turquesa a rosa: van máis rápido e empurran máis a goma, que cede. Non cambian de tamaño |
+| Actividade 4 | O volume non cambia (1,20 L). P ≈ 0,75 atm a 200 K, ≈ 1,0 atm a 273 K e ≈ 1,6 atm a 400 K; P / T ≈ 0,0037–0,004 atm/K (lei de Gay-Lussac). O gas que queda no bote aumenta a súa presión ao quentarse e pode rebentalo |
+| Actividade 5 | P ≈ 2,3 atm con 0,6 L, ≈ 1,0 atm con 1,2 L, ≈ 0,5 atm con 2,4 L e ≈ 0,24 atm con 4,6 L. P · V mantense en uns 1,1–1,4 atm·L: lei de Boyle. As moléculas non se encollen: hai menos espazo entre elas e chocan máis a miúdo coa parede |
+| Actividade 6 | Con 50 moléculas, uns 1,2 L; con 100, uns 2,4 L; con 25, uns 0,6 L. A presión queda en 1 atm: o globo crece ata que dentro hai tantos choques por unidade de parede coma antes (lei de Avogadro). Con 0 moléculas, o aire de fóra aplasta o globo: «BALEIRO» |
+| Actividade 7 | Ata unhas 250 moléculas, 1 atm. Con 300, unhas 1,3 atm; con 500, unhas 2,1 atm. As frechas apuntan cara a dentro: a goma estirada tira cara ao centro e, xunto co aire de fóra, sostén máis presión dentro |
+| Actividade 8 | A 400 K, «NO LÍMITE» (unhas 2,9 atm). Por riba duns 450 K o globo estoupa. Ao quentar, as moléculas chocan máis forte; a goma xa non pode estirarse o suficiente e a presión sobe ata rompela (lei de Gay-Lussac nun globo case ríxido) |
+| Aplica o aprendido | 1) Boyle: P₂ = 1 atm · 4 L / 1 L = 4 atm. 2) Gay-Lussac: P₂ = 1 atm · 450 K / 300 K = 1,5 atm. 3) Charles: V₂ = 2 L · 360 K / 300 K = 2,4 L. 4) O rozamento quenta o aire das rodas; as súas moléculas móvense máis rápido e chocan máis e máis forte contra as paredes, que apenas cambian de volume |
+| Para ampliar | 1) Unha hipérbole: P baixa ao aumentar V. 2) P · V / T sae aproximadamente igual, con unhas centésimas de diferenza. 3) Boyle: mantense T e cámbiase V (á metade, a presión duplícase). Charles: mantéñense N e a presión (1 atm) e duplícase T, con que V se duplica. Gay-Lussac: mantéñense N e V e duplícase T, con que P se duplica. Avogadro: mantéñense T e a presión e duplícase N, con que V se duplica. Cero absoluto: baixase T a 0 K e P pasa a 0 atm |

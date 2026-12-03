@@ -12,7 +12,7 @@ The gases simulation shows a rubber balloon and a cylinder with a piston and, ne
 | Suggested time | 15–20 minutes of explanation with the simulation projected |
 | Equipment | Projector or interactive whiteboard; runs in the browser, also on phones and tablets, with nothing to install |
 | Prior knowledge | The idea of a molecule, temperature in K and °C, volume in litres; in ESO 4, pressure as force per unit area |
-| Accessibility | Four themes in “⚙” (SimulaCiencia, Dark, Light and High contrast), full screen, keyboard (space bar to pause, R to restart) and messages read out by screen readers |
+| Accessibility | Four themes in “⚙” (SimulaCiencia, Dark, Light and High contrast), large lettering to read from the back of the classroom, enlargeable graph, full screen, keyboard (space bar to pause, R to restart, Esc to close the enlarged graph) and messages read out by screen readers |
 
 ## How the simulation works
 
@@ -29,9 +29,20 @@ Four elements support the explanation:
 - **The molecule model.** It is an enlarged cross-section of the whole gas. Around the balloon you can also see the air outside, in grey: these are real molecules at 273 K that hit the rubber and push it inwards. Each collision with the wall leaves a short mark.
 - **The panel on the right.** A label says what is happening (“BALANCE”, “INFLATING”, “DEFLATING”, “THE RUBBER PULLS”, “AT THE LIMIT”, “VACUUM”, “ABSOLUTE ZERO”, “VERY COLD”, “PRESSURE RISING”…) and below it explains it in one or two sentences. “What the instruments measure” gives pressure, volume, temperature and molecules; next to each value “· 2”, “/ 2” or “same” appears when it is compared with the previous situation. At the bottom, the collisions with the wall per second and V / T (balloon) or P · V and P / T (rigid).
 - **The graph.** A selector chooses P–V, V–T or P–T. The pen marks a point when the gas has settled: it waits 5 s (rigid) or 7 s (balloon) after each change and records the average over the next 3 s. It keeps the last 35 points.
+- **The enlarged graph.** The “⤢” button in the corner of the strip of paper (“Enlarge the graph” for screen readers) enlarges it over the model and the panel so it can be projected big; the controls on the left stay within reach. The enlarged graph has a finer grid and, next to the last point, two labels with the exact value of each axis (for example “P = 0.98 atm” and “V = 1.20 L”). Go back to the scene with “✕” or the Esc key, or by changing container. On a phone the graph gets taller in its place and the same button becomes “✕”.
 - **The key moment.** If, keeping everything else the same, a control is taken to double or half and the gas obeys the law, a stamp appears (“BOYLE’S LAW”, “CHARLES’S LAW”, “GAY-LUSSAC’S LAW”, “AVOGADRO’S LAW”) and the panel explains the law with the model. At 0 K “ABSOLUTE ZERO” appears.
 
-There is also a help panel (“?”) with the key ideas and the four laws, and some optional challenges (“★ Challenges”) with an album of five stamps. Progress is saved only in that browser.
+There is also a help panel (“?”) with the key ideas and the four laws, and some optional challenges (“★ Challenges”) with an album of five stamps. Progress is saved only in that browser, and “↺ Clear progress” clears it.
+
+| Challenge | Stamp | How to earn it |
+| --- | --- | --- |
+| “Halve the volume without changing the temperature. What about the pressure?” | Boyle’s law | Rigid container: “Volume” to half with the temperature fixed |
+| “Make the balloon double its volume without adding molecules (hint: cool the gas a lot, then heat it)” | Charles’s law | Balloon: double the temperature in kelvin |
+| “Double the pressure in the rigid container without moving the piston or adding gas (hint: cool the gas a lot, then heat it)” | Gay-Lussac’s law | Rigid container: double the temperature in kelvin |
+| “Double the balloon’s volume without changing the temperature” | Avogadro’s law | Balloon: double the number of molecules |
+| “Take the gas to 0 K: what is left of the pressure?” | Absolute zero | Bring the temperature down to 0 K with the control. A link with ?temperatura=0 does not count |
+
+The challenges panel opens with “★ Challenges” or with ?retos=1 in the address. Each law is earned by really testing it: you have to wait for the gas to settle after the change.
 
 ### The balloon, from start to finish
 
@@ -144,7 +155,7 @@ The simulation mainly tackles the idea of a gas as continuous and static, the co
 The simulation gives priority to the relationship between collisions and pressure, and to do this it simplifies the geometry, the units and the calculation. It is worth knowing these liberties so as not to reinforce wrong ideas by accident.
 
 1. **The gas is two-dimensional.** The molecules move in a plane and the “volume” is the area of the drawing, converted to litres in direct proportion. The “pressure” is force per unit length of wall. Even so, P · V, V / T and P / T behave as in a real gas.
-2. **Pressure is an average.** The collisions with the wall over the last 3 s are added up. After a change you need to wait a few seconds for it to settle; the graph does this by itself.
+2. **Pressure is an average.** The collisions with the wall over the last 3 s are added up. After a change you need to wait a few seconds for it to settle; the graph does this by itself. If the browser tab is hidden, the simulation pauses and carries on when you return.
 3. **Few molecules, lots of wobble.** With 50 molecules the balloon fluctuates by about ±15 %. That is why “INFLATING” and “DEFLATING” only appear after a control has been moved, and why the law stamps are checked with a longer average.
 4. **The air outside is real, but has few molecules.** Around it, the edge of the viewer acts as the rest of the atmosphere: molecules come in or go out so that outside there is always 1 atm and 273 K. The air does not warm up when the gas in the balloon is heated.
 5. **The rubber only pulls at the end.** Up to about 5.5 L the rubber exerts no force and the pressure inside is 1 atm; a real balloon already pulls a little from the start. From then on it pulls harder and harder, and it bursts at 3 atm sustained for 4 s.
@@ -179,4 +190,4 @@ The “Before you start” table collects six prior ideas about gases. It is bes
 | Activity 7 | Up to about 250 molecules, 1 atm. With 300, about 1.3 atm; with 500, about 2.1 atm. The arrows point inwards: the stretched rubber pulls towards the centre and, together with the air outside, holds a higher pressure inside |
 | Activity 8 | At 400 K, “AT THE LIMIT” (about 2.9 atm). Above about 450 K the balloon bursts. When heated, the molecules hit harder; the rubber can no longer stretch enough and the pressure rises until it tears (Gay-Lussac’s law in an almost rigid balloon) |
 | Apply what you have learnt | 1) Boyle: P₂ = 1 atm · 4 L / 1 L = 4 atm. 2) Gay-Lussac: P₂ = 1 atm · 450 K / 300 K = 1.5 atm. 3) Charles: V₂ = 2 L · 360 K / 300 K = 2.4 L. 4) Friction warms the air in the tyres; its molecules move faster and hit the walls more often and harder, and the walls hardly change in volume |
-| Going further | 1) A hyperbola: P falls as V increases. 2) P · V / T comes out approximately the same, with differences of a few hundredths |
+| Going further | 1) A hyperbola: P falls as V increases. 2) P · V / T comes out approximately the same, with differences of a few hundredths. 3) Boyle: T stays the same and V is changed (halve it and the pressure doubles). Charles: N and the pressure (1 atm) stay the same and T is doubled, so V doubles. Gay-Lussac: N and V stay the same and T is doubled, so P doubles. Avogadro: T and the pressure stay the same and N is doubled, so V doubles. Absolute zero: lower T to 0 K and P becomes 0 atm |

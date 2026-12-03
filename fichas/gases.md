@@ -18,7 +18,9 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/gases** y pon lo que dice «Prepara la simulación». Los valores se pueden cambiar con los mandos o escribiéndolos.
 
-**Cómo leer los datos.** La presión (P) va en atmósferas (atm), el volumen (V) en litros (L) y la temperatura (T) en kelvin (K). La presión es la media de los choques de los últimos 3 segundos y, en el globo, la goma tiembla un poco porque hay pocas moléculas: **después de cada cambio, espera unos segundos a que la plumilla marque el punto en la gráfica y apunta entonces los valores**.
+**Cómo leer los datos.** La presión (P) va en atmósferas (atm), el volumen (V) en litros (L) y la temperatura (T) en kelvin (K). La presión es la media de los choques de los últimos 3 segundos y, en el globo, la goma tiembla un poco porque hay pocas moléculas: **después de cada cambio, espera unos segundos a que la plumilla marque el punto en la gráfica y apunta entonces los valores**. El botón «⤢» de la esquina de la gráfica la amplía y muestra el valor exacto del último punto; «✕» o la tecla Esc la devuelven a su sitio.
+
+La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 ## Antes de empezar
 
@@ -90,7 +92,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Sube la temperatura, espera al punto de la gráfica y calcula la última columna.
+**Observa.** Sube la temperatura, espera al punto de la gráfica y calcula la última columna. Con «⤢» ves la gráfica grande y el valor exacto del último punto.
 
 | Temperatura T (K) | Volumen V (L) | Color de la mayoría de las moléculas | V / T (L/K) |
 | --- | --- | --- | --- |
@@ -146,7 +148,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Mueve el émbolo con el mando «Volumen» y calcula P · V.
+**Observa.** Mueve el émbolo con el mando «Volumen» y calcula P · V. Con «⤢» ves la gráfica grande y el valor exacto del último punto.
 
 | Volumen V (L) | Presión P (atm) | P · V (atm·L) |
 | --- | --- | --- |

@@ -5,7 +5,7 @@
 // Además, el <head> enlaza la versión de cada idioma (hreflang).
 import { simPath, guidePath, guionPath, homePath, pagePath, absoluteUrl, translatedPath, coursePath, topicPath, LANGS, GUIDE_LANGS } from './paths.js';
 import { collectionInfo } from './data/collections.js';
-import { thumbMarkup } from './components/thumbs.js';
+import { thumbSvgMarkup as thumbMarkup } from './components/thumbs.js';
 import { simSeo } from './data/seo.js';
 import { simulationsIn, courseLabel, simTitle, simDescription, tagLabel, isPractical, studentDoc, TOPICS } from './data/simulations.js';
 

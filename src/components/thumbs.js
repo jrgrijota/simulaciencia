@@ -307,8 +307,24 @@ const THUMBS = {
     <text x="94" y="46" ${MONO} font-size="13" fill="#0f172a">v</text>`,
 };
 
-export function thumbMarkup(simId) {
+// Miniatura en SVG (esquema dibujado). La usan las imágenes al compartir
+// (scripts/og-images.mjs) y las tarjetas de las simulaciones sin captura.
+export function thumbSvgMarkup(simId) {
   const body = THUMBS[simId];
   if (!body) return '';
   return `<svg viewBox="0 0 320 180" width="100%" height="100%" aria-hidden="true" focusable="false">${body}</svg>`;
+}
+
+// Capturas reales de las escenas (public/miniaturas/<id>.webp, 800 × 450). Las
+// simulaciones que no tienen captura siguen con su esquema SVG.
+const PHOTOS = new Set([
+  'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
+  'sim-densidad', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
+  'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac',
+]);
+
+export function thumbMarkup(simId) {
+  if (PHOTOS.has(simId))
+    return `<img src="/miniaturas/${simId}.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="block h-full w-full object-cover" />`;
+  return thumbSvgMarkup(simId);
 }

@@ -10,7 +10,7 @@ import { langSwitchMarkup } from './lang-switch.js';
 import { contactHeaderButton } from './contact.js';
 
 const NAV_LINK =
-  'inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 text-sm font-bold text-[#334155] transition-colors hover:bg-[#f1f5f9] hover:text-[#0369a1]';
+  'inline-flex min-h-11 flex-col items-center justify-center rounded-md px-2 text-xs sm:flex-row sm:gap-1.5 sm:px-3 sm:text-sm font-bold text-[#334155] transition-colors hover:bg-[#f1f5f9] hover:text-[#0369a1]';
 
 export function siteHeaderMarkup({ current = null, extra = '' } = {}) {
   const lang = getLang();
@@ -25,11 +25,12 @@ export function siteHeaderMarkup({ current = null, extra = '' } = {}) {
         <nav aria-label="${L('Principal', 'Main', 'Principal', 'Nagusia', 'Principal')}" class="flex items-center gap-1">
           <a href="${pagePath('news', lang)}" data-route${current === 'news' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'news' ? ' text-[#0369a1]' : ''}">
             <i data-lucide="newspaper" class="h-4 w-4 sm:hidden"></i>
-            <span class="sr-only sm:not-sr-only">${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades')}</span>
+            <span>${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades')}</span>
           </a>
           <a href="${about}" data-route${current === 'about' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'about' ? ' text-[#0369a1]' : ''}">
             <i data-lucide="info" class="h-4 w-4 sm:hidden"></i>
-            <span class="sr-only sm:not-sr-only">${L('Sobre el proyecto', 'About', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto')}</span>
+            <span class="sm:hidden">${L('Proyecto', 'About', 'Projecte', 'Proiektua', 'Proxecto')}</span>
+            <span class="max-sm:hidden">${L('Sobre el proyecto', 'About', 'Sobre el projecte', 'Proiektuari buruz', 'Sobre o proxecto')}</span>
           </a>
           ${contactHeaderButton({ hideOnMobile: !!extra })}
           ${extra}

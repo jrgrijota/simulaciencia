@@ -3,7 +3,7 @@
 // aula». El catálogo completo, con todas las tarjetas, sigue en la página: se
 // enseña al buscar o con «Ver las 15 juntas» (?todas en la dirección).
 import { simulationsIn, COURSES, TOPICS, courseLabel, simTitle, isPractical } from '../data/simulations.js';
-import { topicSims, courseSims, topicPath, coursePath, simPath, PAGE_PATHS } from '../paths.js';
+import { topicSims, courseSims, topicPath, coursePath, simPath, pagePath, PAGE_PATHS } from '../paths.js';
 import { cardMarkup } from '../components/card.js';
 import { thumbMarkup } from '../components/thumbs.js';
 import { footerMarkup } from '../components/footer.js';
@@ -13,7 +13,7 @@ import { getLang, L } from '../i18n.js';
 
 const BUTTON =
   'inline-flex min-h-11 w-full items-center justify-center gap-1.5 rounded-lg bg-[#0369a1] px-3 py-2 text-sm font-bold text-white transition-colors hover:bg-[#075985]';
-const LIST_LINK = 'flex items-center gap-2 rounded-md py-1 text-[0.95rem] font-bold text-[#1e293b] hover:text-[#0369a1]';
+const LIST_LINK = 'flex items-center gap-2 rounded-md py-1 text-base font-bold text-[#1e293b] hover:text-[#0369a1]';
 const KICKER = 'text-xs font-bold uppercase tracking-wide text-[#0369a1]';
 const CARD = 'flex flex-col overflow-hidden rounded-xl border border-[#e2e8f0] bg-white shadow-sm';
 const TEXT_LINK = 'inline-flex min-h-11 items-center gap-1 rounded-md px-1 text-sm font-bold text-[#0369a1] underline-offset-4 hover:underline';
@@ -60,7 +60,7 @@ function mosaic(sims) {
 
 // Tarjeta de un tema: mosaico, recuento, nombre, cursos, sus simulaciones (cada una
 // enlazada) y el botón a la página del tema.
-function topicCard(t, lang) {
+function topicCard(t, lang, wide = false) {
   const sims = topicSims(t.id, lang);
   const href = topicPath(t.id, lang);
   const label = t.label[lang] ?? t.label.es;
@@ -75,8 +75,8 @@ function topicCard(t, lang) {
     })
     .join('');
   return `
-  <article class="${CARD}" data-place="tema-${t.id}">
-    <div class="aspect-[2/1] border-b border-[#e2e8f0] sm:aspect-[16/9]">${mosaic(sims)}</div>
+  <article class="${CARD}${wide ? ' sm:col-span-2 sm:flex-row lg:col-span-3' : ''}" data-place="tema-${t.id}">
+    <div class="aspect-[2/1] border-b border-[#e2e8f0] sm:aspect-[16/9]${wide ? ' sm:w-1/2 sm:shrink-0 sm:self-start sm:border-r lg:w-[calc((100%-2.5rem)/3)]' : ''}">${mosaic(sims)}</div>
     <div class="flex flex-1 flex-col p-4 sm:p-5">
       <p class="${KICKER}">${countText(sims)}</p>
       <h3 class="mt-2 text-lg font-bold text-pretty text-[#0f172a] sm:text-xl">
@@ -152,6 +152,33 @@ function courseCard(c, lang, span) {
   </article>`;
 }
 
+// Aviso fino de las escenas renovadas: se puede cerrar (se recuerda en este
+// navegador) y deja de salir solo el 31-01-2027.
+const RENEWED_KEY = 'aviso-renovadas-2026-12';
+function renewedNoticeMarkup(lang) {
+  if (new Date() > new Date('2027-01-31T23:59:59')) return '';
+  try {
+    if (localStorage.getItem(RENEWED_KEY)) return '';
+  } catch {}
+  const text = L(
+    '<strong>Nuevo:</strong> 13 simulaciones renovadas, con letra grande, retos y gráficas que se amplían.',
+    '<strong>New:</strong> 13 simulations redesigned, with large text, challenges and graphs that enlarge.',
+    '<strong>Novetat:</strong> 13 simulacions renovades, amb lletra gran, reptes i gràfiques que s’amplien.',
+    '<strong>Berria:</strong> 13 simulazio berritu, letra handiarekin, erronkekin eta handitu daitezkeen grafikoekin.',
+    '<strong>Novidade:</strong> 13 simulacións renovadas, con letra grande, retos e gráficas que se amplían.',
+  );
+  const more = L('Ver novedades', 'See what’s new', 'Veure novetats', 'Ikusi berriak', 'Ver novidades');
+  const close = L('Cerrar aviso', 'Close notice', 'Tanca l’avís', 'Itxi oharra', 'Pechar aviso');
+  return `
+      <div id="aviso-renovadas" data-print-hide class="border-b border-[#bae6fd] bg-[#f0f9ff]">
+        <div class="mx-auto flex max-w-6xl items-center gap-2 px-4 py-1">
+          <i data-lucide="sparkles" class="h-5 w-5 shrink-0 text-[#0369a1]"></i>
+          <p class="flex-1 text-[0.95rem] text-[#0f172a]">${text} <a href="${pagePath('news', lang)}" data-route class="whitespace-nowrap font-bold text-[#0369a1] underline underline-offset-4 hover:text-[#075985]">${more}</a></p>
+          <button type="button" id="cerrar-renovadas" class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-[#475569] hover:bg-[#e0f2fe] hover:text-[#0f172a]" aria-label="${close}"><i data-lucide="x" class="h-5 w-5"></i></button>
+        </div>
+      </div>`;
+}
+
 export function renderCatalog(root) {
   const lang = getLang();
   // Las direcciones del catálogo con filtros de antes (?tema=ondas, ?curso=3eso)
@@ -224,6 +251,7 @@ export function renderCatalog(root) {
     ${siteHeaderMarkup()}
 
     <main>
+      ${renewedNoticeMarkup(lang)}
       <section class="paper border-b border-[#e2e8f0]">
         <div class="mx-auto max-w-6xl px-4 py-8 md:py-14">
           <div class="text-center">
@@ -256,9 +284,9 @@ export function renderCatalog(root) {
           <section class="pt-10" aria-labelledby="temas-titulo">
             <div class="flex flex-wrap items-end justify-between gap-2">
               <h2 id="temas-titulo" class="${H2}">${L('Por temas', 'By topic', 'Per temes', 'Gaika', 'Por temas')}</h2>
-              <a href="?todas" id="show-all" class="${TEXT_LINK}">${L(`Ver las ${total} juntas`, `See all ${total} together`, `Veure-les totes (${total})`, `Ikusi ${total}ak batera`, `Ver as ${total} xuntas`)}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+              <a href="?todas" id="show-all" class="${TEXT_LINK}">${L(`Ver todas (${total})`, `See all (${total})`, `Veure-les totes (${total})`, `Ikusi guztiak (${total})`, `Ver todas (${total})`)}<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
             </div>
-            <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${topics.map((t) => topicCard(t, lang)).join('')}</div>
+            <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">${topics.map((t, i) => topicCard(t, lang, topics.length % 3 === 1 && i === topics.length - 1)).join('')}</div>
           </section>
 
           <section class="pt-12" aria-labelledby="cursos-titulo">
@@ -294,6 +322,13 @@ export function renderCatalog(root) {
     </main>
     ${footerMarkup()}
   </div>`;
+
+  root.querySelector('#cerrar-renovadas')?.addEventListener('click', () => {
+    try {
+      localStorage.setItem(RENEWED_KEY, '1');
+    } catch {}
+    root.querySelector('#aviso-renovadas')?.remove();
+  });
 
   const browse = root.querySelector('#browse');
   const all = root.querySelector('#all');

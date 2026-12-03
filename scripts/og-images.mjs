@@ -13,7 +13,7 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { simulations } from '../src/data/simulations.js';
-import { thumbMarkup } from '../src/components/thumbs.js';
+import { thumbSvgMarkup as thumbMarkup } from '../src/components/thumbs.js';
 import { findChrome } from './tools.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');

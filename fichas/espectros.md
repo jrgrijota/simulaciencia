@@ -18,7 +18,11 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/espectros** y pon lo que dice «Prepara la simulación».
 
-**Datos.** La longitud de onda (λ) de la luz se mide en nanómetros (nm). La luz visible va de unos 380 nm (violeta) a unos 780 nm (rojo). La energía se mide en electronvoltios (eV). La energía de un fotón es **E = h · c / λ**, con h = 6,63 · 10⁻³⁴ J·s, c = 3,00 · 10⁸ m/s y 1 eV = 1,60 · 10⁻¹⁹ J.
+**Datos.** La longitud de onda (λ) de la luz se mide en nanómetros (nm). La luz visible va de unos 380 nm (violeta) a unos 780 nm (rojo). La energía se mide en electronvoltios (eV). La energía de un fotón es **E = h · c / λ**, con h = 6,63 · 10⁻³⁴ J·s, c = 3,00 · 10⁸ m/s y 1 eV = 1,60 · 10⁻¹⁹ J. Con λ en nm, la energía en eV sale de **E = 1240 / λ**.
+
+**Cómo manejar la simulación.** Los botones se llaman igual que en esta ficha. Para mover un deslizador con precisión, haz clic en él y usa las flechas del teclado. Un átomo excitado no absorbe otro fotón hasta que baja al nivel inferior: espera unos segundos o pulsa «Limpiar» (tecla L).
+
+La simulación también se puede insertar en el aula virtual de clase (Moodle, Google Sites…).
 
 ## Antes de empezar
 
@@ -34,7 +38,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. ¿Qué luz absorbe el hidrógeno?
 
-**Prepara la simulación:** modo **Fotones**, hidrógeno, luz **Monocromática** de 550 nm y «Un fotón». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=550&fotones=uno)
+**Prepara la simulación:** modo **Fotones**, hidrógeno, «**Un solo color**» de 550 nm y «Un fotón». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=550&fotones=uno)
 
 **Predice.** Vas a lanzar fotones de distintos colores contra un átomo de hidrógeno. ¿Crees que los absorberá todos?
 
@@ -42,7 +46,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Haz clic en la fuente del lienzo para disparar un fotón. Cambia la longitud de onda y repite.
+**Observa.** Pulsa «▸ Disparar» (o la lámpara) para lanzar un fotón y lee la etiqueta del panel de la derecha. Cambia la «Longitud de onda» con el deslizador (avanza de 2 en 2 nm) y repite. Si el átomo ha absorbido un fotón, espera a que baje de nivel (unos 5 s) antes de disparar otro, o pulsa «Limpiar».
 
 | Longitud de onda (nm) | Color | ¿Se absorbe? | Si se absorbe, salto (de n = … a n = …) y energía (eV) |
 | --- | --- | --- | --- |
@@ -60,7 +64,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 2. Lo que sube, baja
 
-**Prepara la simulación:** modo **Fotones**, hidrógeno, luz monocromática de **656 nm**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
+**Prepara la simulación:** modo **Fotones**, hidrógeno, «Un solo color» de **656 nm** y «Un fotón». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
 
 **Predice.** Cuando el electrón absorbe el fotón y sube de nivel, ¿se quedará arriba para siempre?
 
@@ -68,14 +72,14 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Dispara un fotón y espera unos segundos. Repite con 486 nm.
+**Observa.** Dispara un fotón y espera unos segundos. Mira la etiqueta del panel, la flecha de «Niveles de energía» y la banda «emisión · de lado» del espectroscopio. Repite con 486 nm.
 
-| Fotón absorbido (nm) | ¿Qué emite el átomo después? | ¿En qué dirección sale el fotón emitido? | ¿Dónde aparece en el espectro? |
+| Fotón absorbido (nm) | ¿Qué emite el átomo después? | ¿En qué dirección sale el fotón emitido? | ¿Dónde aparece en el espectroscopio? |
 | --- | --- | --- | --- |
 | 656 |  |  |  |
 | 486 |  |  |  |
 
-**Explica.** A veces, tras absorber 486 nm, el átomo emite dos fotones: uno infrarrojo de 1879 nm y otro rojo de 656 nm. Suma sus energías con el diagrama de niveles. ¿Qué se conserva?
+**Explica.** A veces, tras absorber 486 nm, el átomo emite dos fotones: uno infrarrojo de 1879 nm y otro rojo de 656 nm. Suma sus energías con «Niveles de energía». ¿Qué se conserva?
 
 | Mi explicación |
 | --- |
@@ -83,7 +87,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 3. Color y energía
 
-**Prepara la simulación:** modo **Fotones**, hidrógeno, monocromática de 656 nm. Abre el desplegable «Transiciones del átomo». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
+**Prepara la simulación:** modo **Fotones**, hidrógeno, «Un solo color» de 656 nm. Pulsa «Ver saltos» para abrir la tabla «Saltos del hidrógeno». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=mono&onda=656&fotones=uno)
 
 **Predice.** ¿Qué crees que transporta más energía, un fotón rojo o uno violeta?
 
@@ -91,13 +95,13 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Busca en el diagrama de niveles la energía de cada salto.
+**Observa.** Busca en la tabla de saltos el salto y la energía (ΔE) de cada línea.
 
-| Línea | Longitud de onda (nm) | Color | Energía del salto (eV) |
-| --- | --- | --- | --- |
-| H-α | 656 |  |  |
-| H-β | 486 |  |  |
-| H-γ | 434 |  |  |
+| Línea | Longitud de onda (nm) | Color | Salto (n = … ↔ n = …) | Energía del salto (eV) |
+| --- | --- | --- | --- | --- |
+| H-α | 656 |  |  |  |
+| H-β | 486 |  |  |  |
+| H-γ | 434 |  |  |  |
 
 **Explica.** ¿Qué relación hay entre la longitud de onda y la energía del fotón? ¿Concuerda con E = h · c / λ?
 
@@ -107,7 +111,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 4. La huella de cada elemento
 
-**Prepara la simulación:** modo **Gas Ionizado**, hidrógeno, voltaje 5,0 eV. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
+**Prepara la simulación:** modo **Gas ionizado**, hidrógeno, «Energía de los electrones» de 5,0 eV. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=gas&elemento=hidrogeno&voltaje=5)
 
 **Predice.** Si encendemos un tubo con otro gas, ¿saldrán las mismas líneas?
 
@@ -115,7 +119,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Espera a que se encienda el espectro de emisión y cambia de elemento. Pulsa «↺ Limpiar» entre uno y otro.
+**Observa.** Espera a que se enciendan las rayas en la banda «emisión» del espectroscopio (de 10 a 40 s, según el elemento). Cambia de elemento con el carril «Elemento»: el espectro se borra solo. Fíjate en el sello que aparece cuando han salido todas las rayas visibles.
 
 | Elemento | Líneas visibles (nm) | Color dominante |
 | --- | --- | --- |
@@ -136,7 +140,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 5. Excitar con choques
 
-**Prepara la simulación:** modo **Colisión**, hidrógeno, energía del electrón 1,5 eV y «Disparo único». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=colision&elemento=hidrogeno&energia=1.5&disparo=uno)
+**Prepara la simulación:** modo **Colisión**, hidrógeno, «Energía del electrón» de 1,5 eV y «Un electrón». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=colision&elemento=hidrogeno&energia=1.5&disparo=uno)
 
 **Predice.** Un electrón choca con el átomo. ¿Qué energía mínima necesita para excitarlo?
 
@@ -144,15 +148,15 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Haz clic en el cañón para disparar. Cambia la energía y repite. Mira el panel «Con … eV puedes alcanzar».
+**Observa.** Pulsa «▸ Disparar» (o el cañón). Cambia la energía del electrón y repite. Lee la etiqueta del panel y mira en «Niveles de energía» qué niveles marcan «✓ llega».
 
-| Energía del electrón (eV) | ¿Qué pasa en el choque? | Niveles alcanzables |
-| --- | --- | --- |
-| 1,5 |  |  |
-| 2,0 |  |  |
-| 3,0 |  |  |
+| Energía del electrón (eV) | ¿Qué pasa en el choque? | Niveles que alcanza | ¿Con qué energía sigue el electrón? |
+| --- | --- | --- | --- |
+| 1,5 |  |  |  |
+| 2,0 |  |  |  |
+| 3,0 |  |  |  |
 
-**Explica.** Un fotón solo se absorbe si tiene la energía exacta del salto. ¿Le pasa lo mismo a un electrón que choca? ¿Qué diferencia hay?
+**Explica.** Un fotón solo se absorbe si tiene la energía exacta del salto. ¿Le pasa lo mismo a un electrón que choca? ¿Qué diferencia hay? ¿Qué hace el electrón con la energía que le sobra?
 
 | Mi explicación |
 | --- |
@@ -160,7 +164,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Reto: espectro de absorción
 
-**Prepara la simulación:** modo **Fotones**, hidrógeno, luz **blanca** y emisión continua al flujo máximo. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=blanca&fotones=continua&flujo=5)
+**Prepara la simulación:** modo **Fotones**, hidrógeno, «Luz blanca», «Continua» y «Flujo de fotones» en «Máximo». [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=fotones&elemento=hidrogeno&luz=blanca&fotones=continua&flujo=5)
 
 **Predice.** La luz blanca tiene todos los colores. Después de atravesar el hidrógeno, ¿faltará algún color?
 
@@ -168,13 +172,37 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Espera un minuto y compara el «Espectro de absorción» (arriba) con el «Espectro de emisión» (abajo).
+**Observa.** Espera unos 30 s y compara la banda de arriba del espectroscopio, «absorción · de frente», con la de abajo, «emisión · de lado». Apunta también el sello que aparece.
 
-| Rayas oscuras del espectro de absorción (nm) | Líneas brillantes del espectro de emisión (nm) |
-| --- | --- |
-|  |  |
+| Rayas oscuras de «absorción · de frente» (nm) | Líneas brillantes de «emisión · de lado» (nm) | Sello que aparece |
+| --- | --- | --- |
+|  |  |  |
 
 **Explica.** ¿Por qué las rayas oscuras y las líneas brillantes están en el mismo sitio?
+
+| Mi explicación |
+| --- |
+|  |
+
+## Actividad 7. Reto: el gas misterioso
+
+**Prepara la simulación:** abre la simulación con el panel «★ Retos» desplegado, pulsa «? Probar un gas misterioso» y usa la tabla de la actividad 4. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/espectros/?modo=gas&elemento=hidrogeno&retos=1)
+
+**Predice.** Si te enseñan las rayas de un gas sin decirte cuál es, ¿podrás saber qué elemento es? ¿Qué rayas te harán falta?
+
+| Mi predicción |
+| --- |
+|  |
+
+**Observa.** Mira las rayas que aparecen y pulsa el elemento que creas. Para ganar tienes que acertar tres seguidos («Racha: 3 de 3»); si fallas, la racha vuelve a 0 y sale otro gas. Apunta cada intento. «✕ Salir del reto» lo abandona.
+
+| Intento | Rayas que veo (nm) | Elemento que elijo | ¿Acierto? |
+| --- | --- | --- | --- |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 3 |  |  |  |
+
+**Explica.** El helio y el sodio tienen una raya amarilla casi igual. ¿Cómo los distinguiste? ¿Hace falta esperar a ver todas las rayas para acertar?
 
 | Mi explicación |
 | --- |
@@ -208,7 +236,7 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 ## Para ampliar (2.º Bachillerato)
 
 1. Según Bohr, E<sub>n</sub> = −13,6 / n² eV. Calcula E₃ − E₂, E₄ − E₂ y E₅ − E₂ y compáralas con el diagrama de niveles del hidrógeno.
-2. En el modo Gas Ionizado con hidrógeno, busca el voltaje mínimo con el que aparece cada línea visible. ¿Qué demuestra que haya un umbral para cada una?
+2. En el modo Gas ionizado con hidrógeno, busca la energía mínima de los electrones con la que aparece cada línea visible. Pulsa «Limpiar» y espera unos 30 s en cada valor; el deslizador avanza de 0,2 en 0,2 eV. ¿Qué demuestra que haya un umbral para cada una?
 
 | Mis respuestas |
 | --- |
@@ -225,4 +253,5 @@ Marca con una X cómo te ves al terminar.
 | Relacionar absorber con subir de nivel y emitir con bajar |  |  |  |
 | Relacionar el color de la luz con la energía del salto |  |  |  |
 | Explicar por qué cada elemento tiene su propio espectro |  |  |  |
+| Reconocer un elemento por las rayas de su espectro |  |  |  |
 | Usar una predicción y una observación para cambiar una idea que tenía |  |  |  |

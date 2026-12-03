@@ -12,27 +12,50 @@ La simulació mostra que un àtom només absorbeix i emet fotons d’energies co
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
 | Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res |
 | Coneixements previs | Idea d’àtom amb electrons en nivells, espectre visible i colors; al batxillerat, E = h·f i l’electronvolt |
-| Accessibilitat | Tema fosc, clar i d’alt contrast (botó de la roda dentada) |
+| Accessibilitat | Quatre temes a «Ajustos» (SimulaCiencia, Fosc, Clar i Alt contrast), pantalla completa, teclat (barra espaiadora per aturar, L per netejar, D per disparar) i missatges que llegeixen els lectors de pantalla |
+| Versió anterior | La versió clàssica continua disponible des de l’avís «Versió renovada · obre l’anterior» fins a l’1 de març de 2027; les fitxes d’activitats fan servir l’escena nova |
 
 ## Com funciona la simulació
 
-La simulació té tres modes, «Fotons», «Col·lisió» i «Gas Ionitzat», que es trien a dalt del tauler esquerre. A sota, el desplegable «Element» ofereix hidrogen (4 nivells), heli (3), sodi (3) i neó (5). A Fotons i a Col·lisió es veu un àtom amb les seves òrbites retolades amb la seva energia. A la dreta apareix un «Diagrama de nivells» en eV. En els tres modes, a baix hi ha l’«Espectre d'emissió» de 380 a 780 nm; a Fotons la franja es parteix en dues i a sobre apareix l’«Espectre d'absorció». A sota, una altra barra recull l’UV (200–380 nm) i l’IR (780–3000 nm).
+La pantalla és una escena amb tres parts. A l’esquerra, l’experiment del mode triat (làmpada, canó d’electrons o tub de descàrrega, amb l’ampolla de gas i el prisma) i, a sota, els seus comandaments. Al centre, el model de Bohr: un àtom o, al tub, els àtoms del gas. A la dreta, el tauler d’estat. A baix, l’espectroscopi. A la capçalera, el carril de modes «Fotons», «Col·lisió» i «Gas ionitzat» (en pantalles estretes, «Gas»); a sota, el carril «Element» amb «Hidrogen» (4 nivells), «Heli» (3), «Sodi» (3) i «Neó» (5) i els botons «⏸ Pausa» i «Netejar». «Netejar» esborra els espectres i els comptadors i deixa l’àtom en el nivell inferior; canviar de mode o d’element també ho fa.
 
 | Mode | Què controla el docent | Què mostra |
 | --- | --- | --- |
-| Fotons, «Llum blanca» | «Un fotó» (es dispara amb un clic a la font del llenç) o «Emissió contínua», amb «Flux de fotons» de «Lent» a «Màxim» | Fotons de longitud d’ona a l’atzar entre 380 i 780 nm. L’àtom només absorbeix els que coincideixen amb una de les seves línies visibles |
-| Fotons, «Monocromàtica» | «Longitud d'ona» de 380 a 780 nm, en passos de 2 nm; comença a 550 nm | Si el fotó coincideix amb una transició, el rètol indica «ABSORBEIX 656 nm» i l’electró puja d’òrbita. Si no, el fotó passa de llarg |
-| Col·lisió | «Energia de l'electró» de 0,5 a 6,0 eV, en passos de 0,1; comença a 3,0 eV. «Tret únic» (clic al canó) o «Feix continu» amb «Freqüència de tret» | Rètol «EXCITACIÓ» si l’electró té prou energia o «Col·lisió elàstica — energia insuficient» si no en té. Un tauler indica quins nivells s’assoleixen amb aquesta energia |
-| Gas Ionitzat | «Voltatge del tub» d’1 a 8 eV, en passos de 0,2; comença a 5,0 eV. «Densitat del gas» de «Molt diluïda» a «Molt densa» (de 4 a 20 àtoms); comença a «Mitjana» (10 àtoms) | Un tub amb càtode i ànode. Els electrons exciten àtoms, que brillen i emeten. Comptadors d’electrons lliures, àtoms excitats i fotons emesos, i el nombre de fotons a sobre de cada línia |
+| Fotons | Font: «Llum blanca» (inicial) o «Un sol color». Amb «Un sol color», «Longitud d'ona» de 380 a 780 nm, en passos de 2 nm (inicial 550 nm). Després, «Un fotó» o «Contínua» (inicial). Amb «Un fotó», «▸ Dispara» (també prement la làmpada o amb la tecla D). Amb «Contínua», «Flux de fotons»: «Lent» (inicial), «Pausat», «Mitjà», «Ràpid» o «Màxim» | Una làmpada envia fotons a l’àtom. Amb llum blanca arriben de qualsevol longitud d’ona entre 380 i 780 nm i s’absorbeixen els que cauen a menys de 18 nm d’una línia; amb un sol color només s’absorbeix el que coincideix amb el salt. Si s’absorbeix, l’etiqueta diu «ABSORBEIX 656 nm» i l’electró puja d’òrbita; si no, «PASSA DE LLARG» |
+| Col·lisió | «Energia de l'electró» de 0,5 a 6,0 eV, en passos de 0,1 (inicial 3,0 eV). «Un electró» (inicial) o «Feix continu». Amb «Un electró», «▸ Dispara» (també prement el canó o amb D). Amb «Feix continu», «Freqüència de tret» de «Lenta» a «Màxima» (inicial «Mitjana») | Un electró del canó xoca amb l’àtom. Si porta almenys l’energia d’un salt, «EXCITAT»: cedeix aquesta energia i continua amb la que li sobra. Si no, «XOC SENSE SALT» i rebota. A «Nivells d'energia», cada nivell marca «✓ hi arriba» o «✗ no hi arriba» |
+| Gas ionitzat | «Energia dels electrons» d’1 a 8 eV, en passos de 0,2 (inicial 5,0 eV). «Quantitat de gas» de «Molt diluïda» a «Molt densa» (de 4 a 20 àtoms; inicial «Mitjana», 10 àtoms) | Un tub de descàrrega que creuen electrons. Exciten àtoms, que brillen i emeten. L’etiqueta diu «BRILLA» o, si l’energia no arriba al primer salt, «SENSE LLUM». Un comptador indica «Excitats: 4 de 10 · fotons: 12» i, sobre cada ratlla visible de l’espectroscopi, el nombre de fotons emesos |
 
-Quatre elements sostenen l’explicació:
+Cinc elements sostenen l’explicació:
 
-- **El diagrama de nivells.** Mostra els nivells amb la seva energia i totes les transicions possibles. La transició que acaba de passar es ressalta, i un punt marca el nivell de l’electró.
-- **El rètol d’estat.** A sobre de l’àtom apareix, per exemple, «ABSORBEIX 486 nm» o «EMET 656 nm» amb els nivells de sortida i d’arribada, acolorit amb el color de la llum.
-- **Els espectres.** Cada fotó emès encén la seva línia a la barra de 380–780 nm. Les línies UV i IR van a la barra inferior. A Fotons, cada fotó absorbit enfosqueix la seva ratlla a l’espectre d’absorció, un arc de Sant Martí situat just a sobre, així que les ratlles fosques i les brillants queden alineades. Les línies s’apaguen a poc a poc, excepte en pausa.
-- **El tauler d’energia accessible.** A Col·lisió, «Amb 3,0 eV pots arribar a:» marca amb ✓ o ✗ cada nivell i l’energia que necessita.
+- **L’experiment.** Làmpada de llum blanca o d’un sol color, canó d’electrons o tub de descàrrega; després, una ampolla amb el gas (que en la realitat seria invisible, i així ho retola l’escena) i un prisma que obre la llum en colors. Amb un sol color, la lectura de la làmpada marca la longitud d’ona; al canó i al tub, la lectura marca l’energia dels electrons.
+- **El model de Bohr.** Nucli i òrbites retolades amb el nom de cada nivell (n=2, 3s, E₁…). El fotó es dibuixa com un paquet d’ona del color de la seva longitud d’ona (gris si és infraroig), l’electró és blau i un cercle discontinu envolta el que acaba de saltar.
+- **El tauler d’estat.** Una etiqueta de color («ABSORBEIX 656 nm», «EMET 1879 nm · IR», «EXCITAT», «PASSA DE LLARG», «XOC SENSE SALT», «EN REPÒS», «BRILLA», «SENSE LLUM») i una o dues frases que l’expliquen amb nivells i energies. A sota, «Nivells d'energia» («l'altura és energia, no distància»): cada nivell amb la seva energia en eV, un punt per a l’electró i una fletxa amb el «ΔE» i la «λ» de l’últim salt. Al peu, «Absorbits: 3 · emesos: 2» o, al gas, «Excitats: 4 de 10 · fotons: 12».
+- **Veure salts.** El botó, a baix a la dreta del tauler, obre «Salts de l'hidrogen» (o de l’element triat): una taula amb cada salt (n=2 ↔ n=3), el seu ΔE en eV, la seva longitud d’ona i el seu tipus (visible, UV o IR), més una nota sobre l’element.
+- **L’espectroscopi.** A «Fotons» té dues bandes: a dalt, «absorció · de cara», la llum que travessa el gas, amb ratlles fosques allà on l’àtom s’ha quedat fotons; a baix, «emissió · de costat», la llum que l’àtom emet en qualsevol direcció, amb ratlles brillants. A «Col·lisió» i «Gas ionitzat» només hi ha «emissió». Als costats, les caixes «UV» i «IR» (fins a 3000 nm) recullen les ratlles que no es veuen; en pantalles estretes s’escriuen sota la regla. Les ratlles s’apaguen a poc a poc (perden la meitat de la seva brillantor en uns 77 s), tret de quan hi ha pausa.
 
-Els botons «⏸ Pausa» i «↺ Neteja» són comuns als tres modes; «↺ Neteja» esborra l’espectre i els comptadors. El desplegable «Transicions de l'àtom» llista cada transició amb la seva longitud d’ona, la seva regió (visible, UV o IR) i els seus nivells. «Conceptes essencials» resumeix E = h·f = h·c / λ i ΔE = E_sup − E_inf.
+El botó «?» obre «Per què cada àtom té els seus colors?», amb les fórmules E = h · f = h · c / λ, ΔE = E_sup − E_inf i E (eV) = 1240 / λ (nm) i les idees clau (absorció, emissió, xocs, el prisma i el model de Bohr). La roda dentada d’«Ajustos» dona la pantalla completa i els quatre temes.
+
+### Segells, reptes i àlbum d’empremtes
+
+Tres segells apareixen a l’escena quan passa alguna cosa que mereix una pausa. Cadascun surt una sola vegada per element i visita: en recarregar la pàgina tornen a estar disponibles.
+
+| Segell | Quan apareix | Què mostra |
+| --- | --- | --- |
+| «COINCIDEIXEN!» | A «Fotons» amb llum blanca, un àtom emet una ratlla visible just on l’espectroscopi té una ratlla fosca d’absorció | L’àtom absorbeix i emet els mateixos colors. De cara falta aquesta llum; de costat, sobra. Amb el flux «Màxim» surt gairebé sempre en 5–15 s |
+| «SALTA!» | A «Col·lisió», un electró excita l’àtom i li sobren 0,3 eV o menys | El que costa el salt: a un electró li basta tenir almenys aquesta energia; un fotó l’hauria de portar justa. Amb hidrogen surt a 2,0 eV; amb sodi, a 2,1 eV |
+| «EMPREMTA DE L'HIDROGEN!» (o de l’heli, del sodi o del neó) | A «Gas ionitzat», ja han sortit totes les ratlles visibles de l’element: 3 a l’hidrogen, 2 a l’heli, 1 al sodi i 4 al neó | Cada element té la seva empremta. A 5,0 eV tarda de 5 a 15 s amb l’hidrogen, l’heli i el sodi, i de 8 a 45 s amb el neó |
+
+El botó «★ Reptes» desplega cinc reptes amb un anell de progrés i un «Àlbum d'empremtes». El que s’ha aconseguit es guarda només al navegador de l’equip; «↺ Esborrar el que he aconseguit» el buida, amb confirmació.
+
+| Repte | Com s’aconsegueix |
+| --- | --- |
+| «Amb llum d'un sol color, fes que l'hidrogen absorbeixi les seves tres ratlles visibles» | Fotons, hidrogen, «Un sol color»: 656, 486 i 434 nm, en qualsevol ordre |
+| «Dispara 100 fotons seguits d'un color que l'hidrogen no absorbeixi cap vegada» | Fotons, hidrogen, «Un sol color» i «Contínua» amb una longitud d’ona que no coincideixi amb cap salt (per exemple, 550 nm). Si es canvia de longitud d’ona o l’àtom absorbeix un fotó, el compte torna a 0 |
+| «Encén el sodi amb l'electró de menys energia possible» | Col·lisió, sodi, 2,1 eV (el primer salt costa 2,10 eV) |
+| «Aconsegueix que el sodi emeti una llum que no es veu (infraroig)» | El sodi emet 819 nm: a Col·lisió a partir de 3,7 eV o a Gas ionitzat a partir de 3,8 eV |
+| «Gas misteriós: encerta-ne tres seguits per la seva empremta» | «? Prova un gas misteriós» passa a Gas ionitzat (amb almenys 4 eV) i amaga el nom del gas, el color del nucli, l’escala de nivells i la taula de salts. L’alumnat mira les ratlles i prem l’element que creu que és. Encertar fa pujar la ratxa («Ratxa: 1 de 3»); fallar la deixa a 0. «✕ Sortir del repte» l’abandona |
+
+L’«Àlbum d'empremtes» (botó «Veure l'àlbum») té una tira per element amb les seves 10 ratlles visibles (3 de l’hidrogen, 2 de l’heli, 1 del sodi i 4 del neó). Cada ratlla s’hi enganxa la primera vegada que un àtom l’emet, en qualsevol mode.
 
 ## Ús a cada curs
 
@@ -54,11 +77,11 @@ El currículum català de 4t no anomena els espectres ni els nivells d’energia
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Mode Fotons amb hidrogen, «Monocromàtica» a 550 nm i «Un fotó» (configuració inicial excepte la llum). Disparar amb un clic a la font. El fotó passa de llarg. Preguntar per què l’àtom no l’aprofita.
-2. Pujar la longitud d’ona a 656 nm i disparar. El rètol diu «ABSORBEIX 656 nm (n=2 → n=3)» i l’electró salta a l’òrbita següent. Al diagrama, el salt és d’1,89 eV.
-3. Esperar uns 3–5 s: l’àtom emet un fotó de 656 nm en qualsevol direcció. La línia vermella apareix a l’espectre. Concloure que l’àtom retorna l’energia com a llum del mateix color.
-4. Repetir-ho amb 486 nm (2,55 eV) i 434 nm (2,86 eV). Assenyalar que la llum més blava o violeta correspon a salts més grans. De vegades la baixada es fa en dos passos: un fotó IR de 1879 nm i després un altre de 656 nm.
-5. Passar a Gas Ionitzat a 5,0 eV. Apareixen les tres línies visibles de l’hidrogen. Canviar l’element a sodi (línia groga de 589 nm, fanals antics) i a neó (vermells i taronges dels rètols lluminosos). Cada element dona un espectre diferent.
+1. Fotons amb hidrogen. Prémer «Un sol color» i «Un fotó» (l’escena comença amb «Llum blanca» i «Contínua») i deixar 550 nm. Disparar amb «▸ Dispara» o prement la làmpada. El fotó passa de llarg: l’etiqueta diu «PASSA DE LLARG» i explica que porta 2,25 eV i que cap salt de l’àtom costa això. Preguntar per què l’àtom no l’aprofita.
+2. Pujar la longitud d’ona a 656 nm i disparar. L’etiqueta diu «ABSORBEIX 656 nm», explica que és el salt de n=2 a n=3 (1,89 eV) i l’electró puja a l’òrbita següent. A «Nivells d'energia», una fletxa marca «ΔE = 1,89 eV».
+3. Esperar uns 3–5 s: l’etiqueta diu «EMET 656 nm» i l’àtom emet un fotó en qualsevol direcció. La línia vermella apareix a «emissió · de costat» de l’espectroscopi. Concloure que l’àtom retorna l’energia com a llum del mateix color.
+4. Repetir-ho amb 486 nm (2,55 eV) i 434 nm (2,86 eV), esperant que l’àtom baixi abans de cada tret (o amb «Netejar»). Assenyalar que la llum més blava o violeta correspon a salts més grans. De vegades la baixada es fa en diversos passos: «EMET 1879 nm · IR» i després «EMET 656 nm»; el fotó infraroig no es veu, però es marca a la caixa «IR».
+5. Passar a «Gas ionitzat» a 5,0 eV. Apareixen les tres línies visibles de l’hidrogen i, al cap d’uns segons, el segell «EMPREMTA DE L'HIDROGEN!». Canviar l’element a sodi (línia groga de 589 nm, fanals antics) i a neó (vermells i taronges dels rètols lluminosos). Cada element dona un espectre diferent.
 
 ### Química de 1r de Batxillerat: espectres i estructura electrònica
 
@@ -74,12 +97,12 @@ El currículum català de 1r no anomena els espectres atòmics; entren en l’«
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Fotons amb hidrogen i «Monocromàtica». Obrir «Transicions de l'àtom». Calcular a la pissarra l’energia d’un fotó de 656 nm: E = 6,63·10⁻³⁴ · 3,00·10⁸ / 656·10⁻⁹ = 3,03·10⁻¹⁹ J = 1,89 eV. Comprovar que coincideix amb el diagrama.
-2. Posar 600 nm i disparar: 2,07 eV no correspon a cap salt i el fotó no s’absorbeix. Posar 486 nm: s’absorbeix i l’electró puja al nivell de 2,55 eV.
+1. Fotons amb hidrogen i «Un sol color» a 656 nm. Obrir «Veure salts» i comprovar el ΔE de n=2 ↔ n=3. Calcular a la pissarra l’energia d’un fotó de 656 nm: E = 6,63·10⁻³⁴ · 3,00·10⁸ / 656·10⁻⁹ = 3,03·10⁻¹⁹ J = 1,89 eV. Comprovar que coincideix amb la taula.
+2. Posar 600 nm (amb les fletxes del teclat sobre el lliscador) i disparar: l’etiqueta diu «PASSA DE LLARG» i que porta 2,07 eV, que no correspon a cap salt. Posar 486 nm: s’absorbeix i l’electró puja al nivell de 2,55 eV.
 3. Observar la desexcitació des de 2,55 eV. Si baixa en dos passos, emet 1879 nm (0,66 eV) i 656 nm (1,89 eV). Sumar: 0,66 + 1,89 = 2,55 eV. L’energia es conserva.
-4. Mode Col·lisió amb hidrogen i «Tret únic». Amb 1,5 eV surt «Col·lisió elàstica — energia insuficient». Amb 2,0 eV l’àtom s’excita a 1,89 eV i emet 656 nm. Amb 3,0 eV arriba al nivell de 2,86 eV. Comparar-ho amb el fotó, que necessita l’energia justa.
-5. Gas Ionitzat amb sodi a 3,0 eV: només apareix la línia de 589 nm (2,10 eV). Pujar a 3,8 eV: els xocs arriben al nivell 3d i apareix també 819 nm a la zona IR. Comprovar que 2,10 + 1,52 = 3,62 eV. No hi ha línia directa 3d → 3s: aquest salt està prohibit i l’àtom baixa sempre per 3p.
-6. Tancar amb l’espectre d’absorció. Tornar a Fotons amb hidrogen, «Llum blanca» i «Emissió contínua». L’àtom retira del feix just els fotons de 434, 486 i 656 nm: a l’«Espectre d'absorció» apareixen ratlles fosques en aquestes posicions, a sobre de les línies d’emissió.
+4. Mode «Col·lisió» amb hidrogen i «Un electró». Amb 1,5 eV surt «XOC SENSE SALT»: no arriba al primer salt (1,89 eV) i els tres nivells marquen «✗ no hi arriba». Amb 2,0 eV, «EXCITAT» i el segell «SALTA!»: cedeix 1,89 eV i continua amb 0,1 eV. Amb 3,0 eV arriba als tres nivells, excita el de 2,86 eV i continua amb 0,1 eV. Comparar-ho amb el fotó, que necessita l’energia justa.
+5. «Gas ionitzat» amb sodi a 3,0 eV: només apareix la línia de 589 nm (2,10 eV) i, en ser l’única visible, el segell «EMPREMTA DEL SODI!». A 3,6 eV encara no n’hi ha més: calen 3,62 eV. A 3,8 eV els xocs arriben al nivell 3d i apareix també 819 nm a la caixa «IR». Comprovar que 2,10 + 1,52 = 3,62 eV. No hi ha línia directa 3d → 3s: aquest salt està prohibit i l’àtom baixa sempre per 3p.
+6. Tancar amb l’espectre d’absorció. Tornar a «Fotons» amb hidrogen, «Llum blanca», «Contínua» i «Flux de fotons» a «Màxim». L’àtom retira del feix just els fotons de 434, 486 i 656 nm: en pocs segons apareixen ratlles fosques en aquestes posicions a «absorció · de cara» i, just a sota, les ratlles brillants d’«emissió · de costat», amb el segell «COINCIDEIXEN!». Preguntar per què de costat sobra la llum que de cara falta.
 
 ### Química de 2n de Batxillerat: del model de Bohr a l’espectre de l’hidrogen
 
@@ -96,17 +119,17 @@ El currículum català no anomena els postulats de Bohr ni la sèrie de Balmer; 
 **Seqüència d’explicació (15–20 min).**
 
 1. Assenyalar els rètols de l’hidrogen: els nivells de la simulació són n = 2, 3, 4 i 5, amb energies mesurades des de n = 2. El fonamental, n = 1, queda fora del model.
-2. Comprovar-ho amb E_n = −13,6 / n² eV: E₃ − E₂ = 1,89 eV, E₄ − E₂ = 2,55 eV i E₅ − E₂ = 2,86 eV. Coincideixen amb el diagrama. Amb la fórmula de Balmer surten 656, 486 i 434 nm.
-3. Gas Ionitzat amb hidrogen a 2,0 eV: només apareix la línia de 656 nm. Pujar a 2,6 eV: apareix també 486 nm. A 3,0 eV apareix 434 nm. Cada línia té un llindar: l’energia està quantitzada.
-4. Assenyalar les línies IR de 1879 i 1278 nm a la barra inferior. Corresponen a salts que acaben a n = 3, la sèrie de Paschen.
-5. Tornar a Fotons amb «Llum blanca» i «Emissió contínua». Les ratlles fosques de l’espectre d’absorció queden just a sobre de les línies d’emissió: les longituds d’ona absorbides són les mateixes que les emeses. Relacionar els dos espectres del mateix element i la seva utilitat per conèixer la composició de les estrelles.
+2. Comprovar-ho amb E_n = −13,6 / n² eV: E₃ − E₂ = 1,89 eV, E₄ − E₂ = 2,55 eV i E₅ − E₂ = 2,86 eV. Coincideixen amb «Nivells d'energia». Amb la fórmula de Balmer surten 656, 486 i 434 nm.
+3. «Gas ionitzat» amb hidrogen a 2,0 eV: només apareix la línia de 656 nm. Pujar a 2,6 eV: apareix també 486 nm. A 3,0 eV apareix 434 nm. Prémer «Netejar» abans de cada canvi i esperar uns 30 s: cada línia té un llindar, l’energia està quantitzada.
+4. Assenyalar les línies IR de 1879 i 1278 nm a la caixa «IR». Corresponen a salts que acaben a n = 3, la sèrie de Paschen.
+5. Tornar a «Fotons» amb «Llum blanca», «Contínua» i «Màxim». Les ratlles fosques d’«absorció · de cara» queden just a sobre de les línies d’«emissió · de costat» i apareix «COINCIDEIXEN!»: les longituds d’ona absorbides són les mateixes que les emeses. Relacionar els dos espectres del mateix element i la seva utilitat per conèixer la composició de les estrelles.
 6. Canviar a sodi. Les etiquetes 3s i 3p remeten a subnivells que Bohr no explica. Fer-ho servir per presentar les limitacions del model i la necessitat dels nombres quàntics.
 
 ### Física de 2n de Batxillerat: repàs puntual
 
 *17–18 anys · 12th grade als EUA · Year 13 al Regne Unit*
 
-No hi ha un saber específic d’espectres. La simulació pot donar suport a Física relativista, quàntica, nuclear i de partícules, en tractar «Les limitacions de la física clàssica…» i l’«Estudi qualitatiu i quantitatiu de l’efecte fotoelèctric…». Amb hidrogen, 550 nm i «Emissió contínua» al flux «Màxim», cap fotó no s’absorbeix. L’analogia amb l’efecte fotoelèctric és directa: importa l’energia de cada fotó, no quants n’arriben.
+No hi ha un saber específic d’espectres. La simulació pot donar suport a Física relativista, quàntica, nuclear i de partícules, en tractar «Les limitacions de la física clàssica…» i l’«Estudi qualitatiu i quantitatiu de l’efecte fotoelèctric…». Amb hidrogen, «Un sol color» a 550 nm i «Contínua» al «Flux de fotons» «Màxim», cap fotó no s’absorbeix (i es completa el repte dels 100 fotons). L’analogia amb l’efecte fotoelèctric és directa: importa l’energia de cada fotó, no quants n’arriben.
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -114,28 +137,30 @@ La simulació ataca sobretot la idea que l’energia de la llum és contínua i 
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Si arriba molta llum, l’àtom acabarà absorbint» | Cada fotó només s’absorbeix si la seva energia coincideix amb un salt | Hidrogen, «Monocromàtica» a 550 nm, «Emissió contínua» i flux «Màxim»: cap fotó no s’absorbeix. A 656 nm, sí |
-| «L’electró pot tenir qualsevol energia» | L’energia de l’àtom està quantitzada | Diagrama de nivells amb hidrogen: només 0; 1,89; 2,55 i 2,86 eV. A 600 nm el fotó passa de llarg |
-| «La llum vermella té més energia que la blava» | L’energia del fotó creix en baixar λ | Hidrogen: 656 nm correspon a 1,89 eV i 434 nm a 2,86 eV. Mirar la mida de cada salt al diagrama |
-| «L’àtom retorna el mateix fotó a l’instant, com un mirall» | Queda excitat un temps i emet en qualsevol direcció, de vegades en diversos passos | Hidrogen a 486 nm: al cap d’uns segons pot emetre 1879 nm i després 656 nm, en direccions diferents |
-| «Un electró necessita l’energia justa, igual que un fotó» | Per xoc n’hi ha prou amb una energia igual o més gran que el salt | Col·lisió amb hidrogen a 2,0 eV: excita el nivell d’1,89 eV. A 1,5 eV, «Col·lisió elàstica — energia insuficient» |
-| «El llum brilla perquè el gas s’escalfa o crema» | Els xocs dels electrons exciten els àtoms i aquests emeten en desexcitar-se | Gas Ionitzat amb hidrogen a 1,0 eV: hi ha electrons però cap fotó. Pujar a 2,0 eV: apareix la llum de 656 nm |
-| «Tots els gasos fan la mateixa llum» | Cada element té el seu espectre, com una empremta | Gas Ionitzat a 5,0 eV: canviar entre hidrogen, heli, sodi i neó i comparar les línies |
-| «Només existeix la llum que veiem» | Hi ha emissions ultraviolades i infraroges | Gas Ionitzat amb sodi a 3,8 eV: apareix 819 nm (IR) a la barra inferior. Amb hidrogen a 5,0 eV, 1879 i 1278 nm |
+| «Si arriba molta llum, l’àtom acabarà absorbint» | Cada fotó només s’absorbeix si la seva energia coincideix amb un salt | Hidrogen, «Un sol color» a 550 nm, «Contínua» i «Flux de fotons» «Màxim»: tots passen de llarg. A 656 nm, s’absorbeixen |
+| «L’electró pot tenir qualsevol energia» | L’energia de l’àtom està quantitzada | «Nivells d'energia» amb hidrogen: només 0; 1,89; 2,55 i 2,86 eV. A 600 nm el fotó passa de llarg |
+| «La llum vermella té més energia que la blava» | L’energia del fotó creix en baixar λ | Hidrogen: 656 nm correspon a 1,89 eV i 434 nm a 2,86 eV. Veure-ho a «Veure salts» |
+| «L’àtom retorna el mateix fotó a l’instant, com un mirall» | Queda excitat una estona i emet en qualsevol direcció, de vegades en diversos passos | Hidrogen a 486 nm: al cap d’uns segons pot emetre 1879 nm i després 656 nm, en direccions diferents |
+| «Si un àtom absorbeix un color, ja no el pot emetre» o «absorbeix uns colors i en emet d’altres» | Absorbeix i emet els mateixos colors; de cara falta aquesta llum i de costat sobra | Hidrogen, «Llum blanca», «Contínua» i «Màxim»: ratlles fosques a «absorció · de cara» i brillants a «emissió · de costat» a les mateixes posicions («COINCIDEIXEN!») |
+| «Un electró necessita l’energia justa, igual que un fotó» | Per xoc basta una energia igual o més gran que el salt; l’electró continua amb la que li sobra | Col·lisió amb hidrogen a 2,0 eV: «EXCITAT» i «SALTA!»; a 3,0 eV arriba a tres nivells. A 1,5 eV, «XOC SENSE SALT» |
+| «La làmpada brilla perquè el gas s’escalfa o crema» | Els xocs d’electrons exciten els àtoms i aquests emeten en desexcitar-se | «Gas ionitzat» amb hidrogen a 1,0 eV: «SENSE LLUM», hi ha electrons però cap àtom s’excita. Pujar a 2,0 eV: «BRILLA» amb la llum de 656 nm |
+| «Tots els gasos donen la mateixa llum» | Cada element té el seu espectre, com una empremta | «Gas ionitzat» a 5,0 eV: canviar entre hidrogen, heli, sodi i neó. Cadascun acaba amb el seu segell «EMPREMTA DE…!». Després, «? Prova un gas misteriós» |
+| «Només existeix la llum que veiem» | Hi ha emissions ultraviolades i infraroges | «Gas ionitzat» amb sodi a 3,8 eV: apareix 819 nm a la caixa «IR». Amb hidrogen a 5,0 eV, 1879 i 1278 nm |
 
 ## Simplificacions que convé conèixer
 
 La simulació prioritza la idea «nivells discrets, salts amb energia concreta» i per això simplifica els àtoms i els temps. Convé conèixer aquestes llicències per no reforçar idees incorrectes sense voler.
 
-1. **L’hidrogen comença a n = 2.** Els nivells són de n = 2 a n = 5 i valen 0; 1,89; 2,55 i 2,86 eV, mesurats des de n = 2: les línies són les de Balmer. El fonamental, n = 1, queda fora, i el tauler anomena el nivell n = 2 «el més baix del model». A 4t d’ESO n’hi ha prou de parlar de «nivell inferior».
+1. **L’hidrogen comença a n = 2.** Els nivells són de n = 2 a n = 5 i valen 0; 1,89; 2,55 i 2,86 eV, mesurats des de n = 2: les línies són les de Balmer. El fonamental, n = 1, queda fora, i la nota de «Veure salts» ho avisa. A 4t d’ESO n’hi ha prou de parlar de «nivell inferior».
 2. **Energies positives i pocs nivells.** Totes les energies es mesuren des del nivell inferior, amb valor 0, i no hi ha energies negatives ni ionització. Cada àtom té entre 3 i 5 nivells. A 2n de Batxillerat convé recordar que E_n = −13,6 / n² eV.
 3. **El nivell inferior no sempre és el fonamental.** A l’heli i al neó, el nivell E₁ ja és un estat excitat. Des del fonamental real caldrien uns 20 eV. Al sodi els nivells són 3s, 3p i 3d, amb energies reals; el salt 3s ↔ 3d està prohibit i no apareix. Per al batxillerat, cal presentar-los com a models de nivells, no com a dades exactes.
-4. **Absorció amb un marge de 18 nm.** S’absorbeix qualsevol fotó a menys de 18 nm d’una línia: amb hidrogen, 640 nm també s’absorbeix com si fos 656 nm. Les línies reals són molt més estretes. A més, només s’absorbeixen fotons visibles i només des del nivell inferior.
-5. **Cascada a l’atzar i temps lents.** L’àtom passa 1,3–2,7 s excitat i després 2 s a cada nivell abans d’emetre. Des de cada nivell baixa a qualsevol nivell inferior amb transició permesa, amb la mateixa probabilitat (al sodi, des de 3d només a 3p). En la realitat la vida mitjana és de l’ordre dels nanosegons i unes transicions són molt més probables que altres.
-6. **Xocs simplificats.** L’electró sempre excita el nivell més alt que assoleix i després desapareix; no es veu l’energia que li sobra. A Gas Ionitzat cada xoc vàlid excita amb una probabilitat del 40 %. El «Voltatge del tub» es dona en eV: és l’energia de cada electró, no la tensió real d’un llum.
-7. **Òrbites com planetes.** L’electró gira en òrbites circulars dibuixades amb radis de 68 a 168 píxels a l’hidrogen, sense escala real. En Bohr els radis creixen amb n². A 2n de Batxillerat convé contrastar-ho amb la idea d’orbital.
-8. **Espectres que s’esborren sols.** L’espectre d’absorció només apareix a Fotons i només recull ratlles visibles. Les línies dels dos espectres perden la meitat de la seva brillantor en uns 14 s; en pausa es congelen.
-9. **Barra IR limitada a 3000 nm.** Les línies de 4003 nm de l’hidrogen i de 3444 i 6889 nm del neó s’emeten però no es dibuixen. Només apareixen a «Transicions de l'àtom».
+4. **Marge d’absorció.** Amb «Llum blanca» s’absorbeix qualsevol fotó a menys de 18 nm d’una línia: amb hidrogen, 640 nm també s’absorbeix com si fos 656 nm. Amb «Un sol color» el marge és de només 2 nm, de manera que cal posar la longitud d’ona exacta (el lliscador avança de 2 en 2 nm). Les línies reals són molt més estretes. A més, només s’absorbeixen fotons visibles i només des del nivell inferior: un àtom ja excitat deixa passar els fotons fins que baixa.
+5. **Cascada a l’atzar i temps lents.** L’àtom passa 1,3–2,7 s excitat i després 2 s a cada nivell abans d’emetre (al tub, 0,7–1,7 s excitat i 2 s per nivell; després d’emetre, cada àtom descansa 2 s). El salt de l’electró entre òrbites, en canvi, dura una dècima de segon. Des de cada nivell baixa a qualsevol d’inferior amb transició permesa, amb la mateixa probabilitat (al sodi, des de 3d només a 3p). A la realitat la vida mitjana ronda els nanosegons i unes transicions són molt més probables que altres.
+6. **Xocs simplificats.** A «Col·lisió», l’electró excita el nivell més alt que assoleix, cedeix just aquesta energia i continua més a poc a poc amb la que li sobra; si no arriba a cap salt, rebota amb la mateixa energia. Només xoca amb l’àtom si aquest és lliure, al nivell inferior. A «Gas ionitzat» cada xoc possible excita amb una probabilitat del 40 % i l’electró es frena, però continua cap a l’ànode. L’«Energia dels electrons» és la de cada electró, no la tensió real d’una làmpada.
+7. **Òrbites com planetes.** L’electró gira en òrbites circulars dibuixades sense escala (els radis de l’hidrogen van de 68 a 168 unitats del dibuix). A Bohr els radis creixen amb n². A 2n de Batxillerat convé contrastar-ho amb la idea d’orbital.
+8. **Espectres que s’esborren sols.** Les ratlles dels espectres i de les caixes UV i IR perden la meitat de la seva brillantor en uns 77 s; en pausa es congelen. L’espectre d’absorció només apareix a «Fotons» i només recull ratlles visibles. A «Gas ionitzat», els comptadors de fotons sobre cada ratlla no s’apaguen: només es posen a zero amb «Netejar» o en canviar la «Quantitat de gas».
+9. **Caixa IR limitada a 3000 nm.** Les línies de 4003 nm de l’hidrogen i de 3444 i 6889 nm del neó s’emeten però no es dibuixen. Només apareixen a «Veure salts».
+10. **Segells i reptes.** Els segells surten una vegada per element i visita. El que s’ha aconseguit als reptes i a l’àlbum es guarda al navegador de l’equip, de manera que en un ordinador compartit es barreja el progrés de diversos alumnes: «↺ Esborrar el que he aconseguit» el reinicia.
 
 ## Fitxa d’activitats de l’alumnat
 
@@ -144,21 +169,22 @@ La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/espectros/) segueix
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 4t d’ESO | Abans de començar, activitats 1 a 4, preguntes 3 i 4 d’Aplica el que has après, Revisa les teves idees i Autoavaluació | Una sessió |
-| Química de 1r de Batxillerat | Abans de començar, activitats 1 a 6, Aplica el que has après, Revisa les teves idees i Autoavaluació | Una sessió de 50–55 minuts, o dues |
+| Química de 1r de Batxillerat | Abans de començar, activitats 1 a 6 (la 7 és opcional), Aplica el que has après, Revisa les teves idees i Autoavaluació | Una sessió de 50–55 minuts, o dues |
 | Química de 2n de Batxillerat | Activitats 3, 5 i 6 i Per ampliar | Una sessió |
 
-La taula d’«Abans de començar» recull cinc idees prèvies sobre la llum i els àtoms. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees».
+La taula d’«Abans de començar» recull cinc idees prèvies sobre la llum i els àtoms. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees». L’activitat 7 (el gas misteriós) serveix de tancament o de tasca per a casa, després de l’activitat 4. Algunes activitats porten temps d’espera (l’àtom triga uns 5 s a tornar a baix i les ratlles del gas, de 10 a 40 s a sortir): convé avisar l’alumnat.
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | Totes falses. a) Només absorbeix les longituds d’ona dels seus salts (activitat 1). b) Només ocupa certs nivells (activitat 1). c) Importa l’energia de cada fotó, no quants n’arriben (activitat 1). d) Cada element té el seu espectre (activitat 4). e) La blava en transporta més (activitat 3) |
-| Activitat 1 | 550 nm (verd): no. 600 nm (taronja): no. 656 nm (vermell): sí, n = 2 → 3, 1,89 eV. 486 nm (blau verdós): sí, n = 2 → 4, 2,55 eV. 434 nm (violeta): sí, n = 2 → 5, 2,86 eV. L’electró només pot passar a nivells concrets; el fotó ha de portar exactament aquesta diferència d’energia |
-| Activitat 2 | No: al cap de pocs segons baixa i emet un fotó. 656: emet 656 nm en qualsevol direcció; línia vermella a l’espectre. 486: emet 486 nm o, en dos passos, 1879 nm (IR, barra inferior) i 656 nm. 0,66 + 1,89 = 2,55 eV: es conserva l’energia |
-| Activitat 3 | 656 nm, vermell, 1,89 eV. 486 nm, blau verdós, 2,55 eV. 434 nm, violeta, 2,86 eV. Com menor és la longitud d’ona, més energia, com diu E = h · c / λ |
-| Activitat 4 | Hidrogen: 656, 486 i 434 nm (vermell dominant). Heli: 588 i 447 nm (groc). Sodi: 589 nm (groc). Neó: 703, 639, 585 i 454 nm (vermells i taronges). Cada element té nivells diferents i emet línies diferents: identificant-les se sap quins elements hi ha a la llum d’una estrella |
-| Activitat 5 | 1,5 eV: col·lisió elàstica, energia insuficient, cap nivell. 2,0 eV: excita el nivell d’1,89 eV i emet 656 nm. 3,0 eV: assoleix els nivells d’1,89, 2,55 i 2,86 eV. L’electró no necessita l’energia exacta: n’hi ha prou que tingui almenys la del salt; la resta li sobra |
-| Activitat 6 | Ratlles fosques a 656, 486 i 434 nm, just a sobre de les línies brillants. L’àtom absorbeix i emet en els mateixos salts entre els mateixos nivells |
-| Aplica el que has après | 1) E = 6,63 · 10⁻³⁴ · 3,00 · 10⁸ / 656 · 10⁻⁹ = 3,03 · 10⁻¹⁹ J = 1,89 eV. 2) λ = h · c / E = 1,99 · 10⁻²⁵ / (2,10 · 1,60 · 10⁻¹⁹) ≈ 592 nm, groc: el sodi (589 nm). 3) El sodi emet gairebé només a 589 nm (groc) i el neó té les línies visibles més intenses al vermell i al taronja. 4) La seva energia (2,07 eV) no coincideix amb cap salt: tant fa quants n’arribin |
-| Per ampliar | 1) E₃ − E₂ = 13,6 · (1/4 − 1/9) = 1,89 eV; E₄ − E₂ = 2,55 eV; E₅ − E₂ = 2,86 eV. Coincideixen. 2) 656 nm apareix cap a 1,9–2,0 eV, 486 nm cap a 2,6 eV i 434 nm cap a 2,9–3,0 eV: cada línia té un llindar perquè l’energia està quantitzada |
+| Abans de començar | Totes falses. a) Només absorbeix les longituds d’ona dels seus salts (activitat 1). b) Només ocupa certs nivells (activitat 1). c) Importa l’energia de cada fotó, no quants n’arriben (activitat 1). d) Cada element té el seu espectre (activitat 4). e) La blava en porta més (activitat 3) |
+| Activitat 1 | 550 nm (verd): no, «PASSA DE LLARG». 600 nm (taronja): no. 656 nm (vermell): sí, n = 2 → 3, 1,89 eV. 486 nm (blau verdós): sí, n = 2 → 4, 2,55 eV. 434 nm (violeta): sí, n = 2 → 5, 2,86 eV. L’electró només pot passar a nivells concrets; el fotó ha de portar exactament aquesta diferència d’energia |
+| Activitat 2 | No: als 3–5 s baixa i emet un fotó. 656: emet 656 nm en qualsevol direcció; línia vermella a «emissió · de costat». 486: emet 486 nm o, en dos passos, 1879 nm (IR, caixa «IR») i 656 nm. 0,66 + 1,89 = 2,55 eV: es conserva l’energia |
+| Activitat 3 | 656 nm, vermell, n = 2 ↔ 3, 1,89 eV. 486 nm, blau verdós, n = 2 ↔ 4, 2,55 eV. 434 nm, violeta, n = 2 ↔ 5, 2,86 eV. Com menor és la longitud d’ona, més energia, com diu E = h · c / λ |
+| Activitat 4 | Hidrogen: 656, 486 i 434 nm (vermell dominant). Heli: 588 i 447 nm (groc i blau). Sodi: 589 nm (groc). Neó: 703, 639, 585 i 454 nm (vermells i taronges). Cada element té nivells diferents i emet línies diferents: identificant-les se sap quins elements hi ha a la llum d’una estrella |
+| Activitat 5 | 1,5 eV: «XOC SENSE SALT», cap nivell («✗ no hi arriba»), l’electró rebota amb 1,5 eV. 2,0 eV: «EXCITAT» i «SALTA!»; arriba al nivell d’1,89 eV i continua amb 0,1 eV. 3,0 eV: arriba als nivells d’1,89, 2,55 i 2,86 eV, excita el més alt i continua amb 0,1 eV. L’electró no necessita l’energia exacta: basta que en tingui almenys la del salt, i s’endú la resta |
+| Activitat 6 | Ratlles fosques a 656, 486 i 434 nm, just a sobre de les línies brillants; segell «COINCIDEIXEN!». L’àtom absorbeix i emet en els mateixos salts entre els mateixos nivells: de cara falta aquesta llum, i de costat sobra |
+| Activitat 7 | Resposta oberta. Pistes: 656, 486 i 434 nm, hidrogen; 588 i 447 nm, heli; només 589 nm, sodi; 703, 639, 585 i 454 nm, neó. L’heli i el sodi tenen una ratlla groga gairebé igual (588 i 589 nm): es distingeixen per la de 447 nm de l’heli i per l’infraroig (1851 nm a l’heli, 819 nm al sodi). No cal esperar totes les ratlles |
+| Aplica el que has après | 1) E = 6,63 · 10⁻³⁴ · 3,00 · 10⁸ / 656 · 10⁻⁹ = 3,03 · 10⁻¹⁹ J = 1,89 eV. 2) λ = h · c / E = 1,99 · 10⁻²⁵ / (2,10 · 1,60 · 10⁻¹⁹) ≈ 592 nm, groc: el sodi (589 nm). 3) El sodi emet gairebé només a 589 nm (groc) i el neó té les línies visibles més intenses al vermell i al taronja. 4) La seva energia (2,07 eV) no coincideix amb cap salt: tant se val quants n’arribin |
+| Per ampliar | 1) E₃ − E₂ = 13,6 · (1/4 − 1/9) = 1,89 eV; E₄ − E₂ = 2,55 eV; E₅ − E₂ = 2,86 eV. Coincideixen. 2) 656 nm apareix amb 2,0 eV (el primer valor del lliscador per sobre d’1,89 eV), 486 nm amb 2,6 eV (2,55 eV) i 434 nm amb 3,0 eV (2,86 eV): cada línia té un llindar perquè l’energia està quantitzada |

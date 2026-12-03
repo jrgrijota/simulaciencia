@@ -6,7 +6,7 @@
 
 ## Zer ikasiko duzu
 
-Egoera-aldaketen simulazioarekin aldi berean ikusiko duzu zer gertatzen den ontzi batean eta zer egiten duten haren partikulek substantzia bat berotzen edo hozten denean. Egoera-aldaketa batean tenperaturari zer gertatzen zaion eta zergatik ikasiko duzu.
+Egoera-aldaketen simulazioarekin aldi berean ikusiko duzu zer gertatzen den ontzi batean eta zer egiten duten haren partikulek substantzia bat berotzen edo hozten denean. Egoera-aldaketa batean tenperaturari zer gertatzen zaion eta zergatik ikasiko duzu. Simulazioa klaseko gela birtualean ere txerta daiteke (Moodle, Google Sites…).
 
 **Nola egiten da lan.** Jarduera bakoitzak hiru urrats ditu:
 
@@ -18,7 +18,7 @@ Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertze
 
 Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/cambios-estado** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena.
 
-**Kontrolak.** Simulazioaren gainean daude «Berrabiarazi» (hasierara itzultzen da), plaka (**❄ Hoztu**, **Itzali** edo **🔥 Berotu**) eta abiadura (×1, ×2, ×4). «Itzali» aukerak tenperatura izozten du, lasai begiratu ahal izateko. «Denbora» txartelak hasieratik igarotako minutuak ematen ditu.
+**Kontrolak.** Ontziaren gainean daude «Substantzia» karrila eta «Berrabiarazi» (hasierara itzultzen da). Ontziaren azpian daude plaka (**Hoztu**, **Itzali** edo **Berotu**) eta «Potentzia», −% 100etik +% 100era. «Itzali» aukerak tenperatura izozten du, lasai begiratu ahal izateko. Denbora beheko grafikoaren ardatzean irakurtzen da (minututan), eta ⤢ botoiak handitzen du. Engranajean ⚙ daude «Partikulen ikuspegia» laukiak.
 
 ## Hasi aurretik
 
@@ -35,16 +35,16 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 1. jarduera. Izotzetik lurrunera
 
-**Prestatu simulazioa:** **Berotu eta hoztu** modua, ura, plaka +% 50ean eta abiadura ×2. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2)
+**Prestatu simulazioa:** **Berotu eta hoztu** modua, ura eta plaka +% 100ean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
-**Iragarri.** −20 °C-ko izotzarekin hasten zara eta etenik gabe berotzen duzu. Marraztu eskuz nolakoa izango dela uste duzun tenperatura–denbora grafikoa.
+**Iragarri.** −30 °C-ko izotzarekin hasten zara eta etenik gabe berotzen duzu. Marraztu eskuz nolakoa izango dela uste duzun tenperatura–denbora grafikoa.
 
 | Nire iragarpena (grafikoa) |
 | --- |
 |  |
 |  |
 
-**Behatu.** Sakatu «Berrabiarazi» eta utzi simulazioa martxan. Idatzi une bakoitzeko denbora eta tenperatura. «Itzali» saka dezakezu lasai irakurtzeko, eta «Berotu» jarraitzeko.
+**Behatu.** Sakatu «Berrabiarazi» eta utzi simulazioa martxan. Idatzi une bakoitzeko denbora (grafikoaren ardatzean irakurtzen duzu) eta tenperatura. «Itzali» saka dezakezu lasai irakurtzeko, eta «Berotu» jarraitzeko (jarri «Potentzia» berriro +% 100ean).
 
 | Unea | Denbora (min) | Tenperatura (°C) | Substantziaren egoera |
 | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 2. jarduera. Ikusten ez duguna: partikulak
 
-**Prestatu simulazioa:** bera, erakarpenen eta abiaduraren (arrastoak) laukiak aktibatuta. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2&uniones=1&estelas=1)
+**Prestatu simulazioa:** ura, plaka itzalita eta «Erakutsi partikulen arteko erakarpenak» eta «Erakutsi abiadura (arrastoak)» laukiak aktibatuta (engranajean ⚙ daude). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&uniones=1&estelas=1)
 
 **Iragarri.** Nola uste duzu mugitzen direla izotzaren partikulak? Eta lurrunarenak? Zer dago lurrunaren partikulen artean?
 
@@ -73,7 +73,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Sakatu «Itzali» egoera bakoitzean eta begiratu «IKUSTEN EZ DUGUNA» panelari.
+**Behatu.** Plaka itzalita solidoa ikusten duzu. Sakatu «Berotu» eta, eskuineko panelak LIKIDOA dioenean, sakatu «Itzali»; errepikatu GASA-rekin. Egoera bakoitzean, begiratu «Eredua: horrela irudikatzen ditugu molekulak» zirkuluari.
 
 | Egoera | Nola daude kokatuta? | Nola mugitzen dira? | Ba al dago loturarik haien artean? |
 | --- | --- | --- | --- |
@@ -95,9 +95,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 3. jarduera. Su handiagoarekin, tenperatura altuagoan irakiten da?
 
-**Prestatu simulazioa:** ura, plaka **+% 100ean** eta abiadura ×2. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=2)
+**Prestatu simulazioa:** ura eta plaka **+% 50ean**, 1. jardueraren potentziaren erdia. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=50)
 
-**Iragarri.** 1. jardueran baino bi aldiz potentzia handiagoarekin, zer tenperaturatan irakingo dela uste duzu ura? Zenbat iraungo du irakiteak?
+**Iragarri.** 1. jardueran baino erdia potentziarekin, zer tenperaturatan irakingo dela uste duzu ura? Zenbat iraungo du irakiteak?
 
 | Nire iragarpena |
 | --- |
@@ -107,10 +107,10 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 | Potentzia | Irakite-tenperatura (°C) | Irakitearen iraupena (min) |
 | --- | --- | --- |
-| +% 50 (1. jarduera) |  |  |
-| +% 100 |  |  |
+| +% 100 (1. jarduera) |  |  |
+| +% 50 |  |  |
 
-**Azaldu.** Zer lortzen du su indartsuagoak? Zer ez du lortzen? Erabili «Zertan erabili da emandako energia?» barra irakitean energia zertan erabiltzen den azaltzeko.
+**Azaldu.** Zer lortzen du su indartsuagoak? Zer ez du lortzen? Erabili eskuineko panelak IRAKITEA bitartean dioena, irakitean energia zertan erabiltzen den azaltzeko.
 
 | Nire azalpena |
 | --- |
@@ -118,7 +118,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 4. jarduera. Hoztu
 
-**Prestatu simulazioa:** ura, plaka +% 100ean eta abiadura ×4. Itxaron ur guztia lurrun bihurtu arte eta orduan sakatu **❄ Hoztu**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=4)
+**Prestatu simulazioa:** ura eta plaka +% 100ean. Itxaron ur guztia lurrun bihurtu arte (panelak GASA dio) eta orduan sakatu **Hoztu**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
 **Iragarri.** Lurruna hozten hasten denean, zer egoera-aldaketa gertatuko dira eta zer ordenatan? Zer tenperaturatan?
 
@@ -126,14 +126,14 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Idatzi goiko zerrendak aipatzen dituen egoera-aldaketak.
+**Behatu.** Idatzi eskuineko paneleko errotuluak aipatzen dituen egoera-aldaketak.
 
 | Egoera-aldaketa | Tenperatura (°C) | Zer ikusten da ontzian? |
 | --- | --- | --- |
 |  |  |  |
 |  |  |  |
 
-**Azaldu.** Zuzena al da esatea hoztean «hotza gehitzen dugula»? Begiratu plakaren geziei.
+**Azaldu.** Zuzena al da esatea hoztean «hotza gehitzen dugula»? Begiratu plakaren errotuluari.
 
 | Nire azalpena |
 | --- |
@@ -141,7 +141,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 5. jarduera. Substantzia bakoitzak bere tenperaturak
 
-**Prestatu simulazioa:** **Berotu eta hoztu** modua, **alkohola (etanola)** substantzia, plaka +% 100ean eta abiadura ×4. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100&velocidad=4)
+**Prestatu simulazioa:** **Berotu eta hoztu** modua, **Alkohola** (etanola) substantzia eta plaka +% 100ean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100)
 
 **Iragarri.** Alkohola eta nitrogenoa uraren tenperatura berberetan urtzen eta irakiten dira?
 
@@ -149,7 +149,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Egin substantzia bakoitzaren kurba eta irakurri lautaden tenperaturak grafikoan edo termometroan.
+**Behatu.** Aldatu substantzia «Substantzia» karrilarekin, egin bakoitzaren kurba eta irakurri lautaden tenperaturak grafikoan edo termometroan. Idatzi zure datuak «Substantzia» azpiko testua irakurri aurretik.
 
 | Substantzia | Urtze-tenperatura (°C) | Irakite-tenperatura (°C) | 20 °C-tan, zer egoeratan dago? |
 | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 6. jarduera. Erronka: izotz lehorra
 
-**Prestatu simulazioa:** **izotz lehorra (CO₂)** substantzia, plaka +% 100ean eta abiadura ×2. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100&velocidad=2)
+**Prestatu simulazioa:** **Izotz lehorra (CO₂)** substantzia eta plaka +% 100ean. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100)
 
 **Iragarri.** Izotz lehorra CO₂ solidoa da. Berotzean, likido bihurtuko da uraren izotza bezala?
 
@@ -174,7 +174,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Sakatu «Berrabiarazi» eta begiratu ontziari, grafikoari eta goiko zerrendari.
+**Behatu.** Sakatu «Berrabiarazi» eta begiratu ontziari, grafikoari eta eskuineko paneleko errotuluari.
 
 | Zenbat lautada ditu grafikoak? | Zer tenperaturatan? | Nola deitzen da aldaketa? | Likidoa agertzen da? |
 | --- | --- | --- | --- |
@@ -215,9 +215,9 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 
 **Prestatu simulazioa:** **Presioa eta tenperatura** modua, ura, 1 atm-an eta 20 °C-tan. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/cambios-estado/?modo=fases&sustancia=agua&temperatura=20&presion=1)
 
-1. Sakatu «Everesten gailurra» adibidea (0,33 atm) eta igo tenperatura graduatzailearekin. Zer tenperaturatan irakiten da ura han? Zergatik kostatzen da pasta egostea mendi baten gailurrean?
-2. Sakatu «Presio-lapikoa» (2 atm). Zer tenperaturatan irakiten da? Zergatik egiten da janaria lehenago presio-lapiko batean?
-3. Itzuli 1 atm-ra eta 20 °C-ra eta jaitsi presioa bakarrik. Zer presiotan irakiten da ura 20 °C-tan, berotu gabe?
+1. Sakatu «Everest» adibidea (0,33 atm) eta igo tenperatura «Tenperatura» graduatzailearekin. Zer tenperaturatan irakiten da ura han? Zergatik kostatzen da pasta egostea mendi baten gailurrean?
+2. Sakatu «Presio-lapikoa» adibidea (2 atm). Zer tenperaturatan irakiten da? Zergatik egiten da janaria lehenago presio-lapiko batean?
+3. Itzuli 1 atm-ra eta 20 °C-ra («Itsas maila» adibidea) eta jaitsi presioa bakarrik «Presioa» graduatzailearekin. Zer presiotan irakiten da ura 20 °C-tan, berotu gabe?
 
 | Nire erantzunak |
 | --- |

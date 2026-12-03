@@ -6,7 +6,7 @@
 
 ## Què aprendràs
 
-Amb la simulació de canvis d’estat veuràs alhora el que passa en un recipient i el que fan les seves partícules quan s’escalfa o es refreda una substància. Descobriràs què passa amb la temperatura durant un canvi d’estat i per què.
+Amb la simulació de canvis d’estat veuràs alhora el que passa en un recipient i el que fan les seves partícules quan s’escalfa o es refreda una substància. Descobriràs què passa amb la temperatura durant un canvi d’estat i per què. La simulació també es pot inserir a l’aula virtual de la classe (Moodle, Google Sites…).
 
 **Com es treballa.** Cada activitat té tres passos:
 
@@ -18,7 +18,7 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/cambios-estado** i posa-hi el que diu «Prepara la simulació».
 
-**Controls.** A sobre de la simulació hi ha «Reinicia» (torna al principi), la placa (**❄ Refredar**, **Apaga** o **🔥 Escalfa**) i la velocitat (×1, ×2, ×4). «Apaga» congela la temperatura perquè puguis mirar amb calma. La targeta «Temps» dona els minuts des del principi.
+**Controls.** A sobre del recipient hi ha el carril «Substància» i «Reinicia» (torna al principi). A sota del recipient hi ha la placa (**Refreda**, **Apaga** o **Escalfa**) i la «Potència», de −100 % a +100 %. «Apaga» congela la temperatura perquè puguis mirar amb calma. El temps es llegeix a l’eix de la gràfica de baix (en minuts) i el botó ⤢ l’amplia. A la roda dentada ⚙ hi ha les caselles de «Vista de partícules».
 
 ## Abans de començar
 
@@ -35,16 +35,16 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 1. Del gel al vapor
 
-**Prepara la simulació:** mode **Escalfar i refredar**, aigua, placa a +50 % i velocitat ×2. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2)
+**Prepara la simulació:** mode **Escalfar i refredar**, aigua i placa a +100 %. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
-**Prediu.** Comences amb gel a −20 °C i l’escalfes sense parar. Dibuixa a mà com creus que serà la gràfica de la temperatura en funció del temps.
+**Prediu.** Comences amb gel a −30 °C i l’escalfes sense parar. Dibuixa a mà com creus que serà la gràfica de la temperatura en funció del temps.
 
 | La meva predicció (gràfica) |
 | --- |
 |  |
 |  |
 
-**Observa.** Prem «Reinicia» i deixa córrer la simulació. Anota el temps i la temperatura en cada moment. Pots prémer «Apaga» per llegir amb calma i «Escalfa» per continuar.
+**Observa.** Prem «Reinicia» i deixa córrer la simulació. Anota el temps (el llegeixes a l’eix de la gràfica) i la temperatura en cada moment. Pots prémer «Apaga» per llegir amb calma i «Escalfa» per continuar (torna a posar la «Potència» a +100 %).
 
 | Moment | Temps (min) | Temperatura (°C) | Estat de la substància |
 | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 2. El que no veiem: les partícules
 
-**Prepara la simulació:** la mateixa, amb les caselles d’atraccions i de velocitat (esteles) activades. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2&uniones=1&estelas=1)
+**Prepara la simulació:** aigua, amb la placa apagada i les caselles «Mostra les atraccions entre partícules» i «Mostra la velocitat (esteles)» activades (són a la roda dentada ⚙). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&uniones=1&estelas=1)
 
 **Prediu.** Com creus que es mouen les partícules del gel? I les del vapor? Què hi ha entre les partícules del vapor?
 
@@ -73,7 +73,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Prem «Apaga» en cada estat i mira el quadre «EL QUE NO VEIEM».
+**Observa.** Amb la placa apagada veus el sòlid. Prem «Escalfa» i, quan el plafó de la dreta digui LÍQUID, prem «Apaga»; repeteix amb GAS. En cada estat, mira el cercle «Model: així ens imaginem les molècules».
 
 | Estat | Com estan col·locades? | Com es mouen? | Hi ha unions entre elles? |
 | --- | --- | --- | --- |
@@ -95,9 +95,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Amb més foc, bull a més temperatura?
 
-**Prepara la simulació:** aigua, placa a **+100 %** i velocitat ×2. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=2)
+**Prepara la simulació:** aigua i placa a **+50 %**, la meitat de potència que a l’activitat 1. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=50)
 
-**Prediu.** Amb el doble de potència que a l’activitat 1, a quina temperatura creus que bullirà l’aigua? Quant durarà l’ebullició?
+**Prediu.** Amb la meitat de potència que a l’activitat 1, a quina temperatura creus que bullirà l’aigua? Quant durarà l’ebullició?
 
 | La meva predicció |
 | --- |
@@ -107,10 +107,10 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 | Potència | Temperatura d’ebullició (°C) | Durada de l’ebullició (min) |
 | --- | --- | --- |
-| +50 % (activitat 1) |  |  |
-| +100 % |  |  |
+| +100 % (activitat 1) |  |  |
+| +50 % |  |  |
 
-**Explica.** Què aconsegueix el foc més fort? Què no aconsegueix? Fes servir la barra «En què s'ha gastat l'energia aportada?» per explicar en què es gasta l’energia durant l’ebullició.
+**Explica.** Què aconsegueix el foc més fort? Què no aconsegueix? Fes servir el que diu el plafó de la dreta durant l’EBULLICIÓ per explicar en què es gasta l’energia durant l’ebullició.
 
 | La meva explicació |
 | --- |
@@ -118,7 +118,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 4. Refredar
 
-**Prepara la simulació:** aigua, placa a +100 % i velocitat ×4. Espera que tota l’aigua sigui vapor i llavors prem **❄ Refredar**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=4)
+**Prepara la simulació:** aigua i placa a +100 %. Espera que tota l’aigua sigui vapor (el plafó diu GAS) i llavors prem **Refreda**. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
 **Prediu.** Quan el vapor comenci a refredar-se, quins canvis d’estat tindran lloc i en quin ordre? A quines temperatures?
 
@@ -126,14 +126,14 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Anota els canvis d’estat que anomena la franja de dalt.
+**Observa.** Anota els canvis d’estat que anomena el rètol del plafó de la dreta.
 
 | Canvi d’estat | Temperatura (°C) | Què es veu al recipient? |
 | --- | --- | --- |
 |  |  |  |
 |  |  |  |
 
-**Explica.** És correcte dir que en refredar «afegim fred»? Fixa’t en les fletxes de la placa.
+**Explica.** És correcte dir que en refredar «afegim fred»? Fixa’t en el rètol de la placa.
 
 | La meva explicació |
 | --- |
@@ -141,7 +141,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Cada substància, les seves temperatures
 
-**Prepara la simulació:** mode **Escalfar i refredar**, substància **alcohol (etanol)**, placa a +100 % i velocitat ×4. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100&velocidad=4)
+**Prepara la simulació:** mode **Escalfar i refredar**, substància **Alcohol** (etanol) i placa a +100 %. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100)
 
 **Prediu.** L’alcohol i el nitrogen es fonen i bullen a les mateixes temperatures que l’aigua?
 
@@ -149,7 +149,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Fes la corba de cada substància i llegeix les temperatures dels replans a la gràfica o al termòmetre.
+**Observa.** Canvia de substància amb el carril «Substància», fes la corba de cadascuna i llegeix les temperatures dels replans a la gràfica o al termòmetre. Anota les teves dades abans de llegir el text que hi ha sota «Substància».
 
 | Substància | Temperatura de fusió (°C) | Temperatura d’ebullició (°C) | A 20 °C, en quin estat és? |
 | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 6. Repte: el gel sec
 
-**Prepara la simulació:** substància **gel sec (CO₂)**, placa a +100 % i velocitat ×2. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100&velocidad=2)
+**Prepara la simulació:** substància **Gel sec (CO₂)** i placa a +100 %. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100)
 
 **Prediu.** El gel sec és CO₂ sòlid. En escalfar-lo, es convertirà en líquid com el gel d’aigua?
 
@@ -174,7 +174,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Prem «Reinicia» i mira el recipient, la gràfica i la franja de dalt.
+**Observa.** Prem «Reinicia» i mira el recipient, la gràfica i el rètol del plafó de la dreta.
 
 | Quants replans té la gràfica? | A quina temperatura? | Com s’anomena el canvi? | Apareix líquid? |
 | --- | --- | --- | --- |
@@ -215,9 +215,9 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 **Prepara la simulació:** mode **Pressió i temperatura**, aigua, a 1 atm i 20 °C. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/cambios-estado/?modo=fases&sustancia=agua&temperatura=20&presion=1)
 
-1. Prem l’exemple «Cim de l'Everest» (0,33 atm) i puja la temperatura amb el control lliscant. A quina temperatura bull l’aigua allà? Per què costa coure pasta dalt d’una muntanya?
-2. Prem «Olla a pressió» (2 atm). A quina temperatura bull? Per què el menjar es cou abans en una olla a pressió?
-3. Torna a 1 atm i 20 °C i baixa només la pressió. A quina pressió bull l’aigua a 20 °C sense escalfar-la?
+1. Prem l’exemple «Everest» (0,33 atm) i puja la temperatura amb el lliscador «Temperatura». A quina temperatura bull l’aigua allà? Per què costa coure pasta dalt d’una muntanya?
+2. Prem l’exemple «Olla a pressió» (2 atm). A quina temperatura bull? Per què el menjar es cou abans en una olla a pressió?
+3. Torna a 1 atm i 20 °C (exemple «Nivell del mar») i baixa només la pressió amb el lliscador «Pressió». A quina pressió bull l’aigua a 20 °C sense escalfar-la?
 
 | Les meves respostes |
 | --- |

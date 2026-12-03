@@ -6,7 +6,7 @@
 
 ## What you will learn
 
-With the changes of state simulation you will see, at the same time, what happens in a container and what its particles do when a substance is heated or cooled. You will find out what happens to the temperature during a change of state and why.
+With the changes of state simulation you will see, at the same time, what happens in a container and what its particles do when a substance is heated or cooled. You will find out what happens to the temperature during a change of state and why. The simulation can also be embedded in the class virtual classroom (Moodle, Google Sites…).
 
 **How to work.** Each activity has three steps:
 
@@ -18,7 +18,7 @@ If your prediction turns out to be wrong, don't rub it out: getting it wrong and
 
 Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/cambios-estado** and set it up as described under “Set up the simulation”.
 
-**Controls.** Above the simulation there are “Restart” (back to the beginning), the hotplate (**❄ Cool**, **Off** or **🔥 Heat**) and the speed (×1, ×2, ×4). “Off” freezes the temperature so you can look calmly. The “Time” card gives the minutes since the start.
+**Controls.** Above the container are the “Substance” selector and “Restart” (back to the beginning). Below the container are the hotplate (**Cool**, **Off** or **Heat**) and the “Power”, from −100 % to +100 %. “Off” freezes the temperature so you can look calmly. The time is read on the axis of the graph at the bottom (in minutes) and the ⤢ button enlarges it. In the gear ⚙ are the “Particle view” checkboxes.
 
 ## Before you start
 
@@ -35,16 +35,16 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 1. From ice to steam
 
-**Set up the simulation:** **Heat and cool** mode, water, hotplate at +50 % and speed ×2. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2)
+**Set up the simulation:** **Heat and cool** mode, water and hotplate at +100 %. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
-**Predict.** You start with ice at −20 °C and heat it without stopping. Sketch by hand what you think the graph of temperature against time will look like.
+**Predict.** You start with ice at −30 °C and heat it without stopping. Sketch by hand what you think the graph of temperature against time will look like.
 
 | My prediction (graph) |
 | --- |
 |  |
 |  |
 
-**Observe.** Press “Restart” and let the simulation run. Write down the time and the temperature at each moment. You can press “Off” to read calmly and “Heat” to carry on.
+**Observe.** Press “Restart” and let the simulation run. Write down the time (you read it on the graph’s axis) and the temperature at each moment. You can press “Off” to read calmly and “Heat” to carry on (set “Power” back to +100 %).
 
 | Moment | Time (min) | Temperature (°C) | State of the substance |
 | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 2. What we cannot see: the particles
 
-**Set up the simulation:** the same, with the attractions and speed (trails) boxes ticked. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=50&velocidad=2&uniones=1&estelas=1)
+**Set up the simulation:** water, with the hotplate off and the boxes “Show the attractions between particles” and “Show the speed (trails)” ticked (they are in the gear ⚙). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&uniones=1&estelas=1)
 
 **Predict.** How do you think the particles of ice move? And those of steam? What is there between the particles of steam?
 
@@ -73,7 +73,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Press “Off” in each state and look at the “WHAT WE CANNOT SEE” panel.
+**Observe.** With the hotplate off you see the solid. Press “Heat” and, when the panel on the right says LIQUID, press “Off”; repeat with GAS. In each state, look at the circle “Model: how we picture the molecules”.
 
 | State | How are they arranged? | How do they move? | Are there bonds between them? |
 | --- | --- | --- | --- |
@@ -95,9 +95,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 3. With a stronger flame, does it boil at a higher temperature?
 
-**Set up the simulation:** water, hotplate at **+100 %** and speed ×2. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=2)
+**Set up the simulation:** water and hotplate at **+50 %**, half the power of activity 1. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=50)
 
-**Predict.** With twice the power of activity 1, at what temperature do you think the water will boil? How long will the boiling last?
+**Predict.** With half the power of activity 1, at what temperature do you think the water will boil? How long will the boiling last?
 
 | My prediction |
 | --- |
@@ -107,10 +107,10 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 | Power | Boiling temperature (°C) | How long boiling lasts (min) |
 | --- | --- | --- |
-| +50 % (activity 1) |  |  |
-| +100 % |  |  |
+| +100 % (activity 1) |  |  |
+| +50 % |  |  |
 
-**Explain.** What does the stronger flame achieve? What does it not achieve? Use the bar “Where did the energy supplied go?” to explain what the energy is used for while the water boils.
+**Explain.** What does the stronger flame achieve? What does it not achieve? Use what the panel on the right says during BOILING to explain what the energy is used for while the water boils.
 
 | My explanation |
 | --- |
@@ -118,7 +118,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 4. Cooling
 
-**Set up the simulation:** water, hotplate at +100 % and speed ×4. Wait until all the water has turned into steam and then press **❄ Cool**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=100&velocidad=4)
+**Set up the simulation:** water and hotplate at +100 %. Wait until all the water has turned into steam (the panel says GAS) and then press **Cool**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=agua&potencia=100)
 
 **Predict.** When the steam starts to cool, which changes of state will happen and in what order? At what temperatures?
 
@@ -126,14 +126,14 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Write down the changes of state named in the strip at the top.
+**Observe.** Write down the changes of state named by the label on the panel on the right.
 
 | Change of state | Temperature (°C) | What do you see in the container? |
 | --- | --- | --- |
 |  |  |  |
 |  |  |  |
 
-**Explain.** Is it right to say that when we cool something we “add cold”? Look at the arrows on the hotplate.
+**Explain.** Is it right to say that when we cool something we “add cold”? Look at the hotplate label.
 
 | My explanation |
 | --- |
@@ -141,7 +141,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 5. Each substance has its own temperatures
 
-**Set up the simulation:** **Heat and cool** mode, substance **alcohol (ethanol)**, hotplate at +100 % and speed ×4. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100&velocidad=4)
+**Set up the simulation:** **Heat and cool** mode, substance **Alcohol** (ethanol) and hotplate at +100 %. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=alcohol&potencia=100)
 
 **Predict.** Do alcohol and nitrogen melt and boil at the same temperatures as water?
 
@@ -149,7 +149,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Make the curve for each substance and read the temperatures of the plateaus on the graph or on the thermometer.
+**Observe.** Change substance with the “Substance” selector, make the curve for each one and read the temperatures of the plateaus on the graph or on the thermometer. Write down your data before reading the text under “Substance”.
 
 | Substance | Melting point (°C) | Boiling point (°C) | At 20 °C, what state is it in? |
 | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 6. Challenge: dry ice
 
-**Set up the simulation:** substance **dry ice (CO₂)**, hotplate at +100 % and speed ×2. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100&velocidad=2)
+**Set up the simulation:** substance **Dry ice (CO₂)** and hotplate at +100 %. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=curva&sustancia=hielo-seco&potencia=100)
 
 **Predict.** Dry ice is solid CO₂. When you heat it, will it turn into a liquid like water ice does?
 
@@ -174,7 +174,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Press “Restart” and look at the container, the graph and the strip at the top.
+**Observe.** Press “Restart” and look at the container, the graph and the label on the panel on the right.
 
 | How many plateaus does the graph have? | At what temperature? | What is the change called? | Does any liquid appear? |
 | --- | --- | --- | --- |
@@ -215,9 +215,9 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 **Set up the simulation:** **Pressure and temperature** mode, water, at 1 atm and 20 °C. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/cambios-estado/?modo=fases&sustancia=agua&temperatura=20&presion=1)
 
-1. Press the “Top of Everest” example (0.33 atm) and raise the temperature with the slider. At what temperature does water boil there? Why is it hard to cook pasta at the top of a mountain?
-2. Press “Pressure cooker” (2 atm). At what temperature does water boil? Why does food cook faster in a pressure cooker?
-3. Go back to 1 atm and 20 °C and lower only the pressure. At what pressure does water boil at 20 °C without heating it?
+1. Press the “Everest” example (0.33 atm) and raise the temperature with the “Temperature” slider. At what temperature does water boil there? Why is it hard to cook pasta at the top of a mountain?
+2. Press the “Pressure cooker” example (2 atm). At what temperature does water boil? Why does food cook faster in a pressure cooker?
+3. Go back to 1 atm and 20 °C (“Sea level” example) and lower only the pressure with the “Pressure” slider. At what pressure does water boil at 20 °C without heating it?
 
 | My answers |
 | --- |

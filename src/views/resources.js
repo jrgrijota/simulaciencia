@@ -69,12 +69,12 @@ export const RESOURCE_GROUPS = [
     title: 'Divulgación',
     items: [
       {
-        name: 'QuantumFracture',
+        name: 'Amautas',
         by: 'Canal de YouTube',
-        url: 'https://www.youtube.com/@QuantumFracture',
+        url: 'https://www.youtube.com/@somosamautas',
         icon: 'youtube',
-        cover: 'quantumfracture.webp',
-        why: 'Física explicada con animaciones rápidas y muy cuidadas, perfectas para despertar preguntas en clase.',
+        cover: 'amautas.webp',
+        why: 'Cursos y charlas de física y astronomía con investigadores como Javier Santaolalla o Héctor Socas-Navarro.',
       },
       {
         name: 'Date un Vlog',

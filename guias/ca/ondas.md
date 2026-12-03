@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-La simulació d’ones mostra com un focus fa vibrar una corda o una molla i com la pertorbació avança pel medi. Distingeix les ones transversals de les longitudinals, mesura al mateix dibuix l’amplitud i la longitud d’ona, i relaciona període, freqüència i velocitat de propagació. Una partícula marcada permet veure que l’ona transporta energia, però no matèria. A Catalunya s’usa al bloc de 1r a 3r d’ESO, amb la transferència d’energia en forma de llum i so; amb la casella de batxillerat serveix també per al moviment ondulatori de Física de 2n de Batxillerat.
+La simulació d’ones és una escena en què un vibrador fa vibrar una corda amb una cinta lligada o una molla d’acer, i l’ona avança cap a la dreta sobre una regla de 4 m amb un cronòmetre. Distingeix les ones transversals de les longitudinals, mesura al mateix dibuix l’amplitud i la longitud d’ona, i relaciona període, freqüència i velocitat de propagació. La cinta P (o l’espira P) permet veure que l’ona transporta energia, però no matèria. A Catalunya s’usa al bloc de 1r a 3r d’ESO, amb la transferència d’energia en forma de llum i so; amb el botó «Batxillerat» serveix també per al moviment ondulatori de Física de 2n de Batxillerat.
 
 | Dada | Detall |
 | --- | --- |
@@ -10,38 +10,42 @@ La simulació d’ones mostra com un focus fa vibrar una corda o una molla i com
 | Cursos | 1r a 3r d’ESO i 2n de Batxillerat (Física) |
 | Matèria | Física i Química (1r a 3r d’ESO) i Física (2n de Batxillerat) |
 | Durada orientativa | 15–20 minuts d’explicació amb la simulació projectada |
-| Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes la simulació queda a dalt i els controls a sota; per explicar és millor una pantalla gran |
+| Material | Projector o pissarra digital; funciona al navegador, també al mòbil i a la tauleta, sense instal·lar res. En pantalles estretes l’escena queda a dalt i a sota, en una sola columna, els controls, el tauler d’estat i l’energia (o les gràfiques); per explicar és millor una pantalla gran |
 | Coneixements previs | Per a l’ESO, la velocitat com a espai entre temps i la idea que l’energia es transfereix. Per a 2n de Batxillerat, el moviment harmònic simple i la funció sinus |
-| Accessibilitat | Tema fosc, clar i d’alt contrast (botó de la roda dentada). Velocitat de la simulació ×1, ×0,5 i ×0,25. Els canvis de mode i de nivell es llegeixen en veu alta amb el lector de pantalla |
+| Accessibilitat | Quatre temes a «Configuració» (SimulaCiencia, Fosc, Clar i Alt contrast), «Ritme» «normal», «meitat» i «quarta part», pantalla completa i tecla R per reiniciar. Els canvis de mode i el que diu el tauler d’estat els llegeixen els lectors de pantalla |
 
 ## Com funciona la simulació
 
-La simulació té tres modes, «Transversal», «Longitudinal» i «Compara», que es trien a dalt del tauler esquerre. A la part de dalt del llenç es veu el medi i, a sota, dos requadres que canvien segons el nivell. Els canvis als controls lliscants es veuen a l’instant.
+La pantalla és una escena amb quatre zones. A dalt, la capçalera: el carril de mode («Transversal · corda», «Longitudinal · molla» i «Compara»), el carril de nivell («ESO» i «Batxillerat»), el botó «?» amb l’ajuda «Què és una ona?», «★ Reptes» i l’engranatge «Configuració». A sota, la fila del focus: «Focus» amb «Ona contínua» i «Un pols», el botó «Emet un pols», una frase guia, «Pausa» i «Reinicia». Després, l’escena amb la regla i el cronòmetre i, a baix, tres columnes: els controls, el tauler d’estat i «Energia, sí; matèria, no» (ESO) o les dues gràfiques (Batxillerat).
 
 | Mode | Què es veu |
 | --- | --- |
-| Transversal | Una corda de 4 m amb les seves partícules. A l’esquerra, un vibrador (el «focus») puja i baixa l’extrem. Les partícules es mouen amunt i avall mentre l’ona avança cap a la dreta |
-| Longitudinal | Una molla dibuixada com set files de partícules. Un pistó l’empeny i l’estira. Les partícules van i vénen en la direcció de propagació i formen zones més juntes (compressions, ombrejades en blau) i més separades (enrariments, en taronja) |
-| Compara | Les dues alhora, amb el mateix focus i el mateix medi: la corda a dalt i la molla a baix |
+| Transversal · corda | Una corda llarga i tensa, amb una cinta vermella lligada (la cinta P). A l’esquerra, el vibrador puja i baixa l’extrem; la corda es dibuixa a escala real sobre una regla de 0 a 4 m. Cada punt puja i baixa mentre l’ona avança cap a la dreta |
+| Longitudinal · molla | Una molla llarga i tova, dibuixada amb les espires, i una espira marcada en vermell (l’espira P). El vibrador l’empeny i l’estira. Les espires van i vénen en la direcció de propagació i formen zones més juntes («compressió», vel blau) i més separades («rarefacció», vel taronja) |
+| Compara | Les dues alhora, amb el mateix focus i el mateix medi: la corda a dalt i la molla a baix, amb una sola P (la cinta i l’espira són a la mateixa distància del vibrador) |
 
-Controls del tauler, iguals als tres modes:
+| Control | Rang i valor inicial | Què fa |
+| --- | --- | --- |
+| «Focus»: «Ona contínua» / «Un pols» | Inicial: «Ona contínua» | Amb «Un pols» s’activa «Emet un pols». En triar «Un pols», o en prémer «Reinicia», ja surt un pols. Un pols és un cicle complet: una cresta i una vall (a la molla, una compressió i una rarefacció) |
+| «Amplitud A» | 0,05 a 0,30 m; inicial 0,20 m | La fixa el vibrador. Quan es canvia, el canvi surt del focus i avança: durant uns segons conviuen l’ona antiga i la nova |
+| «Freqüència f» | 0,25 a 2,00 Hz; inicial 1,00 Hz | Igual que l’amplitud. Canvia λ, no la velocitat |
+| «Velocitat v» | 0,5 a 3,0 m/s; inicial 1,50 m/s. Extrems «corda fluixa» i «molt tensa» (a la molla, «molla tova» i «molla dura») | La fixa el medi. Canviar-la és canviar de corda o de molla: el rètol del tauler diu «UNA ALTRA CORDA» o «UNA ALTRA MOLLA» i l’ona torna a començar des del vibrador |
+| Punt P | De 0 a 4 m, a salts de 0,1 m; inicial 0,5 m | S’arrossega la cinta P (o l’espira P) per l’escena. També amb el teclat: el control «Posició del punt P» rep el focus amb la tecla Tab i es mou amb les fletxes |
+| «Distància de P a Q · Δx» (només Batxillerat) | 0 a 3 m, a salts de 0,05 m; inicial 0,75 m | Separa el segon punt Q de P. Els botons «λ / 4», «λ / 2» i «λ» posen Δx en aquesta fracció de la longitud d’ona. Q també s’arrossega per l’escena |
+| «Pausa» / «Continua» i «Reinicia» | — | «Reinicia» deixa el medi en repòs i torna a llançar l’ona des del focus: es veu avançar el front (línia discontínua amb el rètol «front») fins al final de la regla. La tecla R fa el mateix |
+| «Configuració» (engranatge) | «Ritme»: «normal» (inicial), «meitat» o «quarta part». «Mostra λ, A, crestes i valls» activat | «Ritme» fa que l’escena avanci més a poc a poc; el cronòmetre marca sempre el temps de l’ona i no el real (amb «quarta part», 1 s del cronòmetre són 4 s reals). La casella amaga o mostra les cotes i els rètols. També: «Pantalla completa» i «Tema visual» |
 
-- **Focus.** «Tipus de pertorbació»: «Ona contínua» o «Un pols cada vegada» (amb el botó «〰 Emet un pols»). «Amplitud (A)» de 0,05 a 0,30 m (comença a 0,20 m) i «Freqüència (f)» de 0,25 a 2,00 Hz (comença a 1,00 Hz). Un canvi al focus no canvia l’ona que ja és al medi: surt del focus i avança, així que durant uns segons conviuen l’ona antiga i la nova.
-- **Medi.** «Velocitat de propagació (v)» de 0,5 a 3,0 m/s (comença a 1,50 m/s). Canviar-la és canviar de medi, per exemple tensar la corda, i afecta tot el medi alhora.
-- **Vista.** «Velocitat de la simulació» ×1, ×0,5 o ×0,25, i la casella «Mostra λ, A, crestes i valls». Si es prem una partícula del medi, queda marcada com a P.
-- **Batxillerat.** La casella «Mostra l’equació, les gràfiques i la fase» canvia els requadres de baix i afegeix un segon punt Q a una distància Δx de P, amb el seu control (0 a 3 m) i els botons «Δx = λ/4», «Δx = λ/2» i «Δx = λ».
+Elements de l’escena i del tauler que sostenen l’explicació:
 
-A sobre del llenç hi ha «⏸ Pausa» i «↺ Reinicia». Reiniciar deixa el medi en repòs i torna a llançar l’ona des del focus; així es veu avançar el front (una línia discontínua groga amb el rètol «front») fins que arriba al final del tram.
-
-Elements del llenç que sostenen l’explicació:
-
-- **Les cotes.** La longitud d’ona es mesura entre dues crestes consecutives (o dues compressions) i es retola amb el seu valor, per exemple «λ = 1,50 m». Una fletxa vermella marca l’amplitud des de la línia d’equilibri fins a una cresta. A la corda es retolen dues crestes i dues valls; a la molla, dues compressions i dos enrariments.
-- **La partícula P.** Va en vermell, amb una línia discontínua que marca el seu recorregut (de −A a +A) i una fletxa de «vibració». Sempre torna al seu lloc.
-- **ESO: «MAGNITUDS DE L’ONA».** A, λ, T, f i v amb les seves unitats i, a sota, els càlculs T = 1 / f, λ = v / f i la comprovació v = λ · f amb els valors del moment.
-- **ESO: «ENERGIA, SÍ; MATÈRIA, NO».** Una barra amb l’energia que transporta l’ona (E ∝ A² · f²), expressada com un múltiple de la dels valors inicials («× 1,00» amb A = 0,20 m i f = 1,00 Hz), i al costat el que ha avançat l’ona davant del que s’ha desplaçat la partícula P.
-- **Batxillerat: les gràfiques.** «ELONGACIÓ – POSICIÓ», una foto de l’ona a l’instant actual amb P, Q i la cota λ, i «ELONGACIÓ – TEMPS DE P I Q», els últims 8 s dels dos punts amb la cota T.
-
-El desplegable «Mesures de l’ona» dona A, f, T, λ, v i l’energia relativa, amb una frase que relaciona λ amb v i f. Al nivell de batxillerat hi afegeix «Equació i fase»: l’equació amb nombres, per exemple «y(x, t) = 0,20 · sin(6,28 t − 4,19 x) (SI)», la pulsació, el nombre d’ona, la velocitat màxima de vibració (A ω), l’elongació i la velocitat de vibració de P en aquell instant i el desfasament Δφ = k Δx, amb una frase que diu si P i Q estan en fase, en oposició o quant es retarda Q. «Fórmules essencials» reuneix les relacions de cada nivell i exemples d’ones transversals i longitudinals.
+- **Les cotes.** La longitud d’ona es mesura entre dues crestes consecutives (o dues compressions) i es retola amb el seu valor, per exemple «λ = 1,50 m». Una fletxa vermella marca l’amplitud A des de la línia d’equilibri fins a una cresta. Si la longitud d’ona és més gran que uns 2 m, de vegades no hi caben dues crestes a la regla i la cota no es veu; el valor continua al tauler.
+- **La cinta P (o l’espira P).** Va en vermell, amb una ratlla discontínua que marca el seu recorregut (de −A a +A). Sempre torna al seu lloc. Quan un pols acaba de passar per P apareix el segell «ENERGIA SÍ, MATÈRIA NO».
+- **El tauler d’estat.** Un rètol de color («L’ONA AVANÇA», «L’ONA ARRIBA A P», «TOTA LA CORDA VIBRA», «UN POLS», «EL POLS AVANÇA», «EL POLS JA HA PASSAT PER P», «MATEIX FOCUS, MATEIX MEDI», «MÉS ENERGIA», «λ S’ESCURÇA», «UNA ALTRA CORDA»…) diu què està passant i a sota ho explica en dues o tres frases. Reacciona a l’últim control que es toca.
+- **ESO: a baix del tauler.** A, λ, T, f i v amb les seves unitats i, a sota, el càlcul v = λ · f amb els valors del moment («1,50 m · 1,00 Hz = 1,50 m/s»). Amb un pols, en lloc del càlcul posa «el pols fa 1,50 m i dura 1,00 s».
+- **ESO: «Energia, sí; matèria, no».** «L’ona ha avançat» (o «El pols ha avançat») davant de «La cinta P s’ha mogut cap a la dreta» (que sempre marca 0 m), i «Energia que transporta l’ona» (E ∝ A² · f²) en una barra lineal amb les marques E₀, 4 E₀ i 9 E₀. E₀ és l’energia amb A = 0,20 m i f = 1,00 Hz, i 9 E₀ el màxim (A = 0,30 m i f = 2,00 Hz).
+- **Batxillerat: tauler.** «Equació (SI)» amb nombres (per exemple, «y(x, t) = 0,20 · sin(6,28 · t − 4,19 · x)»; a la molla, ξ en lloc de y), la pulsació ω i el nombre d’ona k, i «Desfasament P–Q: Δφ = k · Δx = 4,19 · 0,75 = 3,14 rad = π». El rètol de color diu si P i Q són «EN FASE», «EN OPOSICIÓ DE FASE» o «Q VA AMB RETARD», i quant triga l’ona a anar de P a Q.
+- **Batxillerat: les gràfiques.** «Elongació – posició (foto a t = … s)», una foto de tota l’ona amb P, Q i la cota λ, i «Elongació – temps», els últims 8 s de P i Q amb la cota T i un requadre que dona l’elongació i la velocitat de vibració de P en aquell instant amb el seu màxim («màx. A · ω = 1,26»). El botó ⤢ de cada gràfica l’amplia sobre l’escena; ✕ o la tecla Esc la tornen al seu lloc. Al mode «Longitudinal · molla» es diuen «Desplaçament – posició…» i «Desplaçament – temps» i dibuixen ξ; a «Compara», «Posició: foto a t = … s» i «Respecte del temps».
+- **L’ajuda «?».** El tauler «Què és una ona?» reuneix quatre idees clau («Energia, sí; matèria, no.», transversal i longitudinal, «El focus fixa A i f; el medi fixa v.» i el so), les fórmules del nivell (T = 1 / f, v = λ · f, E ∝ A² · f²; al nivell de batxillerat, l’equació, ω, k, la velocitat de vibració i Δφ = k · Δx) i exemples d’ones transversals i longitudinals.
+- **Els reptes.** «★ Reptes» obre cinc reptes opcionals: «Aconsegueix una ona de λ = 0,50 m.», «Quadruplica l’energia sense tocar la freqüència.», «Fes que l’ona arribi al final de la regla en menys de 2 s.» (cal tocar «Velocitat v»), «Envia un pols i deixa que passi per P.» (amb el botó «Emet un pols») i «(Batxillerat) Posa P i Q en oposició de fase a la molla.». El que s’aconsegueix es desa només en aquest navegador. No hi ha àlbum de segells.
 
 ## Ús a cada curs
 
@@ -65,13 +69,13 @@ El currículum català no anomena l’amplitud, la longitud d’ona ni els tipus
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Mode «Transversal», tipus «Un pols cada vegada». Prémer «〰 Emet un pols» i marcar una partícula al centre de la corda. Preguntar abans: la partícula viatjarà amb el pols? El pols passa i la partícula puja, baixa i torna al seu lloc. El que viatja és la pertorbació i, amb ella, l’energia.
-2. Passar a «Ona contínua» i prémer «↺ Reinicia». El front avança a 1,50 m/s i triga uns 2,7 s a recórrer els 4 m. La fila «La partícula P s’ha desplaçat:» marca valors entre −0,20 i +0,20 m, però mai avança.
-3. Llegir les cotes: amplitud 0,20 m i longitud d’ona 1,50 m, entre dues crestes. Comptar amb «×0,25» quant triga P a fer una oscil·lació completa: el període, 1,00 s. Amb f = 1,00 Hz, una oscil·lació per segon.
-4. Pujar la freqüència a 2,00 Hz. El canvi surt del focus: l’ona nova, més atapeïda, avança i empeny l’antiga. La cota passa a λ = 0,75 m: amb el doble de freqüència, la meitat de longitud d’ona. Comprovar-ho al requadre: v = 0,75 m · 2,00 Hz = 1,50 m/s. La velocitat no ha canviat perquè el medi és el mateix.
-5. Tornar a 1,00 Hz i pujar la velocitat a 3,0 m/s: λ = 3,00 m. Explicar que la velocitat depèn del medi (una corda més tensa, el so a l’aire o a l’aigua) i la freqüència, del focus.
-6. Energia: amb A = 0,10 m la barra marca «× 0,25»; amb A = 0,20 m, «× 1,00». Amb el doble d’amplitud, quatre vegades més energia. Relacionar-ho amb un terratrèmol o amb el volum d’un altaveu.
-7. Mode «Longitudinal» i després «Compara». Les partícules de la molla vibren en la mateixa direcció en què avança l’ona. Les crestes i les valls de la corda es corresponen amb compressions i enrariments de la molla, i la longitud d’ona es mesura igual, entre dues compressions. Obrir «Fórmules essencials» i repassar els exemples: la llum és transversal; el so, longitudinal.
+1. Mode «Transversal · corda», «Focus»: «Un pols». En triar-lo ja surt un pols; «Emet un pols» en llança un altre. Arrossegar la cinta P al centre de la corda (marca 2 de la regla) i preguntar abans: la cinta viatjarà amb el pols? El pols passa i la cinta puja, baixa i torna al seu lloc; apareix el segell «ENERGIA SÍ, MATÈRIA NO». El que viatja és la pertorbació i, amb ella, l’energia. A «Energia, sí; matèria, no», «El pols ha avançat» arriba a més de 4 m i «La cinta P s’ha mogut cap a la dreta» continua a 0 m.
+2. Passar a «Ona contínua» i prémer «Reinicia». El front avança a 1,50 m/s i triga uns 2,7 s a recórrer els 4 m (ho marca el cronòmetre). El rètol del tauler passa per «L’ONA ARRIBA A P» i «TOTA LA CORDA VIBRA»; «L’ona ha avançat» arriba a 4,00 m i la cinta, a 0 m.
+3. Llegir les cotes: amplitud 0,20 m i longitud d’ona 1,50 m, entre dues crestes. Per al període, triar «quarta part» a «Ritme» i mirar el cronòmetre: la cinta P triga 1,00 s (de l’ona; 4 s reals) a fer una oscil·lació completa. Amb f = 1,00 Hz, una oscil·lació per segon.
+4. Pujar «Freqüència f» a 2,00 Hz. El canvi surt del focus: l’ona nova, més atapeïda, avança i empeny l’antiga. El rètol diu «λ S’ESCURÇA» i la cota passa a λ = 0,75 m: amb el doble de freqüència, la meitat de longitud d’ona. Comprovar-ho al tauler: 0,75 m · 2,00 Hz = 1,50 m/s. La velocitat no ha canviat perquè el medi és el mateix.
+5. Tornar a 1,00 Hz i pujar «Velocitat v» a 3,0 m/s. El rètol diu «UNA ALTRA CORDA» i l’ona torna a començar: λ = 3,00 m. Explicar que la velocitat depèn del medi (una corda més tensa, el so a l’aire o a l’aigua) i la freqüència, del focus.
+6. Energia: amb A = 0,10 m la barra marca «0,25 E₀»; amb A = 0,20 m, «1,00 E₀». Amb el doble d’amplitud, quatre vegades més energia. Relacionar-ho amb un terratrèmol o amb el volum d’un altaveu. Amb f = 2,00 Hz i A = 0,20 m, «4,00 E₀».
+7. Mode «Longitudinal · molla» i després «Compara». Les espires de la molla vibren en la mateixa direcció en què avança l’ona. Les crestes i les valls de la corda es corresponen amb compressions i rarefaccions de la molla, i la longitud d’ona es mesura igual, entre dues compressions. Obrir «?» i repassar els exemples: la llum és transversal; el so, longitudinal. Per tancar, proposar els reptes de la llista.
 
 ### Física de 2n de Batxillerat: moviment ondulatori
 
@@ -87,12 +91,12 @@ El currículum català no anomena la velocitat de vibració ni el desfasament; e
 
 **Seqüència d’explicació (15–20 min).**
 
-1. Marcar la casella «Mostra l’equació, les gràfiques i la fase» amb els valors inicials (A = 0,20 m, f = 1,00 Hz, v = 1,50 m/s). Calcular a la pissarra ω = 2π f = 6,28 rad/s, λ = v / f = 1,50 m i k = 2π / λ = 4,19 rad/m, i comprovar-ho a «Equació i fase»: y(x, t) = 0,20 · sin(6,28 t − 4,19 x).
-2. Comparar les dues gràfiques. A «ELONGACIÓ – POSICIÓ» la distància entre dues crestes és λ; a «ELONGACIÓ – TEMPS DE P I Q» la distància entre dos màxims de P és T. Cada punt del medi fa un moviment harmònic simple; l’ona és aquest moviment repetit amb retard.
-3. Velocitat de vibració: A ω = 1,26 m/s, diferent de v = 1,50 m/s. Pausar i mirar «P ara»: quan P passa per la posició d’equilibri la seva velocitat de vibració és màxima; en una cresta és zero. Pujar l’amplitud a 0,30 m: v no canvia, la velocitat màxima de vibració passa a 1,88 m/s.
-4. Desfasament. Amb Δx = 0,75 m (λ/2), Δφ = 3,14 rad i la frase diu «en oposició de fase»: a les dues gràfiques P i Q van sempre al contrari. Prémer «Δx = λ»: Δφ torna a 0 i les corbes se superposen. Amb «Δx = λ/4», Q va un quart de període (0,25 s) per darrere de P.
-5. Problema: a quina distància mínima són dos punts en oposició si f = 2,00 Hz i v = 3,0 m/s? λ = 1,50 m i Δx = 0,75 m. Posar aquests valors i comprovar-ho amb el botó «Δx = λ/2».
-6. Mode «Longitudinal»: la gràfica passa a dir-se «DESPLAÇAMENT – POSICIÓ» i representa ξ, el desplaçament al llarg de la direcció de propagació. Les compressions són on ξ passa per zero baixant. La mateixa equació descriu els dos tipus d’ona; el que canvia és la direcció de la vibració. Enllaçar amb el saber de fenòmens ondulatoris: el so és una ona longitudinal i les seves qualitats (intensitat, to) depenen de l’amplitud i de la freqüència.
+1. Prémer «Batxillerat» amb els valors inicials (A = 0,20 m, f = 1,00 Hz, v = 1,50 m/s). Calcular a la pissarra ω = 2π f = 6,28 rad/s, λ = v / f = 1,50 m i k = 2π / λ = 4,19 rad/m, i comprovar-ho a «Equació (SI)»: y(x, t) = 0,20 · sin(6,28 · t − 4,19 · x).
+2. Comparar les dues gràfiques. A «Elongació – posició» la distància entre dues crestes és λ; a «Elongació – temps» la distància entre dos màxims de P és T. Amb ⤢ s’amplia cadascuna. Cada punt del medi fa un moviment harmònic simple; l’ona és aquest moviment repetit amb retard.
+3. Velocitat de vibració: A ω = 1,26 m/s, diferent de v = 1,50 m/s. Pausar i mirar el requadre d’«Elongació – temps»: quan P passa per la posició d’equilibri la seva velocitat de vibració és màxima («màx. A · ω = 1,26»); en una cresta és zero. Pujar l’amplitud a 0,30 m: v no canvia, la velocitat màxima de vibració passa a 1,88 m/s.
+4. Desfasament. Amb Δx = 0,75 m (λ / 2), «Desfasament P–Q» dona 3,14 rad = π, el rètol diu «EN OPOSICIÓ DE FASE» i a les dues gràfiques P i Q van sempre al contrari. Prémer «λ»: Δφ = 6,28 rad = 2π, «EN FASE», i les corbes se superposen. Amb «λ / 4», Q va un quart de període (0,25 s) per darrere de P i Δφ = 1,57 rad (el control mostra Δx = 0,38 m, que és 0,375 m arrodonit).
+5. Problema: a quina distància mínima són dos punts en oposició si f = 2,00 Hz i v = 3,0 m/s? λ = 1,50 m i Δx = 0,75 m. Posar aquests valors (en canviar v l’ona torna a començar) i comprovar-ho amb el botó «λ / 2».
+6. Mode «Longitudinal · molla»: la gràfica passa a dir-se «Desplaçament – posició» i representa ξ, el desplaçament al llarg de la direcció de propagació. Les compressions són on la corba ξ(x) passa per zero baixant. La mateixa equació descriu els dos tipus d’ona; el que canvia és la direcció de la vibració. El repte «(Batxillerat) Posa P i Q en oposició de fase a la molla.» es resol amb «λ / 2». Enllaçar amb el saber de fenòmens ondulatoris: el so és una ona longitudinal i les seves qualitats (intensitat, to) depenen de l’amplitud i de la freqüència.
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -100,47 +104,50 @@ La simulació ataca sobretot la idea que la matèria viatja amb l’ona i la con
 
 | Idea de l’alumnat | Idea correcta | Com mostrar-ho |
 | --- | --- | --- |
-| «Les partícules viatgen amb l’ona» | Cada partícula oscil·la al voltant de la seva posició; viatgen la pertorbació i l’energia | Marcar P i emetre un pols: P puja, baixa i torna al seu lloc. La fila «La partícula P s’ha desplaçat:» mai supera A |
+| «Les partícules viatgen amb l’ona» | Cada partícula oscil·la al voltant de la seva posició; viatgen la pertorbació i l’energia | Arrossegar P al centre i emetre un pols: la cinta puja, baixa i torna al seu lloc. La fila «La cinta P s’ha mogut cap a la dreta» marca sempre 0 m |
 | «Si moc el focus més ràpid, l’ona va més ràpid» | La velocitat depèn del medi; la freqüència canvia la longitud d’ona | Passar d’1 a 2 Hz: v continua a 1,50 m/s i λ baixa d’1,50 a 0,75 m |
-| «Una ona més alta va més ràpid o és més llarga» | L’amplitud no canvia v ni λ; canvia l’energia | Pujar A de 0,10 a 0,30 m: λ i v iguals, l’energia passa de × 0,25 a × 2,25 |
-| «La velocitat de l’ona i la de les partícules són la mateixa» | Són diferents: v = λ f; la vibració té velocitat màxima A ω | Nivell de batxillerat: 1,50 m/s davant d’1,26 m/s, i la segona canvia amb A i la primera no |
+| «Una ona més alta va més ràpid o és més llarga» | L’amplitud no canvia v ni λ; canvia l’energia | Pujar A de 0,10 a 0,30 m: λ i v iguals, l’energia passa de 0,25 E₀ a 2,25 E₀ |
+| «La velocitat de l’ona i la de les partícules són la mateixa» | Són diferents: v = λ · f; la vibració té velocitat màxima A ω | Batxillerat: 1,50 m/s davant d’1,26 m/s, i la segona canvia amb A i la primera no |
 | «En una ona longitudinal no hi ha longitud d’ona ni amplitud» | Té les mateixes magnituds: λ entre dues compressions i A en la direcció de propagació | Mode «Compara»: la mateixa cota λ a la corda i a la molla |
-| «La gràfica y(x) és el camí que segueix una partícula» | y(x) és una foto de tot el medi; el moviment d’un punt és y(t) | Comparar les dues gràfiques del nivell de batxillerat i mirar com es mou P al llenç |
+| «La gràfica y(x) és el camí que segueix una partícula» | y(x) és una foto de tot el medi; el moviment d’un punt és y(t) | Comparar les dues gràfiques de batxillerat i mirar com es mou P a l’escena |
 | «Un canvi al focus canvia tota l’ona alhora» | El canvi triga a arribar a cada punt, perquè viatja a la velocitat v | Canviar la freqüència amb l’ona en marxa: durant uns segons conviuen la λ antiga i la nova |
+| «Una ona més ràpida és una ona amb més freqüència» | La freqüència la fixa el focus i la velocitat, el medi | Pujar «Velocitat v» amb f fixa: λ creix i f no canvia |
 
 ## Simplificacions que convé conèixer
 
 La simulació prioritza que es vegin amb claredat les magnituds de l’ona. Per això tracta el medi com a ideal i tria escales que es puguin seguir amb la vista. Convé conèixer aquestes llicències per no reforçar idees incorrectes sense voler.
 
-1. **Sense esmorteïment ni reflexions.** L’ona no perd energia en avançar i l’extrem dret l’absorbeix del tot: no hi ha ones reflectides ni estacionàries. En una corda real l’ona s’atenua i rebota a l’extrem.
+1. **Sense esmorteïment ni reflexions.** L’ona no perd energia en avançar i la corda («la corda continua →») continua més enllà de la regla sense tornar-la: no hi ha ones reflectides ni estacionàries. En una corda real l’ona s’atenua i rebota a l’extrem.
 2. **Escales de laboratori lent.** Les freqüències (0,25–2 Hz) i les velocitats (0,5–3 m/s) s’han triat per seguir l’ona amb la vista. Són raonables per a una corda o una molla llargues, però el so a l’aire va a uns 340 m/s i les seves freqüències audibles van de 20 a 20 000 Hz.
-3. **Desplaçaments de la molla reduïts.** Al mode longitudinal, quan A · k és gran, els desplaçaments es dibuixen a escala reduïda perquè les partícules no es creuin, i el llenç ho indica («Desplaçaments dibuixats a escala × 0,72…»). Les cotes de λ continuen sent exactes.
-4. **L’energia és relativa.** La barra usa E ∝ A² · f² i no dona joules, perquè l’energia real depèn també de la massa del medi i de la velocitat. La barra està en escala d’arrel quadrada perquè es vegin tant × 0,25 com × 9 (el màxim, amb A = 0,30 m i f = 2,00 Hz).
-5. **Un canvi de velocitat afecta tot el medi alhora.** Representa canviar de medi. En realitat, una ona que passa a un altre medi canvia de velocitat i de longitud d’ona només a partir de la frontera.
-6. **L’equació només descriu l’ona contínua estable.** Mentre conviuen una ona antiga i una de nova, o amb polsos solts, l’equació del tauler no descriu tot el medi; la simulació ho avisa.
-7. **No tracta la naturalesa de la llum.** Les ones electromagnètiques apareixen només com a exemple d’ona transversal. La naturalesa de la llum i l’espectre electromagnètic són sabers de Vibracions i ones de Física de 2n de Batxillerat, i la dualitat ona-corpuscle, de Física relativista, quàntica, nuclear i de partícules; es treballen amb la simulació d’espectres atòmics.
+3. **Desplaçaments de la molla reduïts.** A la molla, quan A · k és gran, els desplaçaments es dibuixen a escala reduïda perquè les espires no es creuin, i l’escena ho indica («Desplaçaments dibuixats al 72 % perquè les espires no es creuin»; amb A = 0,30 m i f = 1,00 Hz, al 48 %). Les cotes de λ continuen sent exactes. La corda sí que es dibuixa a escala real: A es mesura amb la mateixa regla que λ.
+4. **L’energia és relativa.** La barra usa E ∝ A² · f² i no dona joules, perquè l’energia real depèn també de la massa del medi i de la velocitat. Està en escala lineal: amb el doble d’amplitud, el quàdruple de barra; el màxim és 9 E₀ (A = 0,30 m i f = 2,00 Hz).
+5. **Canviar la velocitat és canviar de medi.** L’escena no estira l’ona que ja viatjava: canvia de corda (o de molla) i l’ona torna a començar des del vibrador. En la realitat, una ona que passa a un altre medi canvia de velocitat i de longitud d’ona només a partir de la frontera, i la freqüència es conserva.
+6. **Un pols és un cicle complet.** Té sempre la forma d’un sol cicle de sinus, una cresta i una vall (una compressió i una rarefacció), amb longitud λ = v / f i durada T = 1 / f. Un pols real pot tenir qualsevol forma.
+7. **L’equació només descriu l’ona contínua.** Mentre conviuen una ona antiga i una de nova, el tauler avisa fins on val («Equació (SI): val fins a x = … m, on ha arribat l’últim canvi»); amb un pols, només val mentre passa.
+8. **La molla i la corda comparteixen la mateixa ona.** Es dibuixa el mateix moviment amb l’elongació y(x, t) a la corda i el desplaçament ξ(x, t) a la molla. L’ombrejat de compressions i rarefaccions surt d’aquesta mateixa ona (la deformació de la molla és proporcional a la velocitat de vibració dividida per v); no es calcula cap pressió.
+9. **No tracta la naturalesa de la llum.** Les ones electromagnètiques apareixen només com a exemple d’ona transversal. La naturalesa de la llum i l’espectre electromagnètic són sabers de Vibracions i ones de Física de 2n de Batxillerat, i la dualitat ona-corpuscle, de Física relativista, quàntica, nuclear i de partícules; es treballen amb la simulació d’espectres atòmics.
 
 ## Fitxa d’activitats de l’alumnat
 
-La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/ondas/) segueix l’esquema prediu, observa i explica. Cada activitat porta un enllaç a la simulació ja preparada, així que funciona a l’aula d’informàtica, amb tauletes o com a tasca a casa. Es descarrega en Word i LibreOffice per adaptar-la.
+La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/ondas/) segueix l’esquema prediu, observa i explica. Cada activitat porta un enllaç a la simulació ja preparada, així que funciona a l’aula d’informàtica, amb tauletes o com a tasca a casa. Es descarrega en Word i LibreOffice per adaptar-la. Les activitats 4 i 5 proposen un repte opcional de l’escena.
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
 | 1r a 3r d’ESO | Fitxa completa excepte Per ampliar | Una sessió de 50–55 minuts, o dues si es fan a classe els problemes |
 | 2n de Batxillerat Física | Activitats 3 i 5 com a repàs i Per ampliar | Una sessió |
 
-La taula d’«Abans de començar» recull cinc idees prèvies sobre les ones. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees». En canviar la freqüència, l’ona nova triga uns segons a omplir la corda: convé esperar que arribi al final abans de llegir λ al dibuix.
+La taula d’«Abans de començar» recull cinc idees prèvies sobre les ones. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees». En canviar la freqüència, l’ona nova triga uns segons a omplir la corda: convé esperar que arribi al final abans de llegir λ al dibuix. Amb λ = 3,00 m (0,50 Hz, o 3,0 m/s amb 1,00 Hz) la cota de vegades no cap a la regla: el valor es llegeix al tauler.
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
 | Abans de començar | Totes falses. a) Cada tros de corda oscil·la i torna al seu lloc (activitat 1). b) La velocitat depèn del medi; si mous el focus més ràpid, baixa la longitud d’ona (activitat 3). c) L’amplitud no canvia la velocitat; canvia l’energia (activitat 5). d) Té λ entre dues compressions i amplitud al llarg de la direcció de propagació (activitat 6). e) L’aigua puja i baixa; el que arriba a la platja és l’energia (activitat 1 i problema 4) |
-| Activitat 1 | P puja, baixa i torna al seu lloc; el desplaçament mai supera l’amplitud. El pols arriba fins al final de la corda. Viatja la pertorbació i, amb ella, l’energia. Una ona és una pertorbació que es propaga per un medi i transporta energia sense transportar matèria |
-| Activitat 2 | A = 0,20 m (de la línia d’equilibri a una cresta); λ = 1,50 m (entre dues crestes); T = 1,00 s (una oscil·lació de P; amb ×0,25 es veu en 4 s); f = 1,00 Hz; v = 1,50 m/s (el front triga uns 2,7 s a recórrer els 4 m). T = 1 / 1,00 = 1,00 s i v = 1,50 · 1,00 = 1,50 m/s. 1 Hz és una oscil·lació cada segon |
+| Activitat 1 | La cinta P puja, baixa i torna al seu lloc; «La cinta P s’ha mogut cap a la dreta» marca 0 m. El pols arriba fins al final de la corda («El pols ha avançat» passa de 4 m) i surt el segell «ENERGIA SÍ, MATÈRIA NO». Viatja la pertorbació i, amb ella, l’energia. Una ona és una pertorbació que es propaga per un medi i transporta energia sense transportar matèria |
+| Activitat 2 | A = 0,20 m (de la línia d’equilibri a una cresta); λ = 1,50 m (entre dues crestes); T = 1,00 s (una oscil·lació de P; amb «quarta part» es veu en 4 s reals); f = 1,00 Hz; v = 1,50 m/s (el front triga uns 2,7 s a recórrer els 4 m). T = 1 / 1,00 = 1,00 s i v = 1,50 · 1,00 = 1,50 m/s. 1 Hz és una oscil·lació cada segon |
 | Activitat 3 | 0,50 Hz: T = 2,00 s, λ = 3,00 m. 1,00 Hz: T = 1,00 s, λ = 1,50 m. 2,00 Hz: T = 0,50 s, λ = 0,75 m. v = 1,50 m/s i λ · f = 1,50 m/s als tres casos. La velocitat no canvia; com més freqüència, menys longitud d’ona. El canvi surt del focus i avança a la velocitat de l’ona, així que durant uns segons conviuen l’ona antiga i la nova |
-| Activitat 4 | λ = 1,00 m amb 1,0 m/s, 1,50 m amb 1,5 m/s i 3,00 m amb 3,0 m/s. La freqüència (i el període) la fixa el focus; la velocitat, el medi; la longitud d’ona depèn de tots dos. Exemples: el so en passar de l’aire a l’aigua va més ràpid; la llum en passar de l’aire al vidre va més a poc a poc; una onada que arriba a aigües poc profundes |
-| Activitat 5 | v = 1,50 m/s en tots els casos. λ = 1,50 m amb 1,00 Hz i 0,75 m amb 2,00 Hz. Energia: × 0,25 amb 0,10 m, × 1,00 amb 0,20 m, × 2,25 amb 0,30 m i × 4,00 amb 2,00 Hz. L’amplitud no canvia v ni λ: canvia l’energia, que és proporcional a A² · f². Si es duplica l’amplitud, l’energia es multiplica per quatre: un altaveu més fort mou més l’aire; un terratrèmol de més amplitud destrueix molt més |
-| Activitat 6 | Corda: les partícules vibren amunt i avall, perpendiculars a l’avanç de l’ona. Molla: vibren endavant i endarrere, en la mateixa direcció en què avança l’ona. Les crestes es corresponen amb compressions (partícules juntes) i les valls amb enrariments (separades). λ = 1,50 m a totes dues. So: longitudinal. Llum: transversal. Corda de saltar: transversal. Molla que s’estira i es comprimeix: longitudinal |
+| Activitat 4 | λ = 1,00 m amb 1,0 m/s, 1,50 m amb 1,5 m/s i 3,00 m amb 3,0 m/s. La freqüència (i el període) la fixa el focus; la velocitat, el medi; la longitud d’ona depèn de tots dos. Exemples: el so en passar de l’aire a l’aigua va més ràpid; la llum en passar de l’aire al vidre va més a poc a poc; una onada que arriba a aigües poc profundes. Repte: λ = v / f = 0,50 m, per exemple amb f = 2,00 Hz i v = 1,0 m/s, o amb f = 1,00 Hz i v = 0,5 m/s |
+| Activitat 5 | v = 1,50 m/s en tots els casos. λ = 1,50 m amb 1,00 Hz i 0,75 m amb 2,00 Hz. Energia: 0,25 E₀ amb 0,10 m, 1,00 E₀ amb 0,20 m, 2,25 E₀ amb 0,30 m i 4,00 E₀ amb 2,00 Hz. L’amplitud no canvia v ni λ: canvia l’energia, que és proporcional a A² · f². Si es duplica l’amplitud, l’energia es multiplica per quatre: un altaveu més fort mou més l’aire; un terratrèmol de més amplitud destrueix molt més. Repte: l’amplitud ha de passar de 0,10 a 0,20 m (el doble) amb f = 1,00 Hz |
+| Activitat 6 | Corda: les partícules vibren amunt i avall, perpendiculars a l’avanç de l’ona. Molla: vibren endavant i endarrere, en la mateixa direcció en què avança l’ona. Les crestes es corresponen amb compressions (partícules juntes) i les valls amb rarefaccions (separades). λ = 1,50 m a totes dues. So: longitudinal. Llum: transversal. Corda de saltar: transversal. Molla que s’estira i es comprimeix: longitudinal |
 | Aplica el que has après | 1) T = 1 / 5 = 0,20 s; v = 0,40 · 5 = 2,0 m/s. 2) λ = 340 / 440 ≈ 0,77 m. 3) f = 10 / 20 s = 0,5 Hz; T = 2 s; v = 3 · 0,5 = 1,5 m/s. 4) L’ona és una pertorbació que transporta energia, no aigua: el vaixell, com cada partícula d’aigua, puja i baixa al voltant de la seva posició |
-| Per ampliar | 1) ω = 2π · 1 = 6,28 rad/s; λ = 1,50 m; k = 2π / 1,50 = 4,19 rad/m; y(x, t) = 0,20 · sin(6,28 t − 4,19 x) (SI). 2) A · ω = 0,20 · 6,28 = 1,26 m/s, diferent de v = 1,50 m/s. Amb A = 0,30 m, A · ω = 1,88 m/s i v no canvia. 3) Δx = λ/2: Δφ = π rad = 3,14 rad, en oposició de fase, corbes oposades. Δx = λ: Δφ = 2π (equival a 0), en fase, corbes superposades |
+| Per ampliar | 1) ω = 2π · 1 = 6,28 rad/s; λ = 1,50 m; k = 2π / 1,50 = 4,19 rad/m; y(x, t) = 0,20 · sin(6,28 · t − 4,19 · x) (SI). 2) A · ω = 0,20 · 6,28 = 1,26 m/s, diferent de v = 1,50 m/s. Amb A = 0,30 m, A · ω = 1,88 m/s i v no canvia. 3) «λ / 2»: Δφ = π rad = 3,14 rad, en oposició de fase, corbes oposades. «λ»: Δφ = 2π rad = 6,28 rad (equival a 0), en fase, corbes superposades |

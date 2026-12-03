@@ -18,7 +18,9 @@ If your prediction turns out to be wrong, don't rub it out: getting it wrong and
 
 Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/ondas** and set it up as described under “Set up the simulation”.
 
-**How to read the data.** On the left is the source, which produces the wave. If you click on a particle of the medium, it is marked in red as P. The “Wave quantities” box gives the amplitude (A, in m), the wavelength (λ, in m), the period (T, in s), the frequency (f, in Hz) and the speed (v, in m/s). With “×0.25” everything runs four times slower and is easier to watch.
+**How to read the data.** At the bottom left are the controls for the source, which produces the wave, and for the medium. In the middle, the panel says what is happening and gives the amplitude (A, in m), the wavelength (λ, in m), the period (T, in s), the frequency (f, in Hz) and the speed (v, in m/s). On the right is “Energy, yes; matter, no”. If you drag ribbon P along the string (or coil P along the spring), you choose which point to follow. To slow things down, open the “Settings” gear and choose “Pace” “quarter”: the stopwatch in the scene then shows the time of the wave, not your own.
+
+The simulation can also be embedded in the class virtual learning environment (Moodle, Google Sites…).
 
 ## Before you start
 
@@ -34,15 +36,15 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 1. What travels with the wave?
 
-**Set up the simulation:** **Transverse** mode, type **One pulse at a time**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
+**Set up the simulation:** **Transverse** mode, source **One pulse**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ondas/?modo=transversal&onda=pulso&ritmo=0.5)
 
-**Predict.** Click on a particle in the middle of the string to mark it. When the pulse arrives, do you think the particle will travel with it to the end of the string?
+**Predict.** Drag ribbon P to the middle of the string (the 2 mark on the ruler). When the pulse arrives, do you think the ribbon will travel with it to the end of the string?
 
 | My prediction |
 | --- |
 |  |
 
-**Observe.** Press “〰 Send a pulse” several times and follow particle P. Look at the row “Particle P has moved” in the “Energy, yes; matter, no” box.
+**Observe.** A pulse already leaves when you open the simulation; press “Send a pulse” several times and follow ribbon P. Look at the rows “The pulse has travelled” and “Ribbon P has moved to the right” in the “Energy, yes; matter, no” box. When the pulse goes past P, the stamp “ENERGY YES, MATTER NO” appears.
 
 | Question | What I observe |
 | --- | --- |
@@ -67,7 +69,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 |  |
 |  |
 
-**Observe.** Press “↺ Restart” and watch the wavefront advance. Then read the measurements marked on the drawing. To measure the period, choose “×0.25”, mark a particle and time one complete oscillation (remember that time runs four times slower).
+**Observe.** Press “Restart” and watch the wavefront advance; the stopwatch in the scene shows when it reaches the end of the ruler. Then read the measurements marked on the drawing and the values in the panel. To measure the period, open “Settings”, choose “Pace” “quarter” and, with the stopwatch, time how long ribbon P takes to go up, down and up again (the stopwatch counts the time of the wave, not real time).
 
 | Quantity | Value | How did you measure it? |
 | --- | --- | --- |
@@ -93,7 +95,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Change the “Frequency (f)” and wait for the new wave to fill the string.
+**Observe.** Change the “Frequency f” and wait for the new wave to fill the string. Read λ, T and v in the middle panel; the λ dimension line on the drawing is only visible when two crests fit on the ruler.
 
 | Frequency f (Hz) | Period T (s) | Wavelength λ (m) | Speed v (m/s) | λ · f (m/s) |
 | --- | --- | --- | --- | --- |
@@ -121,13 +123,15 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Change the “Wave speed (v)”.
+**Observe.** Change the “Speed v”. Each change is like fitting another string: the wave starts again from the vibrator. Read λ in the middle panel.
 
 | Speed v (m/s) | Frequency f (Hz) | Wavelength λ (m) |
 | --- | --- | --- |
 | 1.0 | 1.00 |  |
 | 1.5 | 1.00 |  |
 | 3.0 | 1.00 |  |
+
+**Challenge (optional).** Open “Challenges” and achieve “Make a wave with λ = 0.50 m.” Change the frequency and the speed until the panel shows λ = 0.50 m, and note down the values you used.
 
 **Explain.** What depends on the source and what depends on the medium? Give a real-life example of a wave changing medium.
 
@@ -145,14 +149,16 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Change the amplitude and the frequency and read the energy bar, which compares with the starting wave (A = 0.20 m and f = 1.00 Hz).
+**Observe.** Change the “Amplitude A” and the “Frequency f” and read “Energy carried by the wave”, which compares with E₀, the energy of the starting wave (A = 0.20 m and f = 1.00 Hz).
 
-| Amplitude A (m) | Frequency f (Hz) | Speed v (m/s) | λ (m) | Energy (× the starting value) |
+| Amplitude A (m) | Frequency f (Hz) | Speed v (m/s) | λ (m) | Energy (in E₀) |
 | --- | --- | --- | --- | --- |
 | 0.10 | 1.00 |  |  |  |
 | 0.20 | 1.00 |  |  |  |
 | 0.30 | 1.00 |  |  |  |
 | 0.20 | 2.00 |  |  |  |
+
+**Challenge (optional).** In “Challenges” you will find “Quadruple the energy without touching the frequency.” Hint: start with a small amplitude. By what factor must the amplitude grow?
 
 **Explain.**
 
@@ -174,7 +180,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Mark one particle on the string and another on the spring and compare them.
+**Observe.** Watch ribbon P on the string and coil P on the spring, and compare them.
 
 | | String (transverse) | Spring (longitudinal) |
 | --- | --- | --- |
@@ -184,7 +190,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | What do you see instead of troughs? |  |  |
 | Wavelength λ (m) |  |  |
 
-**Explain.** Classify these waves as transverse or longitudinal: sound, light, a wave on a skipping rope, a spring that is stretched and compressed. Open “Key formulas” if you need help.
+**Explain.** Classify these waves as transverse or longitudinal: sound, light, a wave on a skipping rope, a spring that is stretched and compressed. Open “?” (“What is a wave?”) if you need help.
 
 | My explanation |
 | --- |
@@ -217,11 +223,11 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 ## Going further (Year 13)
 
-Tick the box “Show the equation, the graphs and the phase”. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
+Press “Sixth form (Bachillerato)” (the link already selects it). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ondas/?modo=transversal&onda=continua&amplitud=0.2&f=1&v=1.5&bach=si)
 
-1. With A = 0.20 m, f = 1.00 Hz and v = 1.50 m/s, calculate ω, k and λ and write the equation y(x, t). Compare it with the one under “Equation and phase”.
-2. Calculate the maximum vibration speed, A · ω. Is it the same as the wave speed? Raise the amplitude to 0.30 m: which of the two changes?
-3. Press “Δx = λ/2” and “Δx = λ”. What is the phase difference Δφ between P and Q in each case? What do their curves look like on the “Displacement – time” graph?
+1. With A = 0.20 m, f = 1.00 Hz and v = 1.50 m/s, calculate ω, k and λ and write the equation y(x, t). Compare it with the one under “Equation (SI)”.
+2. Calculate the maximum vibration speed, A · ω, and compare it with “max. A · ω” on the “Displacement – time” graph. Is it the same as the wave speed? Raise the amplitude to 0.30 m: which of the two changes?
+3. Press “λ / 2” and “λ”. What is the phase difference Δφ between P and Q in each case (look at “Phase difference P–Q”)? What do their curves look like on the “Displacement – time” graph?
 
 | My answers |
 | --- |

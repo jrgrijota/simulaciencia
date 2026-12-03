@@ -2,6 +2,7 @@
 // primero, con su fecha, dos frases y un enlace. Canal RSS en /novedades.xml.
 import { newsIn } from '../data/news.js';
 import { footerMarkup } from '../components/footer.js';
+import { subscribeMarkup } from '../components/subscribe.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
 import { getLang, L } from '../i18n.js';
 
@@ -58,10 +59,11 @@ export function renderNews(root) {
       </section>
 
       <section class="mx-auto max-w-3xl px-4 py-10">
+        ${subscribeMarkup({ large: true }).replace('mx-auto mb-5', 'mb-10')}
         <ol class="ml-1.5">${items}</ol>
       </section>
     </main>
-    ${footerMarkup()}
+    ${footerMarkup({ subscribe: false })}
   </div>`;
 
   return null;

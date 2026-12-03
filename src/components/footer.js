@@ -2,6 +2,7 @@ import { PAGE_PATHS, pagePath, coursePath, topicPath } from '../paths.js';
 import { COURSES, TOPICS, courseLabel } from '../data/simulations.js';
 import { getLang, L } from '../i18n.js';
 import { langSwitchMarkup } from './lang-switch.js';
+import { subscribeMarkup } from './subscribe.js';
 
 const LINK = 'underline hover:text-[#0369a1]';
 
@@ -19,11 +20,12 @@ function collectionLinks(lang) {
         </nav>`;
 }
 
-export function footerMarkup() {
+export function footerMarkup({ subscribe = true } = {}) {
   const lang = getLang();
   return `
     <footer data-print-hide class="border-t border-[#e2e8f0]">
       <div class="mx-auto max-w-6xl px-4 py-6 text-center text-xs text-[#64748b]">
+        ${subscribe ? subscribeMarkup() : ''}
         ${collectionLinks(lang)}
         Juan Ramón Grijota · ${L('Código bajo licencia', 'Code under the', 'Codi amb llicència', 'Kodea', 'Código baixo licenza')}
         <a href="https://opensource.org/license/mit" target="_blank" rel="noopener" class="${LINK}">MIT</a>

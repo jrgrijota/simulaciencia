@@ -81,7 +81,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 3. Un nucli diminut
 
-**Prepara la simulació:** prem **Rutherford**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**, amb «Energia de les α» 10. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Prepara la simulació:** prem **Rutherford**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**, amb «Rapidesa de les α» 10. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Prediu.** Què creus que passarà si llances una α just a l’altura del nucli? I si la llances lluny del nucli?
 
@@ -133,7 +133,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 ## Activitat 5. Més ràpida, menys desviada
 
-**Prepara la simulació:** prem **Rutherford**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**, amb «Energia de les α» 4. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Prepara la simulació:** prem **Rutherford**, **Veure un àtom**, **Or** (Z = 79) i **Una a una**, amb «Rapidesa de les α» 4. [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Prediu.** Si la partícula α va més de pressa, es desviarà més o menys en passar a prop del nucli?
 
@@ -143,7 +143,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 **Observa.** Posa l’«Altura del tret» a 0,05 (just per sobre o per sota del nucli) i llança sempre des d’aquesta altura amb tres energies diferents. Més energia vol dir una α més ràpida.
 
-| «Energia de les α» | Desviació aproximada (molta, mitjana, poca) | Angle («Última α») |
+| «Rapidesa de les α» | Desviació aproximada (molta, mitjana, poca) | Angle («Última α») |
 | --- | --- | --- |
 | 4 |  |  |
 | 10 |  |  |
@@ -200,7 +200,7 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 
 ## Per ampliar (Física de 2n de Batxillerat)
 
-1. En un xoc frontal, l’α s’atura a una distància mínima del nucli r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si es quadruplica l’energia de la partícula, què passa amb r<sub>mín</sub>? Quantes vegades has d’augmentar-ne la velocitat? Comprova-ho a la simulació amb «Rutherford», «Veure un àtom» i «Una a una»: llança amb «Altura del tret» 0,02 i «Energia de les α» 8 i 16, i compara com de a prop passa l’estela del nucli.
+1. En un xoc frontal, l’α s’atura a una distància mínima del nucli r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si es quadruplica l’energia de la partícula, què passa amb r<sub>mín</sub>? Quantes vegades has d’augmentar-ne la velocitat? Comprova-ho a la simulació amb «Rutherford», «Veure un àtom» i «Una a una»: llança amb «Altura del tret» 0,02 i «Rapidesa de les α» 8 i 16, i compara com de a prop passa l’estela del nucli.
 2. Calcula la distància de màxim acostament d’una α de 5 MeV a un nucli d’or (Z = 79). Dada: k = 9 · 10⁹ N·m²/C², e = 1,6 · 10⁻¹⁹ C.
 
 | Les meves respostes |

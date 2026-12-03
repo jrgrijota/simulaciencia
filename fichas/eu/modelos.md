@@ -81,7 +81,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 3. jarduera. Nukleo ñimiño bat
 
-**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**, «Energia (α)» 10 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**, «Lastertasuna (α)» 10 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Iragarri.** Zer gertatuko dela uste duzu α bat nukleoaren altueran jaurtitzen baduzu? Eta nukleotik urrun jaurtitzen baduzu?
 
@@ -133,7 +133,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 5. jarduera. Azkarrago, gutxiago desbideratuta
 
-**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**, «Energia (α)» 4 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Prestatu simulazioa:** sakatu **Rutherford**, **Ikusi atomo bat**, **Urrea** (Z = 79) eta **Banan-banan**, «Lastertasuna (α)» 4 dela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Iragarri.** α partikula azkarrago badoa, gehiago ala gutxiago desbideratuko da nukleoaren ondotik pasatzean?
 
@@ -143,7 +143,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 **Behatu.** Jarri «Jaurtiketaren altuera» 0,05ean (nukleotik justu gorago edo beherago) eta jaurti beti altuera horretatik hiru energia desberdinekin. Energia handiagoa α azkarrago bat da.
 
-| «Energia (α)» | Gutxi gorabeherako desbideratzea (asko, ertaina, gutxi) | Angelua («Azken α») |
+| «Lastertasuna (α)» | Gutxi gorabeherako desbideratzea (asko, ertaina, gutxi) | Angelua («Azken α») |
 | --- | --- | --- |
 | 4 |  |  |
 | 10 |  |  |
@@ -200,7 +200,7 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 
 ## Gehiago jakiteko (Batxilergoko 2. mailako Fisika)
 
-1. Aurrez aurreko talka batean, α nukleotik distantzia minimo batera gelditzen da: r<sub>min</sub> = k · q · Q / E<sub>c</sub>. Partikularen energia laukoizten bada, zer gertatzen zaio r<sub>min</sub>-ri? Zenbat aldiz handitu behar da haren abiadura? Egiaztatu simulazioan «Rutherford», «Ikusi atomo bat» eta «Banan-banan» erabiliz: jaurti «Jaurtiketaren altuera» 0,02 dela eta «Energia (α)» 8 eta 16 direla, eta konparatu arrastoa nukleotik zenbat gertu igarotzen den.
+1. Aurrez aurreko talka batean, α nukleotik distantzia minimo batera gelditzen da: r<sub>min</sub> = k · q · Q / E<sub>c</sub>. Partikularen energia laukoizten bada, zer gertatzen zaio r<sub>min</sub>-ri? Zenbat aldiz handitu behar da haren abiadura? Egiaztatu simulazioan «Rutherford», «Ikusi atomo bat» eta «Banan-banan» erabiliz: jaurti «Jaurtiketaren altuera» 0,02 dela eta «Lastertasuna (α)» 8 eta 16 direla, eta konparatu arrastoa nukleotik zenbat gertu igarotzen den.
 2. Kalkulatu 5 MeV-ko α batek urre-nukleo batera (Z = 79) duen hurbiltze maximoko distantzia. Datua: k = 9 · 10⁹ N·m²/C², e = 1,6 · 10⁻¹⁹ C.
 
 | Nire erantzunak |

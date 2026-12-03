@@ -81,7 +81,7 @@ La simulación también se puede insertar en el aula virtual de clase (Moodle, G
 
 ## Actividad 3. Un núcleo diminuto
 
-**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**, con «Energía de las α» 10. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**, con «Rapidez de las α» 10. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Predice.** ¿Qué crees que pasará si lanzas una α justo a la altura del núcleo? ¿Y si la lanzas lejos del núcleo?
 
@@ -133,7 +133,7 @@ La simulación también se puede insertar en el aula virtual de clase (Moodle, G
 
 ## Actividad 5. Más rápida, menos desviada
 
-**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**, con «Energía de las α» 4. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Prepara la simulación:** pulsa **Rutherford**, **Ver un átomo**, **Oro** (Z = 79) y **Una a una**, con «Rapidez de las α» 4. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Predice.** Si la partícula α va más deprisa, ¿se desviará más o menos al pasar cerca del núcleo?
 
@@ -143,7 +143,7 @@ La simulación también se puede insertar en el aula virtual de clase (Moodle, G
 
 **Observa.** Pon la «Altura del disparo» en 0,05 (justo por encima o por debajo del núcleo) y lanza siempre desde esa altura con tres energías distintas. Más energía significa una α más rápida.
 
-| «Energía de las α» | Desviación aproximada (mucha, media, poca) | Ángulo («Última α») |
+| «Rapidez de las α» | Desviación aproximada (mucha, media, poca) | Ángulo («Última α») |
 | --- | --- | --- |
 | 4 |  |  |
 | 10 |  |  |
@@ -200,7 +200,7 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 
 ## Para ampliar (2.º Bachillerato Física)
 
-1. En un choque frontal, la α se detiene a una distancia mínima del núcleo r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si se cuadruplica la energía de la partícula, ¿qué le pasa a r<sub>mín</sub>? ¿Cuántas veces hay que aumentar su rapidez? Compruébalo en la simulación con «Rutherford», «Ver un átomo» y «Una a una»: lanza con «Altura del disparo» 0,02 y «Energía de las α» 8 y 16, y compara lo cerca que pasa la estela del núcleo.
+1. En un choque frontal, la α se detiene a una distancia mínima del núcleo r<sub>mín</sub> = k · q · Q / E<sub>c</sub>. Si se cuadruplica la energía de la partícula, ¿qué le pasa a r<sub>mín</sub>? ¿Cuántas veces hay que aumentar su rapidez? Compruébalo en la simulación con «Rutherford», «Ver un átomo» y «Una a una»: lanza con «Altura del disparo» 0,02 y «Rapidez de las α» 8 y 16, y compara lo cerca que pasa la estela del núcleo.
 2. Calcula la distancia de máximo acercamiento de una α de 5 MeV a un núcleo de oro (Z = 79). Dato: k = 9 · 10⁹ N·m²/C², e = 1,6 · 10⁻¹⁹ C.
 
 | Mis respuestas |

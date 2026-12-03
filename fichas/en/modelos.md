@@ -81,7 +81,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 3. A tiny nucleus
 
-**Set up the simulation:** press **Rutherford**, **See an atom**, **Gold** (Z = 79) and **One by one**, with “Energy of the α” 10. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
+**Set up the simulation:** press **Rutherford**, **See an atom**, **Gold** (Z = 79) and **One by one**, with “Speed of the α” 10. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=10)
 
 **Predict.** What do you think will happen if you fire an α particle exactly at the height of the nucleus? And if you fire it far from the nucleus?
 
@@ -133,7 +133,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 5. Faster means less deflected
 
-**Set up the simulation:** press **Rutherford**, **See an atom**, **Gold** (Z = 79) and **One by one**, with “Energy of the α” 4. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
+**Set up the simulation:** press **Rutherford**, **See an atom**, **Gold** (Z = 79) and **One by one**, with “Speed of the α” 4. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/modelos/?modelo=rutherford&vista=atomo&z=79&lanzamiento=clic&velocidad=4)
 
 **Predict.** If the α particle goes faster, will it be deflected more or less when it passes close to the nucleus?
 
@@ -143,7 +143,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 **Observe.** Set the “Height of the shot” to 0.05 (just above or below the nucleus) and always fire from that height with three different energies. More energy means a faster α.
 
-| “Energy of the α” | Approximate deflection (large, medium, small) | Angle (“Last α”) |
+| “Speed of the α” | Approximate deflection (large, medium, small) | Angle (“Last α”) |
 | --- | --- | --- |
 | 4 |  |  |
 | 10 |  |  |
@@ -200,7 +200,7 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 ## Going further (Year 13 Physics)
 
-1. In a head-on collision, the α particle stops at a minimum distance from the nucleus r<sub>min</sub> = k · q · Q / E<sub>k</sub>. If the energy of the particle is multiplied by four, what happens to r<sub>min</sub>? By how many times do you have to increase its speed? Check it in the simulation with “Rutherford”, “See an atom” and “One by one”: fire with “Height of the shot” 0.02 and “Energy of the α” 8 and 16, and compare how close the trail passes to the nucleus.
+1. In a head-on collision, the α particle stops at a minimum distance from the nucleus r<sub>min</sub> = k · q · Q / E<sub>k</sub>. If the energy of the particle is multiplied by four, what happens to r<sub>min</sub>? By how many times do you have to increase its speed? Check it in the simulation with “Rutherford”, “See an atom” and “One by one”: fire with “Height of the shot” 0.02 and “Speed of the α” 8 and 16, and compare how close the trail passes to the nucleus.
 2. Calculate the distance of closest approach of a 5 MeV α particle to a gold nucleus (Z = 79). Data: k = 9 · 10⁹ N·m²/C², e = 1.6 · 10⁻¹⁹ C.
 
 | My answers |

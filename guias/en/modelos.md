@@ -16,7 +16,7 @@ The simulation reproduces Geiger and Marsden's experiment (1909) seen from above
 
 ## How the simulation works
 
-The screen is a scene with three parts: on the left, the vacuum chamber seen from above, with the α source, the metal foil and the green screen that flashes each time an α particle arrives, and the firing controls below it; in the centre, the model circle, which shows what we imagine is happening inside the foil; on the right, the panel that explains what is going on. Below there is a strip of paper with the graph “Deflection angle · how many α particles reach each angle”. In the header, the “Thomson” / “Rutherford” switch chooses the model; in the row below, “Foil” chooses the metal. The starting set-up is Rutherford, “Gold” (Z = 79), “See an atom”, “Stream” running, “Energy of the α” 10.0 and “Rate” 20 α/s.
+The screen is a scene with three parts: on the left, the vacuum chamber seen from above, with the α source, the metal foil and the green screen that flashes each time an α particle arrives, and the firing controls below it; in the centre, the model circle, which shows what we imagine is happening inside the foil; on the right, the panel that explains what is going on. Below there is a strip of paper with the graph “Deflection angle · how many α particles reach each angle”. In the header, the “Thomson” / “Rutherford” switch chooses the model; in the row below, “Foil” chooses the metal. The starting set-up is Rutherford, “Gold” (Z = 79), “See an atom”, “Stream” running, “Speed of the α” 10.0 and “Rate” 20 α/s.
 
 | Control | What the teacher controls | What it shows |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ The screen is a scene with three parts: on the left, the vacuum chamber seen fro
 | “See the foil” / “See an atom” | The zoom of the model circle | “See an atom”: a single enlarged atom, with its electrons and the paths of the α particles. “See the foil”: many small atoms in 3 columns, with the α particles passing between them. Changing the view resets the count |
 | “How to fire”: “One by one” | “Height of the shot”, from −1.00 to 1.00 (it starts at 0.00, the height of the centre), and the “▶ Fire α” button. You can also drag the crosshair over the model circle, or tap the circle to move it there; a tap on the crosshair, without dragging, fires. With the canvas selected, ↑ and ↓ move the crosshair (with Shift, in bigger steps) and Enter fires | Each shot is one α particle at that height. The panel says how far it was deflected (“Last α”). The height is the distance from the centre of the atom: −0.30 and 0.30 give the same result, one above and one below |
 | “How to fire”: “Stream” | The “❚❚ Stop” / “▶ Fire” button and the “Rate”, from 1 to 60 α/s (it starts at 20) | A stream of α particles at random heights. In “See the foil” they arrive on many atoms; in “See an atom”, on a single atom |
-| “Energy of the α” | From 4.0 to 16.0 in steps of 0.5 (it starts at 10.0); it applies to both modes | More energy means faster α particles and less deflection. The control actually sets the speed; the kinetic energy is proportional to its square |
+| “Speed of the α” | From 4.0 to 16.0 in steps of 0.5 (it starts at 10.0); it applies to both modes | Faster α particles, with more kinetic energy (proportional to the square of the speed), are deflected less |
 | “↺ Reset” | Clears the particles, the count and the graph | The graph goes back to zero |
 
 Four elements underpin the explanation:
@@ -39,13 +39,13 @@ The simulation also has a help panel (“?”, “What are we looking at?”) wi
 
 ### Reference values
 
-Measured in the scene with “Rutherford”, “See an atom” and “Energy of the α” 10.0, unless stated otherwise. With “One by one” the result is always the same for the same height. The slider starts at −0.004 (it reads 0.00): with exactly 0.00, gold would send the α particle back at 180°.
+Measured in the scene with “Rutherford”, “See an atom” and “Speed of the α” 10.0, unless stated otherwise. With “One by one” the result is always the same for the same height. The slider starts at −0.004 (it reads 0.00): with exactly 0.00, gold would send the α particle back at 180°.
 
 | Situation | Deflection |
 | --- | --- |
 | Gold, height 0.00 / 0.05 / 0.10 / 0.20 / 0.30 / 0.50 / 0.80 | 169° / 76° / 41° / 19° / 12° / 5.5° / 2.2° |
 | Height 0.00, Z = 1 / 6 / 13 / 14 / 29 / 47 / 79 / 118 | 6° / 58° / 117° / 122° / 151° / 162° / 169° / 172° |
-| Gold, height 0.05, “Energy of the α” 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
+| Gold, height 0.05, “Speed of the α” 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
 | “Thomson”, “See an atom”, any height | Under 2° with gold at energy 10; at most 4.3° (Z = 118, energy 4) |
 
 With “Stream” in “See the foil” and 500 α particles or more (they vary by a couple of points from one run to the next):
@@ -95,7 +95,7 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 1. “Rutherford”, “See an atom” and “One by one”. Press “Other element” and set Z = 14 (“14 · Silicon”). Point out protons (red), neutrons (grey) and electrons in the key under the circle. Remind students that the α has two protons and two neutrons, as its drawing shows. Warn them that the nucleus is drawn huge.
 2. Fire an α at height 0.03. Point out that the path curves before it reaches the nucleus: the electric force acts at a distance, without contact (a deflection of about 28°). Compare with gravity, which only attracts.
 3. Lower Z to 1 (“1 · Hydrogen”) and fire at height 0.00: the deflection is no more than about 6°. With Z = 14 it is deflected by about 122°; with “Gold” (Z = 79), it bounces back (about 169°). More protons, more charge, more repulsion.
-4. With gold, fire from the same height, 0.05, with “Energy of the α” 4, 10 and 16. The deflection falls from about 148° to about 76° and about 36°.
+4. With gold, fire from the same height, 0.05, with “Speed of the α” 4, 10 and 16. The deflection falls from about 148° to about 76° and about 36°.
 5. Switch to “See the foil” with “Stream” and compare Z = 1, Z = 14 and Z = 79 (each change of element resets the count). With Z = 1 everything falls in the first bar. With Z = 14 the deflected ones group around 20°–40°; with Z = 79, around 70°–80°, and the red bars appear. Write on the board the percentage of the first bar and the main bar of the deflected ones.
 
 ### ESO 4: the development of atomic models
@@ -112,7 +112,7 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 2. Wait for about 500 α particles (n = 500, top right of the graph). They all fall in the 0°–10° bar and the panel shows 100 % under “Pass almost straight”. That is the model's prediction. The “⤢” button enlarges the graph and shows the percentage of each bar.
 3. Press “Rutherford”. Hover over the bars: the first has around 88 % and the red ones add up to around 4 %. Explain that Geiger and Marsden saw bounces that Thomson could not explain, although far fewer: 1 in 8000 (the graph itself warns that more come back here).
 4. Press “See an atom” and “One by one”. Explain that the deflection depends on how close the α passes to the nucleus: with gold, 169° at height 0.00, 41° at 0.10 and 2° at 0.80. This is how it was deduced that the nucleus is tiny.
-5. With height 0.05, move “Energy of the α” from 4 to 16: the deflection goes from about 148° to about 36°. The control sets the speed; kinetic energy grows with v², so at 16 it is 16 times greater than at 4 and the α is deflected far less.
+5. With height 0.05, move “Speed of the α” from 4 to 16: the deflection goes from about 148° to about 36°. The control sets the speed; kinetic energy grows with v², so at 16 it is 16 times greater than at 4 and the α is deflected far less.
 6. Point out that the simulation draws the electrons in shells (2, 8, 18, 32, 18 and 1 in gold). That was not part of Rutherford's model: it is the later contribution of Bohr and Sommerfeld.
 
 ### Bachillerato 2 Physics: electric field and potential
@@ -127,7 +127,7 @@ In ESO 2 the simulation is used to present the Thomson and Rutherford models and
 
 1. “Thomson”, “See an atom”, gold. Apply Gauss's law to the charged sphere: inside, the field grows with r; outside, it falls as 1/r². The maximum field is at the surface and it is weak. The α particles are barely deflected (under 2°).
 2. Press “Rutherford” with the same Z. All the charge is in a much smaller radius, and near the nucleus the field is enormous. Fire at height 0.00: the α bounces back and the “IT COMES BACK!” stamp appears.
-3. Head-on collision: with ½ m v² = k q Q / r_min, quadrupling the energy reduces r_min to a quarter. To quadruple it you have to double the speed: “Energy of the α” 8 and then 16. At height 0.02 the trail passes about 20 units from the nucleus at 8 and about 9 at 16 (the unit is that of the drawing, where the gold atom measures 177). The reduction is somewhat less than 1/4 because in the simulation the force vanishes beyond 1.2 atomic radii.
+3. Head-on collision: with ½ m v² = k q Q / r_min, quadrupling the energy reduces r_min to a quarter. To quadruple it you have to double the speed: “Speed of the α” 8 and then 16. At height 0.02 the trail passes about 20 units from the nucleus at 8 and about 9 at 16 (the unit is that of the drawing, where the gold atom measures 177). The reduction is somewhat less than 1/4 because in the simulation the force vanishes beyond 1.2 atomic radii.
 4. With energy 10, fire α particles closer and closer to the nucleus, halving the height each time: 0.20, 0.10 and 0.05. The deflections are about 19°, 41° and 76°. The cotangent of θ/2 (5.9, 2.7 and 1.3) roughly halves each time the impact parameter is halved, as Rutherford predicts.
 5. Mention that the α source is a radioactive emitter (the help says “a radium source”) and that the α is a helium nucleus. If the α were to touch the nucleus, the nuclear force would act, which the simulation does not include.
 
@@ -148,7 +148,7 @@ The simulation mainly tackles the idea of a solid atom and the idea that particl
 | “The α particles are deflected when they hit the electrons” | Electrons have very little mass and barely deflect the α | “Thomson”, “See an atom”, “Other element” with Z = 118: the α goes through all the rings of electrons and carries on almost straight (under 5°) |
 | “If the model is changed, it is because the old one was silly” | A model is replaced when an experiment contradicts its prediction | “Thomson”, “See the foil”: everything in the first bar. Press “Rutherford”: red bars appear that Thomson cannot explain, and the dashed outline keeps what Thomson gave |
 | “The nucleus takes up a good part of the atom” | The nucleus is tiny: that is why bounces are rare | “Rutherford”, “See an atom”, gold: only α particles fired almost level with the nucleus bounce; at height 0.50 the deflection is about 5° and at 0.80, about 2° |
-| “All α particles are deflected the same, whatever the atom or their speed” | Deflection grows with the charge of the nucleus and falls with the energy of the α | “Rutherford”, “See an atom”, height 0.00: Z = 1 (about 6°) and gold (bounces). Then, with gold and height 0.05, “Energy of the α” 4 and 16 |
+| “All α particles are deflected the same, whatever the atom or their speed” | Deflection grows with the charge of the nucleus and falls with the energy of the α | “Rutherford”, “See an atom”, height 0.00: Z = 1 (about 6°) and gold (bounces). Then, with gold and height 0.05, “Speed of the α” 4 and 16 |
 | “The α particle is like an electron” | The α is a helium nucleus, with two protons and two neutrons and positive charge | Point to an α in flight: it is drawn with two red dots (protons) and two grey ones (neutrons). Compare it with the blue electrons of the atom |
 
 ## Simplifications worth knowing
@@ -164,7 +164,7 @@ The simulation prioritises the qualitative contrast between the two models, and 
 7. **The nucleus is “soft” and there is no nuclear force.** The force is smoothed near the centre and vanishes beyond 1.2 atomic radii, and the energy is measured in simulation units, not in MeV. An α fired exactly at the centre of an atom with low Z and plenty of energy goes straight through without being deflected (with Z = 1 and exactly 0.00 height, 0°).
 8. **The nucleus and the shells are not exact.** The nucleus is drawn with at most 34 nucleons, mixed at random between red and grey, so you cannot count Z protons and Z neutrons (real gold has 118 neutrons). The electrons are shared out in shells following the real filling order (2, 8, 18, 32, 18 and 1 in gold), which is an idea from Bohr and quantum mechanics, not from Rutherford. From ESO 4 it is worth pointing out the anachronism.
 9. **The electrons almost never collide.** The mass of the α is 7350 times that of the electron, close to the real value of about 7300. But its collision radius is tiny and collisions practically never happen. In the Rutherford model the electrons exert no force on the α.
-10. **“Energy of the α” is a speed.** The control runs from 4 to 16 with no units and sets the launch speed; kinetic energy is proportional to its square. A real 5 MeV α is about 15 000 km/s, but that is not shown.
+10. **The speed of the α has no units.** The control runs from 4 to 16 and sets the launch speed; kinetic energy is proportional to its square. A real 5 MeV α is about 15 000 km/s, but that is not shown.
 
 ## Student activity worksheet
 

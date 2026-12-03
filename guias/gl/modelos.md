@@ -16,7 +16,7 @@ A simulación reproduce o experimento de Geiger e Marsden (1909) visto desde arr
 
 ## Como funciona a simulación
 
-A pantalla é unha escena con tres partes: á esquerda, a cámara de baleiro vista desde arriba, coa fonte de α, a lámina de metal e a pantalla verde que chisca cada vez que chega unha α, e debaixo os mandos de lanzamento; no centro, o círculo do modelo, que é o que imaxinamos que pasa dentro da lámina; á dereita, o panel que explica o que pasa. Debaixo hai unha tira de papel coa gráfica «Ángulo de desviación · cantas α chegan a cada ángulo». Na cabeceira, o carril «Thomson» / «Rutherford» escolle o modelo; na fila de abaixo, «Lámina de» escolle o metal. A configuración inicial é Rutherford, «Ouro» (Z = 79), «Ver un átomo», «Chuvia» en marcha, «Enerxía das α» 10,0 e «Ritmo» 20 α/s.
+A pantalla é unha escena con tres partes: á esquerda, a cámara de baleiro vista desde arriba, coa fonte de α, a lámina de metal e a pantalla verde que chisca cada vez que chega unha α, e debaixo os mandos de lanzamento; no centro, o círculo do modelo, que é o que imaxinamos que pasa dentro da lámina; á dereita, o panel que explica o que pasa. Debaixo hai unha tira de papel coa gráfica «Ángulo de desviación · cantas α chegan a cada ángulo». Na cabeceira, o carril «Thomson» / «Rutherford» escolle o modelo; na fila de abaixo, «Lámina de» escolle o metal. A configuración inicial é Rutherford, «Ouro» (Z = 79), «Ver un átomo», «Chuvia» en marcha, «Rapidez das α» 10,0 e «Ritmo» 20 α/s.
 
 | Mando | Que controla o docente | Que mostra |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ A pantalla é unha escena con tres partes: á esquerda, a cámara de baleiro vis
 | «Ver a lámina» / «Ver un átomo» | A ampliación do círculo do modelo | «Ver un átomo»: un só átomo ampliado, cos seus electróns e as traxectorias das α. «Ver a lámina»: moitos átomos pequenos en 3 columnas, coas α pasando entre eles. Cambiar de vista reinicia o reconto |
 | «Forma de lanzar»: «Unha a unha» | «Altura do disparo», de −1,00 a 1,00 (comeza en 0,00, a altura do centro), e o botón «▶ Lanzar α». Tamén se pode arrastrar a mira sobre o círculo do modelo, ou tocar o círculo para levala alí; un toque sobre a mira, sen arrastrar, lanza. Co lenzo seleccionado, ↑ e ↓ moven a mira (con Maiús, a saltos maiores) e Intro lanza | Cada disparo é unha α a esa altura. O panel di canto se desviou («Última α»). A altura é a distancia ao centro do átomo: −0,30 e 0,30 dan o mesmo resultado, unha por riba e outra por debaixo |
 | «Forma de lanzar»: «Chuvia» | O botón «❚❚ Parar» / «▶ Lanzar» e o «Ritmo», de 1 a 60 α/s (comeza en 20) | Chuvia de α a alturas ao chou. En «Ver a lámina» chegan sobre moitos átomos; en «Ver un átomo», sobre un só átomo |
-| «Enerxía das α» | De 4,0 a 16,0 en pasos de 0,5 (comeza en 10,0); vale para os dous modos | Máis enerxía, α máis rápidas e menos desviación. O control fixa en realidade a velocidade; a enerxía cinética é proporcional ao seu cadrado |
+| «Rapidez das α» | De 4,0 a 16,0 en pasos de 0,5 (comeza en 10,0); vale para os dous modos | As α máis rápidas, con máis enerxía cinética (proporcional ao cadrado da rapidez), desvíanse menos |
 | «↺ Reiniciar» | Borra as α, o reconto e a gráfica | A gráfica volve a cero |
 
 Catro elementos sosteñen a explicación:
@@ -39,13 +39,13 @@ A simulación ten ademais un panel de axuda («?», «Que estamos a ver?») coas
 
 ### Valores de referencia
 
-Medidos na escena con «Rutherford», «Ver un átomo» e «Enerxía das α» 10,0, salvo que se indique outra cousa. Con «Unha a unha» o resultado é sempre o mesmo para a mesma altura. O control comeza en −0,004 (lese 0,00): con exactamente 0,00, o ouro devolvería a α a 180°.
+Medidos na escena con «Rutherford», «Ver un átomo» e «Rapidez das α» 10,0, salvo que se indique outra cousa. Con «Unha a unha» o resultado é sempre o mesmo para a mesma altura. O control comeza en −0,004 (lese 0,00): con exactamente 0,00, o ouro devolvería a α a 180°.
 
 | Situación | Desviación |
 | --- | --- |
 | Ouro, altura 0,00 / 0,05 / 0,10 / 0,20 / 0,30 / 0,50 / 0,80 | 169° / 76° / 41° / 19° / 12° / 5,5° / 2,2° |
 | Altura 0,00, Z = 1 / 6 / 13 / 14 / 29 / 47 / 79 / 118 | 6° / 58° / 117° / 122° / 151° / 162° / 169° / 172° |
-| Ouro, altura 0,05, «Enerxía das α» 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
+| Ouro, altura 0,05, «Rapidez das α» 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
 | «Thomson», «Ver un átomo», calquera altura | Menos de 2° con ouro e enerxía 10; como moito 4,3° (Z = 118, enerxía 4) |
 
 Con «Chuvia» en «Ver a lámina» e 500 α ou máis (varían un par de puntos dunha vez a outra):
@@ -93,7 +93,7 @@ O currículo galego non nomea os modelos de Thomson e Rutherford nin compara a f
 1. «Rutherford», «Ver un átomo» e «Unha a unha». Premer «Outro elemento» e poñer Z = 14 («14 · Silicio»). Sinalar protóns (vermellos), neutróns (grises) e electróns na lenda baixo o círculo. Lembrar que a α ten dous protóns e dous neutróns, como se ve no seu debuxo. Avisar de que o núcleo está debuxado enorme.
 2. Lanzar unha α con altura 0,03. Facer notar que a traxectoria se curva antes de chegar ao núcleo: a forza eléctrica actúa a distancia, sen contacto (unha desviación duns 28°). Comparar coa gravidade, que só atrae.
 3. Baixar Z a 1 («1 · Hidróxeno») e lanzar con altura 0,00: a desviación non pasa duns 6°. Con Z = 14 desvíase uns 122°; con «Ouro» (Z = 79), rebota (uns 169°). Máis protóns, máis carga, máis repulsión.
-4. Con ouro, lanzar á mesma altura, 0,05, con «Enerxía das α» 4, 10 e 16. A desviación baixa duns 148° a uns 76° e a uns 36°.
+4. Con ouro, lanzar á mesma altura, 0,05, con «Rapidez das α» 4, 10 e 16. A desviación baixa duns 148° a uns 76° e a uns 36°.
 5. Pasar a «Ver a lámina» con «Chuvia» e comparar Z = 1, Z = 14 e Z = 79 (cada cambio de elemento reinicia o reconto). Con Z = 1 todas caen na primeira barra. Con Z = 14 as desviadas agrúpanse cara aos 20°–40°; con Z = 79, cara aos 70°–80°, e aparecen as vermellas. Anotar na pizarra a porcentaxe da primeira barra e a barra principal das desviadas.
 
 ### 4.º de ESO: evolución dos modelos atómicos
@@ -112,7 +112,7 @@ O currículo galego non nomea os modelos de Thomson e Rutherford nin compara a f
 2. Esperar unhas 500 α (n = 500, arriba á dereita da gráfica). Todas caen na barra de 0°–10° e o panel marca 100 % en «Pasan case rectas». Esa é a predición do modelo. Con «⤢» amplíase a gráfica e lese a porcentaxe de cada barra.
 3. Premer «Rutherford». Pasar o rato polas barras: a primeira ten arredor do 88 % e as vermellas suman arredor do 4 %. Contar que Geiger e Marsden viron rebotes que Thomson non podía explicar, aínda que moitos menos: 1 de cada 8000 (a propia gráfica avisa de que aquí volven máis).
 4. Premer «Ver un átomo» e «Unha a unha». Explicar que a desviación depende de canto se achegue a α ao núcleo: con ouro, 169° con altura 0,00, 41° con 0,10 e 2° con 0,80. Así deduciuse que o núcleo é diminuto.
-5. Con altura 0,05, mover «Enerxía das α» de 4 a 16: a desviación pasa duns 148° a uns 36°. O control fixa a velocidade; a enerxía cinética crece con v², así que con 16 é 16 veces maior que con 4 e a α desvíase moito menos.
+5. Con altura 0,05, mover «Rapidez das α» de 4 a 16: a desviación pasa duns 148° a uns 36°. O control fixa a velocidade; a enerxía cinética crece con v², así que con 16 é 16 veces maior que con 4 e a α desvíase moito menos.
 6. Sinalar que a simulación debuxa os electróns en capas (2, 8, 18, 32, 18 e 1 no ouro). Iso non estaba no modelo de Rutherford: é a achega posterior de Bohr e Sommerfeld.
 
 ### 2.º de Bacharelato (Física): campo e potencial eléctricos
@@ -129,7 +129,7 @@ O currículo galego non nomea os modelos de Thomson e Rutherford nin compara a f
 
 1. «Thomson», «Ver un átomo», ouro. Aplicar Gauss á esfera cargada: dentro, o campo crece con r; fóra, cae con 1/r². O campo máximo está na superficie e é débil. As α apenas se desvían (menos de 2°).
 2. Premer «Rutherford» co mesmo Z. Toda a carga está nun raio moito menor, e preto do núcleo o campo é enorme. Lanzar con altura 0,00: a α rebota e sae o selo «VOLVE!».
-3. Choque frontal: con ½ m v² = k q Q / r_mín, cuadriplicar a enerxía reduce r_mín á cuarta parte. Para cuadriplicala hai que dobrar a velocidade: «Enerxía das α» 8 e logo 16. Con altura 0,02 a estela pasa a unhas 20 unidades do núcleo con 8 e a unhas 9 con 16 (a unidade é a do debuxo, onde o átomo de ouro mide 177). A redución é algo menor que 1/4 porque na simulación a forza anúlase máis alá de 1,2 raios atómicos.
+3. Choque frontal: con ½ m v² = k q Q / r_mín, cuadriplicar a enerxía reduce r_mín á cuarta parte. Para cuadriplicala hai que dobrar a velocidade: «Rapidez das α» 8 e logo 16. Con altura 0,02 a estela pasa a unhas 20 unidades do núcleo con 8 e a unhas 9 con 16 (a unidade é a do debuxo, onde o átomo de ouro mide 177). A redución é algo menor que 1/4 porque na simulación a forza anúlase máis alá de 1,2 raios atómicos.
 4. Con enerxía 10, lanzar α cada vez máis preto do núcleo, dobrando a altura cada vez: 0,20, 0,10 e 0,05. Saen uns 19°, 41° e 76°. A cotanxente de θ/2 (5,9, 2,7 e 1,3) redúcese aproximadamente á metade cada vez que se reduce á metade o parámetro de impacto, como predí Rutherford.
 5. Comentar que a fonte α é un emisor radioactivo (a axuda di «unha fonte de radio») e que a α é un núcleo de helio. Se a α chegase a tocar o núcleo actuaría a forza nuclear, que a simulación non inclúe.
 
@@ -150,7 +150,7 @@ A simulación ataca sobre todo a idea de átomo macizo e a de que as partículas
 | «As α desvíanse ao chocar cos electróns» | Os electróns teñen moi pouca masa e case non desvían a α | «Thomson», «Ver un átomo», «Outro elemento» con Z = 118: a α atravesa todos os aneis de electróns e segue case recta (menos de 5°) |
 | «Se se cambia de modelo é porque o anterior era unha parvada» | Un modelo substitúese cando un experimento contradí a súa predición | «Thomson», «Ver a lámina»: todo na primeira barra. Premer «Rutherford»: aparecen barras vermellas que Thomson non explica, e o contorno descontinuo garda o que deu Thomson |
 | «O núcleo ocupa boa parte do átomo» | O núcleo é diminuto: por iso os rebotes son raros | «Rutherford», «Ver un átomo», ouro: só rebotan as α lanzadas case á altura do núcleo; con altura 0,50 a desviación é duns 5° e con 0,80, duns 2° |
-| «Todas as partículas α desvíanse igual, tanto ten o átomo ou a súa velocidade» | A desviación crece coa carga do núcleo e baixa coa enerxía da α | «Rutherford», «Ver un átomo», altura 0,00: Z = 1 (uns 6°) e ouro (rebota). Despois, con ouro e altura 0,05, «Enerxía das α» 4 e 16 |
+| «Todas as partículas α desvíanse igual, tanto ten o átomo ou a súa velocidade» | A desviación crece coa carga do núcleo e baixa coa enerxía da α | «Rutherford», «Ver un átomo», altura 0,00: Z = 1 (uns 6°) e ouro (rebota). Despois, con ouro e altura 0,05, «Rapidez das α» 4 e 16 |
 | «A partícula α é como un electrón» | A α é un núcleo de helio, con dous protóns e dous neutróns e carga positiva | Sinalar unha α en voo: debúxase con dous puntos vermellos (protóns) e dous grises (neutróns). Comparala cos electróns azuis do átomo |
 
 ## Simplificacións que convén coñecer
@@ -166,7 +166,7 @@ A simulación prioriza o contraste cualitativo entre os dous modelos e para iso 
 7. **O núcleo é «brando» e non hai forza nuclear.** A forza suavízase preto do centro e anúlase máis alá de 1,2 raios atómicos, e a enerxía mídese en unidades da simulación, non en MeV. Unha α lanzada exactamente ao centro dun átomo con Z baixo e moita enerxía atravésao sen desviarse (con Z = 1 e altura 0,00 exacta, 0°).
 8. **O núcleo e as capas non son exactos.** O núcleo debúxase con como máximo 34 nucleóns, mesturados ao chou entre vermellos e grises, así que non se poden contar Z protóns e Z neutróns (o ouro real ten 118 neutróns). Os electróns repártense en capas segundo a orde real de enchedura (2, 8, 18, 32, 18 e 1 no ouro), que é unha idea de Bohr e da mecánica cuántica, non de Rutherford. Desde 4.º de ESO convén sinalar o anacronismo.
 9. **Os electróns case nunca choncan.** A masa da α é 7350 veces a do electrón, preto do valor real duns 7300. Pero o seu raio de choque é minúsculo e os choques practicamente non ocorren. No modelo de Rutherford os electróns non exercen forza sobre a α.
-10. **«Enerxía das α» é unha velocidade.** O control vai de 4 a 16 sen unidades e fixa a velocidade de lanzamento; a enerxía cinética é proporcional ao seu cadrado. Unha α real de 5 MeV vai a uns 15 000 km/s, pero iso non se amosa.
+10. **A rapidez das α vai sen unidades.** O control vai de 4 a 16 e fixa a rapidez de lanzamento; a enerxía cinética é proporcional ao seu cadrado. Unha α real de 5 MeV vai a uns 15 000 km/s, pero iso non se amosa.
 
 ## Ficha de actividades do alumnado
 

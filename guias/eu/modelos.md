@@ -16,7 +16,7 @@ Simulazioak Geigerren eta Marsdenen esperimentua (1909) erreproduzitzen du, goit
 
 ## Nola dabil simulazioa
 
-Pantaila hiru zatiko eszena bat da: ezkerrean, goitik ikusitako hutsezko ganbera, α-iturriarekin, metalezko xaflarekin eta α bat iristen den bakoitzean distira egiten duen pantaila berdearekin, eta azpian jaurtiketa-aginteak; erdian, ereduaren zirkulua, hau da, xaflaren barruan gertatzen dela imajinatzen duguna; eskuinean, gertatzen ari dena azaltzen duen panela. Azpian paper-zerrenda bat dago, «Desbideratze-angelua · zenbat α iristen diren angelu bakoitzera» grafikoarekin. Goiburuan, «Thomson» / «Rutherford» hautagailuak eredua aukeratzen du; azpiko lerroan, «Xafla» atalak metala. Hasierako konfigurazioa hau da: Rutherford, «Urrea» (Z = 79), «Ikusi atomo bat», «Jarioa» martxan, «Energia (α)» 10,0 eta «Erritmoa» 20 α/s.
+Pantaila hiru zatiko eszena bat da: ezkerrean, goitik ikusitako hutsezko ganbera, α-iturriarekin, metalezko xaflarekin eta α bat iristen den bakoitzean distira egiten duen pantaila berdearekin, eta azpian jaurtiketa-aginteak; erdian, ereduaren zirkulua, hau da, xaflaren barruan gertatzen dela imajinatzen duguna; eskuinean, gertatzen ari dena azaltzen duen panela. Azpian paper-zerrenda bat dago, «Desbideratze-angelua · zenbat α iristen diren angelu bakoitzera» grafikoarekin. Goiburuan, «Thomson» / «Rutherford» hautagailuak eredua aukeratzen du; azpiko lerroan, «Xafla» atalak metala. Hasierako konfigurazioa hau da: Rutherford, «Urrea» (Z = 79), «Ikusi atomo bat», «Jarioa» martxan, «Lastertasuna (α)» 10,0 eta «Erritmoa» 20 α/s.
 
 | Agintea | Zer kontrolatzen du irakasleak | Zer erakusten du |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Pantaila hiru zatiko eszena bat da: ezkerrean, goitik ikusitako hutsezko ganbera
 | «Ikusi xafla» / «Ikusi atomo bat» | Ereduaren zirkuluaren handitzea | «Ikusi atomo bat»: atomo bakar bat handituta, bere elektroiekin eta α-en ibilbideekin. «Ikusi xafla»: atomo txiki asko 3 zutabetan, α-ak haien artetik igarotzen direla. Ikuspegia aldatzean kontaketa berrabiarazten da |
 | «Jaurtitzeko modua»: «Banan-banan» | «Jaurtiketaren altuera», −1,00etik 1,00ra (0,00n hasten da, erdiguneko altueran), eta «▶ Jaurti α» botoia. Bisorea ere arrasta daiteke ereduaren zirkuluan zehar, edo zirkuluan ukitu bertara eramateko; bisorearen gaineko ukitu batek, arrastatu gabe, jaurti egiten du. Oihala hautatuta dagoenean, ↑ eta ↓ teklek bisorea mugitzen dute (Maius sakatuta, jauzi handiagoekin) eta Sartu teklak jaurti egiten du | Jaurtiketa bakoitza altuera horretako α bat da. Panelak zenbat desbideratu den esaten du («Azken α»). Altuera atomoaren erdigunerainoko distantzia da: −0,30 eta 0,30 emaitza bera ematen dute, bata goitik eta bestea behetik |
 | «Jaurtitzeko modua»: «Jarioa» | «❚❚ Gelditu» / «▶ Jaurti» botoia eta «Erritmoa», 1etik 60 α/s-ra (20an hasten da) | Zorizko altueretan α-jario bat. «Ikusi xafla» ikuspegian atomo askotara iristen dira; «Ikusi atomo bat» ikuspegian, atomo bakar batera |
-| «Energia (α)» | 4,0tik 16,0ra, 0,5eko pausoetan (10,0n hasten da); bi moduetarako balio du | Energia handiagoa, α azkarragoak eta desbideratze txikiagoa. Agintea benetan abiadura finkatzen du; energia zinetikoa haren karratuarekiko proportzionala da |
+| «Lastertasuna (α)» | 4,0tik 16,0ra, 0,5eko pausoetan (10,0n hasten da); bi moduetarako balio du | α azkarragoek, energia zinetiko handiagoa dutenez (lastertasunaren karratuarekiko proportzionala), gutxiago desbideratzen dira |
 | «↺ Berrabiarazi» | α-ak, kontaketa eta grafikoa ezabatzen ditu | Grafikoa zerora itzultzen da |
 
 Lau elementuk eusten diote azalpenari:
@@ -39,13 +39,13 @@ Simulazioak laguntza-panel bat ere badu («?», «Zer ari gara ikusten?»), idei
 
 ### Erreferentzia-balioak
 
-Eszenan neurtuta, «Rutherford», «Ikusi atomo bat» eta «Energia (α)» 10,0 erabiliz, bestelakorik adierazten ez bada. «Banan-banan» moduan emaitza beti bera da altuera berarentzat. Graduatzailea −0,004n hasten da (0,00 irakurtzen da): 0,00 zehatzarekin, urreak α-a 180°-tan itzuliko luke.
+Eszenan neurtuta, «Rutherford», «Ikusi atomo bat» eta «Lastertasuna (α)» 10,0 erabiliz, bestelakorik adierazten ez bada. «Banan-banan» moduan emaitza beti bera da altuera berarentzat. Graduatzailea −0,004n hasten da (0,00 irakurtzen da): 0,00 zehatzarekin, urreak α-a 180°-tan itzuliko luke.
 
 | Egoera | Desbideratzea |
 | --- | --- |
 | Urrea, altuera 0,00 / 0,05 / 0,10 / 0,20 / 0,30 / 0,50 / 0,80 | 169° / 76° / 41° / 19° / 12° / 5,5° / 2,2° |
 | Altuera 0,00, Z = 1 / 6 / 13 / 14 / 29 / 47 / 79 / 118 | 6° / 58° / 117° / 122° / 151° / 162° / 169° / 172° |
-| Urrea, altuera 0,05, «Energia (α)» 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
+| Urrea, altuera 0,05, «Lastertasuna (α)» 4 / 8 / 10 / 16 | 148° / 98° / 76° / 36° |
 | «Thomson», «Ikusi atomo bat», edozein altuera | 2° baino gutxiago urrearekin eta 10 energiarekin; gehienez 4,3° (Z = 118, energia 4) |
 
 «Jarioa» moduan, «Ikusi xafla» ikuspegian, 500 α edo gehiagorekin (une batetik besterako pare bat puntuko aldeak izan ditzake):
@@ -93,7 +93,7 @@ Euskadiko curriculumak ez ditu Thomsonen eta Rutherforden ereduak izenez aipatze
 1. «Rutherford», «Ikusi atomo bat» eta «Banan-banan». Sakatu «Beste elementu bat» eta jarri Z = 14 («14 · Silizioa»). Seinalatu protoiak (gorriak), neutroiak (grisak) eta elektroiak zirkuluaren azpiko legendan. Gogorarazi α-k bi protoi eta bi neutroi dituela, haren marrazkian ikusten den bezala. Ohartarazi nukleoa erraldoi marraztuta dagoela.
 2. Jaurti α bat 0,03 altueran. Ohartarazi ibilbidea nukleora iritsi aurretik kurbatzen dela: indar elektrikoak urrutira jarduten du, ukitu gabe (28° inguruko desbideratzea). Konparatu grabitatearekin, erakarri baino ez duena egiten.
 3. Jaitsi Z 1era («1 · Hidrogenoa») eta jaurti 0,00 altueran: desbideratzea ez da 6° ingurutik pasatzen. Z = 14rekin 122° inguru desbideratzen da; «Urrea»rekin (Z = 79), errebotatu egiten du (169° inguru). Protoi gehiago, karga gehiago, aldarapen gehiago.
-4. Urrearekin, jaurti altuera berean, 0,05ean, «Energia (α)» 4, 10 eta 16 erabiliz. Desbideratzea 148° ingurutik 76° ingurura eta 36° ingurura jaisten da.
+4. Urrearekin, jaurti altuera berean, 0,05ean, «Lastertasuna (α)» 4, 10 eta 16 erabiliz. Desbideratzea 148° ingurutik 76° ingurura eta 36° ingurura jaisten da.
 5. Pasatu «Ikusi xafla» ikuspegira «Jarioa»rekin eta konparatu Z = 1, Z = 14 eta Z = 79 (elementua aldatzen den bakoitzean kontaketa berrabiarazten da). Z = 1ekin guztiak lehen barran erortzen dira. Z = 14rekin, desbideratutakoak 20°–40° inguruan multzokatzen dira; Z = 79rekin, 70°–80° inguruan, eta gorriak agertzen dira. Idatzi arbelean lehen barraren ehunekoa eta desbideratutakoen barra nagusia.
 
 ### DBHko 4. maila (Fisika eta Kimika): eredu atomikoen bilakaera
@@ -112,7 +112,7 @@ Euskadiko curriculumak ez ditu Thomsonen eta Rutherforden ereduak izenez aipatze
 2. Itxaron 500 α inguru izan arte (n = 500, grafikoaren goiko eskuinean). Guztiak 0°–10° barran erortzen dira eta panelak % 100 markatzen du «Ia zuzen pasatzen dira» lerroan. Hori da ereduaren iragarpena. «⤢» botoiarekin grafikoa handitzen da eta barra bakoitzaren ehunekoa irakur daiteke.
 3. Sakatu «Rutherford». Pasatu sagua barretatik: lehenak % 88 inguru du, eta gorriek % 4 inguru batera. Kontatu Geigerrek eta Marsdenek Thomsonek azaldu ezin zituen erreboteak ikusi zituztela, nahiz eta askoz gutxiago: 8000tik 1 (grafikoak berak ohartarazten du hemen gehiago itzultzen direla).
 4. Sakatu «Ikusi atomo bat» eta «Banan-banan». Azaldu desbideratzea α-a nukleotik zenbat gertu igarotzen den horren araberakoa dela: urrearekin, 169° 0,00 altueran, 41° 0,10ean eta 2° 0,80an. Horrela ondorioztatu zen nukleoa txikia dela.
-5. 0,05 altuerarekin, mugitu «Energia (α)» 4tik 16ra: desbideratzea 148° ingurutik 36° ingurura pasatzen da. Aginteak abiadura finkatzen du; energia zinetikoa v²-rekin hazten da, beraz 16rekin 4rekin baino 16 aldiz handiagoa da eta α askoz gutxiago desbideratzen da.
+5. 0,05 altuerarekin, mugitu «Lastertasuna (α)» 4tik 16ra: desbideratzea 148° ingurutik 36° ingurura pasatzen da. Aginteak abiadura finkatzen du; energia zinetikoa v²-rekin hazten da, beraz 16rekin 4rekin baino 16 aldiz handiagoa da eta α askoz gutxiago desbideratzen da.
 6. Seinalatu simulazioak elektroiak geruzatan marrazten dituela (2, 8, 18, 32, 18 eta 1 urrean). Hori ez zegoen Rutherforden ereduan: Bohrren eta Sommerfelden ekarpen geroagokoa da.
 
 ### Batxilergoko 2. maila (Fisika): eremu eta potentzial elektrikoak
@@ -129,7 +129,7 @@ Euskadiko curriculumak ez ditu Thomsonen eta Rutherforden ereduak izenez aipatze
 
 1. «Thomson», «Ikusi atomo bat», urrea. Aplikatu Gauss esfera kargatuari: barruan, eremua r-rekin hazten da; kanpoan, 1/r²-rekin jaisten da. Gehienezko eremua gainazalean dago eta ahula da. α-ak ia ez dira desbideratzen (2° baino gutxiago).
 2. Sakatu «Rutherford» Z berarekin. Karga guztia askoz erradio txikiagoan dago, eta nukleotik gertu eremua erraldoia da. Jaurti 0,00 altueran: α-k errebotatu egiten du eta «ATZERA DATOR!» zigilua agertzen da.
-3. Aurrez aurreko talka: ½ m v² = k q Q / r_min erabiliz, energia laukoizteak r_min laurdenera murrizten du. Laukoizteko, abiadura bikoiztu behar da: «Energia (α)» 8 eta gero 16. 0,02 altueran, arrastoa nukleotik 20 unitate ingurura igarotzen da 8rekin eta 9 ingurura 16rekin (unitatea marrazkiarena da, non urrezko atomoak 177 neurtzen duen). Murrizketa 1/4 baino pixka bat txikiagoa da, simulazioan indarra 1,2 atomo-erradiotik aurrera deuseztatzen delako.
+3. Aurrez aurreko talka: ½ m v² = k q Q / r_min erabiliz, energia laukoizteak r_min laurdenera murrizten du. Laukoizteko, abiadura bikoiztu behar da: «Lastertasuna (α)» 8 eta gero 16. 0,02 altueran, arrastoa nukleotik 20 unitate ingurura igarotzen da 8rekin eta 9 ingurura 16rekin (unitatea marrazkiarena da, non urrezko atomoak 177 neurtzen duen). Murrizketa 1/4 baino pixka bat txikiagoa da, simulazioan indarra 1,2 atomo-erradiotik aurrera deuseztatzen delako.
 4. 10eko energiarekin, jaurti α-ak nukleotik gero eta gertuago, altuera aldi bakoitzean erdira murriztuz: 0,20, 0,10 eta 0,05. 19°, 41° eta 76° inguru ateratzen dira. θ/2-ren kotangentea (5,9, 2,7 eta 1,3) gutxi gorabehera erdira murrizten da inpaktu-parametroa erdira murrizten den bakoitzean, Rutherfordek iragartzen duen bezala.
 5. Iruzkindu α iturria igorle erradioaktibo bat dela (laguntzak «radio-iturri bat» dio) eta α helio-nukleo bat dela. α-k nukleoa ukituko balu, indar nuklearrak jardungo luke, eta simulazioak ez du hori barne hartzen.
 
@@ -150,7 +150,7 @@ Simulazioak, batez ere, atomo trinkoaren ideiari eta partikulak talka egitean ba
 | «α-ak elektroiekin talka egitean desbideratzen dira» | Elektroien masa oso txikia da eta ia ez dute α-a desbideratzen | «Thomson», «Ikusi atomo bat», «Beste elementu bat» Z = 118rekin: α-k elektroi-eraztun guztiak zeharkatzen ditu eta ia zuzen jarraitzen du (5° baino gutxiago) |
 | «Eredua aldatzen bada, aurrekoa inozokeria zelako da» | Eredu bat ordezkatzen da esperimentu batek haren iragarpena gezurtatzen duenean | «Thomson», «Ikusi xafla»: dena lehen barran. Sakatu «Rutherford»: Thomsonek azaltzen ez dituen barra gorriak agertzen dira, eta marra etenezko edukiak Thomsonek emandakoa gordetzen du |
 | «Nukleoak atomoaren zati handi bat hartzen du» | Nukleoa oso txikia da: horregatik errebote gutxi daude | «Rutherford», «Ikusi atomo bat», urrea: nukleoaren altueran ia jaurtitako α-ek bakarrik errebotatzen dute; 0,50 altueran desbideratzea 5° ingurukoa da eta 0,80an, 2° ingurukoa |
-| «α partikula guztiak berdin desbideratzen dira, atomoa edo abiadura edozein dela ere» | Desbideratzea nukleoaren kargarekin hazten da eta α-ren energiarekin jaisten da | «Rutherford», «Ikusi atomo bat», 0,00 altuera: Z = 1 (6° inguru) eta urrea (errebotatu egiten du). Gero, urrearekin eta 0,05 altuerarekin, «Energia (α)» 4 eta 16 |
+| «α partikula guztiak berdin desbideratzen dira, atomoa edo abiadura edozein dela ere» | Desbideratzea nukleoaren kargarekin hazten da eta α-ren energiarekin jaisten da | «Rutherford», «Ikusi atomo bat», 0,00 altuera: Z = 1 (6° inguru) eta urrea (errebotatu egiten du). Gero, urrearekin eta 0,05 altuerarekin, «Lastertasuna (α)» 4 eta 16 |
 | «α partikula elektroi bat bezalakoa da» | α helio-nukleo bat da, bi protoirekin eta bi neutroirekin eta karga positiboarekin | Seinalatu hegan doan α bat: bi puntu gorrirekin (protoiak) eta bi grisekin (neutroiak) marrazten da. Konparatu atomoaren elektroi urdinekin |
 
 ## Ezagutzea komeni diren sinplifikazioak
@@ -166,7 +166,7 @@ Simulazioak bi ereduen arteko kontraste kualitatiboa lehenesten du eta, horretar
 7. **Nukleoa «biguna» da eta ez dago indar nuklearrik.** Indarra erdigunetik gertu leuntzen da eta 1,2 atomo-erradiotik aurrera deuseztatzen da, eta energia simulazioaren unitateetan neurtzen da, ez MeV-tan. Z baxuko atomo baten erdigunera zehatz-zehatz eta energia handiz jaurtitako α batek zeharkatu egiten du desbideratu gabe (Z = 1 eta 0,00 altuera zehatzarekin, 0°).
 8. **Nukleoa eta geruzak ez dira zehatzak.** Nukleoa gehienez 34 nukleoirekin marrazten da, ausaz nahasita gorri eta gris artean, beraz ezin dira Z protoi eta Z neutroi zenbatu (benetako urreak 118 neutroi ditu). Elektroiak betetze-ordena errealaren arabera banatzen dira geruzatan (2, 8, 18, 32, 18 eta 1 urrean), Bohrren eta mekanika kuantikoaren ideia dena, ez Rutherforden ideia. DBHko 4. mailatik aurrera komeni da anakronismoa seinalatzea.
 9. **Elektroiek ia inoiz ez dute talka egiten.** α-ren masa elektroiarena baino 7350 aldiz handiagoa da, 7300 inguruko benetako balioaren hurbil. Baina haien talka-erradioa oso txikia da eta talkak ia ez dira gertatzen. Rutherforden ereduan elektroiek ez dute indarrik egiten α-ren gainean.
-10. **«Energia (α)» abiadura bat da.** Aginteak 4tik 16ra doa unitaterik gabe eta jaurtiketa-abiadura finkatzen du; energia zinetikoa haren karratuarekiko proportzionala da. 5 MeV-ko benetako α batek 15 000 km/s inguru egiten ditu, baina hori ez da erakusten.
+10. **α-en lastertasunak ez du unitaterik.** Aginteak 4tik 16ra doa eta jaurtiketa-lastertasuna finkatzen du; energia zinetikoa haren karratuarekiko proportzionala da. 5 MeV-ko benetako α batek 15 000 km/s inguru egiten ditu, baina hori ez da erakusten.
 
 ## Ikasleen jarduera-fitxa
 

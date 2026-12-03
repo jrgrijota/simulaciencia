@@ -81,7 +81,7 @@ export const simulations = [
   },
   {
     id: 'sim-espectros',
-    title: 'Espectros Atómicos',
+    title: 'Espectros atómicos',
     description:
       "Una lámpara, un cañón de electrones y un tubo de gas con prisma y espectroscopio: descubre cómo el átomo de Bohr absorbe y emite solo unos colores, la huella de cada elemento.",
     tags: ['Química', 'ESO', 'Bachillerato'],
@@ -95,7 +95,7 @@ export const simulations = [
       "A lamp, an electron gun and a gas tube with a prism and spectroscope: see how Bohr's atom absorbs and emits only certain colours, the fingerprint of each element.",
     },
     ca: {
-      title: 'Espectres Atòmics',
+      title: 'Espectres atòmics',
       description:
       "Una làmpada, un canó d’electrons i un tub de gas amb prisma i espectroscopi: descobreix com l’àtom de Bohr absorbeix i emet només uns colors, l’empremta de cada element.",
     },
@@ -112,7 +112,7 @@ export const simulations = [
   },
   {
     id: 'sim-gases',
-    title: 'Cinética de Gases',
+    title: 'Cinética de gases',
     description:
       "Mira por dentro un globo y un cilindro con émbolo: las moléculas chocan contra las paredes y esos choques son la presión. Comprueba las leyes de Boyle, Charles, Gay-Lussac y Avogadro.",
     tags: ['Física', 'ESO', 'Bachillerato'],
@@ -126,7 +126,7 @@ export const simulations = [
       "Look inside a balloon and a cylinder with a piston: the molecules hit the walls and those collisions are the pressure. Test Boyle's, Charles's, Gay-Lussac's and Avogadro's laws.",
     },
     ca: {
-      title: 'Cinètica dels Gasos',
+      title: 'Cinètica dels gasos',
       description:
       "Mira per dins un globus i un cilindre amb èmbol: les molècules xoquen contra les parets i aquests xocs són la pressió. Comprova les lleis de Boyle, Charles, Gay-Lussac i Avogadro.",
     },
@@ -143,7 +143,7 @@ export const simulations = [
   },
   {
     id: 'sim-modelos',
-    title: 'Modelos Atómicos',
+    title: 'Modelos atómicos',
     description:
       "Repite el experimento de Geiger y Marsden: lanza partículas α contra una lámina de metal y mira cómo sus destellos obligaron a pasar del modelo de Thomson al de Rutherford.",
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
@@ -157,7 +157,7 @@ export const simulations = [
       "Repeat Geiger and Marsden's experiment: fire α particles at a metal foil and see how their flashes forced scientists to move from Thomson's model to Rutherford's.",
     },
     ca: {
-      title: 'Models Atòmics',
+      title: 'Models atòmics',
       description:
       "Repeteix l'experiment de Geiger i Marsden: llança partícules α contra una làmina de metall i mira com els seus espurneigs van obligar a passar del model de Thomson al de Rutherford.",
     },
@@ -174,7 +174,7 @@ export const simulations = [
   },
   {
     id: 'sim-velocidad-reaccion',
-    title: 'Velocidad de Reacción',
+    title: 'Velocidad de reacción',
     description:
       "Cómo afectan temperatura, concentración, catalizador y forma de las moléculas a la rapidez de una reacción, con carreras de comparación y un modo choque que muestra por qué hacen falta energía y orientación.",
     tags: ['Química', 'ESO', 'Bachillerato'],
@@ -188,7 +188,7 @@ export const simulations = [
       "How temperature, concentration, catalysts and molecule shape change reaction rate, with comparison races and a collision mode showing why particles need enough energy and the right orientation.",
     },
     ca: {
-      title: 'Velocitat de Reacció',
+      title: 'Velocitat de reacció',
       description:
       "Com afecten la temperatura, la concentració, el catalitzador i la forma de les molècules a la rapidesa d'una reacció, amb curses de comparació i un mode xoc que mostra per què calen energia i orientació.",
     },
@@ -205,7 +205,7 @@ export const simulations = [
   },
   {
     id: 'sim-atomo-real',
-    title: 'El Átomo por Dentro',
+    title: 'El átomo por dentro',
     description:
       "Construye átomos con protones, neutrones y electrones: descubre qué es un elemento, un isótopo o un ion, mira un núcleo radiactivo transformarse y compara el núcleo con el átomo a escala real.",
     tags: ['Física', 'Química', 'ESO', 'Bachillerato'],
@@ -219,7 +219,7 @@ export const simulations = [
       "Build atoms from protons, neutrons and electrons: find out what makes an element, an isotope or an ion, watch a radioactive nucleus transform and compare the nucleus with the atom at real scale.",
     },
     ca: {
-      title: "L'Àtom per Dins",
+      title: "L'àtom per dins",
       description:
       "Construeix àtoms amb protons, neutrons i electrons: descobreix què és un element, un isòtop o un ió, mira com es transforma un nucli radioactiu i compara el nucli amb l'àtom a escala real.",
     },
@@ -236,7 +236,7 @@ export const simulations = [
   },
   {
     id: 'sim-enlaces-quimicos',
-    title: 'Enlaces Químicos',
+    title: 'Enlaces químicos',
     description:
       "Enlace iónico, covalente y metálico: forma enlaces átomo a átomo, mira la red del cristal y pon a prueba la sustancia: conducir, empujar, deformar o calentar. Con retos y álbum de compuestos.",
     tags: ['Química', 'ESO', 'Bachillerato'],
@@ -250,7 +250,7 @@ export const simulations = [
       "Ionic, covalent and metallic bonding: build bonds atom by atom, look at the crystal lattice and test the substance by conducting, pushing, deforming or heating it. With challenges and a compound album.",
     },
     ca: {
-      title: 'Enllaços Químics',
+      title: 'Enllaços químics',
       description:
       "Enllaç iònic, covalent i metàl·lic: forma enllaços àtom a àtom, mira la xarxa del cristall i posa a prova la substància: conduir, empènyer, deformar o escalfar. Amb reptes i àlbum de compostos.",
     },
@@ -267,7 +267,7 @@ export const simulations = [
   },
   {
     id: 'sim-orbitas',
-    title: 'Órbitas y Gravitación',
+    title: 'Órbitas y gravitación',
     description:
       "Dispara la bala de Newton hasta ponerla en órbita y recorre las leyes de Kepler, el Sistema Solar y las estrellas dobles, con gráficas, ritmo de tiempo y retos.",
     tags: ['Física', 'ESO', 'Bachillerato'],
@@ -281,7 +281,7 @@ export const simulations = [
       "Fire Newton's cannonball until it orbits, then explore Kepler's laws, the Solar System and binary stars, with graphs, a time rate control and challenges.",
     },
     ca: {
-      title: 'Òrbites i Gravitació',
+      title: 'Òrbites i gravitació',
       description:
       "Dispara la bala de Newton fins a posar-la en òrbita i recorre les lleis de Kepler, el Sistema Solar i les estrelles binàries, amb gràfiques, ritme de temps i reptes.",
     },
@@ -298,7 +298,7 @@ export const simulations = [
   },
   {
     id: 'sim-cambios-estado',
-    title: 'Cambios de Estado',
+    title: 'Cambios de estado',
     description:
       'Calienta y enfría una sustancia viendo sus partículas y su curva de calentamiento, y mira con el diagrama de fases por qué el agua hierve a unos 72 °C en el Everest.',
     tags: ['Física', 'Química', 'ESO'],
@@ -312,7 +312,7 @@ export const simulations = [
         'Heat and cool a substance while watching its particles and heating curve, and use the phase diagram to see why water boils at about 72 °C on Everest.',
     },
     ca: {
-      title: "Canvis d'Estat",
+      title: "Canvis d'estat",
       description:
         "Escalfa i refreda una substància veient-ne les partícules i la corba d'escalfament, i mira amb el diagrama de fases per què l'aigua bull a uns 72 °C a l'Everest.",
     },
@@ -329,7 +329,7 @@ export const simulations = [
   },
   {
     id: 'sim-ajuste-reaccion',
-    title: 'Ajuste de Reacciones',
+    title: 'Ajuste de reacciones',
     description:
       'Ajusta ecuaciones viendo cómo se reordenan los átomos, comprueba en una balanza las leyes de Lavoisier y Proust y halla el reactivo limitante y el rendimiento.',
     tags: ['Química', 'ESO', 'Bachillerato'],
@@ -343,7 +343,7 @@ export const simulations = [
         "Balance equations by watching the atoms rearrange, check Lavoisier's and Proust's laws on a balance, and discover the limiting reactant and the yield.",
     },
     ca: {
-      title: 'Ajust de Reaccions',
+      title: 'Ajust de reaccions',
       description:
         "Ajusta equacions veient com es reordenen els àtoms, comprova amb una balança les lleis de Lavoisier i Proust, i descobreix el reactiu limitant i el rendiment.",
     },
@@ -353,14 +353,14 @@ export const simulations = [
         'Doitu ekuazioak atomoen berrantolaketa ikusiz, egiaztatu balantzan Lavoisierren eta Prousten legeak, eta aurkitu erreaktibo mugatzailea eta errendimendua.',
     },
     gl: {
-      title: 'Axuste de Reaccións',
+      title: 'Axuste de reaccións',
       description:
         'Axusta ecuacións vendo como se reordenan os átomos, comproba cunha balanza as leis de Lavoisier e Proust, e descobre o reactivo limitante e o rendemento.',
     },
   },
   {
     id: 'sim-energia-mecanica',
-    title: 'Energía Mecánica',
+    title: 'Energía mecánica',
     description:
       'Montaña rusa y péndulo: observa cómo la energía potencial se convierte en cinética y, con rozamiento, cómo la energía mecánica se degrada en calor.',
     tags: ['Física', 'ESO', 'Bachillerato'],
@@ -374,7 +374,7 @@ export const simulations = [
         'Roller coaster and pendulum: watch potential energy turn into kinetic energy and, with friction, mechanical energy being degraded into heat.',
     },
     ca: {
-      title: 'Energia Mecànica',
+      title: 'Energia mecànica',
       description:
         "Muntanya russa i pèndol: observa com l'energia potencial es converteix en cinètica i, amb fregament, com l'energia mecànica es degrada en calor.",
     },
@@ -391,7 +391,7 @@ export const simulations = [
   },
   {
     id: 'sim-circuitos',
-    title: 'Circuitos Eléctricos',
+    title: 'Circuitos eléctricos',
     description:
       "Fuente de alimentación, bombillas o resistencias, amperímetros y voltímetro: comprueba la ley de Ohm, compara serie y paralelo y mira cómo se mueven los electrones dentro del cable.",
     tags: ['Física', 'ESO'],
@@ -405,7 +405,7 @@ export const simulations = [
       "Power supply, bulbs or resistors, ammeters and a voltmeter: check Ohm's law, compare series and parallel and watch how the electrons move inside the wire.",
     },
     ca: {
-      title: 'Circuits Elèctrics',
+      title: 'Circuits elèctrics',
       description:
       "Font d'alimentació, bombetes o resistències, amperímetres i voltímetre: comprova la llei d'Ohm, compara sèrie i paral·lel i mira com es mouen els electrons dins del cable.",
     },
@@ -453,7 +453,7 @@ export const simulations = [
   },
   {
     id: 'sim-cinematica',
-    title: 'Gráficas del Movimiento',
+    title: 'Gráficas del movimiento',
     description:
       "Un coche o una persona en una calle con cinta métrica y sus gráficas x‑t, v‑t y a‑t a la vista: MRU y MRUA, 10 gráficas para copiar, retos ★ y un modo para moverlo tú.",
     tags: ['Física', 'ESO'],
@@ -467,7 +467,7 @@ export const simulations = [
       "A car or a person on a street with a tape measure and live x‑t, v‑t and a‑t graphs: uniform and accelerated motion, 10 graphs to copy, ★ challenges and a mode to move it yourself.",
     },
     ca: {
-      title: 'Gràfiques del Moviment',
+      title: 'Gràfiques del moviment',
       description:
       "Un cotxe o una persona en un carrer amb cinta mètrica i les gràfiques x‑t, v‑t i a‑t a la vista: MRU i MRUA, 10 gràfiques per copiar, reptes ★ i un mode per moure’l tu.",
     },
@@ -484,7 +484,7 @@ export const simulations = [
   },
   {
     id: 'sim-caida-libre',
-    title: 'Caída Libre y Tiro Parabólico',
+    title: 'Caída libre y tiro parabólico',
     description:
       "Lanza objetos en la Tierra, la Luna, Marte o Júpiter, con y sin aire: estela, vectores, gráficas siempre a la vista y problemas para calcular y comprobar el resultado.",
     tags: ['Física', 'ESO', 'Bachillerato'],
@@ -498,7 +498,7 @@ export const simulations = [
       "Launch objects on Earth, the Moon, Mars or Jupiter, with and without air: trail, vectors, graphs always in view and problems to work out and check your answer.",
     },
     ca: {
-      title: 'Caiguda Lliure i Tir Parabòlic',
+      title: 'Caiguda lliure i tir parabòlic',
       description:
       "Llança objectes a la Terra, la Lluna, Mart o Júpiter, amb aire i sense: estela, vectors, gràfiques sempre a la vista i problemes per calcular i comprovar el resultat.",
     },
@@ -508,7 +508,7 @@ export const simulations = [
       "Jaurti objektuak Lurrean, Ilargian, Martetan edo Jupiterren, airearekin eta airerik gabe: arrastoa, bektoreak, beti ikusgai dauden grafikoak eta emaitza kalkulatu eta egiaztatzeko problemak.",
     },
     gl: {
-      title: 'Caída Libre e Tiro Parabólico',
+      title: 'Caída libre e tiro parabólico',
       description:
       "Lanza obxectos na Terra, na Lúa, en Marte ou en Xúpiter, con aire e sen el: estela, vectores, gráficas sempre á vista e problemas para calcular e comprobar o resultado.",
     },

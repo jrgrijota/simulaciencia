@@ -4,13 +4,13 @@
 //
 // Para activarlo: en MailerLite, Formularios → crear formulario incrustado → copiar de la
 // dirección «.../jsonp/<CUENTA>/forms/<FORMULARIO>/subscribe» los dos números aquí abajo.
-// Mientras estén vacíos la casilla no se muestra (salvo con ?boletin=1 para ver cómo queda).
+// Si se vaciaran, la casilla dejaría de mostrarse (salvo con ?boletin=1 para ver cómo queda).
 import { L, getLang } from '../i18n.js';
 import { PAGE_PATHS } from '../paths.js';
 import { trackEvent } from '../analytics.js';
 
-const ML_ACCOUNT = '';
-const ML_FORM = '';
+const ML_ACCOUNT = '2843584';
+const ML_FORM = '205833141369177295';
 const ENDPOINT = `https://assets.mailerlite.com/jsonp/${ML_ACCOUNT}/forms/${ML_FORM}/subscribe`;
 
 const configured = () => Boolean(ML_ACCOUNT && ML_FORM);

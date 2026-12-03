@@ -16,9 +16,9 @@ With the orbits simulation you will repeat Newton's thought experiment: firing a
 
 If your prediction turns out to be wrong, don't rub it out: getting it wrong and understanding why is the best way to learn.
 
-Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/orbitas** and set it up as described under “Set up the simulation”.
+Each activity has a link that opens the simulation already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/orbitas** and set it up as described under “Set up the simulation”. The simulation can also be embedded in the class virtual learning environment (Moodle, Google Sites…).
 
-**How to read the data.** In “Newton's Cannonball”, the “Launch Speed” slider sets the speed of the shot in km/s, and the “Orbital Status” panel gives the speed, the altitude above the ground, the type of trajectory and the period (how long it takes to go round once). The “2×” and “4×” buttons speed up time.
+**How to read the data.** In “Newton’s cannonball”, the “Firing speed” slider sets the speed of the shot in km/s. The panel on the right gives the cannonball’s speed, its height above the ground, the gravity at that point, the period (how long it takes to go round once), the turns and the energy per kilogram. The green arrow is the velocity (always tangent to the path) and the pink one is the force of gravity. “Pause” stops the motion and the “Rate” buttons speed it up or slow it down.
 
 ## Before you start
 
@@ -35,7 +35,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 1. Newton's cannonball
 
-**Set up the simulation:** **Newton's Cannonball** mode with the launch speed at **3.45 km/s**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=newton&velocidad=3.45)
+**Set up the simulation:** “Newton’s cannonball” mode with the “Firing speed” at **3.45 km/s**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=newton&velocidad=3.45)
 
 **Predict.** If you fire the cannonball faster and faster, what do you think will happen? Draw the paths you expect for a slow ball, a fast one and a very fast one.
 
@@ -44,18 +44,18 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 |  |
 |  |
 
-**Observe.** Press “▶ Fire”. Then press “↺ Reset”, change the speed with the slider and fire again.
+**Observe.** Press “Fire”. When it finishes, move the “Firing speed” slider to the next value and fire again. To repeat a shot, press “Reset”.
 
-| Launch speed (km/s) | Does it reach the ground? | Trajectory shown on the panel |
+| Firing speed (km/s) | Does it reach the ground? How far from the cannon? | Panel label |
 | --- | --- | --- |
 | 3.45 |  |  |
 | 5.75 |  |  |
-| 6.90 (“Vc” button) |  |  |
+| 6.89 (“Circular” button) |  |  |
 
 **Explain.**
 
 1. Why does the cannonball fall? Which force pulls on it?
-2. At 6.90 km/s the cannonball goes round and round without touching the ground. Has it stopped falling? Open the “Newton's thought experiment” card if you need help.
+2. At 6.89 km/s the cannonball goes round and round without touching the ground. Has it stopped falling? Press “?” (What can I see?) if you need help.
 
 | My answers |
 | --- |
@@ -64,7 +64,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 2. A circular orbit
 
-**Set up the simulation:** **Newton's Cannonball** with **6.90 km/s** (“Vc” button). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=newton&velocidad=6.9)
+**Set up the simulation:** “Newton’s cannonball” with **6.89 km/s** (“Circular” button). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=newton&ejemplo=circular)
 
 **Predict.** During a complete orbit, will the speed and height of the cannonball change? Which forces do you think act on it?
 
@@ -72,12 +72,12 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Fire and write down the data in the “Orbital Status” panel at two different points of the orbit.
+**Observe.** Press “Fire”. Press “Pause” at two different points of the orbit, write down the data from the panel and press “Resume”.
 
-| Moment | Speed (km/s) | Altitude (km) | Period (min) | Orbits |
-| --- | --- | --- | --- | --- |
-| First reading |  |  |  |  |
-| Second reading |  |  |  |  |
+| Moment | Speed (km/s) | Height (km) | Gravity here (m/s²) | Period (min) | Turns |
+| --- | --- | --- | --- | --- | --- |
+| First reading |  |  |  |  |  |
+| Second reading |  |  |  |  |  |
 
 **Explain.**
 
@@ -91,7 +91,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 3. Faster: ellipses and escape
 
-**Set up the simulation:** **Newton's Cannonball** with **8.05 km/s**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=newton&velocidad=8.05)
+**Set up the simulation:** “Newton’s cannonball” with **8.05 km/s**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=newton&velocidad=8.05)
 
 **Predict.** Now the cannonball leaves faster than in the circular orbit. What shape will its path have? Will it always travel at the same speed?
 
@@ -99,17 +99,17 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Fire, press “4×” and look at the furthest point (apogee, marked in blue) and the closest point (perigee, in yellow). Then try 10.35 km/s.
+**Observe.** Press “Fire” and raise the “Rate” to 2 or 4 if it seems slow. Press “Pause” when the cannonball is at the point closest to the Earth (perigee) and at the furthest point (apogee); the labels on the scene mark them. You can also drag the vertical line on the “Height h” graph. Then try 10.35 km/s.
 
-| Launch speed (km/s) | Trajectory | Speed at perigee (km/s) | Speed at apogee (km/s) | Energy ε (km²/s²) |
+| Firing speed (km/s) | Panel label | Speed at perigee (km/s) | Speed at apogee (km/s) | Energy/kg (MJ/kg) |
 | --- | --- | --- | --- | --- |
 | 8.05 |  |  |  |  |
 | 10.35 |  | — | — |  |
 
 **Explain.**
 
-1. Where does the cannonball travel faster, close to the Earth or far away? Explain it using kinetic and potential energy.
-2. What is different about the energy ε when the cannonball escapes? Why does it not come back?
+1. Where does the cannonball travel faster, close to the Earth or far away? Explain it using kinetic and potential energy; the “Energy per kg” graph will help.
+2. What is different about the energy/kg when the cannonball escapes? Why does it not come back?
 
 | My answers |
 | --- |
@@ -120,26 +120,26 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 **Set up the simulation:** **Solar System** mode. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=planetas)
 
-**Predict.** Which planet do you think takes longer to go round the Sun: Mercury or Neptune? Why?
+**Predict.** Which planet do you think takes longer to go round the Sun: Mercury or Neptune? Which one moves faster? Why?
 
 | My prediction |
 | --- |
 |  |
 
-**Observe.** The “Planets” list gives the mean distance from the Sun (a, in astronomical units, AU) and the period (T, in years). Click on each planet to see T²/a³.
+**Observe.** Choose each planet with the “Planet” buttons (or by tapping it in the sky). The panel gives the mean distance from the Sun (a, in astronomical units, AU), the period (T, in years), T²/a³ and the mean speed. To watch Neptune go round once, raise the “Rate” to 20.
 
-| Planet | a (AU) | T (years) | T²/a³ |
-| --- | --- | --- | --- |
-| Mercury |  |  |  |
-| Earth |  |  |  |
-| Mars |  |  |  |
-| Jupiter |  |  |  |
-| Neptune |  |  |  |
+| Planet | a (AU) | T (years) | T²/a³ | Mean speed (km/s) |
+| --- | --- | --- | --- | --- |
+| Mercury |  |  |  |  |
+| Earth |  |  |  |  |
+| Mars |  |  |  |  |
+| Jupiter |  |  |  |  |
+| Neptune |  |  |  |  |
 
 **Explain.**
 
-1. How is the distance from the Sun related to the period?
-2. What is special about the last column? This is Kepler's third law.
+1. How are the distance from the Sun, the period and the mean speed related?
+2. What is special about the T²/a³ column? This is Kepler's third law.
 
 | My answers |
 | --- |
@@ -148,23 +148,23 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 5. Kepler's laws
 
-**Set up the simulation:** **Kepler's Laws** mode, **1st Law** with eccentricity 0.50. [Open the 1st law](https://simulaciencia.es/en/simulations/orbitas/?modo=kepler&ley=1&e=0.5) · [Open the 2nd law](https://simulaciencia.es/en/simulations/orbitas/?modo=kepler&ley=2&e=0.9)
+**Set up the simulation:** “Kepler's Laws” mode, **1st · ellipse** with “Eccentricity e” 0.50. [Open the 1st law](https://simulaciencia.es/en/simulations/orbitas/?modo=kepler&ley=1&e=0.5) · [Open the 2nd law](https://simulaciencia.es/en/simulations/orbitas/?modo=kepler&ley=2&e=0.9)
 
-**Predict.** Where is the Sun in a planet's orbit: at the centre or somewhere else? Does the planet move equally fast all the way round?
+**Predict.** Where is the Sun in a planet's orbit: at the centre or somewhere else? Does the planet move at the same speed all the way round?
 
 | My prediction |
 | --- |
 |  |
 
-**Observe.** In the 1st law, move the “Eccentricity (e)” and look at the shape of the orbit and the position of the Sun. Then open the 2nd law and watch the yellow area swept by the Sun–planet line.
+**Observe.** In the 1st law, move “Eccentricity e” and look at the shape of the orbit, the position of the Sun and the labels “centre” and “empty focus”. Then open the 2nd law: the coloured zones are the area swept by the Sun–planet line in one month. Read the speed on the panel when the planet is close to the Sun (“PERIHELION”) and far away (“APHELION”).
 
 | Situation | What I observe |
 | --- | --- |
 | e = 0.00 |  |
 | e = 0.50: where is the Sun? |  |
 | e = 0.90 |  |
-| 2nd law: where does the planet go fastest? |  |
-| 2nd law: what is the swept area like close to and far from the Sun? |  |
+| 2nd law: speed at perihelion and at aphelion (km/s) |  |
+| 2nd law: what is the area of each coloured zone like close to and far from the Sun? |  |
 
 **Explain.** The Earth's orbit has e = 0.017. Try a similar value (0.02). Is it very stretched? Why should planetary orbits not be drawn as very elongated ellipses?
 
@@ -174,7 +174,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 6. Two stars that attract each other
 
-**Set up the simulation:** **Binary Stars** mode with 2.0 and 1.0 solar masses. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=binarias&m1=2&m2=1&separacion=1.6)
+**Set up the simulation:** “Binary stars” mode with “Mass of the orange star” 2.0 and “Mass of the blue star” 1.0 solar masses (M☉) and “Separation” 1.6 AU. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/orbitas/?modo=binarias&m1=2&m2=1&separacion=1.6)
 
 **Predict.** If one star has twice the mass of the other, which one will move? Around which point will they turn?
 
@@ -182,17 +182,17 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Look at the orbits of the two stars and the green cross “CM” (centre of mass). Change the masses.
+**Observe.** Look at the orbits of the two stars and the “centre of mass” point. Change the masses with the sliders and read r₁ and r₂ (the radius of each star's orbit, in AU) on the panel.
 
-| Star 1 (M☉) | Star 2 (M☉) | Which one has the bigger orbit? | Where is the CM? |
-| --- | --- | --- | --- |
-| 2.0 | 1.0 |  |  |
-| 3.0 | 3.0 |  |  |
-| 5.0 | 0.5 |  |  |
+| Orange (M☉) | Blue (M☉) | Which one has the bigger orbit? | r₁ (AU) | r₂ (AU) | Where is the centre of mass? |
+| --- | --- | --- | --- | --- | --- |
+| 2.0 | 1.0 |  |  |  |  |
+| 3.0 | 3.0 |  |  |  |  |
+| 5.0 | 0.5 |  |  |  |  |
 
 **Explain.**
 
-1. Why do both stars move and not just the small one? Think about Newton's third law.
+1. Why do both stars move and not just the small one? Look at the pink arrows of “Forces and velocities” and think about Newton's third law.
 2. With 5.0 and 0.5 M☉, the big star hardly moves. Why, then, do we say that the Earth goes round the Sun?
 
 | My answers |
@@ -206,7 +206,7 @@ Solve these without the simulation. Write the law, the calculation with its unit
 
 1. Calculate the weight of a 70 kg astronaut on the surface of the Earth and on the Space Station, 400 km up, where g ≈ 8.7 m/s². Is it true that they “weigh nothing” there?
 2. A planet takes 8 years to go round the Sun. Using Kepler's third law (T² = a³, with T in years and a in AU), calculate its mean distance from the Sun.
-3. The cannonball in activity 2 travels round a circle of radius 8388 km in about 128 minutes. Calculate its speed in km/s and compare it with the one on the panel.
+3. The cannonball in activity 2 travels round a circle of radius 8388 km in about 127 minutes. Calculate its speed in km/s and compare it with the one on the panel.
 4. Explain why the Moon does not fall onto the Earth even though the Earth attracts it.
 
 | Problem | Working and result |
@@ -227,9 +227,9 @@ Go back to the “Before you start” table. Would you change any of your answer
 
 ## Going further (Years 12 and 13)
 
-1. Set the weight equal to the centripetal force, GMm/r² = mv²/r, and calculate the speed of the circular orbit for r = 8388 km, with GM = 3.986·10⁵ km³/s². Compare it with the “Vc” button.
-2. Check that the escape velocity on the “Ve” button is √2 times the circular speed. What sign does the energy ε have just below and just above the escape velocity? Try 9.66 and 9.78 km/s.
-3. In “Kepler's Laws”, “3rd Law”, change the semi-major axis from 0.40 to 1.30 and write down T and T²/a³. Does the period change if you only change the eccentricity?
+1. Set the weight equal to the centripetal force, GMm/r² = mv²/r, and calculate the speed of the circular orbit for r = 8388 km, with GM = 3.986·10⁵ km³/s². Compare it with the “Circular” button.
+2. Check that the escape speed, the one at the “escape” mark of the slider, is √2 times the circular speed. What sign does the energy/kg have just below and just above the escape speed? Try 9.66 and 9.78 km/s.
+3. In “Kepler's Laws”, [3rd · period](https://simulaciencia.es/en/simulations/orbitas/?modo=kepler&ley=3), change the “Semi-major axis a” from 0.40 to 1.30 AU and write down T and T²/a³. Does the period change if you only change the eccentricity?
 
 | My answers |
 | --- |
@@ -244,7 +244,7 @@ Put an X to show how confident you feel at the end.
 | I can… | Yes | Nearly | Not yet |
 | --- | --- | --- | --- |
 | Explain that the gravity that makes objects fall is what keeps satellites in orbit |  |  |  |
-| Link the launch speed to the type of trajectory |  |  |  |
+| Link the firing speed to the type of trajectory |  |  |  |
 | Explain why a satellite goes faster close to the Earth |  |  |  |
 | State and apply Kepler's laws |  |  |  |
 | Explain that gravitational attraction is mutual |  |  |  |

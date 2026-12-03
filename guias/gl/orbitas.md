@@ -12,27 +12,64 @@ A simulación reúne catro escenarios de mecánica orbital: a bala de canón de 
 | Duración orientativa | 15–20 minutos de explicación coa simulación proxectada |
 | Material | Proxector ou encerado dixital; funciona no navegador, tamén no móbil e na tableta, sen instalar nada. En pantallas estreitas o lenzo pasa arriba e os controis debaixo; para explicar é mellor unha pantalla grande |
 | Coñecementos previos | Velocidade e forza; o peso como atracción da Terra. En Bacharelato, vectores e enerxía mecánica |
-| Accesibilidade | Só tema escuro. No modo de Newton hai atallos de teclado: Intro dispara, Espazo pausa e R reinicia |
+| Accesibilidade | Catro temas en «Axustes» (SimulaCiencia, Escuro, Claro e Alto contraste), pantalla completa, teclado (Espazo segue ou pausa, «,» e «.» avanzan paso a paso, Intro dispara, R reinicia e Esc pecha) e mensaxes que len os lectores de pantalla |
 
 ## Como funciona a simulación
 
-O despregable da parte de arriba do panel esquerdo escolle o modo: «Bala de canón de Newton», «Sistema Solar», «Leis de Kepler» ou «Estrelas binarias». Todos teñen os botóns «⏸ Pausa» e «↺ Reiniciar» e unha fila «Velocidade» que acelera o tempo.
+A pantalla é unha escena con tres partes: á esquerda, o ceo cos controis debaixo; arriba á dereita, un panel que di que está pasando; debaixo, dúas gráficas. Na cabeceira, a tira de modos elixe «Bala de Newton» (o modo inicial), «Sistema Solar», «Leis de Kepler» ou «Estrelas binarias». Unha fila baixo a cabeceira ofrece os exemplos do modo, unha frase que resume a idea e os botóns «Ligazón para a aula» e «Reiniciar». Baixo o ceo están os controis de reprodución (⏮, «Pausa» ou «Seguir», ⏭) e o «Ritmo», que acelera ou frea o tempo.
 
 | Modo | Que controla o docente | Que mostra |
 | --- | --- | --- |
-| Bala de canón de Newton | Control «Velocidade inicial» de 0,58 a 12,65 km/s (empeza en 6,90 km/s). Botóns «Vc ≈ 6,89 km/s» e «Ve ≈ 9,75 km/s», «▶ Disparar» e velocidade 1×, 2×, 4× | A bala sae en horizontal desde unha montaña a 2017 km de altura. Deixa estela e o panel «Estado orbital» calcula a traxectoria |
-| Sistema Solar | Clic nun planeta da lista «Planetas», velocidade 1×, 3×, 8×, 20× e zoom (−, 1:1, +) | Oito planetas en órbitas circulares. Ao escoller un, a lista dá T²/a³ e o lenzo mostra a (en AU) e T (en anos) |
-| Leis de Kepler | Botóns «1.ª lei», «2.ª lei», «3.ª lei». Controis «Semieixo maior (a)» de 0,40 a 1,30 e «Excentricidade (e)» de 0,00 a 0,90 (empezan en 1,00 e 0,50) | Un corpo en órbita elíptica co Sol nun foco. Segundo a lei: raio vector, focos, perihelio e afelio, ou o cociente T²/a³ |
-| Estrelas binarias | «Estrela 1 (laranxa)» e «Estrela 2 (azul)» de 0,5 a 5,0 M☉ (empezan en 2,0 e 1,0) e «Separación» de 0,8 a 3,0 (empeza en 1,6) | Dúas estrelas en órbita circular arredor do centro de masas (cruz verde «CM»). Abaixo, Ec, Ep e E do sistema |
+| Bala de Newton | «Exemplo»: «Cae» (4,00 km/s), «Circular» (6,89), «Elíptica» (7,60, a inicial) e «Escapa» (10,20). Control «Rapidez de disparo» de 0,6 a 11,5 km/s, coas marcas «circular» e «escapa». «Disparar», o interruptor «Estela e marcas» e «Ritmo» ¼, ½, 1, 2 e 4 | A bala sae en horizontal desde unha montaña a 2017 km de altura, coa Terra, a montaña e a órbita a escala. Deixa estela cunha marca cada 10 min. O panel dá rapidez, altura, gravidade aquí, período, voltas e enerxía/kg |
+| Sistema Solar | Botóns de «Planeta» (de Mercurio a Neptuno; empeza en Marte) ou clic no planeta do ceo. «Zoom» con − e + (1:1, 2:1, 4:1 e 8:1) e «Ritmo» 1, 3 (o inicial), 8 e 20 | Os oito planetas, con distancias e períodos reais, en órbitas circulares debuxadas con escala comprimida. O panel do planeta elixido dá a, T, T²/a³, rapidez media, voltas e a rapidez da Terra para comparar |
+| Leis de Kepler | «Lei»: «1.ª · elipse», «2.ª · áreas» (a inicial) e «3.ª · período». «Semieixo maior a» de 0,35 a 1,30 UA (empeza en 1,00) e «Excentricidade e» de 0 a 0,90 (empeza en 0,60). Menú «Exemplo» («Como a Terra», «Como Mercurio», «Moi alongada», «Como un cometa»), interruptor «Órbita da Terra» e «Ritmo» ¼, ½, 1, 3 e 8 | Un planeta en órbita elíptica co Sol nun foco, o centro e o foco baleiro. Segundo a lei: as distancias r₁ e r₂ aos dous focos, doce zonas de cor de área igual ou a gráfica T–a coa Terra xirando ao lado |
+| Estrelas binarias | «Exemplo»: «Xemelgas», «Dobre» (o inicial) e «Moi diferentes». «Masa da laranxa» e «Masa da azul» de 0,5 a 5,0 M☉ (empezan en 2,0 e 1,0) e «Separación» de 0,8 a 3,0 UA (empeza en 1,6). Interruptor «Forzas e velocidades» e «Ritmo» ½, 1, 3 e 8 | Dúas estrelas en órbita circular arredor do centro de masas, coas frechas da forza (rosa, igual nas dúas) e da velocidade (verde). O panel dá r₁, r₂, r₁ / r₂, v₁, v₂ e o período |
 
-Catro elementos sosteñen a explicación:
+Cinco elementos sosteñen a explicación:
 
-- **O panel «Estado orbital».** Durante o voo da bala dá Velocidade, Altitude, Traxectoria, Enerxía ε, Perixeo, Apoxeo, Período e número de órbitas. A traxectoria clasifícase en «Suborbital», «Órbita circular», «Órbita elíptica» ou «Vel. de escape».
-- **As marcas Vc e Ve.** O control marca a velocidade circular e a de escape. Os dous botóns fíxanas cun clic: deixan 6,90 km/s e 9,78 km/s, polo redondeo do control.
-- **Os marcadores do debuxo.** Na órbita da bala, un punto amarelo marca o perixeo e un azul o apoxeo. Un círculo verde descontinuo é a órbita circular de referencia.
-- **As cifras do lenzo.** En Kepler aparecen r, a e T²/a³. Nas binarias, a liña inferior dá Ec, Ep e E, que se conserva.
+- **O panel.** Un rótulo di que está pasando e unha frase explícao. En Newton: «LISTA PARA DISPARAR», «CAE NA TERRA», «AO CHAN», «ÓRBITA CIRCULAR», «ÓRBITA ELÍPTICA», «ESCAPA» e «UNHA VOLTA!». En Kepler: «CASE UN CÍRCULO», «PERIHELIO», «AFELIO», «ACHÉGASE» e «AFÁSTASE». Nas binarias: «XIRAN XUNTAS» e «XEMELGAS». No Sistema Solar, o nome do planeta. Debaixo hai seis datos coas súas unidades.
+- **As gráficas.** Hai dúas por modo. En Newton: «Altura h» e «Enerxía por kg» (cinética, potencial e total). En Kepler, segundo a lei: «Distancia ao Sol r» e «Suma de distancias r₁ + r₂» (1.ª); «Rapidez v» e «Área varrida cada…» (2.ª); T fronte a a, coa curva T² = a³, e «T² / a³» (3.ª). No Sistema Solar: T fronte a a e «T² / a³ de cada planeta». Nas binarias: «Enerxía» e «Forza sobre cada estrela». O botón «⤢» amplía unha gráfica sobre a escena e Esc ou «✕» devólvea ao seu sitio.
+- **O instante.** A liña vertical das gráficas marca o momento da escena. Pódese arrastrar, e os botóns − e + de «Instante» ou ⏮ e ⏭ (teclas «,» e «.») avanzan paso a paso: 1 min en Newton, 1 semana en Kepler, 3 días nas binarias e 1 mes no Sistema Solar. Con «Ritmo» ¼ vese cámara lenta.
+- **Os selos e os retos.** Nos momentos clave aparece un selo («EN ÓRBITA!», «AO CHAN!», «ESCAPA!», «ÁREAS IGUAIS!», «MEDIO ANO!», «XEMELGAS!», «UNHA VOLTA!»); pódense quitar en «Axustes». O botón «★ Retos» abre oito retos opcionais: dar unha volta, órbita circular, caer ao outro lado da Terra (a máis de 150° do canón), escapar, completar os 12 sectores da 2.ª lei con e ≥ 0,5, atopar a órbita de 0,50 anos, ver a Neptuno dar unha volta e conseguir dúas estrelas xemelgas. O que se consegue gárdase só nese navegador. O que deixa posto unha ligazón non conta ata que o alumnado toca algún control.
+- **A «Ligazón para a aula».** Copia un enderezo que abre a simulación tal como está (modo, rapidez, lei, a, e, planeta, masas, ritmo e mesmo o instante). Serve para pegala na aula virtual.
 
-Cada modo ten unha tarxeta despregable, pechada ao entrar: «Experimento mental de Newton», «Lei de Kepler III (T² ∝ a³)», «As 3 leis de Kepler» e «Centro de masas e sistemas binarios». Resumen a teoría de cada escenario.
+O botón «?» («Que se ve?») resume a idea de cada modo, as frechas (v verde, P · F rosa) e as ideas que adoitan confundir, e «Axustes» ten tres caselas de vista (frechas, rótulos e selos) e catro temas.
+
+### Valores de referencia
+
+A física calcúlase con exactitude, así que estes valores non varían dunha vez a outra. A bala sae a 2017 km de altura (r = 8388 km).
+
+| Rapidez de disparo | Que pasa | Datos |
+| --- | --- | --- |
+| 3,45 km/s | «AO CHAN» | Cae a 2957 km do canón aos 16 min |
+| 4,00 km/s («Cae») | «AO CHAN» | A 3662 km, aos 17 min |
+| 5,75 km/s | «AO CHAN» | A 8226 km, aos 26 min |
+| 6,38 a 6,40 km/s | «AO CHAN» | Cae case ao outro lado (máis de 150°); con 6,40, a 18 636 km, aos 50 min |
+| 6,41 km/s | «ÓRBITA ELÍPTICA» | Rozando o chan: perixeo a 17 km de altura. É a rapidez mínima para non chocar |
+| 6,83 a 6,96 km/s | «ÓRBITA CIRCULAR» | Excentricidade menor que 0,02. Con 6,89 km/s («Circular»): altura entre 2000 e 2017 km, período 127 min, enerxía/kg −23,8 MJ/kg |
+| 7,60 km/s («Elíptica») | «ÓRBITA ELÍPTICA» | Apoxeo a 6625 km de altura, período 183 min, −18,6 MJ/kg |
+| 8,05 km/s | «ÓRBITA ELÍPTICA» | Apoxeo a 11 605 km, rapidez alí 3,76 km/s, período 251 min, −15,1 MJ/kg |
+| 9,66 km/s | «ÓRBITA ELÍPTICA» | Apoxeo a 447 378 km, período duns 12,8 días, −0,9 MJ/kg |
+| 9,75 km/s | «ESCAPA» por pouco | Rapidez de escape: enerxía/kg ≈ 0 (a marca «escapa») |
+| 9,78 km/s, 10,20 km/s («Escapa») e 10,35 km/s | «ESCAPA» | Enerxía/kg de +0,3, +4,5 e +6,0 MJ/kg. A animación remata a uns 54 000 km de altura |
+
+En Kepler con a = 1,00 UA (T = 1,00 ano), a rapidez da Terra é 29,8 km/s:
+
+| Excentricidade | Perihelio | Afelio | Rapidez no perihelio | Rapidez no afelio |
+| --- | --- | --- | --- | --- |
+| 0,02 | 0,98 UA | 1,02 UA | 30,4 km/s | 29,2 km/s |
+| 0,50 | 0,50 UA | 1,50 UA | 51,6 km/s | 17,2 km/s |
+| 0,60 | 0,40 UA | 1,60 UA | 59,6 km/s | 14,9 km/s |
+| 0,90 | 0,10 UA | 1,90 UA | 129,8 km/s | 6,8 km/s |
+
+Nas estrelas binarias (a separación en UA, as masas en M☉):
+
+| Laranxa e azul | Separación | r₁ e r₂ | v₁ e v₂ | Período |
+| --- | --- | --- | --- | --- |
+| 2,0 e 1,0 («Dobre») | 1,6 | 0,53 e 1,07 UA | 13,6 e 27,2 km/s | 1,17 anos |
+| 1,5 e 1,5 («Xemelgas») | 1,6 | 0,80 e 0,80 UA | 20,4 e 20,4 km/s | 1,17 anos |
+| 3,0 e 3,0 | 1,6 | 0,80 e 0,80 UA | 28,8 e 28,8 km/s | 0,83 anos |
+| 5,0 e 0,5 («Moi diferentes») | 2,4 | 0,22 e 2,18 UA | 4,1 e 41,0 km/s | 1,59 anos |
 
 ## Uso en cada curso
 
@@ -48,16 +85,17 @@ En Galicia os fenómenos gravitatorios e as leis de Newton están en 2.º de ESO
 
 **Criterios de avaliación.** CA4.1 (identificar, comprender e explicar fenómenos cotiáns relacionados cos movementos e coas forzas) e CA4.4 (empregar as metodoloxías da ciencia na identificación e descrición de fenómenos relacionados cos movementos e as forzas).
 
-**Obxectivos.** Entender que a gravidade que fai caer os obxectos é a mesma que mantén a Lúa e os planetas en órbita. Relacionar a velocidade de lanzamento coa traxectoria. Recoñecer que a atracción gravitatoria é mutua.
+**Obxectivos.** Entender que a gravidade que fai caer os obxectos é a mesma que mantén a Lúa e os planetas en órbita. Relacionar a rapidez de lanzamento coa traxectoria. Recoñecer que a atracción gravitatoria é mutua.
 
 **Secuencia de explicación (15–20 min).**
 
-1. Modo Bala de canón. Poñer o control en 3,45 km/s e premer «▶ Disparar». A bala cae a pouca distancia e o panel di «Impacto coa Terra». Preguntar por que cae.
-2. Subir a 5,75 km/s e disparar. A bala cae moito máis lonxe. Preguntar que pasaría se fose aínda máis rápida.
-3. Premer «Vc ≈ 6,89 km/s» e disparar. A bala dá voltas sen tocar o chan: «Órbita circular». Explicar que segue caendo, pero a Terra cúrvase ao mesmo ritmo.
-4. Abrir a tarxeta «Experimento mental de Newton» e lela. Concluír que a forza que fai caer unha mazá é a que mantén un satélite en órbita.
-5. Modo Sistema Solar a 1×. Sinalar que a Terra dá unha volta en algo máis de 1 s e Neptuno tarda máis de 3 min. Canto máis lonxe do Sol, máis lenta é a órbita.
-6. Pechar con Estrelas binarias: as dúas estrelas móvense. A atracción gravitatoria é mutua, non só «do grande sobre o pequeno».
+1. Modo «Bala de Newton». Premer o exemplo «Cae» (4,00 km/s) e «Disparar». A bala cae a uns 3660 km do canón e o panel di «AO CHAN». Preguntar por que cae.
+2. Subir a «Rapidez de disparo» a 5,75 km/s e disparar. A bala cae moito máis lonxe (a 8226 km). Preguntar que pasaría se fose aínda máis rápida.
+3. Premer «Circular» (6,89 km/s) e disparar. A bala dá voltas sen tocar o chan: «ÓRBITA CIRCULAR», e ao pechar a primeira volta sae o selo «EN ÓRBITA!». Explicar que segue caendo, pero a Terra cúrvase ao mesmo ritmo.
+4. Premer «?» e ler a idea de Newton. No panel, «gravidade aquí» marca 5,7 m/s² (o 58 % da do chan): a gravidade non desapareceu. Concluír que a forza que fai caer unha mazá é a que mantén un satélite en órbita.
+5. Modo «Sistema Solar» co «Ritmo» inicial (3). A Terra dá unha volta en menos de 2 s e Neptuno tarda máis de 3 min; con «Ritmo» 20, medio minuto. Canto máis lonxe do Sol, máis lenta é a órbita.
+6. Pechar con «Estrelas binarias»: as dúas estrelas móvense e as frechas rosa da forza son iguais. A atracción gravitatoria é mutua, non só «do grande sobre o pequeno».
+
 
 ### 4.º de ESO: gravitación universal, peso e enerxía mecánica
 
@@ -73,11 +111,12 @@ O currículo galego non nomea o movemento circular uniforme; entra ao describir 
 
 **Secuencia de explicación (15–20 min).**
 
-1. Modo Bala de canón co valor inicial, 6,90 km/s. Disparar. O panel marca «Órbita circular» con velocidade constante e «Período» de 127,9 min. É un movemento circular uniforme.
-2. Preguntar que forza actúa sobre a bala. Só o seu peso. A 2017 km de altura vale g = 9,8 × (6371 / 8388)² ≈ 5,7 m/s². Non hai «ingravidez» por falta de gravidade.
-3. Reiniciar con 8,05 km/s e disparar: «Órbita elíptica». A velocidade baixa ata uns 3,75 km/s no apoxeo (11 642 km de altitude) e volve subir.
-4. Sinalar que «Enerxía ε» queda fixa en −15,1 km²/s² durante toda a volta. Ao subir, a enerxía cinética convértese en potencial e, ao baixar, ocorre o contrario.
-5. Probar 10,35 km/s. A enerxía sae positiva (+6,1 km²/s²) e o panel remata en «Escape gravitatorio». A bala xa non volve.
+1. Modo «Bala de Newton». Premer «Circular» e «Disparar». O panel marca «ÓRBITA CIRCULAR» con rapidez case constante (6,89 a 6,90 km/s) e período de 127 min. É un movemento circular uniforme: cambia a dirección da velocidade, non o seu valor.
+2. Preguntar que forza actúa sobre a bala. Só o seu peso (frecha rosa). A 2017 km de altura vale g = 9,8 · (6371 / 8388)² ≈ 5,7 m/s², como mostra «gravidade aquí». Non hai «ingravidez» por falta de gravidade.
+3. Poñer 8,05 km/s co control e disparar: «ÓRBITA ELÍPTICA». A rapidez baixa ata 3,76 km/s no apoxeo (11 605 km de altura) e volve subir ata 8,05 km/s no perixeo.
+4. Mirar a gráfica «Enerxía por kg» e o dato «enerxía/kg» do panel, fixo en −15,1 MJ/kg durante toda a volta. Ao subir, a enerxía cinética convértese en potencial e, ao baixar, ocorre o contrario; a suma non cambia.
+5. Premer «Escapa» (10,20 km/s). A enerxía/kg sae positiva (+4,5 MJ/kg), o panel pasa a «ESCAPA» e sae o selo «ESCAPA!». A bala xa non volve.
+
 
 ### 1.º de Bacharelato: movemento circular, tiro horizontal e enerxía potencial
 
@@ -89,15 +128,16 @@ O currículo galego non nomea o movemento circular uniforme; entra ao describir 
 
 O currículo galego de 1.º non nomea a forza centrípeta nin a enerxía potencial gravitatoria −GMm/r; a secuencia preséntaas como paso cara ao campo gravitacional de 2.º.
 
-**Obxectivos.** Deducir a velocidade orbital igualando o peso á forza centrípeta. Ver o tiro horizontal como caso límite dunha órbita. Usar Ep = −GMm/r cando mgh deixa de valer. Introducir a velocidade de escape.
+**Obxectivos.** Deducir a rapidez orbital igualando o peso á forza centrípeta. Ver o tiro horizontal como caso límite dunha órbita. Usar Ep = −GMm/r cando mgh deixa de valer. Introducir a rapidez de escape.
 
 **Secuencia de explicación (15–20 min).**
 
-1. Modo Bala de canón con 0,58 km/s, o mínimo do control. A bala sae en horizontal e describe un arco ata o chan, como un tiro horizontal. Explicar que a parábola é a aproximación con g uniforme.
-2. Escribir a condición de órbita circular: GMm/r² = mv²/r, logo v = √(GM/r). Con GM = 3,986·10⁵ km³/s² e r = 8388 km sae 6,89 km/s, o valor do botón «Vc».
-3. Premer «Vc», disparar e ler o período. Con T = 2πr/v sae 7646 s ≈ 127,4 min. O panel dá 127,9 min porque o control deixa 6,90 km/s.
-4. Reiniciar con 8,05 km/s. A enerxía ε mantense en −15,1 km²/s² mentres a altitude cambia en 9600 km. Explicar que con eses cambios de altura mgh non serve e hai que usar −GMm/r.
-5. Premer «Ve ≈ 9,75 km/s» e disparar. Mostrar que Ve = √2 · Vc e que con enerxía ε positiva a bala escapa.
+1. Modo «Bala de Newton» con 0,6 km/s, o mínimo do control. A bala sae en horizontal e cae case en vertical, a uns 440 km do canón: é un tiro horizontal. Explicar que non é unha parábola exacta, porque cae desde 2017 km e «gravidade aquí» pasa de 5,7 a 9,8 m/s²: con g uniforme si o sería.
+2. Escribir a condición de órbita circular: GMm/r² = mv²/r, polo tanto v = √(GM/r). Con GM = 3,986·10⁵ km³/s² e r = 8388 km sae 6,89 km/s, o valor do exemplo «Circular».
+3. Premer «Circular», disparar e ler o período. Con T = 2πr/v sae 7646 s ≈ 127 min, o que dá o panel.
+4. Poñer 8,05 km/s. A enerxía/kg mantense en −15,1 MJ/kg mentres a altura cambia de 2017 a 11 605 km. Explicar que con eses cambios de altura mgh non serve e hai que usar Ep = −GMm/r.
+5. Levar o control á marca «escapa» (9,75 km/s). Mostrar que a rapidez de escape é √2 veces a circular e que con enerxía/kg positiva (por exemplo, con «Escapa», 10,20 km/s) a bala escapa.
+
 
 ### 2.º de Bacharelato (Física): campo gravitacional e leis de Kepler
 
@@ -111,40 +151,41 @@ O currículo galego de 1.º non nomea a forza centrípeta nin a enerxía potenci
 
 **Secuencia de explicación (15–20 min).**
 
-1. Bala de canón con «Vc» (6,90 km/s). O panel dá ε = −23,7 km²/s², case −GM/2r = −23,8 km²/s². Reiniciar con 8,05 km/s: ε = −15,1 km²/s² e a = −GM/2ε ≈ 13 200 km. É a media das distancias ao centro no perixeo e no apoxeo.
-2. Buscar o limiar de escape. Con 9,66 km/s, ε = −0,8 km²/s²: o panel indica «Órbita elíptica» cun apoxeo duns 464 000 km. Con 9,78 km/s, ε = +0,3 km²/s² e a bala escapa.
-3. Modo Leis de Kepler, «1.ª lei». Mover a excentricidade de 0,00 a 0,90. O Sol queda nun foco e o outro foco está baleiro. Perihelio a(1 − e) e afelio a(1 + e).
-4. «2.ª lei» con e = 0,90 a 1×. O corpo pasa polo perihelio 19 veces máis rápido que polo afelio, porque r·v se conserva: (1 + e)/(1 − e) = 19. O sector amarelo é a área varrida no último instante: estreito e longo no afelio, ancho e curto no perihelio, coa mesma área.
-5. «3.ª lei» e mover a de 0,40 a 1,30. T pasa de 1,590 a 9,313, pero T²/a³ queda en 39,48 = 4π²/GM, con GM = 1. Cambiar e: o período non varía.
-6. Estrelas binarias cos valores iniciais. As estrelas xiran en raios 0,53 e 1,07, en razón inversa ás súas masas. Abaixo lese Ec = 0,625, Ep = −1,250 e E = −0,625. En órbita circular Ec = −E = −Ep/2.
+1. «Bala de Newton» con «Circular». O panel dá enerxía/kg = −23,8 MJ/kg, igual a −GM/2r = −23,8 km²/s² (1 MJ/kg = 1 km²/s²). Poñer 8,05 km/s: −15,1 MJ/kg e a = −GM/2ε ≈ 13 200 km, a media das distancias ao centro no perixeo (8388 km) e no apoxeo (17 976 km).
+2. Buscar o limiar de escape. Con 9,66 km/s, enerxía/kg = −0,9 MJ/kg: segue sendo «ÓRBITA ELÍPTICA», con apoxeo a 447 378 km de altura. Con 9,78 km/s, +0,3 MJ/kg e a bala escapa. O límite é 9,75 km/s.
+3. Modo «Leis de Kepler», «1.ª · elipse». Mover a «Excentricidade e» de 0 a 0,90. O Sol queda nun foco e o outro foco está baleiro. O panel dá r₁ + r₂ = 2a sempre. Perihelio a(1 − e) e afelio a(1 + e).
+4. «2.ª · áreas» con e = 0,90. O planeta pasa polo perihelio a 129,8 km/s e polo afelio a 6,8 km/s: 19 veces máis rápido, porque r · v consérvase e (1 + e) / (1 − e) = 19. As doce zonas de cor teñen a mesma área (0,11 UA² cada mes); as dúas marcadas en amarelo, unha preto e outra lonxe do Sol, móstrano.
+5. «3.ª · período» e mover o «Semieixo maior a» de 0,35 a 1,30 UA. T pasa de 0,21 a 1,48 anos, pero T²/a³ queda en 1,00 anos²/UA³ (no SI é 4π²/GM). Cambiar e: o período non varía. Con a = 0,63 UA sae o selo «MEDIO ANO!».
+6. «Estrelas binarias» cos valores iniciais. As estrelas xiran en raios de 0,53 e 1,07 UA, en razón inversa ás súas masas, co mesmo período (1,17 anos). As forzas son iguais (9,2·10²⁷ N). Na gráfica «Enerxía», a cinética é a metade da potencial co signo cambiado: Ec = −E = −Ep/2.
 
 ## Concepcións alternativas que axuda a corrixir
 
-A simulación ataca sobre todo a idea de que en órbita non hai gravidade e a imaxe de órbitas moi alongadas a velocidade constante. Cada fila indica a idea previa frecuente e como desmontala coa simulación.
+A simulación ataca sobre todo a idea de que en órbita non hai gravidade, a de que fai falta un motor para seguir xirando e a imaxe de órbitas moi alongadas a rapidez constante. Cada fila indica a idea previa frecuente e como desmontala coa simulación.
 
 | Idea do alumnado | Idea correcta | Como mostralo |
 | --- | --- | --- |
-| «En órbita non hai gravidade» | O satélite está en caída libre continua; a 2017 km de altura g aínda vale uns 5,7 m/s² | Bala de canón con «Vc»: a bala cae sempre cara á Terra, pero nunca chega ao chan |
-| «Para seguir en órbita fai falta unha forza cara adiante» | Só actúa a gravidade, dirixida ao centro; a velocidade tanxente mantense por inercia | Bala de canón con «Vc»: a frecha da velocidade é tanxente e non hai motor. A bala dá voltas sen parar |
-| «Se se lanza máis rápido, cae máis lonxe pero sempre acaba caendo» | Por riba dun limiar a bala orbita, e con enerxía positiva escapa | Bala de canón con 5,75 km/s (impacto), 6,90 km/s (órbita) e 10,35 km/s (escape) |
-| «As órbitas dos planetas son elipses moi alongadas» | Case todas son case circulares; a da Terra ten e ≈ 0,017 | Leis de Kepler, «1.ª lei», con e = 0,02: o raio vector r só varía entre 0,98 e 1,02 |
-| «O Sol está no centro da órbita» | O Sol ocupa un dos focos; o centro da elipse está baleiro | «1.ª lei» con e = 0,50: o Sol está nun foco e o outro foco vese baleiro |
-| «Un planeta vai sempre á mesma velocidade» | Vai máis rápido preto do Sol e máis lento lonxe | «2.ª lei» con e = 0,90 a 1×: o corpo pasa polo perihelio 19 veces máis rápido que polo afelio |
-| «Nunha parella de estrelas a grande está quieta e a pequena xira» | As dúas xiran arredor do centro de masas | Binarias con 2,0 e 1,0 M☉: raios 0,53 e 1,07. Con 5,0 e 0,5 M☉ a grande apenas se move, coma o Sol |
+| «En órbita non hai gravidade» | O satélite está en caída libre continua; a 2017 km de altura g aínda vale uns 5,7 m/s² | «Circular»: «gravidade aquí» marca 5,7 m/s² (58 %) e a frecha rosa apunta sempre á Terra. A bala cae todo o tempo, pero nunca chega ao chan |
+| «Para seguir en órbita fai falta unha forza cara a adiante» | Só actúa a gravidade, dirixida ao centro; a velocidade tanxente mantense por inercia | «Circular»: a frecha verde é tanxente, a rosa apunta ao centro e non hai motor. O panel di que, sen aire, nada a frea |
+| «Se se lanza máis rápido, cae máis lonxe pero sempre acaba caendo» | Por riba dun limiar (6,41 km/s) a bala non toca o chan, e con enerxía positiva escapa | «Cae» (4,00 km/s, a 3662 km), «Circular» (6,89 km/s, órbita) e «Escapa» (10,20 km/s) |
+| «As órbitas dos planetas son elipses moi alongadas» | Case todas son case circulares; a da Terra ten e ≈ 0,017 | «Leis de Kepler» co exemplo «Como a Terra» (e = 0,017): a elipse é case un círculo e r só varía entre 0,98 e 1,02 UA |
+| «O Sol está no centro da órbita» | O Sol ocupa un dos focos; o centro da elipse e o outro foco están baleiros | «1.ª · elipse» con e = 0,50: o Sol está nun foco e os rótulos «centro» e «foco baleiro» marcan os outros dous puntos |
+| «Un planeta vai sempre coa mesma rapidez» | Vai máis rápido preto do Sol e máis lento lonxe | «2.ª · áreas» con e = 0,90: 129,8 km/s no perihelio e 6,8 km/s no afelio |
+| «Os planetas afastados só tardan máis porque o seu camiño é máis longo» | Tamén van máis amodo | «Sistema Solar»: a rapidez media de Mercurio é 47,8 km/s e a de Neptuno, 5,4 km/s |
+| «Nunha parella de estrelas a grande está quieta e a pequena xira» | As dúas xiran arredor do centro de masas | «Dobre» (2,0 e 1,0 M☉): raios 0,53 e 1,07 UA. Con «Moi diferentes» (5,0 e 0,5 M☉) a grande apenas se move, como o Sol |
+| «A estrela grande atrae máis á pequena que ao revés» | As dúas forzas son iguais e opostas; a pequena acelera máis porque ten menos masa | «Forzas e velocidades»: as dúas frechas rosa miden o mesmo, e a gráfica «Forza sobre cada estrela» ten dúas barras iguais |
 
 ## Simplificacións que convén coñecer
 
-A simulación prioriza que se vexan as ideas clave e para iso comprime escalas e usa unidades normalizadas. Convén coñecer estas licenzas para non reforzar ideas incorrectas sen querer.
+A simulación prioriza que se vexan as ideas clave e para iso simplifica escalas e movementos. Convén coñecer estas licenzas para non reforzar ideas incorrectas sen querer.
 
-1. **Unha montaña de 2017 km.** A Terra mide 120 px a 53,1 km/px e a montaña 38 px. Así a bala sae a 8388 km do centro. Non hai atmosfera, rozamento nin rotación terrestre. Convén dicilo: un canón real a rente do chan necesitaría uns 7,9 km/s.
-2. **«Órbita circular» con marxe.** Antes de disparar, a etiqueta do control di «Suborbital» por debaixo da velocidade mínima que evita o choque (uns 6,40 km/s), «Vel. de escape» desde a velocidade de escape exacta e «Órbita circular» entre 0,97·Vc e 1,03·Vc, aínda que esas órbitas son lixeiramente elípticas. O panel «Estado orbital» dá a clasificación exacta durante o voo.
-3. **Tempo acelerado.** A 1× cada segundo real son 1500 s de voo. A órbita circular de 127,9 min dura uns 5 s en pantalla.
-4. **Sistema Solar con distancias comprimidas no debuxo.** As órbitas son circulares e uniformes. Mercurio, Venus, a Terra e Marte debúxanse á súa distancia real; Xúpiter, Saturno, Urano e Neptuno, a 3,20, 4,40, 5,50 e 6,50 UA en vez de 5,20, 9,54, 19,19 e 30,07, para que caiban. A tarxeta de Kepler avísao.
-5. **Os datos si son reais.** A lista e a etiqueta do planeta usan o semieixo e o período reais, así que T²/a³ dá entre 0,999 e 1,001 para os oito planetas. A terceira lei pódese comprobar con todos, pero non medindo distancias na pantalla.
-6. **Saltos a velocidades altas.** No Sistema Solar, a 20× cada fotograma avanza 0,27 anos. Mercurio dá máis dunha volta por fotograma e parece moverse amodo ou ao revés. En Kepler con e = 0,90 convén usar 1×, porque o corpo salta no perihelio.
-7. **Kepler en unidades normalizadas.** GM vale 1, así que T²/a³ sae 39,48 (4π²), non 1 como con anos e UA. O Sol está fixo, coma se tivese masa infinita. O sombreado da «2.ª lei» é a área varrida nos últimos 40 fotogramas, a mesma en toda a órbita; non se pode comparar cun sector doutra volta porque só se ve o último.
-8. **Binarias só circulares e sen unidades reais.** Cada cambio de control reinicia unha órbita circular; non hai binarias excéntricas. As masas din M☉, pero G vale 1 e a separación e as enerxías non teñen unidades. O tamaño das estrelas crece coa masa sen escala real.
-9. **A estrela lixeira pode saírse.** Con separación 3,0 e masas 5,0 e 0,5 M☉, a lixeira xira a 2,73 unidades do centro de masas. A pantalla só mostra unhas 2,27 unidades cara a cada lado. Para proxectar, reducir a separación ou achegar as dúas masas.
+1. **Unha montaña de 2017 km.** O canón está nunha montaña imaxinaria que o sobe a 8388 km do centro da Terra. A Terra, a montaña e a órbita van a escala, pero a bala é moito máis grande e a montaña, moito máis alta que calquera real. Non hai aire, rozamento nin rotación da Terra. Convén dicilo: un canón real a rente do chan necesitaría uns 7,9 km/s.
+2. **Cálculo exacto, sen pasos.** A posición calcúlase coas ecuacións da órbita, non paso a paso. Por iso ⏮ e ⏭, o instante e as gráficas valen en calquera momento, e os datos son os mesmos en cada repetición (a altura da órbita de 6,89 km/s oscila entre 2000 e 2017 km porque non é un círculo perfecto, non por un erro de cálculo).
+3. **«Circular» con marxe.** O panel chama «ÓRBITA CIRCULAR» a toda órbita con excentricidade menor que 0,02, é dicir, con rapidez entre 6,83 e 6,96 km/s, aínda que esas órbitas son lixeiramente elípticas. Por debaixo de 6,41 km/s a bala toca o chan e desde 9,75 km/s escapa; a simulación remata o voo de escape a uns 54 000 km de altura.
+4. **Tempo acelerado.** A «Ritmo» 1, cada segundo real son 20 min en Newton, 1 mes en Kepler, 1,2 meses nas binarias e 0,25 anos no Sistema Solar. A órbita circular de 127 min dura uns 6 s na pantalla.
+5. **Sistema Solar comprimido.** As órbitas son circulares e uniformes, e os seus raios debúxanse proporcionais á raíz cadrada da distancia real (no debuxo Neptuno non está 30 veces máis lonxe ca a Terra); un aviso da escena lémbrao («escala comprimida: máis lonxe do que parece»). Os tamaños dos planetas e do Sol non están a escala. Os datos si son reais: a rapidez media é 2πa/T e T²/a³ sae 1,00 nos oito planetas, así que a terceira lei se comproba cos números do panel, non medindo na pantalla.
+6. **Kepler co Sol fixo.** O Sol non se move, coma se tivese masa infinita, e non hai perturbacións doutros planetas. Úsanse unidades reais (UA e anos), así que T²/a³ vale 1,00 anos²/UA³. O rango de a (0,35 a 1,30 UA) e de e (ata 0,90) cobre órbitas como as de Mercurio, a Terra ou un cometa; a órbita da Terra que se debuxa para comparar é un círculo (en realidade e = 0,017). O Sol e o planeta son moito máis grandes que a escala. As zonas de cor da 2.ª lei son sempre doce, unha por cada doceava parte do período (un mes cando T = 1 ano); cada unha ten a área πab/12.
+7. **Estrelas binarias só circulares.** Cada cambio de control reinicia unha órbita circular; non hai binarias excéntricas. As unidades son reais (masas en M☉, distancias en UA, tempos en anos, rapideces en km/s, enerxías en J e forzas en N) e o período sae da terceira lei de Kepler para dous corpos, T² = d³/(m₁ + m₂). O tamaño das estrelas medra coa masa, pero sen escala. A escena reescálase para que as dúas estean sempre á vista.
+8. **A bala é un punto.** Non ten tamaño nin forma, nin cambios de masa. «Gravidade aquí» é GM/r² (con GM = 3,986·10⁵ km³/s²) e compárase con 9,81 m/s². A «enerxía/kg» é a enerxía total por unidade de masa, v²/2 − GM/r, en MJ/kg (que equivale a km²/s²).
 
 ## Ficha de actividades do alumnado
 
@@ -157,18 +198,18 @@ A [ficha de actividades](https://simulaciencia.es/gl/fichas/orbitas/) segue o es
 | 1.º de Bacharelato | Actividades 2 e 3, problema 3 e apartados 1 e 2 de Para ampliar | Unha sesión |
 | 2.º de Bacharelato Física | Actividades 3, 5 e 6 e Para ampliar completo | Unha sesión |
 
-A táboa de «Antes de comezar» recolle seis ideas previas sobre a gravitación. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas». Os datos do panel «Estado orbital» oscilan unhas centésimas durante a volta porque a simulación integra o movemento paso a paso.
+A táboa de «Antes de comezar» recolle seis ideas previas sobre a gravitación. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas». Os datos que le cada estudante dependen do momento en que prema «Pausa» (por exemplo, a altura da órbita circular está entre 2000 e 2017 km), así que as solucións dan os valores ou as marxes que saen na simulación.
 
 ### Solucións
 
 | Apartado | Solución |
 | --- | --- |
-| Antes de comezar | Todas falsas. a) Hai gravidade: a Estación cae continuamente cara á Terra, igual que os astronautas (actividade 2). b) Só actúa a gravidade; a velocidade mantense por inercia (actividade 2). c) Por riba de certa velocidade a bala orbita, e máis rápido escapa (actividades 1 e 3). d) O Sol está nun foco da elipse (actividade 5). e) Vai máis rápido preto do Sol (actividade 5). f) As dúas xiran arredor do centro de masas (actividade 6) |
-| Actividade 1 | 3,45 km/s: chega ao chan preto, «Impacto coa Terra». 5,75 km/s: chega ao chan moito máis lonxe, tamén impacto. 6,90 km/s: non chega, «Órbita circular». Cae porque a Terra a atrae (o seu peso). En órbita segue caendo cara á Terra, pero avanza tan rápido que o chan se curva ao mesmo ritmo e nunca o alcanza |
-| Actividade 2 | Velocidade entre 6,87 e 6,90 km/s, altitude entre 2017 e 2060 km, período 127,9 min; o número de órbitas aumenta. É un movemento circular uniforme: cambia a dirección da velocidade, non o seu valor. Só actúa o peso, dirixido cara ao centro da Terra; non hai ningunha forza cara adiante |
-| Actividade 3 | 8,05 km/s: «Órbita elíptica»; 8,05 km/s no perixeo (2017 km) e uns 3,75 km/s no apoxeo (11 643 km); ε = −15,1 km²/s² sempre; período 251,6 min. 10,35 km/s: «Vel. de escape» e logo «Escape gravitatorio»; ε = +6,1 km²/s². Vai máis rápida preto da Terra: ao afastarse, a enerxía cinética transfórmase en potencial e, ao achegarse, ao revés, coa enerxía mecánica constante. Con ε positiva a bala ten enerxía suficiente para afastarse indefinidamente |
-| Actividade 4 | Mercurio: 0,387 AU, 0,241 anos. Terra: 1,000 e 1,000. Marte: 1,524 e 1,881. Xúpiter: 5,203 e 11,86. Neptuno: 30,07 e 164,8. T²/a³ ≈ 1,00 en todos (entre 0,999 e 1,002). Canto máis lonxe está o planeta, máis tarda en dar a volta (percorre máis camiño e máis amodo). T²/a³ é igual para todos os planetas do Sistema Solar: terceira lei de Kepler |
-| Actividade 5 | e = 0: circunferencia, o Sol no centro. e = 0,50: elipse; o Sol está nun foco e o outro foco está baleiro. e = 0,90: elipse moi alongada. Na 2.ª lei o planeta vai moito máis rápido preto do Sol (perihelio) que lonxe (afelio); a área varrida é estreita e longa lonxe do Sol e ancha e curta preto, pero vale o mesmo en tempos iguais. Con e = 0,02 a órbita é case unha circunferencia: debuxala moi estirada dá unha idea falsa |
-| Actividade 6 | 2,0 e 1,0: a estrela 2 (menor masa) fai a órbita máis grande, o dobre que a 1; o CM está máis preto da estrela 1. 3,0 e 3,0: órbitas iguais, CM no punto medio. 5,0 e 0,5: a estrela 2 fai case toda a órbita; a 1 case non se move e o CM está case nela. As forzas gravitatorias son unha parella de acción e reacción: as dúas estrelas atráense coa mesma forza. O Sol ten tanta masa que o CM do sistema Sol-Terra está dentro do Sol |
-| Aplica o aprendido | 1) P = m · g: 70 kg · 9,8 m/s² = 686 N na superficie; 70 kg · 8,7 m/s² ≈ 609 N na Estación. Si pesa; flota porque el e a Estación caen xuntos. 2) a³ = T² = 64, a = 4 AU. 3) v = 2πr / T = 2π · 8388 km / (128 · 60 s) ≈ 6,86 km/s, moi preto dos 6,90 km/s do panel. 4) A Lúa cae continuamente cara á Terra, pero a súa velocidade tanxente fai que nunca chegue: está en órbita |
-| Para ampliar | 1) v = √(GM/r) = √(3,986·10⁵ / 8388) ≈ 6,89 km/s, o valor de «Vc». 2) √2 · 6,89 ≈ 9,75 km/s, o valor de «Ve». Con 9,66 km/s, ε ≈ −0,8 km²/s² (órbita elíptica moi alongada); con 9,78 km/s, ε ≈ +0,3 km²/s² (escapa). 3) T pasa de 1,590 (a = 0,40) a 9,313 (a = 1,30) e T²/a³ mantense en 39,48 = 4π²/GM. O período non depende da excentricidade, só do semieixo maior |
+| Antes de comezar | Todas falsas. a) Hai gravidade: a Estación cae continuamente cara á Terra, igual que os astronautas (actividade 2). b) Só actúa a gravidade; a velocidade mantense por inercia (actividade 2). c) Por riba dunha certa rapidez a bala orbita, e máis deprisa escapa (actividades 1 e 3). d) O Sol está nun foco da elipse (actividade 5). e) Vai máis rápido preto do Sol (actividade 5). f) As dúas xiran arredor do centro de masas (actividade 6) |
+| Actividade 1 | 3,45 km/s: «AO CHAN», cae a 2957 km do canón. 5,75 km/s: «AO CHAN», a 8226 km. 6,89 km/s: non chega ao chan, «ÓRBITA CIRCULAR». Cae porque a Terra a atrae (o seu peso). En órbita segue caendo cara á Terra, pero avanza tan deprisa que o chan se curva ao mesmo ritmo e nunca o alcanza |
+| Actividade 2 | Rapidez entre 6,89 e 6,90 km/s, altura entre 2000 e 2017 km, gravidade aquí 5,7 m/s² (o 58 % da do chan), período 127 min; as voltas pasan de 0 a 1 ao pechar o círculo. É un movemento circular uniforme: cambia a dirección da velocidade, non o seu valor. Só actúa o peso, dirixido cara ao centro da Terra; non hai ningunha forza cara a adiante |
+| Actividade 3 | 8,05 km/s: «ÓRBITA ELÍPTICA»; 8,05 km/s no perixeo (2017 km de altura) e 3,76 km/s no apoxeo (11 605 km); enerxía/kg = −15,1 MJ/kg sempre. 10,35 km/s: «ESCAPA»; enerxía/kg = +6,0 MJ/kg. Vai máis rápida preto da Terra: ao afastarse, a enerxía cinética transfórmase en potencial e, ao achegarse, ao revés, coa enerxía total constante. Con enerxía positiva a bala ten enerxía dabondo para afastarse indefinidamente |
+| Actividade 4 | Mercurio: 0,39 UA, 0,24 anos, 1,00, 47,8 km/s. Terra: 1,00 UA, 1,00 anos, 1,00, 29,8 km/s. Marte: 1,52 UA, 1,88 anos, 1,00, 24,1 km/s. Xúpiter: 5,20 UA, 11,86 anos, 1,00, 13,1 km/s. Neptuno: 30,07 UA, 164,80 anos, 1,00, 5,4 km/s. Canto máis lonxe está o planeta, máis tarda en dar a volta: percorre máis camiño e ademais vai máis amodo. T²/a³ = 1,00 anos²/UA³ en todos os planetas do Sistema Solar: terceira lei de Kepler |
+| Actividade 5 | e = 0,00: circunferencia, co Sol no centro. e = 0,50: elipse; o Sol está nun foco, o outro foco («foco baleiro») está baleiro e r₁ + r₂ = 2,00 UA. e = 0,90: elipse moi alongada (perihelio 0,10 UA, afelio 1,90 UA). Na 2.ª lei o planeta vai a 129,8 km/s no perihelio e a 6,8 km/s no afelio; as zonas de cor teñen a mesma área (0,11 UA² cada mes): estreitas e longas lonxe do Sol, anchas e curtas preto. Con e = 0,02 a órbita é case unha circunferencia (r entre 0,98 e 1,02 UA): debuxala moi estirada dá unha idea falsa |
+| Actividade 6 | 2,0 e 1,0: a azul (menos masa) fai a órbita máis grande, o dobre ca a laranxa (r₁ = 0,53 UA, r₂ = 1,07 UA); o centro de masas está máis preto da laranxa. 3,0 e 3,0: órbitas iguais (0,80 UA cada unha), centro de masas no punto medio. 5,0 e 0,5: a azul fai case toda a órbita (r₂ = 1,45 UA); a laranxa case non se move (r₁ = 0,15 UA) e o centro de masas está case nela. As forzas gravitatorias son unha parella de acción e reacción: as dúas estrelas atráense coa mesma forza (as frechas rosa miden o mesmo). O Sol ten tanta masa que o centro de masas do sistema Sol-Terra está dentro do Sol |
+| Aplica o aprendido | 1) P = m · g: 70 kg · 9,8 m/s² = 686 N na superficie; 70 kg · 8,7 m/s² ≈ 609 N na Estación. Si pesa; flota porque el e a Estación caen xuntos. 2) a³ = T² = 64, a = 4 UA. 3) v = 2πr / T = 2π · 8388 km / (127 · 60 s) ≈ 6,92 km/s, moi preto dos 6,89 km/s do panel (a diferenza vén de arredondar o período). 4) A Lúa cae continuamente cara á Terra, pero a súa velocidade tanxente fai que nunca chegue: está en órbita |
+| Para ampliar | 1) v = √(GM/r) = √(3,986·10⁵ / 8388) ≈ 6,89 km/s, o valor de «Circular». 2) √2 · 6,89 ≈ 9,75 km/s, a marca «escapa». Con 9,66 km/s, enerxía/kg ≈ −0,9 MJ/kg (órbita elíptica moi alongada); con 9,78 km/s, ≈ +0,3 MJ/kg (escapa). 3) T pasa de 0,25 anos (a = 0,40 UA) a 1,48 anos (a = 1,30 UA) e T²/a³ mantense en 1,00 anos²/UA³. O período non depende da excentricidade, só do semieixo maior |

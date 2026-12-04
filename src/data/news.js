@@ -11,6 +11,12 @@ import { coursePath, simPath, guionPath, guidePath, homePath } from '../paths.js
 
 export const NEWS = [
   {
+    date: '2026-12-04',
+    langs: ['es'],
+    link: (lang) => simPath('sim-practica-hooke', lang),
+    es: { title: 'Nueva práctica de laboratorio: ley de Hooke', text: 'Cuelga pesas de un muelle, lee su alargamiento sin paralaje, dibuja la gráfica F–Δl en papel milimetrado y halla la constante k. Si sueltas la carga de golpe, el muelle baja el doble y puede deformarse. Al final, el muelle calibrado sirve para pesar un objeto misterioso. Con 30 muelles distintos, guía docente con la clave y guion del alumnado editable.' },
+  },
+  {
     date: '2026-12-03',
     link: (lang) => homePath(lang),
     es: { title: 'Trece simulaciones renovadas', text: 'Cambios de estado, Circuitos eléctricos, Espectros atómicos, Densidad, Principio de Arquímedes, Velocidad de reacción, Enlaces químicos, Ondas, Caída libre y tiro parabólico, Modelos atómicos, Órbitas y gravitación, Gráficas del movimiento y El átomo por dentro son ahora escenas nuevas: letra grande para leerla desde el fondo del aula, retos y sellos, gráficas que se amplían, temas de color y manejo con teclado. Todas con guía docente y ficha de actividades al día. La versión anterior de Cambios de estado, Densidad y Espectros atómicos sigue disponible hasta el 1 de marzo de 2027.' },

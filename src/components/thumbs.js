@@ -62,6 +62,24 @@ const THUMBS = {
 
   // Práctica de Boyle: manómetro de aguja unido por la llave a una jeringa tumbada,
   // con el aire encerrado (azul claro) a la izquierda de la goma del émbolo.
+  // Práctica de Hooke: soporte con el muelle estirado por el portapesas, la regla
+  // con su índice y la recta F–Δl que sale de las medidas.
+  'sim-practica-hooke': `
+    <path d="M40 162H180M150 162V18M150 22H104" stroke="#0f172a" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M110 22V36" stroke="#0f172a" stroke-width="1.5"/>
+    <path d="M110 36 L96 44 L124 51 L96 58 L124 65 L96 72 L124 79 L96 86 L124 93 L96 100 L124 107 L110 112" fill="none" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M110 112V120M100 120H128" stroke="#0f172a" stroke-width="1.5"/>
+    <path d="M110 120V132" stroke="#64748b" stroke-width="2"/>
+    <rect x="96" y="132" width="28" height="7" rx="1.5" fill="#d6b48c" stroke="#0f172a" stroke-width="1.3"/>
+    <rect x="96" y="139" width="28" height="7" rx="1.5" fill="#d6b48c" stroke="#0f172a" stroke-width="1.3"/>
+    <rect x="130" y="28" width="14" height="128" fill="#f8fafc" stroke="#0f172a" stroke-width="1.3"/>
+    <g stroke="#475569" stroke-width="1"><path d="M130 40h6M130 52h4M130 64h6M130 76h4M130 88h6M130 100h4M130 112h6M130 124h4M130 136h6M130 148h4"/></g>
+    <path d="M124 120H138" stroke="#c2410c" stroke-width="2"/>
+    <path d="M204 156H296M210 162V28" stroke="#0f172a" stroke-width="1.5"/>
+    <path d="M210 156L290 44" stroke="#0369a1" stroke-width="2"/>
+    <g fill="#0f172a"><circle cx="226" cy="133" r="3.2"/><circle cx="242" cy="112" r="3.2"/><circle cx="258" cy="88" r="3.2"/><circle cx="274" cy="67" r="3.2"/></g>
+    <text x="216" y="40" ${MONO} font-size="12" fill="#475569">F</text>
+    <text x="276" y="174" ${MONO} font-size="12" fill="#475569">Δl</text>`,
   'sim-practica-boyle': `
     <path d="M24 164H296" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
     <path d="M78 112V160M62 160H94" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
@@ -320,7 +338,7 @@ export function thumbSvgMarkup(simId) {
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
   'sim-densidad', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
-  'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac',
+  'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
 ]);
 
 export function thumbMarkup(simId) {

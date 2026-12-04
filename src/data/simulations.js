@@ -546,6 +546,19 @@ export const simulations = [
     },
   },
   {
+    id: 'sim-practica-hooke',
+    kind: 'practica',
+    title: 'Ley de Hooke',
+    description:
+      'Práctica de laboratorio: cuelga pesas de un muelle, lee su alargamiento en la regla sin paralaje, dibuja la gráfica F–Δl, halla la constante k y usa el muelle para pesar un objeto misterioso. Nivel guiado y nivel libre.',
+    tags: ['Física', 'ESO', 'Bachillerato'],
+    url: 'https://jrgrijota.github.io/simulacion-practica-hooke/',
+    responsive: true,
+    params: ['nivel', 'curso', 'muelle'],
+    courses: ['2ESO', '3ESO', '1BACH'],
+    langs: ['es'],
+  },
+  {
     id: 'sim-practica-boyle',
     kind: 'practica',
     title: 'Ley de Boyle-Mariotte',
@@ -623,7 +636,7 @@ export const TOPICS = [
   {
     id: 'fuerzas',
     label: { es: 'Fuerzas y gravitación', en: 'Forces and gravity', ca: 'Forces i gravitació', eu: 'Indarrak eta grabitazioa', gl: 'Forzas e gravitación' },
-    sims: ['sim-arquimedes', 'sim-orbitas'],
+    sims: ['sim-arquimedes', 'sim-practica-hooke', 'sim-orbitas'],
   },
   {
     id: 'energia',

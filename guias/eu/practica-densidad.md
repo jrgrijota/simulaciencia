@@ -18,48 +18,55 @@ Laborategiko praktika simulatua da: ikasleek lagin ezezagun bat jasotzen dute, b
 
 ## Nola dabil praktika
 
-Mahaian 0,1 g-ko doitasuneko balantza elektroniko bat, probeta bat, garbiketa-ontzi bat, lupa bat eta lagina bere erretiluan daude. Dena saguarekin edo hatzarekin arrastatzen da. ON eta TARA botoiak balantzan bertan daude, eta HUSTU, probetaren oinean.
+Mahaian 0,1 g-ko doitasuneko balantza elektroniko bat, probeta bat, garbiketa-botila bat, iragazki-paperdun erretilu bat eta, horman zintzilik, dentsitateen taula daude. Probetaren ondoan, eskalaren ×5 irudi handitu batek begia jarraitzen du; begia gora eta behera arrastatzen da saguarekin, hatzarekin edo teklatuaren gezi-teklekin. ON eta TARA botoiak balantzan bertan daude; MAKURTU, KOLPETXOAK EMAN eta HUSTU, probetaren azpian; eta JARIOA eta TANTAK, botilaren azpian. Mugikorrean mahaia zatika ikusten da («Balantza» eta «Probeta») eta gidoia eta koadernoa fitxetan doaz.
 
 ### Bi maila
 
 | Maila | Zer egiten duten ikasleek | Zer egiaztatzen duen simulazioak |
 | --- | --- | --- |
-| Gidatua (urratsez urrats) | Zortzi urrats zenbakidun jarraitzen dituzte eta neurketak pantailako laborategi-koaderno batean idazten dituzte. Amaieran, materiala dentsitate-taula batean aukeratzen dute | Irakurketa eta kalkulu bakoitza idaztean, eta aukeratutako materiala zuzena den. Amaitzean, errore erlatiboa ematen du eta lagin berarekin errepikatzera gonbidatzen du |
+| Gidatua (urratsez urrats) | Zortzi urrats jarraitzen dituzte, bakoitza bere zergatiarekin, eta neurri eta kalkulu bakoitza pantailako koaderno batean idazten dute. Amaieran, materiala taulan aukeratzen dute | Laborategiko teknikari batek bezala: idazten duten zenbaki bakoitzaren balioa, zifrak eta unitatea, eta materiala zuzena den. Zati batzuekin m–V grafikoa marrazten du eta haren malda ematen du |
 | Librea (gidoiarekin) | Ikaslearen gidoia jarraitzen dute, probeta aukeratzen dute (50, 100 edo 250 mL), neurketak idazten dituzte eta kalkuluak orrian egiten dituzte | Ezer ez. Tresnak eta laginaren zenbakia baino ez ditu jartzen. Irakasleak zuzentzen du, gida honetako gakoarekin |
 
-Maila gidatuaren zortzi urratsak hauek dira: balantza piztu eta taratu; lagina pisatu; 50 mL ur inguru bota probetan; hasierako bolumena irakurri; lagina uraren mailaraino jaitsi eta askatu; amaierako bolumena irakurri; laginaren bolumena eta dentsitatea kalkulatu, eta materiala taulan bilatu.
+Maila gidatuaren zortzi urratsak hauek dira: balantza piztu eta taratu; lagin lehorra pisatu; 50 mL ur inguru bota; maila batera arte bete eta hasierako bolumena irakurri; lagina probeta makurtuz sartu; burbuilak kendu eta amaierako bolumena irakurri; V eta dentsitatea kalkulatu, eta materiala taulan bilatu.
 
 ### Neurketari buruz jakin behar dena
 
-- **Bolumena ez da inoiz idatzita agertzen.** Eskalan irakurri behar da, meniskoa handitzen duen lupaz. Lupako marra horiak begien altuera markatzen du, eta meniskoaren beheko aldearen gainean jartzen da. Masa, berriz, balantzaren pantailan irakurtzen da, laborategian bezala.
-- **Probeta hutsik hasten da.** Garbiketa-ontziaren mokoa probetaren ahoaren gainera eramanez betetzen da.
-- **Laginak eskalan marraztuta daude.** Urak igotzen duena laginaren bolumena da. Guztiak hondoratzen dira, eta guztiak kolore mate berean margotuta daude, itxurak materiala sala ez dezan.
-- **Lagin-zenbaki bakoitza beti material berekoa da,** baina haren masa eta bolumena ausaz ateratzen dira hasten den bakoitzean (11tik 25 cm³-ra). Horrela, ikasle bakoitzak bere zenbakiak ditu, eta lagin berarekin errepikatzean ikusten da masa aldatzen dela eta dentsitatea ez.
-- **Praktika irekitzean, ausazko lagin bat ateratzen da.** Beste bat aukera daiteke zerrenda zabalgarrian edo «Beste bat ausaz» botoiarekin.
+- **Bolumena ez da inoiz idatzita agertzen.** Irudi handituko eskalan irakurri behar da, meniskoaren hondoan, begia uraren mailan dagoela. Begia gainetik edo azpitik badago, itxurazko marra mugitu egiten da (paralaxia); irudiak erakusten du eta koadernoak abisatzen du. Masa, berriz, balantzaren pantailan irakurtzen da.
+- **Probeta hutsik hasten da.** Garbiketa-botilak bi modu ditu: **jarioa**, azkar betetzeko, eta **tantak**, marra batera arte doitzeko.
+- **Lagin bakoitza material bereko hiru zati da** (A, B eta C), probetan sartzeko luzeak eta eskalan marraztuak. Guztiak hondoratzen dira eta guztiak kolore mate berean margotuta daude, itxurak materiala sala ez dezan.
+- **Lagin-zenbaki bakoitza beti material berekoa da,** baina zati bakoitzaren bolumena, 7tik 25 cm³-ra gutxi gorabehera, ausaz ateratzen da hasten den bakoitzean, eta masa harekin batera. Horrela, ikasle bakoitzak bere zenbakiak ditu, eta lagin berarekin errepikatzean ikusten da masa aldatzen dela eta dentsitatea ez.
+- **Maila gidatuan P1etik P8ra bitarteko praktika-laginak erabiltzen dira** (bat material bakoitzeko), 30 zenbakidunak ez direnak; horiek maila librean bakarrik ateratzen dira. Horrela, gidatuan entseatzeak ez du ebaluatuko duzun lagin ezeren materiala agerian uzten. Praktika irekitzean bat ausaz ateratzen da; beste bat aukera daiteke zerrenda zabalgarrian edo «Beste lagin bat ausaz» botoiarekin.
+- **Burbuilak eta lagin bustia neurketaren parte dira.** Zatia sartzean 2 edo 3 burbuila itsasten zaizkio eta bolumen gisa zenbatzen dira, «Kolpetxoak eman» botoiarekin kendu arte. Urtik atera berri den zatiak gehiegi pisatzen du, iragazki-paperean 5 segundo inguru lehortu arte.
 
 ### Ondorioak dituzten akatsak
 
-Prozedura-akatsak ez dira modu arbitrarioan zigortzen: bakoitzak neurketa hondatzen du, gelan azal daitekeen arrazoi fisiko batengatik.
+Prozedura-akatsak ez dira nahierara zigortzen: bakoitzak neurketa hondatzen du arrazoi fisiko baten bidez, eta klasean azal daiteke.
 
 | Akatsa | Zer gertatzen den simulazioan |
 | --- | --- |
-| Taratu gabe pisatzea | Balantza hutsak gramo-hamarren batzuk markatzen ditu, eta laginaren masari gehitzen zaizkio. Maila gidatuan, idatzitako masa ez da onartzen |
-| Balantza lagina gainean dagoela piztea edo taratzea | Balantza zerora jartzen da lagina gainean dagoela, ez du haren masa markatzen eta abisu bat agertzen da |
-| Lagina probetaren goialdetik askatzea | Erori egiten da, ura kanpora zipriztintzen da eta berriro hasi behar da |
-| Hainbeste ur botatzea non lagina sartzean gainezka egiten duen | Ura isuri egiten da eta berriro hasi behar da |
-| Ura azken marraren gainetik uztea | Ez dago irakurtzeko eskalarik eta berriro hasi behar da |
-| Lagina uretatik atera ondoren pisatzea | Ura itsatsita darama, balantzak gehiegi markatzen du eta berriro hasi behar da |
-| Lagina sartzen ez den probeta bat aukeratzea (maila librea) | Lagina ez da ahotik sartzen, eta abisu batek probeta zabalago bat eskatzen du. 5., 6., 12., 15., 22., 29. eta 30. laginak baino ez dira sartzen 50 mL-koan |
+| Tara egin gabe pisatzea | Balantza hutsak gramoaren hamarren batzuk markatzen ditu, laginaren masari gehitzen zaizkionak. Maila gidatuan, idatzitako masa ez da ontzat ematen |
+| Balantza laginaren gainean dagoela piztea edo taratzea | Balantza laginarekin zeroan jartzen da, ez du haren masa markatzen eta abisu bat ageri da |
+| Zatia probeta zutik dagoela erortzen uztea | Urak kanpora egiten du eta bolumenaren neurketa errepikatu behar da. «Makurtu» botoiarekin sartzen da, horman irrist dadin |
+| Hainbeste ur botatzea, lagina sartzean gainezka egitea | Ura isurtzen da eta bolumen-neurketak errepikatu behar dira |
+| Ura azken marraren gainetik uztea | Ez dago irakurtzeko eskalarik eta bolumen-neurketak errepikatu behar dira |
+| Urtik atera berri den lagina pisatzea | Ura itsatsita dauka eta balantzak gehiegi markatzen du. Iragazki-paperean lehortzen utzi behar da |
+| Begia meniskoaren gainetik edo azpitik jarrita irakurtzea | Paralaxi-errorea: gehiegi edo gutxiegi irakurtzen da. Irudi handituak erakusten du eta koadernoak abisatzen du |
+| Burbuilak ez kentzea | Zatiaren bolumen gisa zenbatzen dira eta dentsitatea baxu ateratzen da |
+| Zatia sartzen ez zaion probeta bat aukeratzea (maila librea) | Zatia ez da ahotik sartzen eta abisu batek probeta zabalago bat eskatzen du. 5, 6, 12, 15, 22, 29 eta 30 laginak baino ez dira sartzen 50 mL-koan |
+| Datu bat gaizki idaztea (maila gidatua) | Koadernoko teknikariak unitateaz, soberan edo faltan dauden zifrez, gaizki egindako kenketaz edo zatiketaz abisatzen du, arrazoiarekin |
 
 ### Praktika prestatuta banatzea
 
-Praktikaren helbideak hiru parametro onartzen ditu; konbinatu eta Classroom, Moodle edo Teams-en itsats daitezke:
+«Klaserako esteka kopiatu» botoiak (engranajean) praktika maila, ikasturte eta lagin horrekin irekitzen duen helbide bat ematen du, aldatzen utzi gabe. Classroom, Moodle edo Teams-en itsats daiteke. Eskuz ere idatz daiteke parametro hauekin:
 
 | Parametroa | Efektua | Adibidea |
 | --- | --- | --- |
-| `nivel=libre` | Maila librea irekitzen du | simulaciencia.es/eu/simulazioak/practica-densidad/?nivel=libre |
-| `muestra=N` | N laginarekin hasten da (1etik 30era) | …/practica-densidad/?nivel=libre&muestra=7 |
+| `nivel=libre` edo `guiada` | Maila librea edo gidatua irekitzen du | simulaciencia.es/eu/simulazioak/practica-densidad/?nivel=libre |
+| `muestra=N` | N laginarekin hasten da: 1etik 30era maila librean, P1etik P8ra gidatuan | …/practica-densidad/?nivel=libre&muestra=7 |
+| `curso=eso` edo `bach` | `bach` bada, koaderno gidatuak dentsitatearen zalantza ere eskatzen du | …/practica-densidad/?nivel=guiada&curso=bach |
 | `probeta=50`, `100` edo `250` | Maila librean, probeta horrekin hasten da | …/practica-densidad/?nivel=libre&probeta=250 |
+| `trozos=1`, `2` edo `3` | Laginaren zati kopurua (lehenespenez, 3) | …/practica-densidad/?nivel=libre&trozos=1 |
+| `fijo=1` | Maila, ikasturtea eta lagina finkatzen ditu: ikasleek ezin dituzte aldatu | …/practica-densidad/?nivel=libre&muestra=7&fijo=1 |
 
 ## Laginen gakoa
 
@@ -76,7 +83,10 @@ Maila librea zuzentzeko. Masa eta bolumena saiakera bakoitzean aldatzen dira; be
 | Kobrea | 8,96 | 4, 11, 19, 27 |
 | Beruna | 11,34 | 6, 13, 20 |
 
-30 lagin daude: 30 ikasleko gela batean, bat ikasle bakoitzarentzat. 5., 6., 12., 15., 22., 29. eta 30. laginak dira estuenak, eta 50 mL-ko probetan ere sartzen dira. Ikasleek ikusten duten dentsitate-taula gako honetakoa bera da, eta ondoz ondoko bi material gutxienez % 13 bereizten dira: 100 mL-ko probetan ondo egindako irakurketa batekin, kalkulatutako dentsitateak beti material zuzenera eramaten du.
+
+30 lagin daude, ikasle bakoitzeko bat 30 ikasleko klase batean, eta bakoitza material bereko hiru zatitan (A, B eta C) banatuta dago, beraz gakoak hirurentzat balio du. 5, 6, 12, 15, 22, 29 eta 30 laginak estuenak dira eta 50 mL-ko probetan ere sartzen dira. Ikasleek ikusten duten dentsitate-taula gako honetakoa bera da, eta bi material hurbilek gutxienez % 13ko aldea dute: A zatiaren irakurketa onekin 100 mL-ko probetan, bi zifrarekin kalkulatutako dentsitateak beti material zuzenera eramaten du.
+
+Maila gidatuko praktika-laginak, hurrenez hurren: P1 titanioa, P2 PVC, P3 kobrea, P4 aluminioa, P5 beruna, P6 magnesioa, P7 burdina eta P8 teflona.
 
 ## Maila bakoitzean nola erabili
 
@@ -124,6 +134,10 @@ Euskadiko 3. mailako curriculumak ez ditu errore erlatiboa, bihurketa-faktoreak 
 
 Arkimedesen printzipioaren aurreko jarduera gisa, maila librean eta 20 minutu inguruan. Gela osoaren material bereko datuekin masa–bolumen grafikoa egin daiteke: jatorritik igarotzen den zuzen bat ateratzen da, eta haren malda dentsitatea da. Laginen ausazko tamaina jarduera honetarako ezin egokiagoa da. Gero, «eta lagina flotatuko balitz?» galderak [Arkimedesen simulaziora](https://jrgrijota.github.io/simulacion-arquimedes/) eramaten du.
 
+### Batxilergoko 1. maila: dentsitatearen zalantza
+
+`curso=bach` bada, maila gidatuko koadernoak zalantza-errenkada bat gehitzen du (± 0,1 g masan, ± erdi marra bolumen-irakurketa bakoitzean, eta ΔV bi irakurketen batura gisa) eta dentsitatearen zalantza eskatzen du, Δρ = ρ · (Δm / m + ΔV / V). Hiru zatiekin, m–V grafikoan (handigarria, CSV esportazioarekin) ikusten da malda dentsitatea dela, eta «Zenbateraino fida zaitezke?» galderak erakusten du errorearen zein zati datorren probetatik eta zein balantzatik.
+
 ## Ebaluazioa
 
 Maila librean masa eta bolumena saiakera bakoitzean aldatzen dira; beraz, ez dago zenbakizko erantzun bakarra. Gakoak materiala eta haren dentsitatea ematen ditu; gainerakoa ikasle bakoitzaren datuekin zuzentzen da. Errubrika sinple bat:
@@ -143,17 +157,18 @@ Maila librean masa eta bolumena saiakera bakoitzean aldatzen dira; beraz, ez dag
 | «Zati handiago bat dentsoagoa da» | Dentsitatea ez da laginaren tamainaren araberakoa | Lagin berarekin errepikatu (beste tamaina batekin ateratzen da), edo bateratzean material bereko bi lagin alderatu |
 | «Gehiago pisatzen duena dentsoagoa da», «dentsoa astuna da» | Dentsitatea cm³ bakoitzaren masa da, ez masa osoa | Gelako taulan, aluminiozko lagin handi batek burdinazko lagin txiki batek baino masa gehiago izan dezake eta askoz dentsitate txikiagoa |
 | «Igotzen den ura laginak pisatzen duen ura da» | Urak igotzen duena laginaren bolumena da, ez haren masa | Murgildu aurretik, iragarri ura noraino igoko den. Laginak eskalan marraztuta daude |
-| «Probeta edozein lekutatik irakur daiteke» | Begiak uraren parean jarrita eta meniskoaren beheko aldean irakurtzen da | Lupa eta haren marra horia. Galdetu zer gertatuko litzatekeen goitik begiratuz gero |
+| «Probeta edozein lekutatik irakur daiteke» | Begiak uraren parean jarrita eta meniskoaren beheko aldean irakurtzen da | Irudi handitua eta begi arrastagarria: marra nola mugitzen den ikusten da. Galdetu zer gertatuko litzatekeen goitik begiratuz gero |
 | «Balantzak zerbait markatzen badu, hori da balioa» | Balantza, hutsik dagoela, zerora jarri behar da pisatu aurretik | Piztu balantza: taratu gabe hamarren batzuk markatzen ditu. Piztu lagina gainean dagoela: simulazioak abisatzen du |
 | «Errorea oker ibiltzea da» | Neurketa orok ziurgabetasun bat du, tresnaren araberakoa | Neurtu lagin bera 50, 100 eta 250 mL-ko probetekin |
-| «Berdin da uretan sartu aurretik edo ondoren pisatzea» | Lagin bustiak ura darama itsatsita, eta urak ere badu masa | Pisatu probetatik ateratzean: balantzak gehiegi markatzen du eta berriro hasi behar da |
+| «Berdin da uretan sartu aurretik edo ondoren pisatzea» | Lagin bustiak ura darama itsatsita, eta urak ere badu masa | Pisatu probetatik ateratzean: balantzak gehiegi markatzen du iragazki-paperean lehortu arte |
 
 ## Ezagutzea komeni diren sinplifikazioak
 
-1. **Lagina eskuz jaisten da.** Laborategian probeta okertu eta lagina hormatik irristatzen uzten da. Hemen nahikoa da uraren mailaraino jaistea askatu aurretik, errazagoa delako maneiatzea.
-2. **Hondoratzen diren solidoak bakarrik.** Murgilketa-metodoak, dagoen bezala, ez du balio flotatzen duen solido baterako, ezta disolbatzen den edo ura xurgatzen duen baterako ere. Hartutako erabakia da: lagin batek ere ez du flotatzen.
+1. **Zatia bere kabuz irristatzen da hondora.** «Makurtu» botoiarekin sartzen da, laborategian bezala, baina horman beherako erorketa sinplifikatuta dago eta ez dago uraren mugimendurik.
+2. **Hondoratzen diren solidoak bakarrik.** Murgilketa-metodoak, dagoen bezala, ez du balio flotatzen duen solido baterako, ezta disolbatzen den edo ura xurgatzen duen baterako ere. Hartutako erabakia da: ez dago flotatzen duen laginik.
 3. **Dentsitate-taula itxia.** Zortzi material daude, ondo egindako irakurketa batekin bereizteko aukeratuak. Benetako materialak aldakorrak dira: aluminiozko eta burdinazko aleazio asko daude, eta PVC mota batzuk.
-4. **Tenperaturarik gabe.** Dentsitateak 20 °C-koak dira eta ez dira aldatzen. Ura ez da lurruntzen, eta ez du burbuilarik uzten laginari itsatsita.
-5. **Balantza ideala.** Ondo taratzen bada, laginaren masa zehatza markatzen du, 0,1 g-ra biribilduta, oszilaziorik eta airearen bultzadarik gabe.
-6. **Irakurketa posible bakarra.** Eskala akatsik gabe marraztuta dago, eta maila gidatuan uretik hurbilen dagoen marra baino ez da onartzen.
+4. **Tenperaturarik gabe.** Dentsitateak 20 °C-koak dira eta ez dira aldatzen. Ura ez da lurruntzen; burbuilak 2 edo 3 dira, guztira 0,8tik 1,4 mL-ra, eta kolpetxoekin kentzen dira.
+5. **Balantza ideala.** Ondo taratzen bada, zatiaren masa markatzen du, 0,1 g-ra biribilduta, segundo batzuk egonkortzen eman ondoren, oszilaziorik eta airearen bultzadarik gabe. Zati bustiak gehiegi markatzen du lehortu arte.
+6. **Paralaxi sinplifikatua.** Eskala akatsik gabe marraztuta dago. Begiak itxurazko marra mugitzen du meniskorako distantziarekiko proportzionalki, eta maila gidatuan hurbilen dagoen marraren irakurketa zentzuzkoak ontzat ematen dira.
 7. **Kolore uniformeko laginak.** Nahita margotuta daude, koloreak materiala sala ez dezan. Laborategian, koloreak eta distirak ere ematen dituzte pistak.
+8. **Estatistikarik gabeko zalantza.** Dentsitatearen zalantza errore erlatiboen baturarekin kalkulatzen da, neurriak errepikatu gabe eta desbideratze tipikorik gabe.

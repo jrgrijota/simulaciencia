@@ -18,48 +18,55 @@ Práctica de laboratorio simulada na que o alumnado recibe unha mostra descoñec
 
 ## Como funciona a práctica
 
-Na mesa hai unha balanza electrónica que aprecia 0,1 g, unha probeta, un frasco lavador, unha lupa e a mostra na súa bandexa. Todo se arrastra co rato ou co dedo. Os botóns ON e TARA están na propia balanza, e BALEIRAR, no pé da probeta.
+No banco hai unha balanza electrónica que aprecia 0,1 g, unha probeta, un frasco lavador, unha bandexa con papel de filtro e, colgada na parede, a táboa de densidades. Ao carón da probeta, unha vista ampliada ×5 da escala segue o ollo, que se arrastra arriba e abaixo co rato, co dedo ou coas frechas do teclado. Os botóns ON e TARA están na propia balanza; INCLINAR, DAR GOLPIÑOS e BALEIRAR, baixo a probeta; e CHORRO e PINGAS, baixo o frasco. No móbil o banco vese por partes («Balanza» e «Probeta») e o guión e o caderno van en lapelas.
 
 ### Dous niveis
 
 | Nivel | Que fai o alumnado | Que comproba a simulación |
 | --- | --- | --- |
-| Guiada (paso a paso) | Segue oito pasos numerados e apunta as medidas nun caderno de laboratorio en pantalla. Ao final escolle o material nunha táboa de densidades | Cada lectura e cada cálculo ao apuntalo, e se o material escollido é o correcto. Ao rematar dá o erro relativo e invita a repetir coa mesma mostra |
+| Guiada (paso a paso) | Segue oito pasos, cada un co seu porqué, e escribe cada medida e cada cálculo nun caderno en pantalla. Ao final escolle o material na táboa | Como un técnico de laboratorio: o valor, as cifras e a unidade de cada número que escribe, e se o material é correcto. Con varios anacos debuxa a gráfica m–V e dá a súa pendente |
 | Libre (con guión) | Segue o guión do alumnado, escolle a probeta (50, 100 ou 250 mL), apunta as medidas e fai os cálculos na folla | Nada. Só pon os instrumentos e o número da mostra. Corrixe o profesorado coa clave desta guía |
 
-Os oito pasos do nivel guiado son: acender e tarar a balanza; pesar a mostra; botar uns 50 mL de auga na probeta; ler o volume inicial; baixar a mostra ata a auga e soltala; ler o volume final; calcular o volume da mostra e a súa densidade, e buscar o material na táboa.
+Os oito pasos do nivel guiado son: acender e tarar a balanza; pesar a mostra seca; botar uns 50 mL de auga; enrasar e ler o volume inicial; meter a mostra inclinando a probeta; quitar as burbullas e ler o volume final; calcular V e a densidade, e buscar o material na táboa.
 
 ### O que hai que saber da medida
 
-- **O volume nunca aparece escrito.** Hai que lelo na escala coa lupa, que amplía o menisco. A súa liña amarela marca a altura dos ollos e colócase sobre a parte baixa do menisco. A masa si se le na pantalla da balanza, como no laboratorio.
-- **A probeta comeza baleira.** Énchese levando o pico do frasco lavador sobre a súa boca.
-- **As mostras están debuxadas a escala.** O que sobe a auga é o volume da mostra. Todas se afundan e todas están pintadas da mesma cor mate, para que o aspecto non delate o material.
-- **Cada número de mostra é sempre do mesmo material,** pero a súa masa e o seu volume saen ao chou cada vez que se comeza (de 11 a 25 cm³). Así cada alumno ten os seus propios números, e repetindo coa mesma mostra vese que a masa cambia e a densidade non.
-- **Ao abrir a práctica sae unha mostra ao chou.** Pódese escoller outra no despregable ou con «Outra ao chou».
+- **O volume nunca aparece escrito.** Hai que lelo na escala da vista ampliada, no fondo do menisco, co ollo á altura da auga. Se o ollo está por riba ou por baixo, a raia aparente desprázase (paralaxe); a vista móstrao e o caderno avísao. A masa si se le na pantalla da balanza.
+- **A probeta comeza baleira.** O frasco lavador ten dous modos: **chorro**, para encher axiña, e **pingas**, para enrasar ata unha raia.
+- **Cada mostra son tres anacos do mesmo material** (A, B e C), alongados para que caiban na probeta e debuxados a escala. Todos se afundan e todos están pintados da mesma cor mate, para que o aspecto non delate o material.
+- **Cada número de mostra é sempre do mesmo material,** pero o volume de cada anaco, duns 7 a 25 cm³, sae ao chou cada vez que se comeza, e a súa masa con el. Así cada alumno ten os seus propios números, e repetindo coa mesma mostra vese que a masa cambia e a densidade non.
+- **No nivel guiado úsanse as mostras de práctica P1 a P8** (unha por material), distintas das 30 numeradas, que só saen no nivel libre. Así, ensaiar no guiado non descobre o material de ningunha mostra que vaias avaliar. Ao abrir a práctica sae unha ao chou; pódese escoller outra no despregable ou con «Outra mostra ao chou».
+- **As burbullas e a mostra mollada forman parte da medida.** Ao meter o anaco pégansele 2 ou 3 burbullas que contan como volume ata que se quitan con «Dar golpiños». Un anaco recén sacado da auga pesa de máis ata que se seca uns 5 segundos sobre o papel de filtro.
 
 ### Erros con consecuencias
 
-Os erros de procedemento non se castigan de forma arbitraria: cada un estraga a medida por unha razón física que se pode explicar na clase.
+Os erros de procedemento non se castigan de forma arbitraria: cada un estraga a medida por unha razón física que se pode explicar na aula.
 
 | Erro | Que pasa na simulación |
 | --- | --- |
 | Pesar sen tarar | A balanza baleira marca unhas décimas de gramo, que se suman á masa da mostra. No nivel guiado, a masa apuntada non se dá por boa |
-| Acender ou tarar a balanza coa mostra enriba | A balanza ponse a cero coa mostra enriba, non marca a súa masa e aparece un aviso |
-| Soltar a mostra desde arriba da probeta | Cae, a auga salpica fóra e hai que comezar de novo |
-| Botar tanta auga que reborda ao meter a mostra | A auga derrámase e hai que comezar de novo |
-| Deixar a auga por riba da última raia | Non hai escala para ler e hai que comezar de novo |
-| Pesar a mostra despois de sacala da auga | Leva auga pegada, a balanza marca de máis e hai que comezar de novo |
-| Escoller unha probeta na que a mostra non cabe (nivel libre) | A mostra non entra pola boca e un aviso pide unha probeta máis ancha. Só as mostras 5, 6, 12, 15, 22, 29 e 30 caben na de 50 mL |
+| Acender ou tarar a balanza coa mostra enriba | A balanza póñese a cero coa mostra enriba, non marca a súa masa e aparece un aviso |
+| Deixar caer o anaco coa probeta vertical | A auga salpica fóra e hai que repetir a medida do volume. Métese con «Inclinar», para que esvare pola parede |
+| Botar tanta auga que rebosa ao meter a mostra | A auga derrámase e hai que repetir as medidas de volume |
+| Deixar a auga por riba da última raia | Non hai escala para ler e hai que repetir as medidas de volume |
+| Pesar a mostra recén sacada da auga | Leva auga pegada e a balanza marca de máis. Hai que deixala secar no papel de filtro |
+| Ler co ollo por riba ou por baixo do menisco | Erro de paralaxe: lese de máis ou de menos. A vista ampliada móstrao e o caderno avísao |
+| Non quitar as burbullas | Contan como volume do anaco e a densidade sae baixa |
+| Escoller unha probeta na que o anaco non cabe (nivel libre) | O anaco non entra pola boca e un aviso pide unha probeta máis ancha. Só as mostras 5, 6, 12, 15, 22, 29 e 30 caben na de 50 mL |
+| Escribir mal un dato (nivel guiado) | O técnico do caderno avisa da unidade, das cifras que sobran ou faltan, dunha resta ou unha división mal feitas, coa razón |
 
 ### Repartir a práctica xa preparada
 
-O enderezo da práctica admite tres parámetros, que se poden combinar e pegar en Classroom, Moodle ou Teams:
+O botón «Copiar ligazón para clase» (na engrenaxe) dá un enderezo que abre a práctica con este nivel, este curso e esta mostra, sen deixar cambialos. Pódese pegar en Classroom, Moodle ou Teams. Tamén se pode escribir a man con estes parámetros:
 
 | Parámetro | Efecto | Exemplo |
 | --- | --- | --- |
-| `nivel=libre` | Abre o nivel libre | simulaciencia.es/gl/simulacions/practica-densidad/?nivel=libre |
-| `muestra=N` | Comeza coa mostra N (de 1 a 30) | …/practica-densidad/?nivel=libre&muestra=7 |
+| `nivel=libre` ou `guiada` | Abre o nivel libre ou o guiado | simulaciencia.es/gl/simulacions/practica-densidad/?nivel=libre |
+| `muestra=N` | Comeza coa mostra N: de 1 a 30 no nivel libre, de P1 a P8 no guiado | …/practica-densidad/?nivel=libre&muestra=7 |
+| `curso=eso` ou `bach` | Con `bach`, o caderno guiado pide tamén a incerteza da densidade | …/practica-densidad/?nivel=guiada&curso=bach |
 | `probeta=50`, `100` ou `250` | No nivel libre, comeza con esa probeta | …/practica-densidad/?nivel=libre&probeta=250 |
+| `trozos=1`, `2` ou `3` | Número de anacos da mostra (por defecto, 3) | …/practica-densidad/?nivel=libre&trozos=1 |
+| `fijo=1` | Fixa nivel, curso e mostra: o alumnado non pode cambialos | …/practica-densidad/?nivel=libre&muestra=7&fijo=1 |
 
 ## Clave das mostras
 
@@ -76,7 +83,10 @@ Para corrixir o nivel libre. A masa e o volume cambian en cada intento, así que
 | Cobre | 8,96 | 4, 11, 19, 27 |
 | Chumbo | 11,34 | 6, 13, 20 |
 
-Hai 30 mostras, unha por alumno nunha clase de 30. As mostras 5, 6, 12, 15, 22, 29 e 30 son as máis estreitas e caben tamén na probeta de 50 mL. A táboa de densidades que ve o alumnado é a mesma desta clave, e dous materiais veciños sepáranse polo menos un 13 %: cunha lectura ben feita na probeta de 100 mL, a densidade calculada leva sempre ao material correcto.
+
+Hai 30 mostras, unha por alumno nunha clase de 30, e cada unha repártese en tres anacos (A, B e C) do mesmo material, así que a clave serve para os tres. As mostras 5, 6, 12, 15, 22, 29 e 30 son as máis estreitas e caben tamén na probeta de 50 mL. A táboa de densidades que ve o alumnado é a mesma desta clave, e dous materiais veciños sepáranse polo menos un 13 %: con lecturas ben feitas do anaco A na probeta de 100 mL, a densidade calculada con dúas cifras leva sempre ao material correcto.
+
+As mostras de práctica do nivel guiado son, por orde, P1 titanio, P2 PVC, P3 cobre, P4 aluminio, P5 chumbo, P6 magnesio, P7 ferro e P8 teflón.
 
 ## Uso en cada curso
 
@@ -126,6 +136,10 @@ O currículo galego de 3.º non nomea expresamente o erro relativo, os factores 
 
 Como actividade previa ao principio de Arquímedes, no nivel libre e nuns 20 minutos. Cos datos de toda a clase dun mesmo material pódese facer a gráfica masa–volume: sae unha recta pola orixe cuxa pendente é a densidade. O tamaño ao chou das mostras encaixa xusto con esta actividade. Despois, a pregunta «e se a mostra flotase?» leva á [simulación de Arquímedes](https://jrgrijota.github.io/simulacion-arquimedes/).
 
+### 1.º de Bacharelato: a incerteza da densidade
+
+Con `curso=bach` o caderno do nivel guiado engade unha fila de incertezas (± 0,1 g na masa, ± media raia en cada lectura de volume, e ΔV como suma das dúas lecturas) e pide a incerteza da densidade, Δρ = ρ · (Δm / m + ΔV / V). Cos tres anacos vese na gráfica m–V (ampliable, con exportación a CSV) que a pendente é a densidade, e a pregunta «Canto podes fiarte?» mostra que parte do erro vén da probeta e cal da balanza.
+
 ## Avaliación
 
 No nivel libre a masa e o volume cambian en cada intento, así que non hai unha única resposta numérica. A clave dá o material e a súa densidade; o demais corríxese cos datos de cada alumno. Unha rúbrica sinxela:
@@ -145,17 +159,18 @@ No nivel libre a masa e o volume cambian en cada intento, así que non hai unha 
 | «Un anaco máis grande é máis denso» | A densidade non depende do tamaño da mostra | Repetir coa mesma mostra, que sae con outro tamaño, ou comparar na posta en común dúas mostras do mesmo material |
 | «O que pesa máis é máis denso», «denso é pesado» | A densidade é a masa de cada cm³, non a masa total | Na táboa da clase, unha mostra de aluminio grande pode ter máis masa ca unha de ferro pequena e ser moito menos densa |
 | «A auga que sobe é a auga que pesa a mostra» | O que sobe a auga é o volume da mostra, non a súa masa | Antes de mergullala, predicir ata onde subirá a auga. As mostras están debuxadas a escala |
-| «Pódese ler a probeta desde calquera sitio» | Lese cos ollos á altura da auga e na parte baixa do menisco | A lupa e a súa liña amarela. Pedir que expliquen que pasaría ao mirar desde arriba |
+| «Pódese ler a probeta desde calquera sitio» | Lese cos ollos á altura da auga e na parte baixa do menisco | A vista ampliada e o ollo arrastrable: vese como se despraza a raia. Pedir que expliquen que pasaría ao mirar desde arriba |
 | «Se a balanza marca algo, ese é o valor» | Hai que poñer a cero a balanza, baleira, antes de pesar | Acender a balanza: sen tarar xa marca unhas décimas. Acendela coa mostra enriba: a simulación avisa |
 | «O erro é terse equivocado» | Toda medida ten unha incerteza que depende do instrumento | Medir a mesma mostra coas probetas de 50, 100 e 250 mL |
-| «Dá igual pesar antes ou despois de metela en auga» | Unha mostra mollada leva auga pegada, que tamén ten masa | Pesala ao sacala da probeta: a balanza marca de máis e hai que comezar de novo |
+| «Dá igual pesar antes ou despois de metela en auga» | Unha mostra mollada leva auga pegada, que tamén ten masa | Pesala ao sacala da probeta: a balanza marca de máis ata que se seca no papel de filtro |
 
 ## Simplificacións que convén coñecer
 
-1. **A mostra báixase coa man.** No laboratorio inclínase a probeta e déixase esvarar a mostra pola parede. Aquí abonda con baixala ata a auga antes de soltala, porque é máis doado de manexar.
+1. **O anaco esvara só ata o fondo.** Métese con «Inclinar», como no laboratorio, pero a caída pola parede está simplificada e non hai vaivén da auga.
 2. **Só sólidos que se afundan.** O método de inmersión, tal como está, non serve para un sólido que flota nin para un que se disolve ou absorbe auga. É unha decisión tomada: ningunha mostra flota.
-3. **Táboa de densidades pechada.** Hai oito materiais, escollidos para que se distingan cunha lectura ben feita. Os materiais reais varían: hai moitas aliaxes de aluminio e de ferro e varios tipos de PVC.
-4. **Sen temperatura.** As densidades son a 20 °C e non cambian. A auga non se evapora nin deixa burbullas pegadas á mostra.
-5. **Balanza ideal.** Se se tara ben, marca exactamente a masa da mostra arredondada a 0,1 g, sen oscilacións nin empuxe do aire.
-6. **Unha soa lectura posible.** A escala está debuxada sen defectos, e no nivel guiado só se dá por boa a raia máis próxima á auga.
+3. **Táboa de densidades pechada.** Hai oito materiais, elixidos para que se distingan cunha lectura ben feita. Os materiais reais varían: hai moitas aliaxes de aluminio e de ferro e varios tipos de PVC.
+4. **Sen temperatura.** As densidades son a 20 °C e non cambian. A auga non se evapora; as burbullas son 2 ou 3, de 0,8 a 1,4 mL en total, e quítanse con golpiños.
+5. **Balanza ideal.** Se se tara ben, marca a masa do anaco arredondada a 0,1 g, tras uns segundos de estabilización, sen oscilacións nin empuxe do aire. Un anaco mollado marca de máis ata que se seca.
+6. **Paralaxe simplificada.** A escala está debuxada sen defectos. O ollo desprace a raia aparente de forma proporcional á súa distancia ao menisco, e no nivel guiado dánse por boas as lecturas razoables da raia máis próxima.
 7. **Mostras de cor uniforme.** Están pintadas a propósito para que a cor non delate o material. No laboratorio, a cor e o brillo tamén dan pistas.
+8. **Incerteza sen estatística.** A incerteza da densidade calcúlase coa suma de erros relativos, sen repetir medidas nin desviación típica.

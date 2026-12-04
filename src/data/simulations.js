@@ -556,7 +556,26 @@ export const simulations = [
     responsive: true,
     params: ['nivel', 'curso', 'muelle'],
     courses: ['2ESO', '3ESO', '1BACH'],
-    langs: ['es'],
+    en: {
+      title: "Hooke's Law",
+      description:
+        "Lab practical: hang weights from a spring, read its extension on the ruler without parallax, draw the F–Δl graph, find the constant k and use the spring to weigh a mystery object. Guided and open levels.",
+    },
+    ca: {
+      title: "Llei de Hooke",
+      description:
+        "Pràctica de laboratori: penja pesos d'un moll, llegeix-ne l'allargament a la regla sense paral·laxi, dibuixa la gràfica F–Δl, troba la constant k i fes servir el moll per pesar un objecte misteriós. Nivell guiat i nivell lliure.",
+    },
+    eu: {
+      title: "Hooke-ren legea",
+      description:
+        "Laborategiko praktika: zintzilikatu pisuak malguki batetik, irakurri bere luzapena erregelan paralaxerik gabe, marraztu F–Δl grafikoa, aurkitu k konstantea eta erabili malgukia objektu misteriotsu bat pisatzeko. Maila gidatua eta maila librea.",
+    },
+    gl: {
+      title: "Lei de Hooke",
+      description:
+        "Práctica de laboratorio: colga pesas dun resorte, le o seu alongamento na regra sen paralaxe, debuxa a gráfica F–Δl, acha a constante k e usa o resorte para pesar un obxecto misterioso. Nivel guiado e nivel libre.",
+    },
   },
   {
     id: 'sim-practica-boyle',

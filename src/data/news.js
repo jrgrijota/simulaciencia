@@ -12,9 +12,12 @@ import { coursePath, simPath, guionPath, guidePath, homePath } from '../paths.js
 export const NEWS = [
   {
     date: '2026-12-04',
-    langs: ['es'],
     link: (lang) => simPath('sim-practica-hooke', lang),
     es: { title: 'Nueva práctica de laboratorio: ley de Hooke', text: 'Cuelga pesas de un muelle, lee su alargamiento sin paralaje, dibuja la gráfica F–Δl en papel milimetrado y halla la constante k. Si sueltas la carga de golpe, el muelle baja el doble y puede deformarse. Al final, el muelle calibrado sirve para pesar un objeto misterioso. Con 30 muelles distintos, guía docente con la clave y guion del alumnado editable.' },
+    en: { title: 'New lab practical: Hooke’s law', text: 'Hang weights from a spring, read its extension without parallax, draw the F–Δl graph on graph paper and find the constant k. If you let go of the load suddenly, the spring drops twice as far and may deform. At the end, the calibrated spring is used to weigh a mystery object. With 30 different springs, a teacher guide with the answer key and an editable student lab sheet.' },
+    ca: { title: 'Nova pràctica de laboratori: llei de Hooke', text: "Penja pesos d'un moll, llegeix-ne l'allargament sense paral·laxi, dibuixa la gràfica F–Δl en paper mil·limetrat i troba la constant k. Si deixes anar la càrrega de cop, el moll baixa el doble i es pot deformar. Al final, el moll calibrat serveix per pesar un objecte misteriós. Amb 30 molls diferents, guia docent amb la clau i guió de l'alumnat editable." },
+    eu: { title: 'Laborategiko praktika berria: Hooke-ren legea', text: 'Zintzilikatu pisuak malguki batetik, irakurri bere luzapena paralaxerik gabe, marraztu F–Δl grafikoa milimetro-paperean eta aurkitu k konstantea. Karga bat-batean askatzen baduzu, malgukiak bi aldiz gehiago jaisten da eta deformatu daiteke. Amaieran, kalibratutako malgukia objektu misteriotsu bat pisatzeko erabiltzen da. 30 malguki desberdinekin, gakoa duen irakasle-gida eta ikasleentzako gidoi editagarria.' },
+    gl: { title: 'Nova práctica de laboratorio: lei de Hooke', text: 'Colga pesas dun resorte, le o seu alongamento sen paralaxe, debuxa a gráfica F–Δl en papel milimetrado e acha a constante k. Se sultas a carga de golpe, o resorte baixa o dobre e pode deformarse. Ao final, o resorte calibrado serve para pesar un obxecto misterioso. Con 30 resortes distintos, guía docente coa clave e guión do alumnado editable.' },
   },
   {
     date: '2026-12-03',

@@ -26,11 +26,13 @@ Gogoratu 1 mL = 1 cm³ dela.
 
 Praktika [simulaciencia.es/eu/simulazioak/practica-densidad](https://simulaciencia.es/eu/simulazioak/practica-densidad/?nivel=libre) laborategi simulatuan egiten da, **Librea** mailan.
 
-- 0,1 g-ko doitasuneko balantza elektronikoa.
-- 50 mL-ko eta 100 mL-ko probetak (marra bakoitzak 1 mL balio du) eta 250 mL-ko probeta (marra bakoitzak 2 mL balio du).
-- Garbiketa-ontzia, urarekin.
-- Lupa, probetaren eskala irakurtzeko.
-- Zure irakasleak adierazten dizun lagin ezezaguna.
+- 0,1 g-ko zehaztasuneko balantza elektronikoa, **ON** eta **TARA** botoiekin.
+- 50 mL eta 100 mL-ko probetak (marra bakoitzak 1 mL balio du) eta 250 mL-ko bat (marra bakoitzak 2 mL balio du).
+- Urez betetako garbiketa-botila, **Jarioa** moduan (azkar betetzen du) edo **Tantak** moduan (marra batera arte betetzeko).
+- Probetaren eskalaren ×5 irudi handitua, gora eta behera mugitzen den begi batekin.
+- Dentsitateen taula, mahaiaren horman zintzilik.
+- Iragazki-papera erretiluan, laginak lehortzeko.
+- Zure irakasleak emango dizun lagin ezezaguna. Material bereko hiru zatitan dator (A, B eta C).
 
 ## Hasi aurretik
 
@@ -48,14 +50,15 @@ Erantzun neurtu aurretik.
 
 ## Prozedura
 
-1. Aukeratu panelean zure laginaren zenbakia eta probeta.
-2. Piztu balantza **ON** botoiarekin eta, platera hutsik dagoela, sakatu **TARA** zerora jartzeko.
-3. Arrastatu lagina balantzaren platerera. Idatzi masa datu-taulan.
-4. Utzi berriro lagina bere erretiluan. Eraman garbiketa-ontzia probetaren ahoaren gainera eta bota ura.
-5. Eraman lupa uretara eta irakurri hasierako bolumena (V<sub>i</sub>). Jarri begiak uraren parean (lupako marra horia) eta irakurri **meniskoaren beheko aldea**. Idatzi.
-6. Iragarri ura noraino igoko den. Gero jaitsi lagina **kontuz** probetaren barruan uraren mailaraino eta askatu han. Goitik erortzen uzten baduzu, ura zipriztindu egingo da eta berriro hasi beharko duzu.
-7. Irakurri lupaz amaierako bolumena (V<sub>f</sub>) eta idatzi.
-8. Atera lagina eta utzi bere erretiluan. Hustu probeta **HUSTU** botoiarekin, bete berriro **beste ur kantitate batekin** eta errepikatu bolumen-neurketak. Egin hiru neurketa guztira. Ez pisatu berriro lagina: orain bustita dago.
+1. Aukeratu panelean zure laginaren zenbakia eta probeta. Hasi A zatiarekin.
+2. Piztu balantza **ON** botoiarekin eta, platera hutsik dagoela, sakatu **TARA** zeroan jartzeko.
+3. Arrastatu zatia balantzaren platerera. Itxaron egonkortu arte eta idatzi masa datu-taulan.
+4. Utzi berriro zatia erretiluan. Bota ura probetara garbiketa-botilarekin: **Jarioa** azkar betetzeko eta **Tantak** marra batera arte doitzeko.
+5. Eraman begia uraren mailara eta irakurri hasierako bolumena (V<sub>i</sub>) irudi handituan: **meniskoaren behealdea**. Goitik edo behetik begiratzen baduzu, gaizki irakurriko duzu (paralaxia). Idatzi.
+6. Aurreikusi urak zenbat igoko duen. Gero sakatu **Makurtu** eta sartu zatia horman irrist dadin. Probeta zutik dagoela erortzen uzten baduzu, urak ihes egingo du eta bolumenaren neurketa errepikatu beharko duzu.
+7. Zatian burbuilak itsatsita badaude, sakatu **Kolpetxoak eman** askatu arte. Irakurri azken bolumena (V<sub>f</sub>) eta idatzi.
+8. Atera zatia eta utzi iragazki-paperean. Hustu probeta **HUSTU** botoiarekin, bete berriro **beste ur kantitate batekin** eta errepikatu bolumen-neurketak. Egin hiru neurketa guztira. Ez pisatu zati bustia: itsatsita daraman urak ere pisatzen du.
+9. **Beste zati bat atera** botoiarekin B zatia agertzen da eta gero C. Neurtu bakoitzaren masa eta bolumena eta kalkulatu haren dentsitatea.
 
 ## Datu-taula
 
@@ -67,6 +70,13 @@ Erantzun neurtu aurretik.
 | 2 |  |  |  |
 | 3 |  |  |  |
 | Batez bestekoa |  |  |  |
+
+**B eta C zatiak**
+
+| Zatia | Masa m (g) | Hasierako bolumena V<sub>i</sub> (mL) | Amaierako bolumena V<sub>f</sub> (mL) | Bolumena V (cm³) | Dentsitatea ρ (g/cm³) |
+| --- | --- | --- | --- | --- | --- |
+| B | | | | | |
+| C | | | | | |
 
 ## Kalkuluak
 
@@ -103,9 +113,13 @@ Bilatu taulan zure dentsitatearen antzekoena duen materiala.
 3. Zure ustez, zein tresnak eragiten dio errore handiagoa zure dentsitateari, balantzak ala probetak? Alderatu 0,1 g zure masaren zer zati den eta probetaren marra bat zure bolumenaren zer zati den.
 4. Zer gertatuko zitzaion zure dentsitateari lagina balantza taratu gabe pisatu izan bazenu? Eta bustita pisatu izan bazenu?
 5. Horrela neur zenezake uretan flotatzen duen kortxo zati baten bolumena? Zer egingo zenuke?
+6. Marraztu paperean masaren (ardatz bertikala) eta bolumenaren (ardatz horizontala) grafikoa zure hiru zatiekin. Zer forma du? Zer neurtzen du haren maldak?
+7. Begiratu irudi handitua begia meniskoaren gainean duzula. Bolumen handiagoa edo txikiagoa irakurtzen duzu begia haren mailan dagoenean baino? Nola eragiten dio zure dentsitateari?
 
 | Erantzunak |
 | --- |
+|  |
+|  |
 |  |
 |  |
 |  |

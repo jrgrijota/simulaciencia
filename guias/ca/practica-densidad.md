@@ -18,24 +18,25 @@ Pràctica de laboratori simulada en què l’alumnat rep una mostra desconeguda,
 
 ## Com funciona la pràctica
 
-A la taula hi ha una balança electrònica que aprecia 0,1 g, una proveta, un flascó rentador, una lupa i la mostra a la seva safata. Tot s’arrossega amb el ratolí o amb el dit. Els botons ON i TARA són a la mateixa balança, i BUIDAR, al peu de la proveta.
+Al banc hi ha una balança electrònica que aprecia 0,1 g, una proveta, un flascó rentador, una safata amb paper de filtre i, penjada a la paret, la taula de densitats. Al costat de la proveta, una vista ampliada ×5 de l’escala segueix l’ull, que s’arrossega amunt i avall amb el ratolí, amb el dit o amb les fletxes del teclat. Els botons ON i TARA són a la mateixa balança; INCLINAR, DONAR COPETS i BUIDAR, sota la proveta; i RAIG i GOTES, sota el flascó. Al mòbil el banc es veu per parts («Balança» i «Proveta») i el guió i el quadern van en pestanyes.
 
 ### Dos nivells
 
 | Nivell | Què fa l’alumnat | Què comprova la simulació |
 | --- | --- | --- |
-| Guiada (pas a pas) | Segueix vuit passos numerats i apunta les mesures en un quadern de laboratori a la pantalla. Al final tria el material en una taula de densitats | Cada lectura i cada càlcul en apuntar-lo, i si el material triat és el correcte. En acabar dona l’error relatiu i convida a repetir amb la mateixa mostra |
+| Guiat (pas a pas) | Segueix vuit passos, cadascun amb el seu perquè, i escriu cada mesura i cada càlcul en un quadern en pantalla. Al final tria el material a la taula | Com un tècnic de laboratori: el valor, les xifres i la unitat de cada número que escriu, i si el material és correcte. Amb diversos trossos dibuixa la gràfica m–V i en dona el pendent |
 | Lliure (amb guió) | Segueix el guió de l’alumnat, tria la proveta (50, 100 o 250 mL), apunta les mesures i fa els càlculs al full | Res. Només posa els instruments i el número de la mostra. Corregeix el professorat amb la clau d’aquesta guia |
 
-Els vuit passos del nivell guiat són: encendre i tarar la balança; pesar la mostra; tirar uns 50 mL d’aigua a la proveta; llegir el volum inicial; baixar la mostra fins a l’aigua i deixar-la anar; llegir el volum final; calcular el volum de la mostra i la seva densitat, i buscar el material a la taula.
+Els vuit passos del nivell guiat són: encendre i tarar la balança; pesar la mostra seca; tirar uns 50 mL d’aigua; enrasar i llegir el volum inicial; posar la mostra inclinant la proveta; treure les bombolles i llegir el volum final; calcular V i la densitat, i buscar el material a la taula.
 
 ### El que cal saber de la mesura
 
-- **El volum no apareix mai escrit.** Cal llegir-lo a l’escala amb la lupa, que amplia el menisc. La seva línia groga marca l’altura dels ulls i es col·loca sobre la part baixa del menisc. La massa sí que es llegeix a la pantalla de la balança, com al laboratori.
-- **La proveta comença buida.** S’omple portant el broc del flascó rentador sobre la seva boca.
-- **Les mostres estan dibuixades a escala.** El que puja l’aigua és el volum de la mostra. Totes s’enfonsen i totes estan pintades del mateix color mat, perquè l’aspecte no delati el material.
-- **Cada número de mostra és sempre del mateix material,** però la seva massa i el seu volum surten a l’atzar cada vegada que es comença (d’11 a 25 cm³). Així cada alumne té els seus propis nombres, i repetint amb la mateixa mostra es veu que la massa canvia i la densitat no.
-- **En obrir la pràctica surt una mostra a l’atzar.** Se’n pot triar una altra al desplegable o amb «Una altra a l’atzar».
+- **El volum mai no apareix escrit.** Cal llegir-lo a l’escala de la vista ampliada, al fons del menisc, amb l’ull a l’altura de l’aigua. Si l’ull és per sobre o per sota, la ratlla aparent es desplaça (paral·laxi), la vista ho mostra i el quadern ho avisa. La massa sí que es llegeix a la pantalla de la balança.
+- **La proveta comença buida.** El flascó rentador té dos modes: **raig**, per omplir de pressa, i **gotes**, per enrasar fins a una ratlla.
+- **Cada mostra són tres trossos del mateix material** (A, B i C), allargats perquè càpiguen a la proveta i dibuixats a escala. Tots s’enfonsen i tots estan pintats del mateix color mat, perquè l’aspecte no delati el material.
+- **Cada número de mostra és sempre del mateix material,** però el volum de cada tros, d’uns 7 a 25 cm³, surt a l’atzar cada vegada que es comença, i la seva massa amb ell. Així cada alumne té els seus números, i repetint amb la mateixa mostra es veu que la massa canvia i la densitat no.
+- **Al nivell guiat es fan servir les mostres de pràctica P1 a P8** (una per material), diferents de les 30 numerades, que només surten al nivell lliure. Així, assajar al guiat no descobreix el material de cap mostra que vulguis avaluar. En obrir la pràctica en surt una a l’atzar; se’n pot triar una altra al desplegable o amb «Una altra mostra a l’atzar».
+- **Les bombolles i la mostra mullada formen part de la mesura.** En posar el tros s’hi enganxen 2 o 3 bombolles que compten com a volum fins que es treuen amb «Donar copets». Un tros que acaba de sortir de l’aigua pesa de més fins que s’asseca uns 5 segons sobre el paper de filtre.
 
 ### Errors amb conseqüències
 
@@ -44,22 +45,28 @@ Els errors de procediment no es castiguen de manera arbitrària: cadascun espatl
 | Error | Què passa a la simulació |
 | --- | --- |
 | Pesar sense tarar | La balança buida marca unes dècimes de gram, que se sumen a la massa de la mostra. Al nivell guiat, la massa apuntada no es dona per bona |
-| Encendre o tarar la balança amb la mostra a sobre | La balança es posa a zero amb la mostra a sobre, no en marca la massa i apareix un avís |
-| Deixar anar la mostra des de dalt de la proveta | Cau, l’aigua esquitxa fora i cal començar de nou |
-| Tirar tanta aigua que vessa en ficar-hi la mostra | L’aigua es vessa i cal començar de nou |
-| Deixar l’aigua per sobre de l’última ratlla | No hi ha escala per llegir i cal començar de nou |
-| Pesar la mostra després de treure-la de l’aigua | Porta aigua enganxada, la balança marca de més i cal començar de nou |
-| Triar una proveta on la mostra no cap (nivell lliure) | La mostra no entra per la boca i un avís demana una proveta més ampla. Només les mostres 5, 6, 12, 15, 22, 29 i 30 caben a la de 50 mL |
+| Encendre o tarar la balança amb la mostra al damunt | La balança es posa a zero amb la mostra al damunt, no marca la seva massa i apareix un avís |
+| Deixar caure el tros amb la proveta vertical | L’aigua esquitxa a fora i cal repetir la mesura del volum. Es posa amb «Inclinar», perquè relliscui per la paret |
+| Tirar tanta aigua que vessa en posar la mostra | L’aigua es vessa i cal repetir les mesures de volum |
+| Deixar l’aigua per sobre de l’última ratlla | No hi ha escala per llegir i cal repetir les mesures de volum |
+| Pesar la mostra acabada de treure de l’aigua | Porta aigua enganxada i la balança marca de més. Cal deixar-la assecar al paper de filtre |
+| Llegir amb l’ull per sobre o per sota del menisc | Error de paral·laxi: es llegeix de més o de menys. La vista ampliada ho mostra i el quadern ho avisa |
+| No treure les bombolles | Compten com a volum del tros i la densitat surt baixa |
+| Triar una proveta on el tros no cap (nivell lliure) | El tros no entra per la boca i un avís demana una proveta més ampla. Només les mostres 5, 6, 12, 15, 22, 29 i 30 caben a la de 50 mL |
+| Escriure malament una dada (nivell guiat) | El tècnic del quadern avisa de la unitat, de les xifres que sobren o falten, d’una resta o una divisió mal fetes, amb la raó |
 
 ### Repartir la pràctica ja preparada
 
-L’adreça de la pràctica admet tres paràmetres, que es poden combinar i enganxar a Classroom, Moodle o Teams:
+El botó «Copiar l’enllaç per a classe» (a l’engranatge) dona una adreça que obre la pràctica amb aquest nivell, aquest curs i aquesta mostra, sense deixar canviar-los. Es pot enganxar a Classroom, Moodle o Teams. També es pot escriure a mà amb aquests paràmetres:
 
 | Paràmetre | Efecte | Exemple |
 | --- | --- | --- |
-| `nivel=libre` | Obre el nivell lliure | simulaciencia.es/ca/simulacions/practica-densidad/?nivel=libre |
-| `muestra=N` | Comença amb la mostra N (d’1 a 30) | …/practica-densidad/?nivel=libre&muestra=7 |
+| `nivel=libre` o `guiada` | Obre el nivell lliure o el guiat | simulaciencia.es/ca/simulacions/practica-densidad/?nivel=libre |
+| `muestra=N` | Comença amb la mostra N: d’1 a 30 al nivell lliure, de P1 a P8 al guiat | …/practica-densidad/?nivel=libre&muestra=7 |
+| `curso=eso` o `bach` | Amb `bach`, el quadern guiat també demana la incertesa de la densitat | …/practica-densidad/?nivel=guiada&curso=bach |
 | `probeta=50`, `100` o `250` | Al nivell lliure, comença amb aquesta proveta | …/practica-densidad/?nivel=libre&probeta=250 |
+| `trozos=1`, `2` o `3` | Nombre de trossos de la mostra (per defecte, 3) | …/practica-densidad/?nivel=libre&trozos=1 |
+| `fijo=1` | Fixa nivell, curs i mostra: l’alumnat no els pot canviar | …/practica-densidad/?nivel=libre&muestra=7&fijo=1 |
 
 ## Clau de les mostres
 
@@ -76,7 +83,10 @@ Per corregir el nivell lliure. La massa i el volum canvien a cada intent, així 
 | Coure | 8,96 | 4, 11, 19, 27 |
 | Plom | 11,34 | 6, 13, 20 |
 
-Hi ha 30 mostres, una per alumne en una classe de 30. Les mostres 5, 6, 12, 15, 22, 29 i 30 són les més estretes i caben també a la proveta de 50 mL. La taula de densitats que veu l’alumnat és la mateixa d’aquesta clau, i dos materials veïns se separen almenys un 13 %: amb una lectura ben feta a la proveta de 100 mL, la densitat calculada porta sempre al material correcte.
+
+Hi ha 30 mostres, una per alumne en una classe de 30, i cadascuna es reparteix en tres trossos (A, B i C) del mateix material, de manera que la clau serveix per als tres. Les mostres 5, 6, 12, 15, 22, 29 i 30 són les més estretes i caben també a la proveta de 50 mL. La taula de densitats que veu l’alumnat és la mateixa d’aquesta clau, i dos materials veïns se separen almenys un 13 %: amb lectures ben fetes del tros A a la proveta de 100 mL, la densitat calculada amb dues xifres porta sempre al material correcte.
+
+Les mostres de pràctica del nivell guiat són, per ordre, P1 titani, P2 PVC, P3 coure, P4 alumini, P5 plom, P6 magnesi, P7 ferro i P8 tefló.
 
 ## Ús a cada curs
 
@@ -130,6 +140,10 @@ El currículum no anomena l’error relatiu, els factors de conversió ni les xi
 
 Com a activitat prèvia a l’empenta, al nivell lliure i en uns 20 minuts. Amb les dades de tota la classe d’un mateix material es pot fer la gràfica massa–volum: surt una recta per l’origen el pendent de la qual és la densitat. La mida a l’atzar de les mostres encaixa justament amb aquesta activitat. Després, la pregunta «i si la mostra surés?» porta a la [simulació d’Arquimedes](https://jrgrijota.github.io/simulacion-arquimedes/).
 
+### 1r de Batxillerat: la incertesa de la densitat
+
+Amb `curso=bach` el quadern del nivell guiat afegeix una fila d’incerteses (± 0,1 g a la massa, ± mitja ratlla a cada lectura de volum, i ΔV com a suma de les dues lectures) i demana la incertesa de la densitat, Δρ = ρ · (Δm / m + ΔV / V). Amb els tres trossos es veu a la gràfica m–V (ampliable, amb exportació a CSV) que el pendent és la densitat, i la pregunta «Fins a quin punt t’hi pots refiar?» mostra quina part de l’error ve de la proveta i quina de la balança.
+
 ## Avaluació
 
 Al nivell lliure la massa i el volum canvien a cada intent, així que no hi ha una única resposta numèrica. La clau dona el material i la seva densitat; la resta es corregeix amb les dades de cada alumne. Una rúbrica senzilla:
@@ -149,17 +163,18 @@ Al nivell lliure la massa i el volum canvien a cada intent, així que no hi ha u
 | «Un tros més gran és més dens» | La densitat no depèn de la mida de la mostra | Repetir amb la mateixa mostra, que surt amb una altra mida, o comparar a la posada en comú dues mostres del mateix material |
 | «El que pesa més és més dens», «dens vol dir pesant» | La densitat és la massa de cada cm³, no la massa total | A la taula de la classe, una mostra d’alumini gran pot tenir més massa que una de ferro petita i ser molt menys densa |
 | «L’aigua que puja és l’aigua que pesa la mostra» | El que puja l’aigua és el volum de la mostra, no la seva massa | Abans de submergir-la, predir fins on pujarà l’aigua. Les mostres estan dibuixades a escala |
-| «La proveta es pot llegir des de qualsevol lloc» | Es llegeix amb els ulls a l’altura de l’aigua i a la part baixa del menisc | La lupa i la seva línia groga. Demanar que expliquin què passaria si es mirés des de dalt |
+| «La proveta es pot llegir des de qualsevol lloc» | Es llegeix amb els ulls a l’altura de l’aigua i a la part baixa del menisc | La vista ampliada i l’ull arrossegable: es veu com es desplaça la ratlla. Demanar que expliquin què passaria si es mirés des de dalt |
 | «Si la balança marca alguna cosa, aquest és el valor» | Cal posar a zero la balança, buida, abans de pesar | Encendre la balança: sense tarar ja marca unes dècimes. Encendre-la amb la mostra a sobre: la simulació avisa |
 | «L’error és haver-se equivocat» | Tota mesura té una incertesa que depèn de l’instrument | Mesurar la mateixa mostra amb les provetes de 50, 100 i 250 mL |
-| «Tant fa pesar abans o després de ficar-la a l’aigua» | Una mostra mullada porta aigua enganxada, que també té massa | Pesar-la en treure-la de la proveta: la balança marca de més i cal començar de nou |
+| «Tant fa pesar abans o després de ficar-la a l’aigua» | Una mostra mullada porta aigua enganxada, que també té massa | Pesar-la en treure-la de la proveta: la balança marca de més fins que s’asseca al paper de filtre |
 
 ## Simplificacions que convé conèixer
 
-1. **La mostra es baixa amb la mà.** Al laboratori s’inclina la proveta i es deixa lliscar la mostra per la paret. Aquí n’hi ha prou de baixar-la fins a l’aigua abans de deixar-la anar, perquè és més fàcil de manejar.
-2. **Només sòlids que s’enfonsen.** El mètode d’immersió, tal com està, no serveix per a un sòlid que sura ni per a un que es dissol o absorbeix aigua. És una decisió presa: cap mostra no sura.
-3. **Taula de densitats tancada.** Hi ha vuit materials, triats perquè es distingeixin amb una lectura ben feta. Els materials reals varien: hi ha molts aliatges d’alumini i de ferro i diversos tipus de PVC.
-4. **Sense temperatura.** Les densitats són a 20 °C i no canvien. L’aigua no s’evapora ni deixa bombolles enganxades a la mostra.
-5. **Balança ideal.** Si es tara bé, marca exactament la massa de la mostra arrodonida a 0,1 g, sense oscil·lacions ni empenta de l’aire.
-6. **Una sola lectura possible.** L’escala està dibuixada sense defectes, i al nivell guiat només es dona per bona la ratlla més propera a l’aigua.
-7. **Mostres de color uniforme.** Estan pintades a propòsit perquè el color no delati el material. Al laboratori, el color i la brillantor també donen pistes.
+1. **El tros llisca sol fins al fons.** Es posa amb «Inclinar», com al laboratori, però la caiguda per la paret està simplificada i no hi ha vaivé de l’aigua.
+2. **Només sòlids que s’enfonsen.** El mètode d’immersió, tal com està, no serveix per a un sòlid que sura ni per a un que es dissol o absorbeix aigua. És una decisió presa: cap mostra sura.
+3. **Taula de densitats tancada.** Hi ha vuit materials, triats perquè es distingeixin amb una lectura ben feta. Els materials reals varien: hi ha moltes aliatges d’alumini i de ferro i diversos tipus de PVC.
+4. **Sense temperatura.** Les densitats són a 20 °C i no canvien. L’aigua no s’evapora; les bombolles són 2 o 3, de 0,8 a 1,4 mL en total, i se’n treuen amb copets.
+5. **Balança ideal.** Si es tara bé, marca la massa del tros arrodonida a 0,1 g, després d’uns segons d’estabilització, sense oscil·lacions ni empenta de l’aire. Un tros mullat marca de més fins que s’asseca.
+6. **Paral·laxi simplificat.** L’escala està dibuixada sense defectes. L’ull desplaça la ratlla aparent de manera proporcional a la seva distància al menisc, i al nivell guiat es donen per bones les lectures raonables de la ratlla més propera.
+7. **Mostres de color uniforme.** Estan pintades a propòsit perquè el color no delati el material. Al laboratori, el color i la lluentor també donen pistes.
+8. **Incertesa sense estadística.** La incertesa de la densitat es calcula amb la suma d’errors relatius, sense repetir mesures ni desviació típica.

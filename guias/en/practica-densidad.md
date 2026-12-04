@@ -18,24 +18,25 @@ A simulated lab practical in which students are given an unknown sample, weigh i
 
 ## How the practical works
 
-On the bench there is an electronic balance reading to 0.1 g, a measuring cylinder, a wash bottle, a magnifier and the sample on its tray. Everything is dragged with the mouse or a finger. The ON and TARE buttons are on the balance itself, and EMPTY is on the base of the measuring cylinder.
+On the bench there is an electronic balance reading to 0.1 g, a measuring cylinder, a wash bottle, a tray with filter paper and, pinned on the wall, the table of densities. Beside the cylinder, a ×5 magnified view of the scale follows the eye, which you drag up and down with the mouse, your finger or the arrow keys. The ON and TARE buttons are on the balance itself; TILT, TAP and EMPTY are under the cylinder; and JET and DROPS are under the bottle. On a phone the bench is shown in parts (“Balance” and “Cylinder”) and the lab sheet and notebook are in tabs.
 
 ### Two levels
 
 | Level | What students do | What the simulation checks |
 | --- | --- | --- |
-| Guided (step by step) | They follow eight numbered steps and record their measurements in an on-screen lab notebook. At the end they choose the material from a table of densities | Each reading and each calculation as it is entered, and whether the chosen material is correct. At the end it gives the percentage error and suggests repeating with the same sample |
-| Open (with a lab sheet) | They follow the student lab sheet, choose the measuring cylinder (50, 100 or 250 mL), record their measurements and do the calculations on the sheet | Nothing. It only sets out the instruments and the sample number. The teacher marks the work with the key in this guide |
+| Guided (step by step) | Follows eight steps, each with its reason, and writes every measurement and calculation in an on-screen notebook. At the end chooses the material from the table | Like a lab technician: the value, the digits and the unit of every number written, and whether the material is correct. With several pieces it draws the m–V graph and gives its slope |
+| Open (with lab sheet) | Follows the student lab sheet, chooses the cylinder (50, 100 or 250 mL), writes down the measurements and does the calculations on paper | Nothing. It only sets out the instruments and the sample number. Teachers mark it with the key in this guide |
 
-The eight steps of the guided level are: switch on and tare the balance; weigh the sample; pour about 50 mL of water into the cylinder; read the initial volume; lower the sample to the water and let go of it; read the final volume; calculate the volume of the sample and its density; and find the material in the table.
+The eight steps of the guided level are: switch on and tare the balance; weigh the dry sample; pour in about 50 mL of water; fill to a mark and read the initial volume; put the sample in with the cylinder tilted; remove the bubbles and read the final volume; work out V and the density, and look the material up in the table.
 
 ### What to know about the measurement
 
-- **The volume never appears in writing.** It has to be read off the scale with the magnifier, which enlarges the meniscus. Its yellow line marks eye level and is placed on the bottom of the meniscus. The mass, on the other hand, is read on the balance display, as in the lab.
-- **The measuring cylinder starts empty.** It is filled by bringing the spout of the wash bottle over its mouth.
-- **The samples are drawn to scale.** The rise in the water level is the volume of the sample. All of them sink and all of them are painted the same matt colour, so that their appearance does not give away the material.
-- **Each sample number is always the same material,** but its mass and volume are random every time you start (from 11 to 25 cm³). So each student has their own numbers, and repeating with the same sample shows that the mass changes and the density does not.
-- **When the practical opens, a random sample appears.** Another can be chosen from the drop-down list or with “Random sample”.
+- **The volume is never written on screen.** It has to be read on the scale in the magnified view, at the bottom of the meniscus, with the eye level with the water. If the eye is above or below, the apparent mark shifts (parallax); the view shows it and the notebook corrects it. The mass is read on the balance display.
+- **The cylinder starts empty.** The wash bottle has two modes: **jet**, to fill quickly, and **drops**, to fill exactly to a mark.
+- **Each sample is three pieces of the same material** (A, B and C), elongated so that they fit in the cylinder and drawn to scale. All of them sink and all are painted the same matt colour, so that appearance does not give the material away.
+- **Each sample number is always the same material,** but the volume of each piece, from about 7 to 25 cm³, is random every time you start, and its mass with it. So every student has their own numbers, and repeating with the same sample shows that the mass changes and the density does not.
+- **The guided level uses practice samples P1 to P8** (one per material), different from the 30 numbered ones, which only appear in the open level. That way, practising at the guided level does not give away the material of any sample you are going to assess. One comes up at random when the practical opens; you can choose another from the drop-down list or with “Another random sample”.
+- **Bubbles and a wet sample are part of the measurement.** When a piece goes in, 2 or 3 bubbles stick to it and count as volume until they are removed with “Tap”. A piece just taken out of the water weighs too much until it has dried for about 5 seconds on the filter paper.
 
 ### Mistakes with consequences
 
@@ -43,23 +44,29 @@ Procedural mistakes are not punished arbitrarily: each one spoils the measuremen
 
 | Mistake | What happens in the simulation |
 | --- | --- |
-| Weighing without taring | The empty balance reads a few tenths of a gram, which are added to the mass of the sample. At the guided level, the recorded mass is not accepted |
-| Switching on or taring the balance with the sample on it | The balance zeroes itself with the sample on it, does not show its mass and a warning appears |
-| Dropping the sample from the top of the cylinder | It falls, water splashes out and you have to start again |
-| Pouring in so much water that it overflows when the sample goes in | The water spills and you have to start again |
-| Leaving the water above the top mark | There is no scale to read and you have to start again |
-| Weighing the sample after taking it out of the water | It has water stuck to it, the balance reads too much and you have to start again |
-| Choosing a cylinder the sample does not fit into (open level) | The sample does not go through the mouth and a warning asks for a wider cylinder. Only samples 5, 6, 12, 15, 22, 29 and 30 fit in the 50 mL cylinder |
+| Weighing without taring | The empty balance reads a few tenths of a gram, which add to the mass of the sample. At the guided level, the mass written down is not accepted |
+| Switching on or taring the balance with the sample on it | The balance zeroes with the sample on it, does not read its mass and a warning appears |
+| Dropping the piece in with the cylinder upright | The water splashes out and the volume measurement has to be repeated. It goes in with “Tilt”, so that it slides down the wall |
+| Adding so much water that it overflows when the sample goes in | The water spills and the volume measurements have to be repeated |
+| Leaving the water above the last mark | There is no scale to read and the volume measurements have to be repeated |
+| Weighing the sample just after taking it out of the water | It carries water on it and the balance reads too high. It has to dry on the filter paper |
+| Reading with the eye above or below the meniscus | Parallax error: you read too high or too low. The magnified view shows it and the notebook warns you |
+| Not removing the bubbles | They count as volume of the piece and the density comes out low |
+| Choosing a cylinder the piece does not fit in (open level) | The piece does not go through the mouth and a warning asks for a wider cylinder. Only samples 5, 6, 12, 15, 22, 29 and 30 fit in the 50 mL one |
+| Writing a value wrongly (guided level) | The notebook’s technician points out the unit, extra or missing digits, a wrong subtraction or division, with the reason |
 
 ### Handing out the practical ready set up
 
-The address of the practical accepts three parameters, which can be combined and pasted into Google Classroom, Moodle or Teams:
+The “Copy link for class” button (under the gear) gives an address that opens the practical with this level, this year group and this sample, without letting them be changed. You can paste it into Classroom, Moodle or Teams. You can also type it by hand with these parameters:
 
 | Parameter | Effect | Example |
 | --- | --- | --- |
-| `nivel=libre` | Opens the open level | simulaciencia.es/en/simulations/practica-densidad/?nivel=libre |
-| `muestra=N` | Starts with sample N (from 1 to 30) | …/practica-densidad/?nivel=libre&muestra=7 |
-| `probeta=50`, `100` or `250` | At the open level, starts with that measuring cylinder | …/practica-densidad/?nivel=libre&probeta=250 |
+| `nivel=libre` or `guiada` | Opens the open or the guided level | simulaciencia.es/en/simulations/practica-densidad/?nivel=libre |
+| `muestra=N` | Starts with sample N: 1 to 30 at the open level, P1 to P8 at the guided level | …/practica-densidad/?nivel=libre&muestra=7 |
+| `curso=eso` or `bach` | With `bach`, the guided notebook also asks for the uncertainty of the density | …/practica-densidad/?nivel=guiada&curso=bach |
+| `probeta=50`, `100` or `250` | At the open level, starts with that cylinder | …/practica-densidad/?nivel=libre&probeta=250 |
+| `trozos=1`, `2` or `3` | Number of pieces of the sample (3 by default) | …/practica-densidad/?nivel=libre&trozos=1 |
+| `fijo=1` | Fixes level, year group and sample: students cannot change them | …/practica-densidad/?nivel=libre&muestra=7&fijo=1 |
 
 ## Key to the samples
 
@@ -76,7 +83,10 @@ For marking the open level. Mass and volume change on every attempt, so the proc
 | Copper | 8.96 | 4, 11, 19, 27 |
 | Lead | 11.34 | 6, 13, 20 |
 
-There are 30 samples, one per student in a class of 30. Samples 5, 6, 12, 15, 22, 29 and 30 are the narrowest and also fit in the 50 mL cylinder. The table of densities that students see is the same as in this key, and any two neighbouring materials differ by at least 13 %: with a good reading on the 100 mL cylinder, the calculated density always leads to the right material.
+
+There are 30 samples, one per student in a class of 30, and each is split into three pieces (A, B and C) of the same material, so the key works for all three. Samples 5, 6, 12, 15, 22, 29 and 30 are the narrowest and also fit in the 50 mL cylinder. The table of densities that students see is the same as in this key, and two neighbouring materials are at least 13 % apart: with well-made readings of piece A in the 100 mL cylinder, the density worked out to two digits always leads to the right material.
+
+The practice samples of the guided level are, in order, P1 titanium, P2 PVC, P3 copper, P4 aluminium, P5 lead, P6 magnesium, P7 iron and P8 Teflon.
 
 ## Use in each year group
 
@@ -118,6 +128,10 @@ In ESO 2 the practical is used to learn the procedure and density as a character
 
 As an activity before Archimedes’ principle, at the open level and in about 20 minutes. With data from the whole class for one material, students can plot a mass–volume graph: it is a straight line through the origin whose gradient is the density. The random size of the samples fits this activity exactly. Afterwards, the question “what if the sample floated?” leads on to the [Archimedes simulation](https://jrgrijota.github.io/simulacion-arquimedes/).
 
+### Bachillerato Year 1 (Year 12): the uncertainty of the density
+
+With `curso=bach` the guided notebook adds a row of uncertainties (± 0.1 g on the mass, ± half a mark on each volume reading, and ΔV as the sum of the two readings) and asks for the uncertainty of the density, Δρ = ρ · (Δm / m + ΔV / V). With the three pieces, the m–V graph (enlargeable, with CSV export) shows that the slope is the density, and the “How far can you trust it?” question shows how much of the error comes from the cylinder and how much from the balance.
+
 ## Assessment
 
 At the open level, mass and volume change on every attempt, so there is no single numerical answer. The key gives the material and its density; everything else is marked with each student’s data. A simple rubric:
@@ -137,17 +151,18 @@ At the open level, mass and volume change on every attempt, so there is no singl
 | “A bigger piece is denser” | Density does not depend on the size of the sample | Repeat with the same sample, which comes out a different size, or compare two samples of the same material in the class discussion |
 | “Heavier things are denser”, “dense means heavy” | Density is the mass of each cm³, not the total mass | In the class table, a large aluminium sample can have more mass than a small iron one and be much less dense |
 | “The water that rises is the water the sample weighs” | The rise in the water is the volume of the sample, not its mass | Before immersing, predict how far the water will rise. The samples are drawn to scale |
-| “You can read the measuring cylinder from anywhere” | It is read with the eyes level with the water, at the bottom of the meniscus | The magnifier and its yellow line. Ask students to explain what would happen if they looked from above |
+| “You can read the measuring cylinder from anywhere” | It is read with the eyes level with the water, at the bottom of the meniscus | The magnified view and the draggable eye: you see the mark shift. Ask students to explain what would happen if they looked from above |
 | “If the balance shows something, that is the value” | The empty balance must be zeroed before weighing | Switch the balance on: without taring it already reads a few tenths. Switch it on with the sample on it: the simulation gives a warning |
 | “An error means you made a mistake” | Every measurement has an uncertainty that depends on the instrument | Measure the same sample with the 50, 100 and 250 mL cylinders |
-| “It doesn’t matter whether you weigh it before or after putting it in water” | A wet sample has water stuck to it, which also has mass | Weigh it after taking it out of the cylinder: the balance reads too much and you have to start again |
+| “It doesn’t matter whether you weigh it before or after putting it in water” | A wet sample has water stuck to it, which also has mass | Weigh it after taking it out of the cylinder: the balance reads too much until it dries on the filter paper |
 
 ## Simplifications worth knowing
 
-1. **The sample is lowered by hand.** In the lab you tilt the measuring cylinder and let the sample slide down the side. Here it is enough to lower it to the water before letting go, because it is easier to handle.
-2. **Only solids that sink.** The displacement method as it stands does not work for a solid that floats, dissolves or absorbs water. This is a deliberate choice: no sample floats.
-3. **Closed table of densities.** There are eight materials, chosen so that they can be told apart with a good reading. Real materials vary: there are many aluminium and iron alloys and several types of PVC.
-4. **No temperature.** Densities are at 20 °C and do not change. The water does not evaporate or leave bubbles stuck to the sample.
-5. **Ideal balance.** If it is tared properly, it reads exactly the mass of the sample rounded to 0.1 g, with no fluctuation and no buoyancy from the air.
-6. **Only one possible reading.** The scale is drawn without defects, and at the guided level only the mark closest to the water is accepted.
-7. **Samples of uniform colour.** They are painted on purpose so that the colour does not give away the material. In the lab, colour and shine also give clues.
+1. **The piece slides to the bottom by itself.** It goes in with “Tilt”, as in the lab, but the slide down the wall is simplified and there is no sloshing of the water.
+2. **Only solids that sink.** The immersion method, as it stands, does not work for a solid that floats or for one that dissolves or absorbs water. It is a deliberate decision: no sample floats.
+3. **Closed table of densities.** There are eight materials, chosen so that they can be told apart with a well-made reading. Real materials vary: there are many aluminium and iron alloys and several kinds of PVC.
+4. **No temperature.** The densities are at 20 °C and do not change. The water does not evaporate; there are 2 or 3 bubbles, 0.8 to 1.4 mL in total, and they are removed by tapping.
+5. **Ideal balance.** If it is tared properly, it shows the mass of the piece rounded to 0.1 g, after a few seconds of settling, with no oscillation or air buoyancy. A wet piece reads too high until it dries.
+6. **Simplified parallax.** The scale is drawn without defects. The eye shifts the apparent mark in proportion to its distance from the meniscus, and at the guided level reasonable readings of the nearest mark are accepted.
+7. **Samples of uniform colour.** They are painted on purpose so that colour does not give the material away. In a real lab, colour and shine also give clues.
+8. **Uncertainty without statistics.** The uncertainty of the density is calculated by adding relative errors, with no repeated measurements or standard deviation.

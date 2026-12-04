@@ -26,11 +26,13 @@ Lembra que 1 mL = 1 cm³.
 
 A práctica faise no laboratorio simulado de [simulaciencia.es/gl/simulacions/practica-densidad](https://simulaciencia.es/gl/simulacions/practica-densidad/?nivel=libre), no nivel **Libre**.
 
-- Balanza electrónica que aprecia 0,1 g.
+- Balanza electrónica que aprecia 0,1 g, cos botóns **ON** e **TARA**.
 - Probetas de 50 mL e de 100 mL (cada raia vale 1 mL) e de 250 mL (cada raia vale 2 mL).
-- Frasco lavador con auga.
-- Lupa para ler a escala da probeta.
-- A mostra descoñecida que che indique o teu profesor ou profesora.
+- Frasco lavador con auga, en modo **Chorro** (énchese axiña) ou **Pingas** (para enrasar).
+- Vista ampliada ×5 da escala da probeta, cun ollo que se arrastra arriba e abaixo.
+- Táboa de densidades, colgada na parede do banco.
+- Papel de filtro na bandexa, para secar a mostra.
+- A mostra descoñecida que che indique o teu profesor ou profesora. Vén en tres anacos do mesmo material (A, B e C).
 
 ## Antes de comezar
 
@@ -48,14 +50,15 @@ Contesta antes de medir.
 
 ## Procedemento
 
-1. Escolle no panel o teu número de mostra e a probeta.
-2. Acende a balanza co seu botón **ON** e, co prato baleiro, preme **TARA** para poñela a cero.
-3. Arrastra a mostra ao prato da balanza. Apunta a masa na táboa de datos.
-4. Volve deixar a mostra na súa bandexa. Leva o frasco lavador sobre a boca da probeta e bótalle auga.
-5. Leva a lupa á auga e le o volume inicial (V<sub>i</sub>). Pon os ollos á altura da auga (a liña amarela da lupa) e le a **parte de abaixo do menisco**. Apúntao.
-6. Predí ata onde subirá a auga. Despois baixa a mostra **con coidado** dentro da probeta ata a auga e sóltaa alí. Se a deixas caer desde arriba, salpicará e haberá que comezar de novo.
-7. Le coa lupa o volume final (V<sub>f</sub>) e apúntao.
-8. Saca a mostra e déixaa na súa bandexa. Baleira a probeta con **BALEIRAR**, vólvea encher con **outra cantidade de auga** e repite as medidas de volume. Fai tres medidas en total. Non volvas pesar a mostra: agora está mollada.
+1. Escolle no panel o teu número de mostra e a probeta. Comeza co anaco A.
+2. Acende a balanza co botón **ON** e, co prato baleiro, preme **TARA** para poñela a cero.
+3. Arrastra o anaco ao prato da balanza. Agarda a que se estabilice e apunta a masa na táboa de datos.
+4. Volve deixar o anaco na bandexa. Bota auga na probeta co frasco lavador: **Chorro** para encher axiña e **Pingas** para enrasar ata unha raia.
+5. Leva o ollo á altura da auga e le o volume inicial (V<sub>i</sub>) na vista ampliada: a **parte de abaixo do menisco**. Se miras desde riba ou desde abaixo, lees mal (paralaxe). Apúntao.
+6. Prediz ata onde subirá a auga. Despois preme **Inclinar** e mete o anaco para que esvare pola parede. Se o deixas caer coa probeta vertical, a auga salpica e haberá que repetir a medida do volume.
+7. Se hai burbullas pegadas ao anaco, preme **Dar golpiños** ata que se soltem. Le o volume final (V<sub>f</sub>) e apúntao.
+8. Saca o anaco e déixao no papel de filtro. Baleira a probeta con **BALEIRAR**, volve enchela con **outra cantidade de auga** e repite as medidas de volume. Fai tres medidas en total. Non peses o anaco mollado: a auga que leva pegada tamén pesa.
+9. Con **Sacar outro anaco** aparece o B e despois o C. Mide a masa e o volume de cada un e calcula a súa densidade.
 
 ## Táboa de datos
 
@@ -67,6 +70,13 @@ Contesta antes de medir.
 | 2 |  |  |  |
 | 3 |  |  |  |
 | Media |  |  |  |
+
+**Anacos B e C**
+
+| Anaco | Masa m (g) | Volume inicial V<sub>i</sub> (mL) | Volume final V<sub>f</sub> (mL) | Volume V (cm³) | Densidade ρ (g/cm³) |
+| --- | --- | --- | --- | --- | --- |
+| B | | | | | |
+| C | | | | | |
 
 ## Cálculos
 
@@ -103,9 +113,13 @@ Busca na táboa o material coa densidade máis parecida á túa.
 3. Que instrumento cres que achega máis erro á túa densidade, a balanza ou a probeta? Compara canto é 0,1 g da túa masa e canto é unha raia da probeta do teu volume.
 4. Que pasaría coa túa densidade se pesases a mostra sen tarar a balanza? E se a pesases mollada?
 5. Poderías medir así o volume dun anaco de cortiza, que flota na auga? Que farías?
+6. Debuxa en papel a gráfica da masa (eixe vertical) fronte ao volume (eixe horizontal) cos teus tres anacos. Que forma ten? Que mide a súa pendente?
+7. Mira a vista ampliada co ollo por riba do menisco. Les máis ou menos volume ca co ollo á súa altura? Como afecta á túa densidade?
 
 | Respostas |
 | --- |
+|  |
+|  |
 |  |
 |  |
 |  |

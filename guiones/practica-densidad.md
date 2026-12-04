@@ -26,11 +26,13 @@ Recuerda que 1 mL = 1 cm³.
 
 La práctica se hace en el laboratorio simulado de [simulaciencia.es/simulaciones/practica-densidad](https://simulaciencia.es/simulaciones/practica-densidad/?nivel=libre), en el nivel **Libre**.
 
-- Balanza electrónica que aprecia 0,1 g.
+- Balanza electrónica que aprecia 0,1 g, con sus botones **ON** y **TARA**.
 - Probetas de 50 mL y de 100 mL (cada raya vale 1 mL) y de 250 mL (cada raya vale 2 mL).
-- Frasco lavador con agua.
-- Lupa para leer la escala de la probeta.
-- La muestra desconocida que te indique tu profesor o profesora.
+- Frasco lavador con agua, en modo **Chorro** (llena deprisa) o **Gotas** (para enrasar).
+- Vista ampliada ×5 de la escala de la probeta, con un ojo que se arrastra arriba y abajo.
+- Tabla de densidades, colgada en la pared del banco.
+- Papel de filtro en la bandeja, para secar la muestra.
+- La muestra desconocida que te indique tu profesor o profesora. Viene en tres trozos del mismo material (A, B y C).
 
 ## Antes de empezar
 
@@ -48,14 +50,15 @@ Contesta antes de medir.
 
 ## Procedimiento
 
-1. Elige en el panel tu número de muestra y la probeta.
+1. Elige en el panel tu número de muestra y la probeta. Empieza con el trozo A.
 2. Enciende la balanza con su botón **ON** y, con el plato vacío, pulsa **TARA** para ponerla a cero.
-3. Arrastra la muestra al plato de la balanza. Apunta la masa en la tabla de datos.
-4. Vuelve a dejar la muestra en su bandeja. Lleva el frasco lavador sobre la boca de la probeta y échale agua.
-5. Lleva la lupa al agua y lee el volumen inicial (V<sub>i</sub>). Pon los ojos a la altura del agua (la línea amarilla de la lupa) y lee la **parte de abajo del menisco**. Apúntalo.
-6. Predice hasta dónde subirá el agua. Después baja la muestra **con cuidado** dentro de la probeta hasta el agua y suéltala allí. Si la dejas caer desde arriba, salpicará y habrá que empezar de nuevo.
-7. Lee con la lupa el volumen final (V<sub>f</sub>) y apúntalo.
-8. Saca la muestra y déjala en su bandeja. Vacía la probeta con **VACIAR**, vuelve a llenarla con **otra cantidad de agua** y repite las medidas de volumen. Haz tres medidas en total. No vuelvas a pesar la muestra: ahora está mojada.
+3. Arrastra el trozo al plato de la balanza. Espera a que se estabilice y apunta la masa en la tabla de datos.
+4. Vuelve a dejar el trozo en su bandeja. Echa agua en la probeta con el frasco lavador: **Chorro** para llenar deprisa y **Gotas** para enrasar hasta una raya.
+5. Lleva el ojo a la altura del agua y lee el volumen inicial (V<sub>i</sub>) en la vista ampliada: la **parte de abajo del menisco**. Si miras desde arriba o desde abajo, lees mal (paralaje). Apúntalo.
+6. Predice hasta dónde subirá el agua. Después pulsa **Inclinar** y mete el trozo para que resbale por la pared. Si lo dejas caer con la probeta vertical, el agua salpica y habrá que repetir la medida del volumen.
+7. Si hay burbujas pegadas al trozo, pulsa **Dar golpecitos** hasta que se suelten. Lee el volumen final (V<sub>f</sub>) y apúntalo.
+8. Saca el trozo y déjalo en el papel de filtro. Vacía la probeta con **VACIAR**, vuelve a llenarla con **otra cantidad de agua** y repite las medidas de volumen. Haz tres medidas en total. No peses el trozo mojado: el agua que lleva pegada también pesa.
+9. Con **Sacar otro trozo** aparece el B y después el C. Mide la masa y el volumen de cada uno y calcula su densidad.
 
 ## Tabla de datos
 
@@ -67,6 +70,13 @@ Contesta antes de medir.
 | 2 |  |  |  |
 | 3 |  |  |  |
 | Media |  |  |  |
+
+**Trozos B y C**
+
+| Trozo | Masa m (g) | Volumen inicial V<sub>i</sub> (mL) | Volumen final V<sub>f</sub> (mL) | Volumen V (cm³) | Densidad ρ (g/cm³) |
+| --- | --- | --- | --- | --- | --- |
+| B | | | | | |
+| C | | | | | |
 
 ## Cálculos
 
@@ -103,9 +113,13 @@ Busca en la tabla el material con la densidad más parecida a la tuya.
 3. ¿Qué instrumento crees que aporta más error a tu densidad, la balanza o la probeta? Compara cuánto es 0,1 g de tu masa y cuánto es una raya de la probeta de tu volumen.
 4. ¿Qué habría pasado con tu densidad si hubieras pesado la muestra sin tarar la balanza? ¿Y si la hubieras pesado mojada?
 5. ¿Podrías medir así el volumen de un trozo de corcho, que flota en el agua? ¿Qué harías?
+6. Dibuja en papel la gráfica de la masa (eje vertical) frente al volumen (eje horizontal) con tus tres trozos. ¿Qué forma tiene? ¿Qué mide su pendiente?
+7. Mira la vista ampliada con el ojo por encima del menisco. ¿Lees más o menos volumen que con el ojo a su altura? ¿Cómo afecta a tu densidad?
 
 | Respuestas |
 | --- |
+|  |
+|  |
 |  |
 |  |
 |  |

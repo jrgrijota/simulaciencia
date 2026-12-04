@@ -226,6 +226,20 @@ export const SIM_SEO = {
       guideDescription: 'How to teach transverse and longitudinal waves, wavelength and period with a free simulation: lesson sequence and misconceptions. PDF and Word.',
     },
   },
+  'sim-fuerzas': {
+    es: {
+      title: 'Simulador de fuerzas y leyes de Newton con rozamiento',
+      description: 'Simulador de las leyes de Newton: empuja una caja sobre hielo, madera o cemento y mira las fuerzas, la resultante y la velocidad. Gratis, para 3.º y 4.º ESO.',
+      guideTitle: 'Fuerzas y leyes de Newton: guía didáctica con simulación para ESO',
+      guideDescription: 'Cómo enseñar las tres leyes de Newton y el rozamiento con una simulación: secuencia de clase e ideas previas del alumnado. En PDF y Word.',
+    },
+    en: {
+      title: 'Newton’s Laws and Friction Simulation',
+      description: 'Free Newton’s laws simulation: push a box over ice, wood or concrete and watch the forces, the resultant and the velocity. Two skaters show action and reaction. Ages 14–16.',
+      guideTitle: 'Teaching Newton’s Laws and Friction: Simulation Guide for Ages 14–16',
+      guideDescription: 'How to teach Newton’s three laws and friction with a free simulation: lesson sequence and common student misconceptions. PDF and Word.',
+    },
+  },
   'sim-caida-libre': {
     es: {
       title: 'Simulador de caída libre y tiro parabólico',

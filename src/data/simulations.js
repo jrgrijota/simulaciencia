@@ -514,6 +514,37 @@ export const simulations = [
     },
   },
   {
+    id: 'sim-fuerzas',
+    title: 'Fuerzas y leyes de Newton',
+    description:
+      'Empuja una caja sobre hielo, madera o cemento y mira las fuerzas, la resultante y la velocidad; dos patinadores se empujan para ver acción y reacción.',
+    tags: ['Física', 'ESO'],
+    url: 'https://jrgrijota.github.io/simulacion-fuerzas/',
+    responsive: true,
+    params: ['modo', 'suelo', 'masa', 'fuerza', 'caso', 'ma', 'mb', 'f', 'pesonormal', 'estela', 'ritmo', 'pausa', 'retos', 'tema'],
+    courses: ['3ESO', '4ESO'],
+    en: {
+      title: 'Forces and Newton’s Laws',
+      description:
+        'Push a box over ice, wood or concrete and watch the forces, the resultant and the velocity; two skaters push each other to show action and reaction.',
+    },
+    ca: {
+      title: 'Forces i lleis de Newton',
+      description:
+        'Empeny una caixa sobre gel, fusta o ciment i mira les forces, la resultant i la velocitat; dos patinadors s’empenyen per veure acció i reacció.',
+    },
+    eu: {
+      title: 'Indarrak eta Newtonen legeak',
+      description:
+        'Bultzatu kutxa bat izotzaren, egurraren edo zementuaren gainean eta begiratu indarrak, erresultantea eta abiadura; bi patinatzailek elkar bultzatzen dute ekintza eta erreakzioa ikusteko.',
+    },
+    gl: {
+      title: 'Forzas e leis de Newton',
+      description:
+        'Empurra unha caixa sobre xeo, madeira ou cemento e mira as forzas, a resultante e a velocidade; dous patinadores empúrranse para ver acción e reacción.',
+    },
+  },
+  {
     id: 'sim-practica-densidad',
     kind: 'practica',
     title: 'Densidad de un sólido',
@@ -655,7 +686,7 @@ export const TOPICS = [
   {
     id: 'fuerzas',
     label: { es: 'Fuerzas y gravitación', en: 'Forces and gravity', ca: 'Forces i gravitació', eu: 'Indarrak eta grabitazioa', gl: 'Forzas e gravitación' },
-    sims: ['sim-arquimedes', 'sim-practica-hooke', 'sim-orbitas'],
+    sims: ['sim-fuerzas', 'sim-arquimedes', 'sim-practica-hooke', 'sim-orbitas'],
   },
   {
     id: 'energia',

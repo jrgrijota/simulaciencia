@@ -18,7 +18,7 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre a simulación xa preparada. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/energia-mecanica** e pon o que di «Prepara a simulación».
 
-**Como ler os datos.** O panel «Monitorización en tempo real» dá a velocidade (v), a altura (h) e as enerxías: cinética (Ec, verde), potencial (Ep, azul) e mecánica (Em = Ec + Ep, amarela). Con rozamento aparece a calor (Q, laranxa). Para ler un dato nun punto concreto, pon a «Velocidade de reprodución» en ×¼ e preme «⏸ Pausar» nese punto.
+**Como ler os datos.** O panel de enerxía dá, con números, a enerxía cinética (Ec, barra verde), a potencial (Ep, azul) e, con rozamento, a térmica (laranxa). A barra «Total» súmaas e a conta escrita debaixo di canto vale a enerxía mecánica (Em = Ec + Ep). A velocidade (v) lese no velocímetro e a altura (h) na cinta métrica. Para ler un dato nun punto concreto, pon o ritmo en ×¼ e preme ⏸ nese punto.
 
 ## Antes de comezar
 
@@ -71,9 +71,9 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Le a enerxía inicial («E inicial») e pausa no primeiro val para ler a velocidade.
+**Observa.** Le a enerxía inicial (a barra «Total») e pausa no primeiro val para ler a velocidade. Despois activa «Carreira» e mira cal chega antes.
 
-| Masa (kg) | E inicial (kJ) | Velocidade no primeiro val (m/s) |
+| Masa (kg) | Total (kJ) | Velocidade no primeiro val (m/s) |
 | --- | --- | --- |
 | 100 |  |  |
 | 1000 |  |  |
@@ -94,7 +94,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Mira ata onde sobe a vagoneta e a liña amarela «altura máx. alcanzable». Despois dálle velocidade inicial co control desprazable.
+**Observa.** Mira ata onde sobe a vagoneta e a liña «altura que pode alcanzar». Despois dálle velocidade inicial co control desprazable.
 
 | Velocidade inicial (m/s) | Pasa o outeiro? | Altura máxima á que chega (m) |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Pausa nun extremo e no punto máis baixo. Despois deixa o péndulo un minuto a ×2.
+**Observa.** Pausa nun extremo e no punto máis baixo. Despois deixa o péndulo un minuto a ×2. Despois activa o **Cravo**: ata que altura sobe a bóla polo outro lado?
 
 | Momento | Altura h (m) | Velocidade v (m/s) | Ec (J) | Ep (J) | Em (J) |
 | --- | --- | --- | --- | --- | --- |
@@ -150,9 +150,9 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
-**Observa.** Mira as barras de enerxía, a liña amarela e a gráfica. Anota a altura máxima de cada volta e o «Balance de enerxía» ao final de cada unha.
+**Observa.** Mira as barras de enerxía, a liña «altura que pode alcanzar» e a gráfica. Anota a altura máxima de cada volta e os valores de Em e da enerxía térmica ao final de cada unha.
 
-| Volta | Altura máxima (m) | Ec + Ep (%) | Q (%) |
+| Volta | Altura máxima (m) | Em (kJ) | Térmica (kJ) |
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 | 2 |  |  |  |
@@ -161,7 +161,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 **Explica.**
 
 1. Desapareceu a enerxía mecánica que perde a vagoneta? En que se transformou?
-2. Canto suman sempre Ec, Ep e Q? Que principio se cumpre?
+2. Canto suman sempre Em e a enerxía térmica? Que principio se cumpre?
 3. Pódese aproveitar esa calor para volver subir a vagoneta? Por que dicimos que a enerxía se degrada?
 
 | As miñas respostas |
@@ -182,7 +182,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 
 **Observa.** Cambia a gravidade e anota a enerxía inicial e a velocidade no primeiro val.
 
-| Lugar | g (m/s²) | E inicial (kJ) | Velocidade no primeiro val (m/s) |
+| Lugar | g (m/s²) | Total (kJ) | Velocidade no primeiro val (m/s) |
 | --- | --- | --- | --- |
 | Terra | 9,8 |  |  |
 | Lúa | 1,62 |  |  |
@@ -223,11 +223,13 @@ Volve á táboa de «Antes de comezar». Cambiarías algunha resposta? Escribe c
 ## Para ampliar (1.º de Bacharelato)
 
 1. Na actividade 3, calcula a velocidade inicial mínima para pasar o outeiro de 27 m saíndo desde 25 m. Comproba coa simulación que o teu resultado queda entre os casos de 6,0 e 6,5 m/s.
-2. Coa vía clásica e μ = 0,05, pausa no primeiro val e le Q. Calcula o traballo de rozamento con W<sub>roz</sub> = μ · m · g · Δx, onde Δx ≈ 9,7 m é o percorrido en horizontal desde a saída ata o val, e compáraos.
+2. Coa vía clásica e μ = 0,05, pausa no primeiro val e le a enerxía térmica. Calcula o traballo de rozamento con Wroz = μ · m · g · Δx, onde Δx ≈ 9,7 m é o percorrido en horizontal desde a saída ata o val, e compáraao.
 3. No péndulo con rozamento (b = 0,10 kg/s), compara que porcentaxe de enerxía mecánica queda despois de 10 s cunha bóla de 1 kg e cunha de 2 kg. Por que non é igual?
+4. Arrastra a liña h = 0 ata os 5 m e mira a saída e o primeiro val. Que valores cambian (Ep, Em) e cales non (a velocidade)? Por que?
 
 | As miñas respostas |
 | --- |
+|  |
 |  |
 |  |
 |  |

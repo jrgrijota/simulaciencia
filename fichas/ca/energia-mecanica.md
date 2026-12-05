@@ -18,7 +18,7 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre la simulació ja preparada. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/energia-mecanica** i posa-hi el que diu «Prepara la simulació».
 
-**Com llegir les dades.** El tauler «Monitoratge en temps real» dona la velocitat (v), l’altura (h) i les energies: cinètica (Ec, verda), potencial (Ep, blava) i mecànica (Em = Ec + Ep, groga). Amb fregament apareix la calor (Q, taronja). Per llegir una dada en un punt concret, posa la «Velocitat de reproducció» a ×¼ i prem «⏸ Pausa» en aquell punt.
+**Com llegir les dades.** El tauler d’energia dona, amb números, l’energia cinètica (Ec, barra verda), la potencial (Ep, blava) i, amb fregament, la tèrmica (taronja). La barra «Total» les suma i el compte escrit a sota diu quant val l’energia mecànica (Em = Ec + Ep). La velocitat (v) es llegeix al velocímetre i l’altura (h) a la cinta mètrica. Per llegir una dada en un punt concret, posa el ritme a ×¼ i prem ⏸ en aquell punt.
 
 ## Abans de començar
 
@@ -71,9 +71,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Llegeix l’energia inicial («E inicial») i atura-la a la primera vall per llegir-ne la velocitat.
+**Observa.** Llegeix l’energia inicial (la barra «Total») i atura-la a la primera vall per llegir-ne la velocitat. Després activa «Cursa» i mira quina arriba abans.
 
-| Massa (kg) | E inicial (kJ) | Velocitat a la primera vall (m/s) |
+| Massa (kg) | Total (kJ) | Velocitat a la primera vall (m/s) |
 | --- | --- | --- |
 | 100 |  |  |
 | 1000 |  |  |
@@ -94,7 +94,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Mira fins on puja la vagoneta i la línia groga «altura màx. assolible». Després dona-li velocitat inicial amb el control lliscant.
+**Observa.** Mira fins on puja la vagoneta i la línia «altura que pot assolir». Després dona-li velocitat inicial amb el control lliscant.
 
 | Velocitat inicial (m/s) | Passa el turó? | Altura màxima a què arriba (m) |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Atura’l en un extrem i en el punt més baix. Després deixa el pèndol un minut a ×2.
+**Observa.** Atura’l en un extrem i en el punt més baix. Després deixa el pèndol un minut a ×2. Després activa el **Clau**: fins a quina altura puja la bola per l’altre costat?
 
 | Moment | Altura h (m) | Velocitat v (m/s) | Ec (J) | Ep (J) | Em (J) |
 | --- | --- | --- | --- | --- | --- |
@@ -150,9 +150,9 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 | --- |
 |  |
 
-**Observa.** Mira les barres d’energia, la línia groga i la gràfica. Anota l’altura màxima de cada volta i el «Balanç d'energia» al final de cadascuna.
+**Observa.** Mira les barres d’energia, la línia «altura que pot assolir» i la gràfica. Anota l’altura màxima de cada volta i els valors d’Em i de l’energia tèrmica al final de cadascuna.
 
-| Volta | Altura màxima (m) | Ec + Ep (%) | Q (%) |
+| Volta | Altura màxima (m) | Em (kJ) | Tèrmica (kJ) |
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 | 2 |  |  |  |
@@ -161,7 +161,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 **Explica.**
 
 1. Ha desaparegut l’energia mecànica que perd la vagoneta? En què s’ha transformat?
-2. Quant sumen sempre Ec, Ep i Q? Quin principi es compleix?
+2. Quant sumen sempre Em i l’energia tèrmica? Quin principi es compleix?
 3. Es pot aprofitar aquesta calor per tornar a pujar la vagoneta? Per què diem que l’energia es degrada?
 
 | Les meves respostes |
@@ -182,7 +182,7 @@ Què en penses ara? Escriu V (vertader) o F (fals). Al final tornaràs a aquesta
 
 **Observa.** Canvia la gravetat i anota l’energia inicial i la velocitat a la primera vall.
 
-| Lloc | g (m/s²) | E inicial (kJ) | Velocitat a la primera vall (m/s) |
+| Lloc | g (m/s²) | Total (kJ) | Velocitat a la primera vall (m/s) |
 | --- | --- | --- | --- |
 | Terra | 9,8 |  |  |
 | Lluna | 1,62 |  |  |
@@ -223,11 +223,13 @@ Torna a la taula d’«Abans de començar». Canviaries alguna resposta? Escriu 
 ## Per ampliar (1r de Batxillerat)
 
 1. A l’activitat 3, calcula la velocitat inicial mínima per passar el turó de 27 m sortint des de 25 m. Comprova amb la simulació que el teu resultat queda entre els casos de 6,0 i 6,5 m/s.
-2. Amb la via clàssica i μ = 0,05, atura la vagoneta a la primera vall i llegeix Q. Calcula el treball de fregament amb W<sub>freg</sub> = μ · m · g · Δx, on Δx ≈ 9,7 m és el recorregut horitzontal des de la sortida fins a la vall, i compara’ls.
+2. Amb la via clàssica i μ = 0,05, atura la vagoneta a la primera vall i llegeix l’energia tèrmica. Calcula el treball de fregament amb Wfreg = μ · m · g · Δx, on Δx ≈ 9,7 m és el recorregut en horitzontal des de la sortida fins a la vall, i compara’l.
 3. En el pèndol amb fregament (b = 0,10 kg/s), compara quin percentatge d’energia mecànica queda al cap de 10 s amb una bola d’1 kg i amb una de 2 kg. Per què no és igual?
+4. Arrossega la línia h = 0 fins als 5 m i mira la sortida i la primera vall. Quins valors canvien (Ep, Em) i quins no (la velocitat)? Per què?
 
 | Les meves respostes |
 | --- |
+|  |
 |  |
 |  |
 |  |

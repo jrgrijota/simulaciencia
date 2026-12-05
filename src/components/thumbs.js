@@ -361,7 +361,7 @@ export function thumbSvgMarkup(simId) {
 // simulaciones que no tienen captura siguen con su esquema SVG.
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
-  'sim-configuracion-electronica', 'sim-densidad', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
+  'sim-configuracion-electronica', 'sim-densidad', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
   'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
 ]);
 

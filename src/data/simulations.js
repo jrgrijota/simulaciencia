@@ -393,31 +393,31 @@ export const simulations = [
     id: 'sim-energia-mecanica',
     title: 'Energía mecánica',
     description:
-      'Montaña rusa y péndulo: observa cómo la energía potencial se convierte en cinética y, con rozamiento, cómo la energía mecánica se degrada en calor.',
+      'Montaña rusa y péndulo: mira cómo la energía potencial se convierte en cinética, echa una carrera entre vagonetas de distinta masa y descubre adónde va la energía con rozamiento.',
     tags: ['Física', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-energia-mecanica/',
     responsive: true,
-    params: ['modo', 'perfil', 'altura', 'velocidad', 'masa', 'longitud', 'angulo', 'gravedad', 'rozamiento', 'mu', 'b', 'vector'],
+    params: ['modo', 'perfil', 'altura', 'velocidad', 'masa', 'longitud', 'angulo', 'gravedad', 'rozamiento', 'mu', 'b', 'vector', 'carrera', 'clavo', 'cero', 'posicion', 'lado', 'aire', 'ritmo', 'retos', 'tema'],
     courses: ['3ESO', '4ESO', '1BACH'],
     en: {
       title: 'Mechanical Energy',
       description:
-        'Roller coaster and pendulum: watch potential energy turn into kinetic energy and, with friction, mechanical energy being degraded into heat.',
+        'Roller coaster and pendulum: watch potential energy turn into kinetic energy, race carts of different mass and find out where the energy goes with friction.',
     },
     ca: {
       title: 'Energia mecànica',
       description:
-        "Muntanya russa i pèndol: observa com l'energia potencial es converteix en cinètica i, amb fregament, com l'energia mecànica es degrada en calor.",
+        "Muntanya russa i pèndol: mira com l'energia potencial es converteix en cinètica, fes una cursa entre vagonetes de massa diferent i descobreix on va l'energia amb fregament.",
     },
     eu: {
       title: 'Energia mekanikoa',
       description:
-        'Mendi errusiarra eta pendulua: ikusi nola bihurtzen den energia potentziala zinetiko eta, marruskadurarekin, nola degradatzen den energia mekanikoa beroan.',
+        'Mendi errusiarra eta pendulua: ikusi nola bihurtzen den energia potentziala zinetiko, egin lasterketa bat masa desberdineko bagoneten artean eta aurkitu energia nora doan marruskadurarekin.',
     },
     gl: {
       title: 'Enerxía mecánica',
       description:
-        'Montaña rusa e péndulo: observa como a enerxía potencial se converte en cinética e, con rozamento, como a enerxía mecánica se degrada en calor.',
+        'Montaña rusa e péndulo: mira como a enerxía potencial se converte en cinética, fai unha carreira entre vagonetas de distinta masa e descobre onde vai a enerxía con rozamento.',
     },
   },
   {

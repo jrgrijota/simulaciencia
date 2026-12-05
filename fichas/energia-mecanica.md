@@ -18,7 +18,7 @@ Si tu predicción no se cumple, no la borres: equivocarse y entender por qué es
 
 Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes la ficha en papel, entra en **simulaciencia.es/simulaciones/energia-mecanica** y pon lo que dice «Prepara la simulación».
 
-**Cómo leer los datos.** El panel «Monitorización en tiempo real» da la velocidad (v), la altura (h) y las energías: cinética (Ec, verde), potencial (Ep, azul) y mecánica (Em = Ec + Ep, amarilla). Con rozamiento aparece el calor (Q, naranja). Para leer un dato en un punto concreto, pon la «Velocidad de reproducción» en ×¼ y pulsa «⏸ Pausar» en ese punto.
+**Cómo leer los datos.** El panel de energía da, con números, la energía cinética (Ec, barra verde), la potencial (Ep, azul) y, con rozamiento, la térmica (naranja). La barra «Total» las suma y la cuenta escrita debajo dice cuánto vale la energía mecánica (Em = Ec + Ep). La velocidad (v) se lee en el velocímetro y la altura (h) en la cinta métrica. Para leer un dato en un punto concreto, pon el ritmo en ×¼ y pulsa ⏸ en ese punto.
 
 ## Antes de empezar
 
@@ -71,9 +71,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Lee la energía inicial («E inicial») y pausa en el primer valle para leer la velocidad.
+**Observa.** Lee la energía inicial (la barra «Total») y pausa en el primer valle para leer la velocidad. Después activa «Carrera» y mira cuál llega antes.
 
-| Masa (kg) | E inicial (kJ) | Velocidad en el primer valle (m/s) |
+| Masa (kg) | Total (kJ) | Velocidad en el primer valle (m/s) |
 | --- | --- | --- |
 | 100 |  |  |
 | 1000 |  |  |
@@ -94,7 +94,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Mira hasta dónde sube la vagoneta y la línea amarilla «altura máx. alcanzable». Después dale velocidad inicial con el deslizador.
+**Observa.** Mira hasta dónde sube la vagoneta y la línea «altura que puede alcanzar». Después dale velocidad inicial con el deslizador.
 
 | Velocidad inicial (m/s) | ¿Pasa la colina? | Altura máxima a la que llega (m) |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Pausa en un extremo y en el punto más bajo. Después deja el péndulo un minuto a ×2.
+**Observa.** Pausa en un extremo y en el punto más bajo. Después deja el péndulo un minuto a ×2. Por último, activa el **Clavo**: ¿hasta qué altura sube la bola por el otro lado?
 
 | Momento | Altura h (m) | Velocidad v (m/s) | Ec (J) | Ep (J) | Em (J) |
 | --- | --- | --- | --- | --- | --- |
@@ -150,9 +150,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Mira las barras de energía, la línea amarilla y la gráfica. Apunta la altura máxima de cada vuelta y el «Balance de energía» al final de cada una.
+**Observa.** Mira las barras de energía, la línea «altura que puede alcanzar» y la gráfica. Apunta la altura máxima de cada vuelta y los valores de Em y de la energía térmica al final de cada una.
 
-| Vuelta | Altura máxima (m) | Ec + Ep (%) | Q (%) |
+| Vuelta | Altura máxima (m) | Em (kJ) | Térmica (kJ) |
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 | 2 |  |  |  |
@@ -161,7 +161,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 **Explica.**
 
 1. ¿Ha desaparecido la energía mecánica que pierde la vagoneta? ¿En qué se ha transformado?
-2. ¿Cuánto suman siempre Ec, Ep y Q? ¿Qué principio se cumple?
+2. ¿Cuánto suman siempre Em y la energía térmica? ¿Qué principio se cumple?
 3. ¿Se puede aprovechar ese calor para volver a subir la vagoneta? ¿Por qué decimos que la energía se degrada?
 
 | Mis respuestas |
@@ -182,7 +182,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 **Observa.** Cambia la gravedad y apunta la energía inicial y la velocidad en el primer valle.
 
-| Lugar | g (m/s²) | E inicial (kJ) | Velocidad en el primer valle (m/s) |
+| Lugar | g (m/s²) | Total (kJ) | Velocidad en el primer valle (m/s) |
 | --- | --- | --- | --- |
 | Tierra | 9,8 |  |  |
 | Luna | 1,62 |  |  |
@@ -223,11 +223,13 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 ## Para ampliar (1.º Bachillerato)
 
 1. En la actividad 3, calcula la velocidad inicial mínima para pasar la colina de 27 m saliendo desde 25 m. Comprueba con la simulación que tu resultado separa los casos de 6,0 y 6,5 m/s.
-2. Con la vía clásica y μ = 0,05, pausa en el primer valle y lee Q. Calcula el trabajo de rozamiento con Wroz = μ · m · g · Δx, donde Δx ≈ 9,7 m es el recorrido en horizontal desde la salida hasta el valle, y compáralo.
+2. Con la vía clásica y μ = 0,05, pausa en el primer valle y lee la energía térmica. Calcula el trabajo de rozamiento con Wroz = μ · m · g · Δx, donde Δx ≈ 9,7 m es el recorrido en horizontal desde la salida hasta el valle, y compáralo.
 3. En el péndulo con rozamiento (b = 0,10 kg/s), compara qué porcentaje de energía mecánica queda tras 10 s con una bola de 1 kg y con una de 2 kg. ¿Por qué no es igual?
+4. Arrastra la línea h = 0 hasta los 5 m y mira la salida y el primer valle. ¿Qué valores cambian (Ep, Em) y cuáles no (la velocidad)? ¿Por qué?
 
 | Mis respuestas |
 | --- |
+|  |
 |  |
 |  |
 |  |

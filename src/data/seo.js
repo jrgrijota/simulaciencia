@@ -173,13 +173,13 @@ export const SIM_SEO = {
   'sim-energia-mecanica': {
     es: {
       title: 'Simulador de energía mecánica: montaña rusa y péndulo',
-      description: 'Simulador de energía mecánica: mira en una montaña rusa y en un péndulo cómo la energía potencial se convierte en cinética y qué hace el rozamiento. Gratis.',
+      description: 'Simulador de energía mecánica: mira en una montaña rusa y en un péndulo cómo la energía potencial se convierte en cinética, echa una carrera de masas y comprueba qué hace el rozamiento. Gratis.',
       guideTitle: 'Energía mecánica: guía didáctica con simulación',
       guideDescription: 'Cómo explicar la energía cinética, la potencial y su conservación con una simulación de montaña rusa: secuencia e ideas previas. En PDF y Word.',
     },
     en: {
       title: 'Mechanical Energy Simulation: Roller Coaster and Pendulum',
-      description: 'Free energy simulation: watch potential energy turn into kinetic energy on a roller coaster and a pendulum, and see what friction does. For ages 14–17.',
+      description: 'Free energy simulation: watch potential energy turn into kinetic energy on a roller coaster and a pendulum, race carts of different mass and see what friction does. For ages 14–17.',
       guideTitle: 'Teaching Kinetic and Potential Energy: Simulation Guide',
       guideDescription: 'How to teach kinetic and potential energy and their conservation with a free roller coaster simulation: lesson sequence and misconceptions.',
     },

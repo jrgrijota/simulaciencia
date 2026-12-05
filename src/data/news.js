@@ -11,6 +11,15 @@ import { coursePath, simPath, guionPath, guidePath, homePath } from '../paths.js
 
 export const NEWS = [
   {
+    date: '2026-12-06',
+    link: (lang) => simPath('sim-ajuste-reaccion', lang),
+    es: { title: 'Ajuste de reacciones, renovada: una balanza que pesa tu ecuación', text: 'La simulación de ajuste de reacciones ahora es una escena. Una balanza pesa lo que dice la ecuación y solo se nivela cuando está ajustada, los subíndices llevan candado y la reacción se ve paso a paso: se rompen los enlaces, los átomos quedan sueltos y se unen de otra manera. En un matraz cerrado se comprueban la ley de Proust y el reactivo limitante. Con pistas, retos y enlace para clase.' },
+    en: { title: 'Balancing Equations, redesigned: scales that weigh your equation', text: 'The balancing equations simulation is now a scene. A pair of scales weighs what the equation says and only levels out when it is balanced, the subscripts are locked and the reaction is shown step by step: bonds break, atoms are set free and they join in a new way. A sealed flask is used to check Proust’s law and the limiting reactant. With hints, challenges and a class link.' },
+    ca: { title: 'Ajust de reaccions, renovada: una balança que pesa la teva equació', text: "La simulació d'ajust de reaccions ara és una escena. Una balança pesa el que diu l'equació i només s'anivella quan està ajustada, els subíndexs porten cadenat i la reacció es veu pas a pas: es trenquen els enllaços, els àtoms queden solts i s'uneixen d'una altra manera. En un matràs tancat es comproven la llei de Proust i el reactiu limitant. Amb pistes, reptes i enllaç per a classe." },
+    eu: { title: 'Erreakzioen doikuntza, berritua: zure ekuazioa pisatzen duen balantza', text: 'Erreakzioen doikuntzaren simulazioa eszena bat da orain. Balantza batek ekuazioak dioena pisatzen du eta doituta dagoenean bakarrik orekatzen da, azpiindizeek giltzarrapoa dute eta erreakzioa urratsez urrats ikusten da: loturak hausten dira, atomoak aske geratzen dira eta beste era batera elkartzen dira. Matraze itxi batean Prousten legea eta erreaktibo mugatzailea egiaztatzen dira. Pistekin, erronkekin eta klaserako estekarekin.' },
+    gl: { title: 'Axuste de reaccións, renovada: unha balanza que pesa a túa ecuación', text: 'A simulación de axuste de reaccións agora é unha escena. Unha balanza pesa o que di a ecuación e só se nivela cando está axustada, os subíndices levan cadeado e a reacción vese paso a paso: rompen os enlaces, os átomos quedan soltos e únense doutra maneira. Nun matraz pechado compróbanse a lei de Proust e o reactivo limitante. Con pistas, retos e ligazón para a clase.' },
+  },
+  {
     date: '2026-12-04',
     link: (lang) => simPath('sim-practica-hooke', lang),
     es: { title: 'Nueva práctica de laboratorio: ley de Hooke', text: 'Cuelga pesas de un muelle, lee su alargamiento sin paralaje, dibuja la gráfica F–Δl en papel milimetrado y halla la constante k. Si sueltas la carga de golpe, el muelle baja el doble y puede deformarse. Al final, el muelle calibrado sirve para pesar un objeto misterioso. Con 30 muelles distintos, guía docente con la clave y guion del alumnado editable.' },

@@ -18,7 +18,7 @@ Zure iragarpena betetzen ez bada, ez ezabatu: oker ibiltzea eta zergatik ulertze
 
 Jarduera bakoitzak esteka bat du, simulazioa prestatuta irekitzen duena. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/energia-mecanica** helbidean eta jarri «Prestatu simulazioa» atalean esaten dena.
 
-**Datuak nola irakurri.** «Denbora errealeko jarraipena» panelak abiadura (v), altuera (h) eta energiak ematen ditu: zinetikoa (Ec, berdea), potentziala (Ep, urdina) eta mekanikoa (Em = Ec + Ep, horia). Marruskadurarekin, beroa agertzen da (Q, laranja). Puntu jakin bateko datu bat irakurtzeko, jarri «Erreprodukzio-abiadura» ×¼-n eta sakatu «⏸ Pausatu» puntu horretan.
+**Datuak nola irakurri.** Energia-panelak, zenbakiekin, energia zinetikoa (Ec, barra berdea), potentziala (Ep, urdina) eta, marruskadurarekin, termikoa (laranja) ematen ditu. «Guztira» barrak batu egiten ditu eta azpiko kontuak energia mekanikoa zenbat den esaten du (Em = Ec + Ep). Abiadura (v) abiadura-neurgailuan irakurtzen da eta altuera (h) zinta metrikoan. Puntu jakin bateko datu bat irakurtzeko, jarri erritmoa ×¼-n eta sakatu ⏸ puntu horretan.
 
 ## Hasi aurretik
 
@@ -71,9 +71,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Irakurri hasierako energia («E hasierakoa») eta pausatu lehen haranean abiadura irakurtzeko.
+**Behatu.** Irakurri hasierako energia («Guztira» barra) eta pausatu lehen haranean abiadura irakurtzeko. Gero aktibatu «Lasterketa» eta ikusi zein iristen den lehenago.
 
-| Masa (kg) | E hasierakoa (kJ) | Abiadura lehen haranean (m/s) |
+| Masa (kg) | Guztira (kJ) | Abiadura lehen haranean (m/s) |
 | --- | --- | --- |
 | 100 |  |  |
 | 1000 |  |  |
@@ -94,7 +94,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Begiratu noraino igotzen den bagoneta eta «irits daitekeen altuera max.» lerro horia. Gero eman hasierako abiadura graduatzailearekin.
+**Behatu.** Begiratu noraino igotzen den bagoneta eta «irits dezakeen altuera» lerroa. Gero eman hasierako abiadura graduatzailearekin.
 
 | Hasierako abiadura (m/s) | Muinoa gainditzen du? | Iristen den altuera maximoa (m) |
 | --- | --- | --- |
@@ -122,7 +122,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Pausatu mutur batean eta punturik baxuenean. Gero utzi pendulua minutu batez ×2-n.
+**Behatu.** Pausatu mutur batean eta punturik baxuenean. Gero utzi pendulua minutu batez ×2-n. Gero aktibatu **Iltzea**: zer altuerara igotzen da bola beste aldean?
 
 | Unea | Altuera h (m) | Abiadura v (m/s) | Ec (J) | Ep (J) | Em (J) |
 | --- | --- | --- | --- | --- | --- |
@@ -150,9 +150,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Begiratu energia-barrak, lerro horia eta grafikoa. Idatzi itzuli bakoitzeko altuera maximoa eta «Energia-balantzea» bakoitzaren amaieran.
+**Behatu.** Begiratu energia-barrak, «irits dezakeen altuera» lerroa eta grafikoa. Idatzi itzuli bakoitzeko altuera maximoa eta Em eta energia termikoaren balioak bakoitzaren amaieran.
 
-| Itzulia | Altuera maximoa (m) | Ec + Ep (%) | Q (%) |
+| Itzulia | Altuera maximoa (m) | Em (kJ) | Termikoa (kJ) |
 | --- | --- | --- | --- |
 | 1 |  |  |  |
 | 2 |  |  |  |
@@ -161,7 +161,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 **Azaldu.**
 
 1. Desagertu egin da bagonetak galtzen duen energia mekanikoa? Zer bihurtu da?
-2. Zenbat egiten dute beti Ec, Ep eta Q batuta? Zer printzipio betetzen da?
+2. Zenbat egiten dute beti Em eta energia termikoa batuta? Zer printzipio betetzen da?
 3. Bero hori erabil daiteke bagoneta berriro igotzeko? Zergatik esaten dugu energia degradatu egiten dela?
 
 | Nire erantzunak |
@@ -182,7 +182,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 **Behatu.** Aldatu grabitatea eta idatzi hasierako energia eta lehen haraneko abiadura.
 
-| Lekua | g (m/s²) | E hasierakoa (kJ) | Abiadura lehen haranean (m/s) |
+| Lekua | g (m/s²) | Guztira (kJ) | Abiadura lehen haranean (m/s) |
 | --- | --- | --- | --- |
 | Lurra | 9,8 |  |  |
 | Ilargia | 1,62 |  |  |
@@ -223,11 +223,13 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 ## Gehiago jakiteko (Batxilergoko 1. maila)
 
 1. 3. jardueran, kalkulatu 25 m-tik irtenda 27 m-ko muinoa gainditzeko behar den hasierako abiadura minimoa. Egiaztatu simulazioarekin zure emaitza 6,0 eta 6,5 m/s-ko kasuen artean dagoela.
-2. Trenbide klasikoarekin eta μ = 0,05ekin, pausatu lehen haranean eta irakurri Q. Kalkulatu marruskadura-lana W<sub>marr</sub> = μ · m · g · Δx erabiliz, non Δx ≈ 9,7 m irteeratik haraneraino horizontalean egindako ibilbidea den, eta konparatu.
+2. Trenbide klasikoarekin eta μ = 0,05ekin, pausatu lehen haranean eta irakurri energia termikoa. Kalkulatu marruskadura-lana Wmarr = μ · m · g · Δx formularekin, Δx ≈ 9,7 m irteeratik haranera dagoen ibilbide horizontala delarik, eta konparatu.
 3. Marruskadura duen penduluan (b = 0,10 kg/s), konparatu zer energia mekaniko ehuneko geratzen den 10 s-ren ondoren 1 kg-ko bolarekin eta 2 kg-koarekin. Zergatik ez da berdina?
+4. Arrastatu h = 0 lerroa 5 m-ra arte eta begiratu irteera eta lehen harana. Zein balio aldatzen dira (Ep, Em) eta zein ez (abiadura)? Zergatik?
 
 | Nire erantzunak |
 | --- |
+|  |
 |  |
 |  |
 |  |

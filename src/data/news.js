@@ -11,6 +11,15 @@ import { coursePath, simPath, guionPath, guidePath, homePath } from '../paths.js
 
 export const NEWS = [
   {
+    date: '2026-12-05',
+    link: (lang) => simPath('sim-configuracion-electronica', lang),
+    es: { title: 'Nueva simulación: Configuración electrónica', text: 'Llena un átomo electrón a electrón en una escalera de energía y mira cómo se colorea la tabla periódica a la vez. Con las reglas de menor energía, Hund y Pauli, un modo «Colócalos tú» que corrige sin dar la solución, iones, las excepciones reales del cromo y el cobre, el diagrama de Moeller y el orbital en 3D. Con guía docente y ficha de actividades.' },
+    en: { title: 'New simulation: Electron Configuration', text: 'Fill an atom electron by electron on an energy ladder and watch the periodic table colour in at the same time. With the lowest-energy, Hund and Pauli rules, a “Place them yourself” mode that corrects without giving the answer, ions, the real exceptions of chromium and copper, the Moeller diagram and the 3D orbital. With a teacher guide and a student activity sheet.' },
+    ca: { title: 'Nova simulació: Configuració electrònica', text: 'Omple un àtom electró a electró en una escala d’energia i mira com s’acoloreix la taula periòdica alhora. Amb les regles de menor energia, Hund i Pauli, un mode «Col·loca’ls tu» que corregeix sense donar la solució, ions, les excepcions reals del crom i el coure, el diagrama de Moeller i l’orbital en 3D. Amb guia docent adaptada al currículum de Catalunya i fitxa d’activitats.' },
+    eu: { title: 'Simulazio berria: Konfigurazio elektronikoa', text: 'Bete atomo bat elektroiz elektroi energia-eskailera batean eta ikusi nola koloreztatzen den taula periodikoa aldi berean. Energia txikieneko, Hunden eta Pauliren arauekin, ebazpena eman gabe zuzentzen duen «Kokatu zeuk» moduarekin, ioiekin, kromoaren eta kobrearen benetako salbuespenekin, Moellerren diagramarekin eta 3D orbitalarekin. Euskadiko curriculumera egokitutako irakaslearen gida eta jarduera-fitxa ditu.' },
+    gl: { title: 'Nova simulación: Configuración electrónica', text: 'Enche un átomo electrón a electrón nunha escada de enerxía e mira como se colorea a táboa periódica á vez. Coas regras de menor enerxía, Hund e Pauli, un modo «Colócaos ti» que corrixe sen dar a solución, ións, as excepcións reais do cromo e do cobre, o diagrama de Moeller e o orbital en 3D. Con guía docente adaptada ao currículo de Galicia e ficha de actividades.' },
+  },
+  {
     date: '2026-12-04',
     link: (lang) => simPath('sim-practica-hooke', lang),
     es: { title: 'Nueva práctica de laboratorio: ley de Hooke', text: 'Cuelga pesas de un muelle, lee su alargamiento sin paralaje, dibuja la gráfica F–Δl en papel milimetrado y halla la constante k. Si sueltas la carga de golpe, el muelle baja el doble y puede deformarse. Al final, el muelle calibrado sirve para pesar un objeto misterioso. Con 30 muelles distintos, guía docente con la clave y guion del alumnado editable.' },

@@ -235,6 +235,37 @@ export const simulations = [
     },
   },
   {
+    id: 'sim-configuracion-electronica',
+    title: 'Configuración electrónica',
+    description:
+      'Llena un átomo electrón a electrón en una escalera de energía y mira cómo se colorea la tabla periódica; con las reglas de menor energía, Hund y Pauli, iones y excepciones reales.',
+    tags: ['Química', 'ESO', 'Bachillerato'],
+    url: 'https://jrgrijota.github.io/simulacion-configuracion-electronica/',
+    responsive: true,
+    params: ['modo', 'z', 'elemento', 'carga', 'vista', 'lento', 'retos', 'tema'],
+    courses: ['4ESO', '1BACH', '2BACH'],
+    en: {
+      title: 'Electron Configuration',
+      description:
+        'Fill an atom electron by electron on an energy ladder and watch the periodic table colour in; with the lowest-energy, Hund and Pauli rules, ions and real exceptions.',
+    },
+    ca: {
+      title: 'Configuració electrònica',
+      description:
+        'Omple un àtom electró a electró en una escala d’energia i mira com s’acoloreix la taula periòdica; amb les regles de menor energia, Hund i Pauli, ions i excepcions reals.',
+    },
+    eu: {
+      title: 'Konfigurazio elektronikoa',
+      description:
+        'Bete atomo bat elektroiz elektroi energia-eskailera batean eta ikusi nola koloreztatzen den taula periodikoa; energia txikieneko, Hunden eta Pauliren arauekin, ioiekin eta benetako salbuespenekin.',
+    },
+    gl: {
+      title: 'Configuración electrónica',
+      description:
+        'Enche un átomo electrón a electrón nunha escada de enerxía e mira como se colorea a táboa periódica; coas regras de menor enerxía, Hund e Pauli, ións e excepcións reais.',
+    },
+  },
+  {
     id: 'sim-enlaces-quimicos',
     title: 'Enlaces químicos',
     description:
@@ -675,7 +706,7 @@ export const TOPICS = [
   {
     id: 'atomo',
     label: { es: 'El átomo', en: 'The atom', ca: "L'àtom", eu: 'Atomoa', gl: 'O átomo' },
-    sims: ['sim-modelos', 'sim-atomo-real', 'sim-espectros'],
+    sims: ['sim-modelos', 'sim-atomo-real', 'sim-configuracion-electronica', 'sim-espectros'],
   },
   {
     id: 'reacciones',

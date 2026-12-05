@@ -226,6 +226,20 @@ export const SIM_SEO = {
       guideDescription: 'How to teach transverse and longitudinal waves, wavelength and period with a free simulation: lesson sequence and misconceptions. PDF and Word.',
     },
   },
+  'sim-configuracion-electronica': {
+    es: {
+      title: 'Simulador de configuración electrónica y diagrama de Moeller',
+      description: 'Simulador de configuración electrónica: llena un átomo electrón a electrón, con Hund, Pauli y el diagrama de Moeller, y mira la tabla periódica. Gratis, para 4.º ESO y Bachillerato.',
+      guideTitle: 'Configuración electrónica: guía didáctica con simulación para ESO y Bachillerato',
+      guideDescription: 'Cómo enseñar la configuración electrónica, las reglas de Hund y Pauli y el orden de llenado con una simulación: secuencia de clase e ideas previas. En PDF y Word.',
+    },
+    en: {
+      title: 'Electron Configuration Simulation: Hund, Pauli and Aufbau',
+      description: 'Free electron configuration simulation: fill an atom electron by electron, see Hund’s rule, the Pauli principle and the Moeller diagram, and watch the periodic table. Ages 15–18.',
+      guideTitle: 'Teaching Electron Configuration: Simulation Guide for Ages 15–18',
+      guideDescription: 'How to teach electron configuration, Hund’s rule, the Pauli principle and filling order with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
+    },
+  },
   'sim-caida-libre': {
     es: {
       title: 'Simulador de caída libre y tiro parabólico',

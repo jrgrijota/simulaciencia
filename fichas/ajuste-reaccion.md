@@ -34,7 +34,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 1. La formación del agua
 
-**Prepara la simulación:** modo **Ajuste (Lavoisier)**, reacción **Formación de agua**, con el recuento en vivo. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
+**Prepara la simulación:** modo **Ajustar**, reacción **Formación de agua**, con el recuento a la vista. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
 
 **Predice.** La ecuación es H₂ + O₂ → H₂O. ¿Está ajustada? Si no lo está, ¿qué coeficientes pondrías?
 
@@ -42,7 +42,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Pulsa «▶ Ver la reacción» con todos los coeficientes a 1. Después cambia los coeficientes con − y + hasta que la ecuación quede ajustada.
+**Observa.** Pulsa «Ver la reacción» con todos los coeficientes a 1. Después cambia los coeficientes con ▲ y ▼ hasta que la ecuación quede ajustada.
 
 | Coeficientes (H₂, O₂, H₂O) | Átomos de H (reactivos / productos) | Átomos de O (reactivos / productos) | Masa de cada lado (u) | Mensaje de la simulación |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 **Explica.**
 
-1. ¿Por qué no se puede ajustar la ecuación escribiendo H₂O₂ en vez de H₂O?
+1. Toca la fórmula H₂O. ¿Por qué no se puede ajustar la ecuación escribiendo H₂O₂ en vez de H₂O?
 2. ¿Qué le pasa a la balanza cuando la ecuación está ajustada? ¿Por qué?
 
 | Mis respuestas |
@@ -62,9 +62,9 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 2. Ajusta tú
 
-**Prepara la simulación:** modo **Ajuste (Lavoisier)**, reacción **Síntesis del amoniaco**, con el recuento en vivo **apagado**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
+**Prepara la simulación:** modo **Ajustar**, reacción **Síntesis del amoniaco**, con «Recuento a la vista» **apagado**. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
 
-**Predice y observa.** Ajusta cada ecuación en el papel. Después ponla en la simulación y pulsa «✓ Comprobar». Cambia de reacción en el desplegable «Reacción».
+**Predice y observa.** Ajusta cada ecuación en el papel. Después ponla en la simulación y pulsa «✓ Comprobar». Cambia de reacción con «Elegir…».
 
 | Reacción | Mis coeficientes | ¿Ajustada? |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 3. ¿Qué se conserva?
 
-**Prepara la simulación:** modo **Ajuste (Lavoisier)**, **Formación de agua**. Ajústala (2, 1, 2). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
+**Prepara la simulación:** modo **Ajustar**, **Formación de agua**. Ajústala (2, 1, 2). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
 
 **Predice.** En una reacción ajustada, ¿hay el mismo número de moléculas antes y después? ¿Y de átomos? ¿Y la misma masa?
 
@@ -105,7 +105,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 4. Siempre la misma proporción
 
-**Prepara la simulación:** modo **Proporciones definidas (Proust)**, compuesto **Agua (H₂O)**, 4 H₂ y 4 O₂. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
+**Prepara la simulación:** modo **Proporciones (Proust)**, compuesto **Agua (H₂O)**, 4 H₂ y 4 O₂. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
 
 **Predice.** Si pones mucho más hidrógeno, ¿el agua que se forme tendrá más proporción de hidrógeno?
 
@@ -113,7 +113,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Pulsa «▶ Reaccionar» y apunta el experimento. Después pulsa «↺ Reiniciar», cambia las cantidades y repite.
+**Observa.** Pulsa «Reaccionar» y apunta el experimento. Después pulsa «Reiniciar», cambia las cantidades y repite.
 
 | H₂ inicial | O₂ inicial | H₂O formada | ¿Qué sobra? | m(O) / m(H) en el agua |
 | --- | --- | --- | --- | --- |
@@ -129,21 +129,21 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 5. ¿Qué reactivo se acaba antes?
 
-**Prepara la simulación:** modo **Reactivo limitante y rendimiento**, **Combustión del metano**, 4 CH₄ y 10 O₂. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=limitante&reaccion=metano&reactivo1=4&reactivo2=10)
+**Prepara la simulación:** modo **Reactivo limitante**, **Combustión del metano**, 4 CH₄ y 10 O₂. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=limitante&reaccion=metano&reactivo1=4&reactivo2=10)
 
-**Predice.** La ecuación es CH₄ + 2 O₂ → CO₂ + 2 H₂O. ¿Qué reactivo se agotará? ¿Cuántas moléculas de CO₂ se formarán? Elige tu predicción en el desplegable «Tu predicción».
+**Predice.** La ecuación es CH₄ + 2 O₂ → CO₂ + 2 H₂O. ¿Qué reactivo se agotará? ¿Cuántas moléculas de CO₂ se formarán?
 
 | Mi predicción y mi cálculo |
 | --- |
 |  |
 
-**Observa.** Pulsa «▶ Reaccionar».
+**Observa.** Pulsa «Reaccionar».
 
 | Reactivo limitante | Reactivo en exceso | ¿Cuánto sobra? | CO₂ formado | H₂O formada |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-**Explica.** ¿Basta con mirar qué reactivo hay en menor cantidad para saber cuál es el limitante? Pulsa «↺ Reiniciar», prueba con 4 CH₄ y 6 O₂ y explícalo.
+**Explica.** ¿Basta con mirar qué reactivo hay en menor cantidad para saber cuál es el limitante? Pulsa «Reiniciar», prueba con 4 CH₄ y 6 O₂ y explícalo.
 
 | Mi explicación |
 | --- |
@@ -151,7 +151,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 
 ## Actividad 6. Reto: el rendimiento
 
-**Prepara la simulación:** modo **Reactivo limitante y rendimiento**, **Formación de agua**, escala **Un mol (masa en g)**, 8 mol de H₂, 5 mol de O₂ y rendimiento del 75 %. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=limitante&reaccion=agua&escala=mol&reactivo1=8&reactivo2=5&rendimiento=75)
+**Prepara la simulación:** modo **Reactivo limitante**, **Formación de agua**, escala **1 dibujo = mol**, 8 mol de H₂, 5 mol de O₂ y rendimiento del 75 %. [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/ajuste-reaccion/?modo=limitante&reaccion=agua&escala=mol&reactivo1=8&reactivo2=5&rendimiento=75)
 
 **Predice.** Calcula cuánta agua se formaría si todo el reactivo limitante reaccionara (producto teórico) y cuánta se formará con un rendimiento del 75 %.
 
@@ -159,7 +159,7 @@ Cada actividad tiene un enlace que abre la simulación ya preparada. Si tienes l
 | --- |
 |  |
 
-**Observa.** Pulsa «▶ Reaccionar».
+**Observa.** Pulsa «Reaccionar».
 
 | Producto teórico (mol y g) | Producto real (mol y g) | Rendimiento (%) |
 | --- | --- | --- |
@@ -199,7 +199,7 @@ Vuelve a la tabla de «Antes de empezar». ¿Cambiarías alguna respuesta? Escri
 ## Para ampliar (1.º Bachillerato)
 
 1. En el modo Proust, calcula la composición centesimal del agua con los datos de la actividad 4 y compárala con la de la simulación.
-2. Compara el agua (H₂O) con el agua oxigenada (H₂O₂) en el modo Proust. ¿Qué relación hay entre las masas de oxígeno que se combinan con la misma masa de hidrógeno? ¿Qué ley es esta?
+2. Compara el agua (H₂O) con el peróxido de hidrógeno (H₂O₂, agua oxigenada) en el modo Proust. ¿Qué relación hay entre las masas de oxígeno que se combinan con la misma masa de hidrógeno? ¿Qué ley es esta?
 
 | Mis respuestas |
 | --- |

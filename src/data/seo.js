@@ -158,8 +158,8 @@ export const SIM_SEO = {
   },
   'sim-ajuste-reaccion': {
     es: {
-      title: 'Simulador de ajuste de reacciones químicas',
-      description: 'Ajusta reacciones químicas viendo cómo se reordenan los átomos, comprueba la ley de Lavoisier en una balanza y halla el reactivo limitante. Gratis.',
+      title: 'Simulador para ajustar (balancear) reacciones químicas',
+      description: 'Ajuste o balanceo de ecuaciones químicas: mira cómo se reordenan los átomos, comprueba la ley de Lavoisier en una balanza y halla el reactivo limitante.',
       guideTitle: 'Ajuste de reacciones: guía didáctica con simulación',
       guideDescription: 'Cómo explicar el ajuste de ecuaciones, la conservación de la masa y el reactivo limitante con una simulación: secuencia e ideas previas. En PDF y Word.',
     },

@@ -294,6 +294,30 @@ const THUMBS = {
     <text x="28" y="74" ${MONO} font-size="13" fill="#0f172a">x</text>
     <text x="286" y="176" ${MONO} font-size="13" fill="#0f172a">t</text>`,
 
+  // Escalera de energía con subniveles y flechas de espín (1s, 2s, 2p) y, a la derecha,
+  // un trozo de la tabla periódica coloreado por bloques.
+  'sim-configuracion-electronica': (() => {
+    const caja = (x, y, up, down) => `<rect x="${x}" y="${y}" width="22" height="20" rx="3" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>` +
+      (up ? `<path d="M${x + 8} ${y + 16}V${y + 5}M${x + 4.5} ${y + 8.5}L${x + 8} ${y + 4.5}L${x + 11.5} ${y + 8.5}" fill="none" stroke="#0369a1" stroke-width="1.8" stroke-linecap="round"/>` : '') +
+      (down ? `<path d="M${x + 14} ${y + 4}V${y + 15}M${x + 10.5} ${y + 11.5}L${x + 14} ${y + 15.5}L${x + 17.5} ${y + 11.5}" fill="none" stroke="#c2410c" stroke-width="1.8" stroke-linecap="round"/>` : '');
+    const col = { s: '#fb7185', p: '#fb923c', d: '#60a5fa' };
+    let tabla = '';
+    const celdas = [['s', 0, 0], ['s', 1, 0], ['s', 0, 1], ['s', 1, 1], ['p', 5, 1], ['p', 6, 1], ['p', 7, 1], ['s', 0, 2], ['s', 1, 2], ['d', 2, 3], ['d', 3, 3], ['d', 4, 3], ['p', 6, 2], ['p', 7, 2]];
+    for (const [b, c, r] of celdas) tabla += `<rect x="${178 + c * 16}" y="${40 + r * 16}" width="14" height="14" rx="2" fill="${col[b]}" stroke="#0f172a" stroke-width="1.2"/>`;
+    return `
+    <path d="M30 150V26" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+    <path d="M25 33L30 24L35 33" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 150H150M38 104H150M38 58H150" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round"/>
+    ${caja(70, 128, true, true)}
+    ${caja(70, 82, true, true)}
+    ${caja(52, 36, true, false)}${caja(78, 36, true, false)}${caja(104, 36, false, false)}
+    <text x="44" y="144" ${MONO} font-size="12" fill="#0f172a">1s</text>
+    <text x="44" y="98" ${MONO} font-size="12" fill="#0f172a">2s</text>
+    <text x="156" y="30" ${MONO} font-size="12" fill="#0f172a">2p</text>
+    ${tabla}
+    <text x="178" y="130" ${MONO} font-size="12" fill="#0f172a">1s² 2s² 2p²</text>`;
+  })(),
+
   // Onda en una cuerda, con la amplitud y la longitud de onda.
   'sim-ondas': `
     <line x1="24" y1="90" x2="296" y2="90" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 5"/>
@@ -337,7 +361,7 @@ export function thumbSvgMarkup(simId) {
 // simulaciones que no tienen captura siguen con su esquema SVG.
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
-  'sim-densidad', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
+  'sim-configuracion-electronica', 'sim-densidad', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
   'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
 ]);
 

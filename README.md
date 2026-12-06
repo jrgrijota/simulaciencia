@@ -22,6 +22,7 @@ proyecto en [Sobre el proyecto](https://simulaciencia.es/sobre-el-proyecto/).
 | [Enlaces Químicos](https://simulaciencia.es/simulaciones/enlaces-quimicos/) | Química | ESO, Bachillerato | Enlace iónico, covalente y metálico sobre el modelo de Bohr. |
 | [Modelos Atómicos](https://simulaciencia.es/simulaciones/modelos/) | Física, Química | Bachillerato | Dispersión de Rutherford frente al modelo de Thomson. |
 | [El Átomo a Escala](https://simulaciencia.es/simulaciones/atomo-real/) | Física, Química | Bachillerato | Zoom desde el átomo completo hasta su núcleo, a escala real. |
+| [Configuración electrónica](https://simulaciencia.es/simulaciones/configuracion-electronica/) | Química | ESO, Bachillerato | Llena un átomo electrón a electrón en una escalera de energía y mira cómo se colorea la tabla periódica; Hund, Pauli, iones y excepciones reales. |
 | [Espectros Atómicos](https://simulaciencia.es/simulaciones/espectros/) | Química | Bachillerato | Espectros de emisión y absorción y transiciones electrónicas. |
 | [Cinética de Gases](https://simulaciencia.es/simulaciones/gases/) | Física | Bachillerato | Presión, temperatura y volumen con la teoría cinético-molecular. |
 | [Velocidad de Reacción](https://simulaciencia.es/simulaciones/velocidad-reaccion/) | Química | Bachillerato | Efecto de la temperatura, la concentración y el catalizador. |

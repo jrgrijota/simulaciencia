@@ -27,6 +27,8 @@ Os bloques manteñen as súas cores en toda a escena: **rosa** para o bloque s, 
 
 O círculo do orbital ten tres maneiras de debuxalo (selector «Realista · Modelo · Ambos»): **Realista** pinta chispas, cada unha un sitio onde pode aparecer o electrón, que aparecen máis onde é máis probable; **Modelo** debuxa a superficie que encerra a zona onde o electrón está o 90 % das veces, como nos libros; **Ambos** superponas para ver que coinciden. Xírase arrastrando ou coas frechas do teclado, ▸ cambia a outro orbital do subnivel e ⤢ agrándao.
 
+**O visor do átomo.** En «Encher o átomo», o selector «Táboa · Átomo» cambia a táboa por un visor do átomo; a táboa queda en pequeno debaixo e serve para volver. En «Órbitas» vese o modelo de capas: un anel por nivel, cada un dunha cor, cos electróns agrupados por subnivel e coa cor do seu bloque. Só o bordo exterior vai a escala, co raio atómico en picómetros sobre unha regra fixa («ampliar o átomo» reaxústaa); ao estrear nivel aparecen o selo «NIVEL NOVO!» e o contorno do gas nobre anterior. En «Nube» vese o átomo enteiro con «Realista · Modelo · Ambos»: chispas coa cor de cada nivel, sorteadas cada vez coa probabilidade do orbital, ou superficies do 90 %, nas que o de fóra tapa o de dentro, útil para falar de apantallamento. As casas de nivel e subnivel escollen que se debuxa; ao deixar un só subnivel (ou ao tocalo na escaleira) escóllense os seus orbitais un a un (px, py, pz…). Os raios son os calculados por Clementi ata o radon e covalentes ata o plutonio; máis alá e nos ións o tamaño non vai a escala, e a escena dío. Ligazóns directas: `?z=11&ver=atomo` e `?z=26&ver=atomo&atomo=nube`.
+
 Elementos que sosteñen a explicación:
 
 - **As tres regras.** Menor enerxía primeiro (Aufbau), Hund (en orbitais da mesma enerxía, primeiro un en cada caixa e despois emparéllanse) e Pauli (dous electróns como máximo por caixa, con espíns contrarios). Aparecen no panel de «Paso a paso» e nas correccións de «Colócaos ti».
@@ -111,8 +113,8 @@ A [ficha de actividades](https://simulaciencia.es/gl/fichas/configuracion-electr
 
 | Curso | Actividades | Duración orientativa |
 | --- | --- | --- |
-| 4.º de ESO | Actividades 1 a 4, Aplica o aprendido (1 a 3) e os retos | Unha ou dúas sesións de 50–55 minutos |
-| 2.º de Bacharelato (Química) | Actividades 3 a 6, Aplica o aprendido e Para ampliar | Unha sesión |
+| 4.º de ESO | Actividades 1 a 4 e 7, Aplica o aprendido (1 a 3) e os retos | Unha ou dúas sesións de 50–55 minutos |
+| 2.º de Bacharelato (Química) | Actividades 3 a 7, Aplica o aprendido e Para ampliar | Unha sesión |
 
 A táboa de «Antes de comezar» recolle cinco ideas previas. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas».
 
@@ -127,5 +129,6 @@ A táboa de «Antes de comezar» recolle cinco ideas previas. Convén non corrix
 | Actividade 4 | Xofre (Z = 16): 1s² 2s² 2p⁶ 3s² 3p⁴, con 3p⁴ = ↑↓ ↑ ↑; 6 electróns de valencia, período 3, grupo 16. Se se emparellan dous electróns nunha caixa 3p e quedan outras baleiras, a escena di «CASE · FALLA HUND»; se se enche un subnivel máis alto sen encher un máis baixo, «CASE · FALLA MENOR ENERXÍA» |
 | Actividade 5 | Ferro: [Ar] 4s² 3d⁶. Fe²⁺ = [Ar] 3d⁶ (perde os dous 4s). Fe³⁺ = [Ar] 3d⁵ (a capa d semicheia). Os 4s son os da capa máis externa, aínda que se encheron antes |
 | Actividade 6 | Cromo: Moeller [Ar] 4s² 3d⁴; real [Ar] 4s¹ 3d⁵ (capa d semicheia). Cobre: Moeller [Ar] 4s² 3d⁹; real [Ar] 4s¹ 3d¹⁰ (capa d chea). Son excepcións: a estabilidade da capa d semicheia ou chea compensa a enerxía de pasar un electrón do 4s |
+| Actividade 7 | Neon 38 pm; sodio 190; magnesio 145; aluminio 118; silicio 111; fósforo 98; xofre 88; cloro 79; argon 71. Do neon ao sodio o átomo dá un salto: o electrón novo estrea o nivel 3, máis lonxe do núcleo e apantallado polos 10 electróns de dentro. Do sodio ao argon encolle: cada elemento ten un protón máis e os electróns entran no mesmo nivel, así que o núcleo atráeos con máis forza. En «Nube · Modelo» só se ve o nivel de fóra, que tapa os de dentro |
 | Aplica o aprendido | 1) Cl: 1s² 2s² 2p⁶ 3s² 3p⁵; período 3, grupo 17, 7 electróns de valencia. 2) Mg²⁺: 1s² 2s² 2p⁶, como o neón; S²⁻: 1s² 2s² 2p⁶ 3s² 3p⁶, como o argón. 3) Arsénico (Z = 33): 3 + 10 + 2 + 18 = 33 electróns; bloque p, período 4, grupo 15. 4) Ca: [Ar] 4s², o último electrón entra no 4s (bloque s); Sc: [Ar] 4s² 3d¹, o último entra no 3d (bloque d) |
 | Para ampliar | 1) Mn: [Ar] 4s² 3d⁵; Mn²⁺ = [Ar] 3d⁵; Mn⁷⁺ = [Ar]. 2) Ag: Moeller [Kr] 5s² 4d⁹; real [Kr] 5s¹ 4d¹⁰, como o cobre no grupo 11. 3) Os lantánidos enchen o 4f e as caixas do 5d; o lutecio (Z = 71) é o primeiro do bloque d dese período porque o 4f está cheo |

@@ -182,6 +182,36 @@ Anota tamén a configuración do xofre e o seu período e grupo.
 | --- |
 |  |
 
+## Actividade 7. O tamaño do átomo
+
+**Prepara a simulación:** modo **Encher o átomo**, selector **Átomo**, vista **Órbitas**, neon (Z = 10). [Abrir a simulación preparada](https://simulaciencia.es/gl/simulacions/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
+
+**Predí.** Ao pasar do neon ao sodio, o átomo medra ou encolle? E ao ir engadindo electróns do sodio ao argon?
+
+| A miña predición |
+| --- |
+|  |
+
+**Observa.** Apunta o raio do neon. Preme «Engadir un» ata chegar ao argon e apunta o raio de cada átomo e o nivel onde entra o último electrón. Despois cambia a «Nube» e mira o átomo en «Modelo».
+
+| Elemento | Z | Raio (pm) | Nivel do último electrón |
+| --- | --- | --- | --- |
+| Neon | 10 |  |  |
+| Sodio | 11 |  |  |
+| Magnesio | 12 |  |  |
+| Aluminio | 13 |  |  |
+| Silicio | 14 |  |  |
+| Fósforo | 15 |  |  |
+| Xofre | 16 |  |  |
+| Cloro | 17 |  |  |
+| Argon | 18 |  |  |
+
+**Explica.** Por que o átomo dá un salto ao estrear nivel? Por que encolle ao longo do período, se cada vez ten máis electróns? Que nivel se ve en «Modelo» e por que tapa os demais?
+
+| A miña explicación |
+| --- |
+|  |
+
 ## Retos
 
 Abre o panel de [«Retos»](https://simulaciencia.es/gl/simulacions/configuracion-electronica/?retos=1) e intenta conseguir os cinco. Gárdanse só no teu navegador. Anota como conseguiches dous deles.

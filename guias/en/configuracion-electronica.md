@@ -27,6 +27,8 @@ The blocks keep their colours throughout the scene: **pink** for the s block, **
 
 The orbital circle has three ways of drawing it (the “Realistic · Model · Both” selector): **Realistic** paints flashes, each one a place where the electron may appear, appearing more where it is more probable; **Model** draws the surface that encloses the zone where the electron is 90 % of the time, as in textbooks; **Both** overlays them to show that they match. It is turned by dragging or with the keyboard arrows, ▸ switches to another orbital of the subshell and ⤢ enlarges it.
 
+**The atom viewer.** In “Fill the atom”, the “Table · Atom” selector swaps the table for an atom viewer; the table stays small below and takes you back. “Orbits” shows the shell model: one ring per level, each in its own colour, with the electrons grouped by subshell and in the colour of their block. Only the outer edge is to scale, with the atomic radius in picometres on a fixed ruler (“enlarge the atom” readjusts it); when a new level begins, the “NEW LEVEL!” stamp and the outline of the previous noble gas appear. “Cloud” shows the whole atom with “Realistic · Model · Both”: flashes in the colour of each level, drawn afresh each time with the orbital’s probability, or 90 % surfaces, where the outer part hides the inner part, which is useful for talking about shielding. The level and subshell chips choose what is drawn; leaving a single subshell on (or tapping it on the ladder) lets you pick its orbitals one by one (px, py, pz…). The radii are those calculated by Clementi up to radon and covalent radii up to plutonium; beyond that and for ions the size is not to scale, and the scene says so. Direct links: `?z=11&ver=atomo` and `?z=26&ver=atomo&atomo=nube`.
+
 Elements that support the explanation:
 
 - **The three rules.** Lowest energy first (Aufbau), Hund (in orbitals of the same energy, one goes into each box first and then they pair up) and Pauli (two electrons at most per box, with opposite spins). They appear in the “Step by step” panel and in the corrections in “Place them yourself”.
@@ -116,8 +118,8 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/configuracion-el
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| ESO 4 | Activities 1 to 4, Apply what you have learnt (1 to 3) and the challenges | One or two 50–55 minute lessons |
-| Bachillerato 1 | Activities 3 to 6, Apply what you have learnt and Going further | One lesson |
+| ESO 4 | Activities 1 to 4 and 7, Apply what you have learnt (1 to 3) and the challenges | One or two 50–55 minute lessons |
+| Bachillerato 1 | Activities 3 to 7, Apply what you have learnt and Going further | One lesson |
 
 The “Before you start” table holds five prior ideas. It is best not to correct it at the start: students come back to it in “Review your ideas”.
 
@@ -132,5 +134,6 @@ The “Before you start” table holds five prior ideas. It is best not to corre
 | Activity 4 | Sulfur (Z = 16): 1s² 2s² 2p⁶ 3s² 3p⁴, with 3p⁴ = ↑↓ ↑ ↑; 6 valence electrons, period 3, group 16. If two electrons pair up in a 3p box while others are empty, the scene says “ALMOST · HUND’S RULE FAILS”; if a higher subshell is filled before a lower one, “ALMOST · LOWEST-ENERGY RULE FAILS” |
 | Activity 5 | Iron: [Ar] 4s² 3d⁶. Fe²⁺ = [Ar] 3d⁶ (it loses both 4s electrons). Fe³⁺ = [Ar] 3d⁵ (half-filled d subshell). The 4s electrons are those of the outermost shell, even though they filled first |
 | Activity 6 | Chromium: Moeller [Ar] 4s² 3d⁴; real [Ar] 4s¹ 3d⁵ (half-filled d subshell). Copper: Moeller [Ar] 4s² 3d⁹; real [Ar] 4s¹ 3d¹⁰ (filled d subshell). They are exceptions: the stability of a half-filled or filled d subshell makes up for the energy of moving an electron from the 4s |
+| Activity 7 | Neon 38 pm; sodium 190; magnesium 145; aluminium 118; silicon 111; phosphorus 98; sulfur 88; chlorine 79; argon 71. From neon to sodium the atom jumps in size: the new electron starts level 3, farther from the nucleus and shielded by the 10 inner electrons. From sodium to argon it shrinks: each element has one more proton and the electrons go into the same level, so the nucleus pulls them more strongly. In “Cloud · Model” only the outer level is seen, hiding the inner ones |
 | Apply what you have learnt | 1) Cl: 1s² 2s² 2p⁶ 3s² 3p⁵; period 3, group 17, 7 valence electrons. 2) Mg²⁺: 1s² 2s² 2p⁶, like neon; S²⁻: 1s² 2s² 2p⁶ 3s² 3p⁶, like argon. 3) Arsenic (Z = 33): 3 + 10 + 2 + 18 = 33 electrons; p block, period 4, group 15. 4) Ca: [Ar] 4s², the last electron goes into the 4s (s block); Sc: [Ar] 4s² 3d¹, the last goes into the 3d (d block) |
 | Going further | 1) Mn: [Ar] 4s² 3d⁵; Mn²⁺ = [Ar] 3d⁵; Mn⁷⁺ = [Ar]. 2) Ag: Moeller [Kr] 5s² 4d⁹; real [Kr] 5s¹ 4d¹⁰, like copper in group 11. 3) The lanthanides fill the 4f and the 5d boxes; lutetium (Z = 71) is the first of the d block in that period because the 4f is full |

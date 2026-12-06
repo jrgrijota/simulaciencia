@@ -242,7 +242,7 @@ export const simulations = [
     tags: ['Química', 'ESO', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-configuracion-electronica/',
     responsive: true,
-    params: ['modo', 'z', 'elemento', 'carga', 'vista', 'lento', 'retos', 'tema'],
+    params: ['modo', 'z', 'elemento', 'carga', 'vista', 'lento', 'ver', 'atomo', 'retos', 'tema'],
     courses: ['4ESO', '1BACH', '2BACH'],
     en: {
       title: 'Electron Configuration',

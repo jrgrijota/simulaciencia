@@ -182,6 +182,36 @@ Anota també la configuració del sofre i el seu període i grup.
 | --- |
 |  |
 
+## Activitat 7. La mida de l’àtom
+
+**Prepara la simulació:** mode **Omple l’àtom**, selector **Àtom**, vista **Òrbites**, neó (Z = 10). [Obre la simulació preparada](https://simulaciencia.es/ca/simulacions/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
+
+**Prediu.** En passar del neó al sodi, l’àtom creix o s’encongeix? I en anar afegint electrons del sodi a l’argó?
+
+| La meva predicció |
+| --- |
+|  |
+
+**Observa.** Apunta el radi del neó. Prem «Afegeix-n’hi un» fins a arribar a l’argó i apunta el radi de cada àtom i el nivell on entra l’últim electró. Després canvia a «Núvol» i mira l’àtom en «Model».
+
+| Element | Z | Radi (pm) | Nivell de l’últim electró |
+| --- | --- | --- | --- |
+| Neó | 10 |  |  |
+| Sodi | 11 |  |  |
+| Magnesi | 12 |  |  |
+| Alumini | 13 |  |  |
+| Silici | 14 |  |  |
+| Fòsfor | 15 |  |  |
+| Sofre | 16 |  |  |
+| Clor | 17 |  |  |
+| Argó | 18 |  |  |
+
+**Explica.** Per què l’àtom fa un salt en estrenar nivell? Per què s’encongeix al llarg del període, si cada vegada té més electrons? Quin nivell es veu en «Model» i per què tapa els altres?
+
+| La meva explicació |
+| --- |
+|  |
+
 ## Reptes
 
 Obre el panell de [«Reptes»](https://simulaciencia.es/ca/simulacions/configuracion-electronica/?retos=1) i intenta aconseguir-los tots cinc. Es guarden només al teu navegador. Anota com n’has aconseguit dos.

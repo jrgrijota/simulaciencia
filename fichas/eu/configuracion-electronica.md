@@ -182,6 +182,36 @@ Idatzi, halaber, sufrearen konfigurazioa eta bere periodoa eta taldea.
 | --- |
 |  |
 
+## 7. jarduera. Atomoaren tamaina
+
+**Prestatu simulazioa:** **Bete atomoa** modua, **Atomoa** hautatzailea, **Orbitak** ikuspegia, neona (Z = 10). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
+
+**Iragarri.** Neonetik sodiora pasatzean, atomoa handitu ala txikitu egiten da? Eta sodiotik argonera elektroiak gehitzean?
+
+| Nire iragarpena |
+| --- |
+|  |
+
+**Behatu.** Idatzi neonaren erradioa. Sakatu «Gehitu bat» argonera iritsi arte eta idatzi atomo bakoitzaren erradioa eta azken elektroia zein mailatan sartzen den. Ondoren, aldatu «Hodeia» aukerara eta begiratu atomoa «Eredua» moduan.
+
+| Elementua | Z | Erradioa (pm) | Azken elektroiaren maila |
+| --- | --- | --- | --- |
+| Neona | 10 |  |  |
+| Sodioa | 11 |  |  |
+| Magnesioa | 12 |  |  |
+| Aluminioa | 13 |  |  |
+| Silizioa | 14 |  |  |
+| Fosforoa | 15 |  |  |
+| Sufrea | 16 |  |  |
+| Kloroa | 17 |  |  |
+| Argona | 18 |  |  |
+
+**Azaldu.** Zergatik egiten du atomoak jauzi bat maila berria hastean? Zergatik txikitzen da periodoan zehar, gero eta elektroi gehiago baditu? Zein maila ikusten da «Eredua» moduan eta zergatik estaltzen ditu besteak?
+
+| Nire azalpena |
+| --- |
+|  |
+
 ## Erronkak
 
 Ireki [«Erronkak»](https://simulaciencia.es/eu/simulazioak/configuracion-electronica/?retos=1) panela eta saiatu bosak lortzen. Zure nabigatzailean bakarrik gordetzen dira. Idatzi zer egin duzun bi lortzeko.

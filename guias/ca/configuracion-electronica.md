@@ -27,6 +27,8 @@ Els blocs mantenen els seus colors a tota l’escena: **rosa** per al bloc s, **
 
 El cercle de l’orbital té tres maneres de dibuixar-lo (selector «Realista · Model · Tots dos»): **Realista** pinta espurnes, cadascuna un lloc on pot aparèixer l’electró, que apareixen més on és més probable; **Model** dibuixa la superfície que tanca la zona on l’electró és el 90 % de les vegades, com als llibres; **Tots dos** les superposa per veure que coincideixen. Es gira arrossegant o amb les fletxes del teclat, ▸ canvia a un altre orbital del subnivell i ⤢ l’agranda.
 
+**El visor de l’àtom.** A «Omple l’àtom», el selector «Taula · Àtom» canvia la taula per un visor de l’àtom; la taula queda en petit a sota i serveix per tornar-hi. A «Òrbites» es veu el model de capes: un anell per nivell, cadascun d’un color, amb els electrons agrupats per subnivell i amb el color del seu bloc. Només la vora exterior és a escala, amb el radi atòmic en picòmetres sobre un regle fix («amplia l’àtom» el reajusta); en estrenar nivell apareixen el segell «NIVELL NOU!» i el contorn del gas noble anterior. A «Núvol» es veu l’àtom sencer amb «Realista · Model · Tots dos»: espurnes amb el color de cada nivell, sortejades cada vegada amb la probabilitat de l’orbital, o superfícies del 90 %, en què el de fora tapa el de dins, útil per parlar d’apantallament. Les caselles de nivell i subnivell trien què es dibuixa; en deixar un sol subnivell (o en tocar-lo a l’escala) se’n trien els orbitals d’un en un (px, py, pz…). Els radis són els calculats per Clementi fins al radó i covalents fins al plutoni; més enllà i en els ions la mida no és a escala, i l’escena ho diu. Enllaços directes: `?z=11&ver=atomo` i `?z=26&ver=atomo&atomo=nube`.
+
 Elements que sostenen l’explicació:
 
 - **Les tres regles.** Menor energia primer (Aufbau), Hund (en orbitals de la mateixa energia, primer un a cada caixa i després s’aparellen) i Pauli (dos electrons com a màxim per caixa, amb espins contraris). Apareixen al tauler de «Pas a pas» i en les correccions de «Col·loca’ls tu».
@@ -111,8 +113,8 @@ La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/configuracion-elect
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| 4t d’ESO | Activitats 1 a 4, Aplica el que has après (1 a 3) i els reptes | Una o dues sessions de 50–55 minuts |
-| Química de 2n de Batxillerat | Activitats 3 a 6, Aplica el que has après i Per ampliar | Una sessió |
+| 4t d’ESO | Activitats 1 a 4 i 7, Aplica el que has après (1 a 3) i els reptes | Una o dues sessions de 50–55 minuts |
+| Química de 2n de Batxillerat | Activitats 3 a 7, Aplica el que has après i Per ampliar | Una sessió |
 
 La taula d’«Abans de començar» recull cinc idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees».
 
@@ -127,5 +129,6 @@ La taula d’«Abans de començar» recull cinc idees prèvies. Convé no correg
 | Activitat 4 | Sofre (Z = 16): 1s² 2s² 2p⁶ 3s² 3p⁴, amb 3p⁴ = ↑↓ ↑ ↑; 6 electrons de valència, període 3, grup 16. Si s’aparellen dos electrons en una caixa 3p i en queden de buides, l’escena diu «GAIREBÉ · FALLA HUND»; si s’omple un subnivell més alt sense omplir-ne un de més baix, «GAIREBÉ · FALLA MENOR ENERGIA» |
 | Activitat 5 | Ferro: [Ar] 4s² 3d⁶. Fe²⁺ = [Ar] 3d⁶ (perd els dos 4s). Fe³⁺ = [Ar] 3d⁵ (la capa d semiplena). Els 4s són els de la capa més externa, encara que es van omplir abans |
 | Activitat 6 | Crom: Moeller [Ar] 4s² 3d⁴; real [Ar] 4s¹ 3d⁵ (capa d semiplena). Coure: Moeller [Ar] 4s² 3d⁹; real [Ar] 4s¹ 3d¹⁰ (capa d plena). Són excepcions: l’estabilitat de la capa d semiplena o plena compensa l’energia de passar un electró del 4s |
+| Activitat 7 | Neó 38 pm; sodi 190; magnesi 145; alumini 118; silici 111; fòsfor 98; sofre 88; clor 79; argó 71. Del neó al sodi l’àtom fa un salt: l’electró nou estrena el nivell 3, més lluny del nucli i apantallat pels 10 electrons de dins. Del sodi a l’argó s’encongeix: cada element té un protó més i els electrons entren al mateix nivell, de manera que el nucli els atrau amb més força. A «Núvol · Model» només es veu el nivell de fora, que tapa els de dins |
 | Aplica el que has après | 1) Cl: 1s² 2s² 2p⁶ 3s² 3p⁵; període 3, grup 17, 7 electrons de valència. 2) Mg²⁺: 1s² 2s² 2p⁶, com el neó; S²⁻: 1s² 2s² 2p⁶ 3s² 3p⁶, com l’argó. 3) Arsènic (Z = 33): 3 + 10 + 2 + 18 = 33 electrons; bloc p, període 4, grup 15. 4) Ca: [Ar] 4s², l’últim electró entra al 4s (bloc s); Sc: [Ar] 4s² 3d¹, l’últim entra al 3d (bloc d) |
 | Per ampliar | 1) Mn: [Ar] 4s² 3d⁵; Mn²⁺ = [Ar] 3d⁵; Mn⁷⁺ = [Ar]. 2) Ag: Moeller [Kr] 5s² 4d⁹; real [Kr] 5s¹ 4d¹⁰, com el coure al grup 11. 3) Els lantànids omplen el 4f i les caixes del 5d; el luteci (Z = 71) és el primer del bloc d d’aquell període perquè el 4f és ple |

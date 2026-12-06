@@ -182,6 +182,36 @@ Apunta también la configuración del azufre y su periodo y grupo.
 | --- |
 |  |
 
+## Actividad 7. El tamaño del átomo
+
+**Prepara la simulación:** modo **Llenar el átomo**, selector **Átomo**, vista **Órbitas**, neón (Z = 10). [Abrir la simulación preparada](https://simulaciencia.es/simulaciones/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
+
+**Predice.** Al pasar del neón al sodio, ¿el átomo crece o encoge? ¿Y al ir añadiendo electrones del sodio al argón?
+
+| Mi predicción |
+| --- |
+|  |
+
+**Observa.** Apunta el radio del neón. Pulsa «Añadir uno» hasta llegar al argón y apunta el radio de cada átomo y el nivel donde entra el último electrón. Después cambia a «Nube» y mira el átomo en «Modelo».
+
+| Elemento | Z | Radio (pm) | Nivel del último electrón |
+| --- | --- | --- | --- |
+| Neón | 10 |  |  |
+| Sodio | 11 |  |  |
+| Magnesio | 12 |  |  |
+| Aluminio | 13 |  |  |
+| Silicio | 14 |  |  |
+| Fósforo | 15 |  |  |
+| Azufre | 16 |  |  |
+| Cloro | 17 |  |  |
+| Argón | 18 |  |  |
+
+**Explica.** ¿Por qué el átomo da un salto al estrenar nivel? ¿Por qué encoge a lo largo del periodo, si cada vez tiene más electrones? ¿Qué nivel se ve en «Modelo» y por qué tapa a los demás?
+
+| Mi explicación |
+| --- |
+|  |
+
 ## Retos
 
 Abre el panel de [«Retos»](https://simulaciencia.es/simulaciones/configuracion-electronica/?retos=1) e intenta conseguir los cinco. Se guardan solo en tu navegador. Anota cómo has logrado dos de ellos.

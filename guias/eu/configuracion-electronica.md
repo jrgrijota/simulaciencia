@@ -27,6 +27,8 @@ Blokeek koloreak mantentzen dituzte eszena osoan: **arrosa** s blokeak, **laranj
 
 Orbitalaren zirkuluak hiru marrazteko modu ditu («Erreala · Eredua · Biak» hautatzailea): **Erreala** moduak distirak margotzen ditu, bakoitza elektroia agertu daitekeen toki bat, probableagoa den lekuan gehiago agertzen direnak; **Eredua** moduak elektroia denboraren % 90ean dagoen eremua inguratzen duen gainazala marrazten du, liburuetan bezala; **Biak** moduak gainjartzen ditu bat datozela ikusteko. Arrastatuz edo teklatuko geziekin biratzen da, ▸ azpimailako beste orbital batera aldatzen da eta ⤢ handitzen du.
 
+**Atomoaren bistaratzailea.** «Bete atomoa» moduan, «Taula · Atomoa» hautatzaileak taularen ordez atomoaren bistaratzailea jartzen du; taula txikian geratzen da behean eta itzultzeko balio du. «Orbitak» aukeran geruzen eredua ikusten da: eraztun bat maila bakoitzeko, bakoitza kolore batekoa, elektroiak azpimailaka bilduta eta beren blokearen kolorearekin. Kanpoko ertza bakarrik dago eskalan, erradio atomikoa pikometrotan erregela finko baten gainean («handitu atomoa» botoiak berregokitzen du); maila berria hastean «MAILA BERRIA!» zigilua eta aurreko gas noblearen ingerada agertzen dira. «Hodeia» aukeran atomo osoa ikusten da «Erreala · Eredua · Biak» hautatzailearekin: maila bakoitzaren koloreko distirak, aldi bakoitzean orbitalaren probabilitatearekin zozketatuak, edo % 90eko gainazalak, non kanpokoak barrukoa estaltzen duen, pantailatzeaz hitz egiteko baliagarria. Maila eta azpimailen laukiek zer marrazten den aukeratzen dute; azpimaila bakarra piztuta uztean (edo eskaileran ukitzean) haren orbitalak banan-banan aukeratzen dira (px, py, pz…). Erradioak Clementik kalkulatutakoak dira radoneraino eta kobalenteak plutonioraino; hortik aurrera eta ioietan tamaina ez dago eskalan, eta eszenak hala dio. Esteka zuzenak: `?z=11&ver=atomo` eta `?z=26&ver=atomo&atomo=nube`.
+
 Azalpena sostengatzen duten elementuak:
 
 - **Hiru arauak.** Energia txikiena lehenik (Aufbau), Hund (energia bereko orbitaletan, lehenik bat kutxa bakoitzean eta gero bikotekatzen dira) eta Pauli (gehienez bi elektroi kutxako, spin kontrakoekin). «Urratsez urrats» panelean eta «Kokatu zeuk» moduko zuzenketetan agertzen dira.
@@ -111,8 +113,8 @@ Simulazioak, batez ere, elektroiak orbitetan biraka dabiltzan ideia eta 3d 4s ba
 
 | Maila | Jarduerak | Gutxi gorabeherako iraupena |
 | --- | --- | --- |
-| DBHko 4. maila | 1etik 4ra jarduerak, Aplikatu ikasitakoa (1etik 3ra) eta erronkak | 50-55 minutuko saio bat edo bi |
-| Batxilergoko 2. maila (Kimika) | 3tik 6ra jarduerak, Aplikatu ikasitakoa eta Gehiago jakiteko | Saio bat |
+| DBHko 4. maila | 1etik 4ra eta 7. jarduerak, Aplikatu ikasitakoa (1etik 3ra) eta erronkak | 50-55 minutuko saio bat edo bi |
+| Batxilergoko 2. maila (Kimika) | 3tik 7ra jarduerak, Aplikatu ikasitakoa eta Gehiago jakiteko | Saio bat |
 
 «Hasi aurretik» taulak bost aurretiko ideia biltzen ditu. Hobe da hasieran ez zuzentzea: ikasleak «Berrikusi zure ideiak» atalean itzultzen dira.
 
@@ -127,5 +129,6 @@ Simulazioak, batez ere, elektroiak orbitetan biraka dabiltzan ideia eta 3d 4s ba
 | 4. jarduera | Sufrea (Z = 16): 1s² 2s² 2p⁶ 3s² 3p⁴, 3p⁴ = ↑↓ ↑ ↑ dela; 6 balentzia-elektroi, 3. periodoa, 16. taldea. Bi elektroi 3p kutxa batean bikotekatzen badira eta beste batzuk hutsik geratzen badira, eszenak «IA · HUNDEN ARAUA EZ DA BETETZEN» esaten du; azpimaila altuago bat baxuago bat bete gabe betetzen bada, «IA · ENERGIA TXIKIENAREN ARAUA EZ DA BETETZEN» |
 | 5. jarduera | Burdina: [Ar] 4s² 3d⁶. Fe²⁺ = [Ar] 3d⁶ (bi 4s-ak galtzen ditu). Fe³⁺ = [Ar] 3d⁵ (d geruza erdi beteta). 4s-ak kanpoko geruzakoak dira, lehenago bete baziren ere |
 | 6. jarduera | Kromoa: Moeller [Ar] 4s² 3d⁴; erreala [Ar] 4s¹ 3d⁵ (d geruza erdi beteta). Kobrea: Moeller [Ar] 4s² 3d⁹; erreala [Ar] 4s¹ 3d¹⁰ (d geruza beteta). Salbuespenak dira: d geruza erdi betetzearen edo betetzearen egonkortasunak 4s-tik elektroi bat pasatzeko energia konpentsatzen du |
+| 7. jarduera | Neona 38 pm; sodioa 190; magnesioa 145; aluminioa 118; silizioa 111; fosforoa 98; sufrea 88; kloroa 79; argona 71. Neonetik sodiora atomoak jauzi bat egiten du: elektroi berriak 3. maila hasten du, nukleotik urrunago eta barruko 10 elektroiek pantailatuta. Sodiotik argonera txikitu egiten da: elementu bakoitzak protoi bat gehiago du eta elektroiak maila berean sartzen dira; beraz, nukleoak indar handiagoz erakartzen ditu. «Hodeia · Eredua» aukeran kanpoko maila bakarrik ikusten da, barrukoak estaltzen dituena |
 | Aplikatu ikasitakoa | 1) Cl: 1s² 2s² 2p⁶ 3s² 3p⁵; 3. periodoa, 17. taldea, 7 balentzia-elektroi. 2) Mg²⁺: 1s² 2s² 2p⁶, neona bezala; S²⁻: 1s² 2s² 2p⁶ 3s² 3p⁶, argona bezala. 3) Artsenikoa (Z = 33): 3 + 10 + 2 + 18 = 33 elektroi; p blokea, 4. periodoa, 15. taldea. 4) Ca: [Ar] 4s², azken elektroia 4s-n sartzen da (s blokea); Sc: [Ar] 4s² 3d¹, azkena 3d-n sartzen da (d blokea) |
 | Gehiago jakiteko | 1) Mn: [Ar] 4s² 3d⁵; Mn²⁺ = [Ar] 3d⁵; Mn⁷⁺ = [Ar]. 2) Ag: Moeller [Kr] 5s² 4d⁹; erreala [Kr] 5s¹ 4d¹⁰, kobrea bezala 11. taldean. 3) Lantanidoek 4f eta 5d kutxak betetzen dituzte; lutezioa (Z = 71) periodo horretako d blokeko lehena da 4f beteta dagoelako |

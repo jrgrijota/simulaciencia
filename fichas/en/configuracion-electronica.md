@@ -182,6 +182,36 @@ Also note the configuration of sulfur and its period and group.
 | --- |
 |  |
 
+## Activity 7. The size of the atom
+
+**Set up the simulation:** **Fill the atom** mode, **Atom** selector, **Orbits** view, neon (Z = 10). [Open the simulation already set up](https://simulaciencia.es/en/simulations/configuracion-electronica/?modo=llenar&z=10&ver=atomo)
+
+**Predict.** Going from neon to sodium, does the atom grow or shrink? And as you add electrons from sodium to argon?
+
+| My prediction |
+| --- |
+|  |
+
+**Observe.** Note the radius of neon. Press “Add one” until you reach argon and note the radius of each atom and the level the last electron goes into. Then switch to “Cloud” and look at the atom in “Model”.
+
+| Element | Z | Radius (pm) | Level of the last electron |
+| --- | --- | --- | --- |
+| Neon | 10 |  |  |
+| Sodium | 11 |  |  |
+| Magnesium | 12 |  |  |
+| Aluminium | 13 |  |  |
+| Silicon | 14 |  |  |
+| Phosphorus | 15 |  |  |
+| Sulfur | 16 |  |  |
+| Chlorine | 17 |  |  |
+| Argon | 18 |  |  |
+
+**Explain.** Why does the atom jump in size when a new level begins? Why does it shrink along the period, even though it has more and more electrons? Which level do you see in “Model”, and why does it hide the others?
+
+| My explanation |
+| --- |
+|  |
+
 ## Challenges
 
 Open the [“Challenges”](https://simulaciencia.es/en/simulations/configuracion-electronica/?retos=1) panel and try to complete all five. They are saved only in your browser. Write down how you achieved two of them.

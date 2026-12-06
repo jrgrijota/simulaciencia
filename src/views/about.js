@@ -1,5 +1,6 @@
 // «Sobre el proyecto»: con el estilo de la portada (cabecera cuadriculada, bloques en
 // tarjetas y franja oscura al final). Los textos son de Juanra; solo se reparten en bloques.
+import { socialLinksMarkup, followLabel } from '../components/social.js';
 import { footerMarkup } from '../components/footer.js';
 import { copyText, flashCopied } from '../components/copy.js';
 import { siteHeaderMarkup } from '../components/site-header.js';
@@ -186,6 +187,10 @@ export function renderAbout(root) {
               <i data-lucide="copy" class="h-4 w-4"></i>
               <span class="copy-label">${L('Copiar', 'Copy', 'Copia', 'Kopiatu', 'Copiar')}</span>
             </button>
+          </div>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-3">
+            <span class="text-sm font-bold text-[#94a3b8]">${followLabel()}:</span>
+            ${socialLinksMarkup({ linkClass: 'inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/25 px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white', size: 18 })}
           </div>
           <p class="mt-8 text-sm leading-relaxed text-[#94a3b8]">${L(
             'Las versiones en inglés, catalán, euskera y gallego de la web y de las simulaciones se han traducido con inteligencia artificial. Cualquier corrección o mejora de las traducciones será bienvenida.',

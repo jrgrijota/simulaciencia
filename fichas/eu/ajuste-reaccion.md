@@ -34,7 +34,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 1. jarduera. Uraren eraketa
 
-**Prestatu simulazioa:** **Doikuntza (Lavoisier)** modua, **Uraren eraketa** erreakzioa, zuzeneko zenbaketarekin. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
+**Prestatu simulazioa:** **Doitu** modua, **Uraren eraketa** erreakzioa, zenbaketa agerian dagoela. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
 
 **Iragarri.** Ekuazioa H₂ + O₂ → H₂O da. Doituta dago? Doituta ez badago, zer koefiziente jarriko zenituzke?
 
@@ -42,7 +42,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Sakatu «▶ Ikusi erreakzioa» koefiziente guztiak 1ean daudela. Ondoren, aldatu koefizienteak − eta + botoiekin ekuazioa doituta geratu arte.
+**Behatu.** Sakatu «Ikusi erreakzioa» koefiziente guztiak 1ean daudela. Ondoren, aldatu koefizienteak ▲ eta ▼ geziekin ekuazioa doituta geratu arte.
 
 | Koefizienteak (H₂, O₂, H₂O) | H atomoak (erreaktiboak / produktuak) | O atomoak (erreaktiboak / produktuak) | Alde bakoitzeko masa (u) | Simulazioaren mezua |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 **Azaldu.**
 
-1. Zergatik ezin da ekuazioa doitu H₂O-ren ordez H₂O₂ idatzita?
+1. Ukitu H₂O formula. Zergatik ezin da ekuazioa doitu H₂O-ren ordez H₂O₂ idatzita?
 2. Zer gertatzen zaio balantzari ekuazioa doituta dagoenean? Zergatik?
 
 | Nire erantzunak |
@@ -62,9 +62,9 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 2. jarduera. Doitu zuk
 
-**Prestatu simulazioa:** **Doikuntza (Lavoisier)** modua, **Amoniakoaren sintesia** erreakzioa, zuzeneko zenbaketa **desaktibatuta**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
+**Prestatu simulazioa:** **Doitu** modua, **Amoniakoaren sintesia** erreakzioa, «Zenbaketa agerian» **itzalita**. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
 
-**Iragarri eta behatu.** Doitu ekuazio bakoitza paperean. Ondoren, jarri simulazioan eta sakatu «✓ Egiaztatu». Aldatu erreakzioa «Erreakzioa» zabalgarrian.
+**Iragarri eta behatu.** Doitu ekuazio bakoitza paperean. Ondoren, jarri simulazioan eta sakatu «✓ Egiaztatu». Aldatu erreakzioa «Aukeratu…» botoiarekin.
 
 | Erreakzioa | Nire koefizienteak | Doituta? |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 3. jarduera. Zer kontserbatzen da?
 
-**Prestatu simulazioa:** **Doikuntza (Lavoisier)** modua, **Uraren eraketa**. Doitu (2, 1, 2). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
+**Prestatu simulazioa:** **Doitu** modua, **Uraren eraketa**. Doitu (2, 1, 2). [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
 
 **Iragarri.** Erreakzio doitu batean, molekula kopuru bera dago lehenago eta ondoren? Eta atomo kopuru bera? Eta masa bera?
 
@@ -105,7 +105,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 4. jarduera. Beti proportzio bera
 
-**Prestatu simulazioa:** **Proportzio zehatzak (Proust)** modua, **Ura (H₂O)** konposatua, 4 H₂ eta 4 O₂. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
+**Prestatu simulazioa:** **Proportzioak (Proust)** modua, **Ura (H₂O)** konposatua, 4 H₂ eta 4 O₂. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
 
 **Iragarri.** Hidrogeno askoz gehiago jartzen baduzu, sortzen den urak hidrogeno proportzio handiagoa izango du?
 
@@ -113,7 +113,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Sakatu «▶ Erreakzionatu» eta idatzi esperimentua. Ondoren, sakatu «↺ Berrabiarazi», aldatu kantitateak eta errepikatu.
+**Behatu.** Sakatu «Erreakzionatu» eta idatzi esperimentua. Ondoren, sakatu «Berrabiarazi», aldatu kantitateak eta errepikatu.
 
 | Hasierako H₂ | Hasierako O₂ | Sortutako H₂O | Zer geratzen da soberan? | m(O) / m(H) uretan |
 | --- | --- | --- | --- | --- |
@@ -129,21 +129,21 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 5. jarduera. Zer erreaktibo agortzen da lehenago?
 
-**Prestatu simulazioa:** **Erreaktibo mugatzailea eta errendimendua** modua, **Metanoaren errekuntza**, 4 CH₄ eta 10 O₂. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=limitante&reaccion=metano&reactivo1=4&reactivo2=10)
+**Prestatu simulazioa:** **Erreaktibo mugatzailea** modua, **Metanoaren errekuntza**, 4 CH₄ eta 10 O₂. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=limitante&reaccion=metano&reactivo1=4&reactivo2=10)
 
-**Iragarri.** Ekuazioa CH₄ + 2 O₂ → CO₂ + 2 H₂O da. Zer erreaktibo agortuko da? Zenbat CO₂ molekula sortuko dira? Aukeratu zure iragarpena «Zure iragarpena» zabalgarrian.
+**Iragarri.** Ekuazioa CH₄ + 2 O₂ → CO₂ + 2 H₂O da. Zer erreaktibo agortuko da? Zenbat CO₂ molekula sortuko dira?
 
 | Nire iragarpena eta nire kalkulua |
 | --- |
 |  |
 
-**Behatu.** Sakatu «▶ Erreakzionatu».
+**Behatu.** Sakatu «Erreakzionatu».
 
 | Erreaktibo mugatzailea | Soberan dagoen erreaktiboa | Zenbat geratzen da soberan? | Sortutako CO₂ | Sortutako H₂O |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-**Azaldu.** Nahikoa al da zer erreaktibo dagoen kantitate txikiagoan begiratzea mugatzailea zein den jakiteko? Sakatu «↺ Berrabiarazi», probatu 4 CH₄ eta 6 O₂-rekin eta azaldu.
+**Azaldu.** Nahikoa al da zer erreaktibo dagoen kantitate txikiagoan begiratzea mugatzailea zein den jakiteko? Sakatu «Berrabiarazi», probatu 4 CH₄ eta 6 O₂-rekin eta azaldu.
 
 | Nire azalpena |
 | --- |
@@ -151,7 +151,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 
 ## 6. jarduera. Erronka: errendimendua
 
-**Prestatu simulazioa:** **Erreaktibo mugatzailea eta errendimendua** modua, **Uraren eraketa**, **Mol bat (masa g-tan)** eskala, 8 mol H₂, 5 mol O₂ eta % 75eko errendimendua. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=limitante&reaccion=agua&escala=mol&reactivo1=8&reactivo2=5&rendimiento=75)
+**Prestatu simulazioa:** **Erreaktibo mugatzailea** modua, **Uraren eraketa**, **Marrazki 1 = mol** eskala, 8 mol H₂, 5 mol O₂ eta % 75eko errendimendua. [Ireki simulazioa prestatuta](https://simulaciencia.es/eu/simulazioak/ajuste-reaccion/?modo=limitante&reaccion=agua&escala=mol&reactivo1=8&reactivo2=5&rendimiento=75)
 
 **Iragarri.** Kalkulatu zenbat ur sortuko litzatekeen erreaktibo mugatzaile guztiak erreakzionatuko balu (produktu teorikoa), eta zenbat sortuko den % 75eko errendimenduarekin.
 
@@ -159,7 +159,7 @@ Zer uste duzu orain? Idatzi E (egia) edo G (gezurra). Amaieran taula honetara it
 | --- |
 |  |
 
-**Behatu.** Sakatu «▶ Erreakzionatu».
+**Behatu.** Sakatu «Erreakzionatu».
 
 | Produktu teorikoa (mol eta g) | Benetako produktua (mol eta g) | Errendimendua (%) |
 | --- | --- | --- |
@@ -199,7 +199,7 @@ Itzuli «Hasi aurretik» ataleko taulara. Erantzunen bat aldatuko zenuke? Idatzi
 ## Gehiago jakiteko (Batxilergoko 1. maila)
 
 1. Proust moduan, kalkulatu uraren ehuneko konposizioa 4. jarduerako datuekin eta konparatu simulaziokoarekin.
-2. Konparatu ura (H₂O) eta ur oxigenatua (H₂O₂) Proust moduan. Zer erlazio dago hidrogeno-masa berarekin konbinatzen diren oxigeno-masen artean? Zer lege da hau?
+2. Konparatu ura (H₂O) eta hidrogeno peroxidoa (H₂O₂, ur oxigenatua) Proust moduan. Zer erlazio dago hidrogeno-masa berarekin konbinatzen diren oxigeno-masen artean? Zer lege da hau?
 
 | Nire erantzunak |
 | --- |

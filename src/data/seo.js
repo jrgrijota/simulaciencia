@@ -158,8 +158,8 @@ export const SIM_SEO = {
   },
   'sim-ajuste-reaccion': {
     es: {
-      title: 'Simulador de ajuste de reacciones químicas',
-      description: 'Ajusta reacciones químicas viendo cómo se reordenan los átomos, comprueba la ley de Lavoisier en una balanza y halla el reactivo limitante. Gratis.',
+      title: 'Simulador para ajustar (balancear) reacciones químicas',
+      description: 'Ajuste o balanceo de ecuaciones químicas: mira cómo se reordenan los átomos, comprueba la ley de Lavoisier en una balanza y halla el reactivo limitante.',
       guideTitle: 'Ajuste de reacciones: guía didáctica con simulación',
       guideDescription: 'Cómo explicar el ajuste de ecuaciones, la conservación de la masa y el reactivo limitante con una simulación: secuencia e ideas previas. En PDF y Word.',
     },
@@ -238,6 +238,20 @@ export const SIM_SEO = {
       description: 'Free Newton’s laws simulation: push a box over ice, wood or concrete and watch the forces, the resultant and the velocity. Two skaters show action and reaction. Ages 14–16.',
       guideTitle: 'Teaching Newton’s Laws and Friction: Simulation Guide for Ages 14–16',
       guideDescription: 'How to teach Newton’s three laws and friction with a free simulation: lesson sequence and common student misconceptions. PDF and Word.',
+    },
+  },
+  'sim-configuracion-electronica': {
+    es: {
+      title: 'Simulador de configuración electrónica y diagrama de Moeller',
+      description: 'Simulador de configuración electrónica: llena un átomo electrón a electrón, con Hund, Pauli y el diagrama de Moeller, y mira la tabla periódica. Gratis, para 4.º ESO y Bachillerato.',
+      guideTitle: 'Configuración electrónica: guía didáctica con simulación para ESO y Bachillerato',
+      guideDescription: 'Cómo enseñar la configuración electrónica, las reglas de Hund y Pauli y el orden de llenado con una simulación: secuencia de clase e ideas previas. En PDF y Word.',
+    },
+    en: {
+      title: 'Electron Configuration Simulation: Hund, Pauli and Aufbau',
+      description: 'Free electron configuration simulation: fill an atom electron by electron, see Hund’s rule, the Pauli principle and the Moeller diagram, and watch the periodic table. Ages 15–18.',
+      guideTitle: 'Teaching Electron Configuration: Simulation Guide for Ages 15–18',
+      guideDescription: 'How to teach electron configuration, Hund’s rule, the Pauli principle and filling order with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
     },
   },
   'sim-caida-libre': {

@@ -34,7 +34,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 1. The formation of water
 
-**Set up the simulation:** **Balancing (Lavoisier)** mode, reaction **Formation of water**, with the live count on. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
+**Set up the simulation:** **Balance** mode, reaction **Formation of water**, with the count on show. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
 
 **Predict.** The equation is H₂ + O₂ → H₂O. Is it balanced? If not, which coefficients would you use?
 
@@ -42,7 +42,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Press “▶ Show the reaction” with all the coefficients at 1. Then change the coefficients with − and + until the equation is balanced.
+**Observe.** Press “Watch the reaction” with all the coefficients at 1. Then change the coefficients with ▲ and ▼ until the equation is balanced.
 
 | Coefficients (H₂, O₂, H₂O) | H atoms (reactants / products) | O atoms (reactants / products) | Mass of each side (u) | Message from the simulation |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 **Explain.**
 
-1. Why can't you balance the equation by writing H₂O₂ instead of H₂O?
+1. Tap the formula H₂O. Why can't you balance the equation by writing H₂O₂ instead of H₂O?
 2. What happens to the balance when the equation is balanced? Why?
 
 | My answers |
@@ -62,9 +62,9 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 2. Balance them yourself
 
-**Set up the simulation:** **Balancing (Lavoisier)** mode, reaction **Synthesis of ammonia**, with the live count **off**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
+**Set up the simulation:** **Balance** mode, reaction **Synthesis of ammonia**, with “Count on show” switched **off**. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=ajuste&reaccion=amoniaco&recuento=0)
 
-**Predict and observe.** Balance each equation on paper. Then enter it in the simulation and press “✓ Check”. Change the reaction with the “Reaction” drop-down list.
+**Predict and observe.** Balance each equation on paper. Then enter it in the simulation and press “✓ Check”. Change the reaction with “Choose…”.
 
 | Reaction | My coefficients | Balanced? |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 3. What is conserved?
 
-**Set up the simulation:** **Balancing (Lavoisier)** mode, **Formation of water**. Balance it (2, 1, 2). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
+**Set up the simulation:** **Balance** mode, **Formation of water**. Balance it (2, 1, 2). [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=ajuste&reaccion=agua&recuento=1)
 
 **Predict.** In a balanced reaction, is there the same number of molecules before and after? And of atoms? And the same mass?
 
@@ -105,7 +105,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 4. Always the same proportion
 
-**Set up the simulation:** **Definite proportions (Proust)** mode, compound **Water (H₂O)**, 4 H₂ and 4 O₂. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
+**Set up the simulation:** **Proportions (Proust)** mode, compound **Water (H₂O)**, 4 H₂ and 4 O₂. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=proust&reaccion=agua&reactivo1=4&reactivo2=4)
 
 **Predict.** If you add much more hydrogen, will the water that forms have a larger proportion of hydrogen?
 
@@ -113,7 +113,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Press “▶ React” and write down the experiment. Then press “↺ Restart”, change the amounts and repeat.
+**Observe.** Press “React” and write down the experiment. Then press “Restart”, change the amounts and repeat.
 
 | Starting H₂ | Starting O₂ | H₂O formed | What is left over? | m(O) / m(H) in the water |
 | --- | --- | --- | --- | --- |
@@ -129,21 +129,21 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 5. Which reactant runs out first?
 
-**Set up the simulation:** **Limiting reactant and yield** mode, **Combustion of methane**, 4 CH₄ and 10 O₂. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=limitante&reaccion=metano&reactivo1=4&reactivo2=10)
+**Set up the simulation:** **Limiting reactant** mode, **Combustion of methane**, 4 CH₄ and 10 O₂. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=limitante&reaccion=metano&reactivo1=4&reactivo2=10)
 
-**Predict.** The equation is CH₄ + 2 O₂ → CO₂ + 2 H₂O. Which reactant will run out? How many molecules of CO₂ will form? Choose your prediction in the “Your prediction” drop-down list.
+**Predict.** The equation is CH₄ + 2 O₂ → CO₂ + 2 H₂O. Which reactant will run out? How many molecules of CO₂ will form?
 
 | My prediction and my calculation |
 | --- |
 |  |
 
-**Observe.** Press “▶ React”.
+**Observe.** Press “React”.
 
 | Limiting reactant | Reactant in excess | How much is left over? | CO₂ formed | H₂O formed |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-**Explain.** Is it enough to look at which reactant there is less of to know which one is limiting? Press “↺ Restart”, try 4 CH₄ and 6 O₂ and explain.
+**Explain.** Is it enough to look at which reactant there is less of to know which one is limiting? Press “Restart”, try 4 CH₄ and 6 O₂ and explain.
 
 | My explanation |
 | --- |
@@ -151,7 +151,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 
 ## Activity 6. Challenge: the yield
 
-**Set up the simulation:** **Limiting reactant and yield** mode, **Formation of water**, scale **One mole (mass in g)**, 8 mol of H₂, 5 mol of O₂ and a yield of 75 %. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=limitante&reaccion=agua&escala=mol&reactivo1=8&reactivo2=5&rendimiento=75)
+**Set up the simulation:** **Limiting reactant** mode, **Formation of water**, scale **1 drawing = mol**, 8 mol of H₂, 5 mol of O₂ and a yield of 75 %. [Open the simulation ready to use](https://simulaciencia.es/en/simulations/ajuste-reaccion/?modo=limitante&reaccion=agua&escala=mol&reactivo1=8&reactivo2=5&rendimiento=75)
 
 **Predict.** Calculate how much water would form if all the limiting reactant reacted (theoretical product) and how much will form with a 75 % yield.
 
@@ -159,7 +159,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
-**Observe.** Press “▶ React”.
+**Observe.** Press “React”.
 
 | Theoretical product (mol and g) | Actual product (mol and g) | Yield (%) |
 | --- | --- | --- |

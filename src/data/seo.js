@@ -247,6 +247,12 @@ export const SIM_SEO = {
       guideTitle: 'Isomería: guía didáctica con simulación para Bachillerato',
       guideDescription: 'Cómo enseñar la isomería estructural y la estereoisomería (cis-trans y enantiómeros) con un visor 3D: secuencia de clase e ideas previas. En PDF y Word.',
     },
+    en: {
+      title: 'Isomerism Viewer: 3D Isomers and Their Formulas',
+      description: 'Free isomerism viewer: compare two isomers with their 3D model and their condensed, displayed and skeletal formulas. Chain, position, functional group, cis-trans and enantiomers. Ages 16–18.',
+      guideTitle: 'Teaching Isomerism: Simulation Guide for Ages 16–18',
+      guideDescription: 'How to teach structural isomerism and stereoisomerism (cis-trans and enantiomers) with a 3D viewer: lesson sequence and common misconceptions. PDF and Word.',
+    },
   },
   'sim-caida-libre': {
     es: {

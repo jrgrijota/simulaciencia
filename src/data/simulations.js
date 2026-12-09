@@ -273,9 +273,28 @@ export const simulations = [
     tags: ['Química', 'Bachillerato'],
     url: 'https://jrgrijota.github.io/simulacion-isomeros/',
     responsive: true,
-    params: ['f', 'a', 'b', 'dif', 'sup', 'modelo', 'modo', 'ea', 'eb'],
+    params: ['f', 'a', 'b', 'dif', 'sup', 'pol', 'modelo', 'modo', 'ea', 'eb'],
     courses: ['1BACH', '2BACH'],
-    langs: ['es'],
+    en: {
+      title: 'Isomers',
+      description:
+        'Compare two isomers row by row: 3D model with calculated geometry and condensed, displayed and skeletal formulas. Chain, position and functional group isomerism, cis-trans isomers and enantiomers.',
+    },
+    ca: {
+      title: 'Isòmers',
+      description:
+        'Compara dos isòmers fila a fila: model 3D de geometria calculada i fórmules semidesenvolupada, desenvolupada i esquelètica. Isomeria de cadena, posició i funció, cis-trans i enantiòmers.',
+    },
+    eu: {
+      title: 'Isomeroak',
+      description:
+        'Konparatu bi isomero errenkadaz errenkada: geometria kalkulatuko 3D eredua eta formula erdigaratua, garatua eta eskeletikoa. Kate-, posizio- eta funtzio-isomeria, cis-trans isomeroak eta enantiomeroak.',
+    },
+    gl: {
+      title: 'Isómeros',
+      description:
+        'Compara dous isómeros fila a fila: modelo 3D de xeometría calculada e fórmulas semidesenvolta, desenvolta e esquelética. Isomería de cadea, posición e función, cis-trans e enantiómeros.',
+    },
   },
   {
     id: 'sim-enlaces-quimicos',

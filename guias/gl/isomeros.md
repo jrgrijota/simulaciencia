@@ -108,21 +108,22 @@ A [ficha de actividades](https://simulaciencia.es/gl/fichas/isomeros/) segue o e
 
 | Curso | Actividades | Duración orientativa |
 | --- | --- | --- |
-| 2.º de Bacharelato (Química) | Actividades 1 a 6, «Son isómeros?» e Aplica o aprendido | Unha sesión de 50–55 minutos |
-| 1.º de Bacharelato (Física e Química) | Actividades 1 a 3 e Aplica o aprendido (1 e 2) | Media sesión |
+| 2.º de Bacharelato (Química) | Actividades 1 a 7, «Son isómeros?» e Aplica o aprendido | Unha sesión de 50–55 minutos |
+| 1.º de Bacharelato (Física e Química) | Actividades 1 a 3, 7 e Aplica o aprendido (1 e 2) | Media sesión |
 
-A táboa de «Antes de comezar» recolle cinco ideas previas. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas».
+A táboa de «Antes de comezar» recolle seis ideas previas. Convén non corrixila ao principio: o alumnado volve a ela en «Revisa as túas ideas».
 
 ### Solucións
 
 | Apartado | Solución |
 | --- | --- |
-| Antes de comezar | a) Falsa: xirar un enlace simple non crea un isómero (actividade 4). b) Falsa: nos cis-trans e nos enantiómeros a semidesenvolta é igual (actividades 5 e 6). c) Falsa: o etanol é líquido e o metoximetano, gas (actividade 3). d) Falsa: o dobre enlace non xira sen romper (actividade 5). e) Falsa: os enantiómeros teñen as mesmas propiedades físicas agás o xiro da luz polarizada (actividade 6) |
+| Antes de comezar | a) Falsa: xirar un enlace simple non crea un isómero (actividade 4). b) Falsa: nos cis-trans e nos enantiómeros a semidesenvolta é igual (actividades 5 e 6). c) Falsa: o etanol é líquido e o metoximetano, gas (actividade 3). d) Falsa: o dobre enlace non xira sen romper (actividade 5). e) Falsa: os enantiómeros teñen as mesmas propiedades físicas agás o xiro da luz polarizada (actividade 6). f) Falsa: os momentos de enlace poden anularse, como no (E)-1,2-dicloroeteno (actividade 7) |
 | Actividade 1 | Pentano 36 °C, 2-metilbutano 28 °C, 2,2-dimetilpropano 9,5 °C (gas a 20 °C). Canto máis ramificada, máis compacta é a molécula, menos superficie de contacto ten coas veciñas e menores son as forzas intermoleculares: ferve antes. Son isómeros de cadea: cambian as catro filas |
 | Actividade 2 | Butan-1-ol: o –OH no C1; butan-2-ol: no C2. Mesmo esqueleto e mesmo grupo noutro lugar: isómeros de posición. Ebulición 118 °C e 99 °C. Os tres xilenos tamén son de posición (1,2; 1,3; 1,4) |
 | Actividade 3 | Etanol (alcohol, –OH) 78 °C, líquido; metoximetano (éter, –O–) −24 °C, gas. Isómeros de función. O etanol forma pontes de hidróxeno entre as súas moléculas porque ten un H unido ao O; o éter non |
 | Actividade 4 | O enlace C–C dá unha volta completa e o aviso di «Segue a ser a mesma molécula». As tres fórmulas non cambian: os átomos seguen unidos igual. As distintas posturas son conformacións, non isómeros |
 | Actividade 5 | O dobre enlace forcexa e non xira: para pasar de cis a trans habería que rompelo. Semidesenvolta igual (=); desenvolta distinta só polos ángulos; esquelética distinta. Maleico: funde a 135 °C, moi soluble e dá anhídrido ao quentalo (os dous –COOH do mesmo lado perden auga entre eles). Fumárico: funde a 287 °C, pouco soluble, non dá anhídrido |
 | Actividade 6 | O C* é o carbono central, unido a H, –OH, –CH₃ e –COOH (catro grupos distintos). Ao superpoñelas, dous substituíntes do C* quedan cambiados: non coinciden, como as dúas mans. Semidesenvolta e desenvolta iguais; só os distinguen o modelo 3D e as cuñas. Propiedades iguais agás a luz polarizada: o (S) é dextróxiro (+) e o (R), levóxiro (−). Pero na carvona o (R) é levóxiro: a letra non predí o xiro |
+| Actividade 7 | Cis: μ = 1,9 D e 60 °C; trans: μ = 0 e 48 °C. No trans os dous momentos C–Cl apuntan en sentidos opostos e anúlanse; no cis súmanse. O cis é polar, as súas moléculas atráense máis e ferve a máis temperatura. Propanona: 2,9 D e 56 °C; prop-2-en-1-ol: 1,6 D e 97 °C. O alcohol forma pontes de hidróxeno (ten un H unido ao O), que pesan máis ca a polaridade |
 | Son isómeros? | 1 mesma molécula (outra postura); 2 estruturais (cadea); 3 non son isómeros (C₃H₆O e C₃H₈O); 4 cis-trans; 5 mesma molécula (imaxe no espello, sen C*); 6 estruturais (función); 7 enantiómeros; 8 mesma molécula (xirada); 9 cis-trans; 10 estruturais (posición); 11 enantiómeros; 12 estruturais (alqueno e cicloalcano) |
 | Aplica o aprendido | 1) C₄H₁₀O: butan-1-ol, butan-2-ol, 2-metilpropan-1-ol, 2-metilpropan-2-ol, etoxietano, 1-metoxipropano e 2-metoxipropano; o butan-2-ol ten C*. 2) Propanal e propanona: función (aldehido e cetona). 3) O but-1-eno non ten cis-trans: un dos carbonos do dobre enlace leva dous H. O but-2-eno si. 4) CHBrClF ten un C* con catro substituíntes distintos; CH₂BrCl non, porque leva dous H |

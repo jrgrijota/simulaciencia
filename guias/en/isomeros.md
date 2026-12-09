@@ -108,21 +108,22 @@ The [activity worksheet](https://simulaciencia.es/en/worksheets/isomeros/) follo
 
 | Year group | Activities | Suggested time |
 | --- | --- | --- |
-| Bachillerato 2 | Activities 1 to 6, “Are they isomers?” and Apply what you have learnt | One 50–55 minute lesson |
-| Bachillerato 1 | Activities 1 to 3 and Apply what you have learnt (1 and 2) | Half a lesson |
+| Bachillerato 2 | Activities 1 to 7, “Are they isomers?” and Apply what you have learnt | One 50–55 minute lesson |
+| Bachillerato 1 | Activities 1 to 3, 7 and Apply what you have learnt (1 and 2) | Half a lesson |
 
-The “Before you start” table collects five prior ideas. It is best not to correct it at the beginning: students come back to it in “Review your ideas”.
+The “Before you start” table collects six prior ideas. It is best not to correct it at the beginning: students come back to it in “Review your ideas”.
 
 ### Answers
 
 | Section | Answer |
 | --- | --- |
-| Before you start | a) False: rotating a single bond does not create an isomer (activity 4). b) False: in cis-trans isomers and enantiomers the condensed formula is the same (activities 5 and 6). c) False: ethanol is a liquid and methoxymethane a gas (activity 3). d) False: the double bond cannot rotate without breaking (activity 5). e) False: enantiomers have the same physical properties except the rotation of polarised light (activity 6) |
+| Before you start | a) False: rotating a single bond does not create an isomer (activity 4). b) False: in cis-trans isomers and enantiomers the condensed formula is the same (activities 5 and 6). c) False: ethanol is a liquid and methoxymethane a gas (activity 3). d) False: the double bond cannot rotate without breaking (activity 5). e) False: enantiomers have the same physical properties except the rotation of polarised light (activity 6). f) False: bond moments can cancel out, as in (E)-1,2-dichloroethene (activity 7) |
 | Activity 1 | Pentane 36 °C, 2-methylbutane 28 °C, 2,2-dimethylpropane 9.5 °C (a gas at 20 °C). The more branched, the more compact the molecule, the less contact surface it has with its neighbours and the weaker the intermolecular forces: it boils at a lower temperature. They are chain isomers: all four rows change |
 | Activity 2 | Butan-1-ol: the –OH on C1; butan-2-ol: on C2. The same skeleton and the same group in another place: position isomers. Boiling points 118 °C and 99 °C. The three xylenes are also position isomers (1,2; 1,3; 1,4) |
 | Activity 3 | Ethanol (alcohol, –OH) 78 °C, liquid; methoxymethane (ether, –O–) −24 °C, gas. Functional group isomers. Ethanol forms hydrogen bonds between its molecules because it has an H bonded to O; the ether does not |
 | Activity 4 | The C–C bond turns all the way round and the message says “Still the same molecule”. The three formulas do not change: the atoms are still joined in the same way. The different poses are conformations, not isomers |
 | Activity 5 | The double bond strains and does not rotate: to go from cis to trans it would have to break. Condensed formula the same (=); displayed formula different only in its angles; skeletal formula different. Maleic acid: melts at 135 °C, very soluble and forms an anhydride on heating (the two –COOH groups on the same side lose water between them). Fumaric acid: melts at 287 °C, poorly soluble, does not form an anhydride |
 | Activity 6 | The C* is the central carbon, bonded to H, –OH, –CH₃ and –COOH (four different groups). When superimposed, two substituents on C* are swapped: they do not match, like your two hands. Condensed and displayed formulas the same; only the 3D model and the wedges tell them apart. Same properties except polarised light: (S) is dextrorotatory (+) and (R) laevorotatory (−). But in carvone (R) is laevorotatory: the letter does not predict the rotation |
+| Activity 7 | Cis: μ = 1.9 D and 60 °C; trans: μ = 0 and 48 °C. In the trans isomer the two C–Cl moments point in opposite directions and cancel out; in the cis isomer they add up. The cis isomer is polar, its molecules attract each other more and it boils at a higher temperature. Propanone: 2.9 D and 56 °C; prop-2-en-1-ol: 1.6 D and 97 °C. The alcohol forms hydrogen bonds (it has an H bonded to O), which matter more than polarity |
 | Are they isomers? | 1 same molecule (another pose); 2 structural (chain); 3 not isomers (C₃H₆O and C₃H₈O); 4 cis-trans; 5 same molecule (mirror image, no C*); 6 structural (functional group); 7 enantiomers; 8 same molecule (rotated); 9 cis-trans; 10 structural (position); 11 enantiomers; 12 structural (alkene and cycloalkane) |
 | Apply what you have learnt | 1) C₄H₁₀O: butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol, ethoxyethane, 1-methoxypropane and 2-methoxypropane; butan-2-ol has a C*. 2) Propanal and propanone: functional group (aldehyde and ketone). 3) But-1-ene has no cis-trans isomers: one of the carbons of the double bond carries two H. But-2-ene does. 4) CHBrClF has a C* with four different substituents; CH₂BrCl does not, because it carries two H |

@@ -18,7 +18,7 @@ Zure iragarpena betetzen ez bada, ez ezabatu: oker egitea eta zergatik ulertzea 
 
 Jarduera bakoitzak ikustailea prestatuta irekitzen duen esteka bat du. Fitxa paperean baduzu, sartu **simulaciencia.es/eu/simulazioak/isomeros** helbidera eta jarri «Prestatu ikustailea» atalean esaten dena.
 
-**Nola irakurri ikustailea.** Goian **formula molekularra** aukeratzen duzu. **A** eta **B** leihoek isomero bana erakusten dute, lau errenkadatan: **3D eredua**, formula **erdigaratua**, **garatua** eta **eskeletikoa**. Erdiko zutabeak esaten du errenkada bakoitza **berdina (=)** edo **desberdina (≠)** den A-n eta B-n. Eskuineko panelak isomeria mota eta propietateak ematen ditu (aldatzen direnak laranjaz). Arrastatu eredu bat biratzeko. «Biratu lotura» botoiak morez markatutako lotura biratzen du, «Nabarmendu aldea» aukerak aldatzen dena markatzen du eta «Gainjarri B A-ren gainean» aukerak B gardenean jartzen du A-ren gainean.
+**Nola irakurri ikustailea.** Goian **formula molekularra** aukeratzen duzu. **A** eta **B** leihoek isomero bana erakusten dute, lau errenkadatan: **3D eredua**, formula **erdigaratua**, **garatua** eta **eskeletikoa**. Erdiko zutabeak esaten du errenkada bakoitza **berdina (=)** edo **desberdina (≠)** den A-n eta B-n. Eskuineko panelak isomeria mota eta propietateak ematen ditu (aldatzen direnak laranjaz). Arrastatu eredu bat biratzeko. «Biratu lotura» botoiak morez markatutako lotura biratzen du, «Nabarmendu aldea» aukerak aldatzen dena markatzen du eta «Gainjarri B A-ren gainean» aukerak B gardenean jartzen du A-ren gainean. «Polaritatea» aukerak δ+ eta δ− markatzen ditu eta molekularen momentu dipolarra marrazten du (gezi horia).
 
 ## Hasi aurretik
 
@@ -31,6 +31,7 @@ Zer uste duzu orain? Idatzi B (benetazkoa) edo F (faltsua). Amaieran taula honet
 | c) Bi isomerok atomo berak dituzte; beraz, haien propietateak ia berdinak dira. |  |
 | d) C=C lotura bikoitz batek sinple batek bezala biratu dezake. |  |
 | e) Bi enantiomerok urtze-tenperatura desberdinak dituzte. |  |
+| f) Molekula batek lotura polarrak baditu, molekula polarra da. |  |
 
 ## 1. jarduera. Kate adarkatuak
 
@@ -171,6 +172,31 @@ Zer uste duzu orain? Idatzi B (benetazkoa) edo F (faltsua). Amaieran taula honet
 | --- |
 |  |
 
+## 7. jarduera. Polaritatea eta geometria
+
+**Prestatu ikustailea:** **C₂H₂Cl₂** formula, (Z)-1,2-dikloroetenoa (cis) A-n eta (E)-1,2-dikloroetenoa (trans) B-n, «Polaritatea» piztuta. [Ireki ikustailea prestatuta](https://simulaciencia.es/eu/simulazioak/isomeros/?f=C2H2Cl2&pol=1)
+
+**Iragarri.** Bi molekulek bi C–Cl lotura dituzte, eta polarrak dira. Biak berdin polarrak izango dira? Zeinek irakingo du tenperatura altuagoan?
+
+| Nire iragarpena |
+| --- |
+|  |
+
+**Behatu.** Gezi zuriak lotura-momentuak dira, eta horia, molekularen momentu dipolarra (μ). Idatzi μ eta irakite-puntua. Gero aldatu **C₃H₆O** formulara eta konparatu propanona prop-2-en-1-olarekin.
+
+| Konposatua | μ (D) | Irakite-puntua |
+| --- | --- | --- |
+| (Z)-1,2-dikloroetenoa (cis) |  |  |
+| (E)-1,2-dikloroetenoa (trans) |  |  |
+| Propanona |  |  |
+| Prop-2-en-1-ola |  |  |
+
+**Azaldu.** Zergatik du trans isomeroak μ = 0, bere loturak polarrak badira? Zergatik irakiten du prop-2-en-1-olak propanonak baino tenperatura altuagoan, polartasun txikiagoa izan arren?
+
+| Nire azalpena |
+| --- |
+|  |
+
 ## Isomeroak dira?
 
 Ireki [«Isomeroak dira?»](https://simulaciencia.es/eu/simulazioak/isomeros/?modo=reto) modua. Izenik gabeko 12 bikote daude. Erantzun aurretik, konparatu errenkadak eta erabili «Gainjarri B A-ren gainean». Idatzi zure erantzuna eta asmatu duzun.
@@ -220,3 +246,4 @@ Markatu X batekin nola ikusten duzun zure burua amaitzean.
 | Karbono asimetriko bat (C*) aurkitzen |  |  |  |
 | Erabakitzen zein formula behar den bi isomero bereizteko |  |  |  |
 | Isomero baten egitura bere propietateekin lotzen |  |  |  |
+| Azaltzen zergatik izan daitekeen apolarra lotura polarrak dituen molekula bat |  |  |  |

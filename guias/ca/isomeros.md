@@ -108,21 +108,22 @@ La [fitxa d’activitats](https://simulaciencia.es/ca/fitxes/isomeros/) segueix 
 
 | Curs | Activitats | Durada orientativa |
 | --- | --- | --- |
-| Química de 2n de Batxillerat | Activitats 1 a 6, «Són isòmers?» i Aplica el que has après | Una sessió de 50–55 minuts |
-| Química de 1r de Batxillerat | Activitats 1 a 3 i Aplica el que has après (1 i 2) | Mitja sessió |
+| Química de 2n de Batxillerat | Activitats 1 a 7, «Són isòmers?» i Aplica el que has après | Una sessió de 50–55 minuts |
+| Química de 1r de Batxillerat | Activitats 1 a 3, 7 i Aplica el que has après (1 i 2) | Mitja sessió |
 
-La taula «Abans de començar» recull cinc idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees».
+La taula «Abans de començar» recull sis idees prèvies. Convé no corregir-la al principi: l’alumnat hi torna a «Revisa les teves idees».
 
 ### Solucions
 
 | Apartat | Solució |
 | --- | --- |
-| Abans de començar | a) Falsa: girar un enllaç senzill no crea un isòmer (activitat 4). b) Falsa: en els cis-trans i els enantiòmers la semidesenvolupada és igual (activitats 5 i 6). c) Falsa: l’etanol és líquid i el metoximetà, gas (activitat 3). d) Falsa: el doble enllaç no gira sense trencar-se (activitat 5). e) Falsa: els enantiòmers tenen les mateixes propietats físiques tret de la desviació de la llum polaritzada (activitat 6) |
+| Abans de començar | a) Falsa: girar un enllaç senzill no crea un isòmer (activitat 4). b) Falsa: en els cis-trans i els enantiòmers la semidesenvolupada és igual (activitats 5 i 6). c) Falsa: l’etanol és líquid i el metoximetà, gas (activitat 3). d) Falsa: el doble enllaç no gira sense trencar-se (activitat 5). e) Falsa: els enantiòmers tenen les mateixes propietats físiques tret de la desviació de la llum polaritzada (activitat 6). f) Falsa: els moments d’enllaç es poden anul·lar, com en el (E)-1,2-dicloroetè (activitat 7) |
 | Activitat 1 | Pentà 36 °C, 2-metilbutà 28 °C, 2,2-dimetilpropà 9,5 °C (gas a 20 °C). Com més ramificada, més compacta és la molècula, menys superfície de contacte té amb les veïnes i més febles són les forces intermoleculars: bull abans. Són isòmers de cadena: canvien les quatre files |
 | Activitat 2 | Butan-1-ol: el –OH al C1; butan-2-ol: al C2. Mateix esquelet i mateix grup en un altre lloc: isòmers de posició. Ebullició 118 °C i 99 °C. Els tres xilens també són de posició (1,2; 1,3; 1,4) |
 | Activitat 3 | Etanol (alcohol, –OH) 78 °C, líquid; metoximetà (èter, –O–) −24 °C, gas. Isòmers de funció. L’etanol forma ponts d’hidrogen entre les seves molècules perquè té un H unit a l’O; l’èter no |
 | Activitat 4 | L’enllaç C–C fa una volta completa i l’avís diu «Continua sent la mateixa molècula». Les tres fórmules no canvien: els àtoms continuen units igual. Les diferents postures són conformacions, no isòmers |
 | Activitat 5 | El doble enllaç força i no gira: per passar de cis a trans caldria trencar-lo. Semidesenvolupada igual (=); desenvolupada diferent només pels angles; esquelètica diferent. Maleic: fon a 135 °C, molt soluble i dona anhídrid en escalfar-lo (els dos –COOH del mateix costat perden aigua entre ells). Fumàric: fon a 287 °C, poc soluble, no dona anhídrid |
 | Activitat 6 | El C* és el carboni central, unit a H, –OH, –CH₃ i –COOH (quatre grups diferents). En superposar-les, dos substituents del C* queden intercanviats: no coincideixen, com les dues mans. Semidesenvolupada i desenvolupada iguals; només els distingeixen el model 3D i les falques. Propietats iguals tret de la llum polaritzada: el (S) és dextrogir (+) i el (R), levogir (−). Però en la carvona el (R) és levogir: la lletra no prediu la desviació |
+| Activitat 7 | Cis: μ = 1,9 D i 60 °C; trans: μ = 0 i 48 °C. En el trans els dos moments C–Cl apunten en sentits oposats i s’anul·len; en el cis se sumen. El cis és polar, les seves molècules s’atreuen més i bull a més temperatura. Propanona: 2,9 D i 56 °C; prop-2-en-1-ol: 1,6 D i 97 °C. L’alcohol forma ponts d’hidrogen (té un H unit a l’O), que pesen més que la polaritat |
 | Són isòmers? | 1 mateixa molècula (una altra postura); 2 estructurals (cadena); 3 no són isòmers (C₃H₆O i C₃H₈O); 4 cis-trans; 5 mateixa molècula (imatge especular, sense C*); 6 estructurals (funció); 7 enantiòmers; 8 mateixa molècula (girada); 9 cis-trans; 10 estructurals (posició); 11 enantiòmers; 12 estructurals (alquè i cicloalcà) |
 | Aplica el que has après | 1) C₄H₁₀O: butan-1-ol, butan-2-ol, 2-metilpropan-1-ol, 2-metilpropan-2-ol, etoxietà, 1-metoxipropà i 2-metoxipropà; el butan-2-ol té C*. 2) Propanal i propanona: funció (aldehid i cetona). 3) El but-1-è no té cis-trans: un dels carbonis del doble enllaç porta dos H. El but-2-è sí. 4) CHBrClF té un C* amb quatre substituents diferents; CH₂BrCl no, perquè porta dos H |

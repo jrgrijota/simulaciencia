@@ -18,7 +18,7 @@ Si la teva predicció no es compleix, no l’esborris: equivocar-se i entendre p
 
 Cada activitat té un enllaç que obre el visor ja preparat. Si tens la fitxa en paper, entra a **simulaciencia.es/ca/simulacions/isomeros** i posa-hi el que diu «Prepara el visor».
 
-**Com llegir el visor.** A dalt tries la **fórmula molecular**. Les finestres **A** i **B** mostren un isòmer cadascuna, en quatre files: **model 3D**, fórmula **semidesenvolupada**, **desenvolupada** i **esquelètica**. La columna del centre diu si cada fila és **igual (=)** o **diferent (≠)** a A i a B. El tauler de la dreta dona el tipus d’isomeria i les propietats (en taronja, les que canvien). Arrossega un model per girar-lo. «Gira l’enllaç» gira l’enllaç marcat en violeta, «Destaca la diferència» marca el que canvia i «Superposa B sobre A» posa B en transparència a sobre d’A.
+**Com llegir el visor.** A dalt tries la **fórmula molecular**. Les finestres **A** i **B** mostren un isòmer cadascuna, en quatre files: **model 3D**, fórmula **semidesenvolupada**, **desenvolupada** i **esquelètica**. La columna del centre diu si cada fila és **igual (=)** o **diferent (≠)** a A i a B. El tauler de la dreta dona el tipus d’isomeria i les propietats (en taronja, les que canvien). Arrossega un model per girar-lo. «Gira l’enllaç» gira l’enllaç marcat en violeta, «Destaca la diferència» marca el que canvia i «Superposa B sobre A» posa B en transparència a sobre d’A. «Polaritat» marca δ+ i δ− i dibuixa el moment dipolar de la molècula (fletxa groga).
 
 ## Abans de començar
 
@@ -31,6 +31,7 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a aquesta t
 | c) Dos isòmers tenen els mateixos àtoms, així que les seves propietats són gairebé iguals. |  |
 | d) Un doble enllaç C=C pot girar igual que un de senzill. |  |
 | e) Dos enantiòmers tenen temperatures de fusió diferents. |  |
+| f) Si una molècula té enllaços polars, la molècula és polar. |  |
 
 ## Activitat 1. Cadenes ramificades
 
@@ -171,6 +172,31 @@ Què penses ara? Escriu V (veritable) o F (fals). Al final tornaràs a aquesta t
 | --- |
 |  |
 
+## Activitat 7. Polaritat i geometria
+
+**Prepara el visor:** fórmula **C₂H₂Cl₂**, (Z)-1,2-dicloroetè (cis) a A i (E)-1,2-dicloroetè (trans) a B, amb «Polaritat». [Obre el visor preparat](https://simulaciencia.es/ca/simulacions/isomeros/?f=C2H2Cl2&pol=1)
+
+**Prediu.** Les dues molècules tenen dos enllaços C–Cl, que són polars. Seran igual de polars? Quina bullirà a més temperatura?
+
+| La meva predicció |
+| --- |
+|  |
+
+**Observa.** Les fletxes blanques són els moments d’enllaç i la groga, el moment dipolar de la molècula (μ). Anota μ i l’ebullició. Després canvia a la fórmula **C₃H₆O** i compara la propanona amb el prop-2-en-1-ol.
+
+| Compost | μ (D) | Ebullició |
+| --- | --- | --- |
+| (Z)-1,2-dicloroetè (cis) |  |  |
+| (E)-1,2-dicloroetè (trans) |  |  |
+| Propanona |  |  |
+| Prop-2-en-1-ol |  |  |
+
+**Explica.** Per què l’isòmer trans té μ = 0 si els seus enllaços són polars? Per què el prop-2-en-1-ol bull a més temperatura que la propanona, tot i que és menys polar?
+
+| La meva explicació |
+| --- |
+|  |
+
 ## Són isòmers?
 
 Obre el mode [«Són isòmers?»](https://simulaciencia.es/ca/simulacions/isomeros/?modo=reto). Hi ha 12 parelles sense nom. Abans de contestar, compara les files i fes servir «Superposa B sobre A». Anota la teva resposta i si l’has encertada.
@@ -220,3 +246,4 @@ Marca amb una X com et veus en acabar.
 | Trobar un carboni asimètric (C*) |  |  |  |
 | Decidir quina fórmula cal per distingir dos isòmers |  |  |  |
 | Relacionar l’estructura d’un isòmer amb les seves propietats |  |  |  |
+| Explicar per què una molècula amb enllaços polars pot ser apolar |  |  |  |

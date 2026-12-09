@@ -108,21 +108,22 @@ Batxilergoko 1. mailan, ikustaileak hiru formulekin batera formulazioa lantzeko 
 
 | Maila | Jarduerak | Gutxi gorabeherako iraupena |
 | --- | --- | --- |
-| Batxilergoko 2. maila (Kimika) | 1etik 6ra jarduerak, «Isomeroak dira?» eta Aplikatu ikasitakoa | 50-55 minutuko saio bat |
-| Batxilergoko 1. maila (Fisika eta Kimika) | 1etik 3ra jarduerak eta Aplikatu ikasitakoa (1 eta 2) | Saio erdia |
+| Batxilergoko 2. maila (Kimika) | 1etik 7ra jarduerak, «Isomeroak dira?» eta Aplikatu ikasitakoa | 50-55 minutuko saio bat |
+| Batxilergoko 1. maila (Fisika eta Kimika) | 1etik 3ra eta 7. jarduerak eta Aplikatu ikasitakoa (1 eta 2) | Saio erdia |
 
-«Hasi aurretik» taulak bost aurretiko ideia biltzen ditu. Hobe da hasieran ez zuzentzea: ikasleak «Berrikusi zure ideiak» atalean itzultzen dira.
+«Hasi aurretik» taulak sei aurretiko ideia biltzen ditu. Hobe da hasieran ez zuzentzea: ikasleak «Berrikusi zure ideiak» atalean itzultzen dira.
 
 ### Soluzioak
 
 | Atala | Soluzioa |
 | --- | --- |
-| Hasi aurretik | a) Gezurra: lotura sinple bat biratzeak ez du isomerorik sortzen (4. jarduera). b) Gezurra: cis-trans isomeroetan eta enantiomeroetan formula erdigaratua berdina da (5. eta 6. jarduerak). c) Gezurra: etanola likidoa da eta metoximetanoa, gasa (3. jarduera). d) Gezurra: lotura bikoitzak ez du biratzen hautsi gabe (5. jarduera). e) Gezurra: enantiomeroek propietate fisiko berak dituzte, argi polarizatuaren biraketa izan ezik (6. jarduera) |
+| Hasi aurretik | a) Gezurra: lotura sinple bat biratzeak ez du isomerorik sortzen (4. jarduera). b) Gezurra: cis-trans isomeroetan eta enantiomeroetan formula erdigaratua berdina da (5. eta 6. jarduerak). c) Gezurra: etanola likidoa da eta metoximetanoa, gasa (3. jarduera). d) Gezurra: lotura bikoitzak ez du biratzen hautsi gabe (5. jarduera). e) Gezurra: enantiomeroek propietate fisiko berak dituzte, argi polarizatuaren biraketa izan ezik (6. jarduera). f) Gezurra: lotura-momentuak baliogabe daitezke, (E)-1,2-dikloroetenoan bezala (7. jarduera) |
 | 1. jarduera | Pentanoa 36 °C, 2-metilbutanoa 28 °C, 2,2-dimetilpropanoa 9,5 °C (gasa 20 °C-tan). Zenbat eta adarkatuagoa, orduan eta trinkoagoa da molekula, kontaktu-azalera txikiagoa du ondokoekin eta ahulagoak dira molekula arteko indarrak: lehenago irakiten du. Kate-isomeroak dira: lau errenkadak aldatzen dira |
 | 2. jarduera | Butan-1-ola: –OH taldea C1-ean; butan-2-ola: C2-an. Eskeleto bera eta talde bera beste leku batean: posizio-isomeroak. Irakite-puntua 118 °C eta 99 °C. Hiru xilenoak ere posiziokoak dira (1,2; 1,3; 1,4) |
 | 3. jarduera | Etanola (alkohola, –OH) 78 °C, likidoa; metoximetanoa (eterra, –O–) −24 °C, gasa. Funtzio-isomeroak. Etanolak hidrogeno-zubiak sortzen ditu bere molekulen artean, O-ari lotutako H bat duelako; eterrak ez |
 | 4. jarduera | C–C loturak buelta osoa ematen du eta oharrak «Molekula bera da oraindik» dio. Hiru formulak ez dira aldatzen: atomoak berdin lotuta jarraitzen dute. Jarrera desberdinak konformazioak dira, ez isomeroak |
 | 5. jarduera | Lotura bikoitzak indar egiten du eta ez du biratzen: cis-etik trans-era pasatzeko hautsi egin beharko litzateke. Erdigaratua berdina (=); garatua desberdina angeluetan bakarrik; eskeletikoa desberdina. Maleikoa: 135 °C-tan urtzen da, oso disolbagarria da eta berotzean anhidridoa ematen du (alde bereko bi –COOH taldeek ura galtzen dute haien artean). Fumarikoa: 287 °C-tan urtzen da, gutxi disolbagarria da eta ez du anhidridorik ematen |
 | 6. jarduera | C*-a erdiko karbonoa da, H, –OH, –CH₃ eta –COOH taldeei lotua (lau talde desberdin). Gainjartzean, C*-aren bi ordezkatzaile trukatuta geratzen dira: ez datoz bat, bi eskuak bezala. Erdigaratua eta garatua berdinak; 3D ereduak eta ziriek bakarrik bereizten dituzte. Propietate berak, argi polarizatua izan ezik: (S) dextrogiroa da (+) eta (R), levogiroa (−). Baina karbonan (R) levogiroa da: letrak ez du biraketa iragartzen |
+| 7. jarduera | Cis: μ = 1,9 D eta 60 °C; trans: μ = 0 eta 48 °C. Trans-ean bi C–Cl momentuek aurkako noranzkoak dituzte eta baliogabetu egiten dira; cis-ean batu egiten dira. Cis-a polarra da, haren molekulek elkar gehiago erakartzen dute eta tenperatura altuagoan irakiten du. Propanona: 2,9 D eta 56 °C; prop-2-en-1-ola: 1,6 D eta 97 °C. Alkoholak hidrogeno-zubiak sortzen ditu (H bat O-ri lotuta du), eta horiek polaritateak baino gehiago eragiten dute |
 | Isomeroak dira? | 1 molekula bera (beste jarrera bat); 2 egiturazkoak (katekoak); 3 ez dira isomeroak (C₃H₆O eta C₃H₈O); 4 cis-trans; 5 molekula bera (ispiluko irudia, C*-rik gabe); 6 egiturazkoak (funtziokoak); 7 enantiomeroak; 8 molekula bera (biratuta); 9 cis-trans; 10 egiturazkoak (posiziokoak); 11 enantiomeroak; 12 egiturazkoak (alkenoa eta zikloalkanoa) |
 | Aplikatu ikasitakoa | 1) C₄H₁₀O: butan-1-ola, butan-2-ola, 2-metilpropan-1-ola, 2-metilpropan-2-ola, etoxietanoa, 1-metoxipropanoa eta 2-metoxipropanoa; butan-2-olak C* du. 2) Propanala eta propanona: funtziokoa (aldehidoa eta zetona). 3) But-1-enoak ez du cis-trans isomeriarik: lotura bikoitzeko karbonoetako batek bi H ditu. But-2-enoak bai. 4) CHBrClF-k lau ordezkatzaile desberdin dituen C* bat du; CH₂BrCl-k ez, bi H dituelako |

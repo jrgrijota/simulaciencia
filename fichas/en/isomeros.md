@@ -18,7 +18,7 @@ If your prediction is wrong, do not rub it out: getting it wrong and understandi
 
 Each activity has a link that opens the viewer already set up. If you have the worksheet on paper, go to **simulaciencia.es/en/simulations/isomeros** and enter what it says under “Set up the viewer”.
 
-**How to read the viewer.** At the top you choose the **molecular formula**. Windows **A** and **B** show one isomer each, in four rows: **3D model**, **condensed** formula, **displayed** formula and **skeletal** formula. The central column says whether each row is **the same (=)** or **different (≠)** in A and B. The right-hand panel gives the type of isomerism and the properties (those that change are in orange). Drag a model to rotate it. “Rotate the bond” rotates the bond marked in violet, “Show the difference” marks what changes and “Superimpose B on A” places a transparent B on top of A.
+**How to read the viewer.** At the top you choose the **molecular formula**. Windows **A** and **B** show one isomer each, in four rows: **3D model**, **condensed** formula, **displayed** formula and **skeletal** formula. The central column says whether each row is **the same (=)** or **different (≠)** in A and B. The right-hand panel gives the type of isomerism and the properties (those that change are in orange). Drag a model to rotate it. “Rotate the bond” rotates the bond marked in violet, “Show the difference” marks what changes and “Superimpose B on A” places a transparent B on top of A. “Polarity” marks δ+ and δ− and draws the dipole moment of the molecule (yellow arrow).
 
 ## Before you start
 
@@ -31,6 +31,7 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | c) Two isomers have the same atoms, so their properties are almost the same. |  |
 | d) A C=C double bond can rotate just like a single bond. |  |
 | e) Two enantiomers have different melting points. |  |
+| f) If a molecule has polar bonds, the molecule is polar. |  |
 
 ## Activity 1. Branched chains
 
@@ -171,6 +172,31 @@ What do you think now? Write T (true) or F (false). You will come back to this t
 | --- |
 |  |
 
+## Activity 7. Polarity and geometry
+
+**Set up the viewer:** formula **C₂H₂Cl₂**, (Z)-1,2-dichloroethene (cis) in A and (E)-1,2-dichloroethene (trans) in B, with “Polarity”. [Open the viewer already set up](https://simulaciencia.es/en/simulations/isomeros/?f=C2H2Cl2&pol=1)
+
+**Predict.** Both molecules have two C–Cl bonds, which are polar. Will they be equally polar? Which one will boil at a higher temperature?
+
+| My prediction |
+| --- |
+|  |
+
+**Observe.** The white arrows are the bond moments and the yellow one is the dipole moment of the molecule (μ). Write down μ and the boiling point. Then change to the formula **C₃H₆O** and compare propanone with prop-2-en-1-ol.
+
+| Compound | μ (D) | Boiling point |
+| --- | --- | --- |
+| (Z)-1,2-dichloroethene (cis) |  |  |
+| (E)-1,2-dichloroethene (trans) |  |  |
+| Propanone |  |  |
+| Prop-2-en-1-ol |  |  |
+
+**Explain.** Why does the trans isomer have μ = 0 if its bonds are polar? Why does prop-2-en-1-ol boil at a higher temperature than propanone, even though it is less polar?
+
+| My explanation |
+| --- |
+|  |
+
 ## Are they isomers?
 
 Open the [“Are they isomers?”](https://simulaciencia.es/en/simulations/isomeros/?modo=reto) mode. There are 12 pairs without names. Before answering, compare the rows and use “Superimpose B on A”. Write down your answer and whether you got it right.
@@ -220,3 +246,4 @@ Mark with an X how you feel at the end.
 | Find an asymmetric carbon (C*) |  |  |  |
 | Decide which formula is needed to tell two isomers apart |  |  |  |
 | Relate the structure of an isomer to its properties |  |  |  |
+| Explain why a molecule with polar bonds can be non-polar |  |  |  |

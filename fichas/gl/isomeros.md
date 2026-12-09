@@ -18,7 +18,7 @@ Se a túa predición non se cumpre, non a borres: equivocarse e entender por que
 
 Cada actividade ten unha ligazón que abre o visor xa preparado. Se tes a ficha en papel, entra en **simulaciencia.es/gl/simulacions/isomeros** e pon o que di «Prepara o visor».
 
-**Como ler o visor.** Arriba escolles a **fórmula molecular**. As ventás **A** e **B** mostran un isómero cada unha, en catro filas: **modelo 3D**, fórmula **semidesenvolta**, **desenvolta** e **esquelética**. A columna do centro di se cada fila é **igual (=)** ou **distinta (≠)** en A e en B. O panel da dereita dá o tipo de isomería e as propiedades (en laranxa, as que cambian). Arrastra un modelo para xiralo. «Xirar o enlace» xira o enlace marcado en violeta, «Resaltar a diferenza» marca o que cambia e «Superpoñer B sobre A» pon B en transparente enriba de A.
+**Como ler o visor.** Arriba escolles a **fórmula molecular**. As ventás **A** e **B** mostran un isómero cada unha, en catro filas: **modelo 3D**, fórmula **semidesenvolta**, **desenvolta** e **esquelética**. A columna do centro di se cada fila é **igual (=)** ou **distinta (≠)** en A e en B. O panel da dereita dá o tipo de isomería e as propiedades (en laranxa, as que cambian). Arrastra un modelo para xiralo. «Xirar o enlace» xira o enlace marcado en violeta, «Resaltar a diferenza» marca o que cambia e «Superpoñer B sobre A» pon B en transparente enriba de A. «Polaridade» marca δ+ e δ− e debuxa o momento dipolar da molécula (frecha amarela).
 
 ## Antes de comezar
 
@@ -31,6 +31,7 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | c) Dous isómeros teñen os mesmos átomos, así que as súas propiedades son case iguais. |  |
 | d) Un dobre enlace C=C pode xirar igual ca un simple. |  |
 | e) Dous enantiómeros teñen temperaturas de fusión distintas. |  |
+| f) Se unha molécula ten enlaces polares, a molécula é polar. |  |
 
 ## Actividade 1. Cadeas ramificadas
 
@@ -171,6 +172,31 @@ Que pensas agora? Escribe V (verdadeiro) ou F (falso). Ao final volverás a esta
 | --- |
 |  |
 
+## Actividade 7. Polaridade e xeometría
+
+**Prepara o visor:** fórmula **C₂H₂Cl₂**, (Z)-1,2-dicloroeteno (cis) en A e (E)-1,2-dicloroeteno (trans) en B, con «Polaridade». [Abrir o visor preparado](https://simulaciencia.es/gl/simulacions/isomeros/?f=C2H2Cl2&pol=1)
+
+**Predí.** As dúas moléculas teñen dous enlaces C–Cl, que son polares. Serán as dúas igual de polares? Cal ferverá a máis temperatura?
+
+| A miña predición |
+| --- |
+|  |
+
+**Observa.** As frechas brancas son os momentos de enlace e a amarela, o momento dipolar da molécula (μ). Apunta μ e a ebulición. Despois cambia á fórmula **C₃H₆O** e compara a propanona co prop-2-en-1-ol.
+
+| Composto | μ (D) | Ebulición |
+| --- | --- | --- |
+| (Z)-1,2-dicloroeteno (cis) |  |  |
+| (E)-1,2-dicloroeteno (trans) |  |  |
+| Propanona |  |  |
+| Prop-2-en-1-ol |  |  |
+
+**Explica.** Por que o isómero trans ten μ = 0 se os seus enlaces son polares? Por que o prop-2-en-1-ol ferve a máis temperatura ca a propanona, aínda que é menos polar?
+
+| A miña explicación |
+| --- |
+|  |
+
 ## Son isómeros?
 
 Abre o modo [«Son isómeros?»](https://simulaciencia.es/gl/simulacions/isomeros/?modo=reto). Hai 12 parellas sen nome. Antes de contestar, compara as filas e usa «Superpoñer B sobre A». Anota a túa resposta e se acertaches.
@@ -220,3 +246,4 @@ Marca cun X como te ves ao rematar.
 | Atopar un carbono asimétrico (C*) |  |  |  |
 | Decidir que fórmula fai falta para distinguir dous isómeros |  |  |  |
 | Relacionar a estrutura dun isómero coas súas propiedades |  |  |  |
+| Explicar por que unha molécula con enlaces polares pode ser apolar |  |  |  |

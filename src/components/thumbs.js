@@ -330,6 +330,22 @@ const THUMBS = {
     <text x="178" y="130" ${MONO} font-size="12" fill="#0f172a">1s² 2s² 2p²</text>`;
   })(),
 
+  // Dos isómeros de C4H10 frente a frente: cadena lineal y ramificada en fórmula
+  // esquemática, con la fórmula molecular común en medio.
+  'sim-isomeros': `
+    <rect x="18" y="30" width="118" height="120" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6"/>
+    <rect x="184" y="30" width="118" height="120" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6"/>
+    <path d="M36 104L58 86L80 104L102 86L118 98" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M243 58V92M243 92L214 112M243 92L272 112" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="243" cy="92" r="4" fill="#c2410c"/>
+    <text x="77" y="50" ${MONO} font-size="13" text-anchor="middle" fill="#0f172a">A</text>
+    <text x="243" y="50" ${MONO} font-size="13" text-anchor="middle" fill="#0f172a">B</text>
+    <rect x="141" y="32" width="38" height="22" rx="4" fill="#fff" stroke="#0f172a" stroke-width="1.6"/>
+    <text x="160" y="48" ${MONO} font-size="12" text-anchor="middle" fill="#0f172a">C<tspan font-size="8" dy="3">4</tspan><tspan dy="-3">H</tspan><tspan font-size="8" dy="3">10</tspan></text>
+    <rect x="148" y="82" width="24" height="24" rx="4" fill="#c2410c"/>
+    <text x="160" y="100" ${MONO} font-size="17" font-weight="700" text-anchor="middle" fill="#fff">≠</text>
+    <text x="160" y="168" ${MONO} font-size="12" text-anchor="middle" fill="#64748b">misma fórmula · otra estructura</text>`,
+
   // Onda en una cuerda, con la amplitud y la longitud de onda.
   'sim-ondas': `
     <line x1="24" y1="90" x2="296" y2="90" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 5"/>
@@ -373,7 +389,7 @@ export function thumbSvgMarkup(simId) {
 // simulaciones que no tienen captura siguen con su esquema SVG.
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
-  'sim-configuracion-electronica', 'sim-densidad', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-fuerzas', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
+  'sim-configuracion-electronica', 'sim-densidad', 'sim-isomeros', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-fuerzas', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
   'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
 ]);
 

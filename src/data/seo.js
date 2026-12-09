@@ -254,6 +254,14 @@ export const SIM_SEO = {
       guideDescription: 'How to teach electron configuration, Hund’s rule, the Pauli principle and filling order with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
     },
   },
+  'sim-isomeros': {
+    es: {
+      title: 'Visor de isomería: isómeros en 3D y sus fórmulas',
+      description: 'Visor de isomería para Bachillerato: compara dos isómeros con su modelo 3D y sus fórmulas semidesarrollada, desarrollada y esquemática. Cadena, posición, función, cis-trans y enantiómeros. Gratis.',
+      guideTitle: 'Isomería: guía didáctica con simulación para Bachillerato',
+      guideDescription: 'Cómo enseñar la isomería estructural y la estereoisomería (cis-trans y enantiómeros) con un visor 3D: secuencia de clase e ideas previas. En PDF y Word.',
+    },
+  },
   'sim-caida-libre': {
     es: {
       title: 'Simulador de caída libre y tiro parabólico',

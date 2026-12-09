@@ -26,6 +26,7 @@ proyecto en [Sobre el proyecto](https://simulaciencia.es/sobre-el-proyecto/).
 | [Espectros Atómicos](https://simulaciencia.es/simulaciones/espectros/) | Química | Bachillerato | Espectros de emisión y absorción y transiciones electrónicas. |
 | [Cinética de Gases](https://simulaciencia.es/simulaciones/gases/) | Física | Bachillerato | Presión, temperatura y volumen con la teoría cinético-molecular. |
 | [Velocidad de Reacción](https://simulaciencia.es/simulaciones/velocidad-reaccion/) | Química | Bachillerato | Efecto de la temperatura, la concentración y el catalizador. |
+| [Isómeros](https://simulaciencia.es/simulaciones/isomeros/) | Química | Bachillerato | Compara dos isómeros con su modelo 3D y sus fórmulas: cadena, posición, función, cis-trans y enantiómeros. |
 | [Ajuste de Reacciones](https://simulaciencia.es/simulaciones/ajuste-reaccion/) | Química | ESO, Bachillerato | Ajuste de ecuaciones, leyes de Lavoisier y Proust, reactivo limitante y rendimiento. |
 | [Ondas](https://simulaciencia.es/simulaciones/ondas/) | Física | ESO, Bachillerato | Ondas transversales y longitudinales, amplitud, longitud de onda, período y energía. |
 | [Gráficas del Movimiento](https://simulaciencia.es/simulaciones/cinematica/) | Física | ESO | MRU y MRUA con gráficas x‑t, v‑t y a‑t en vivo, 10 retos y modo para moverlo con la mano. |

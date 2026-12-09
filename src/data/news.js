@@ -11,6 +11,12 @@ import { coursePath, simPath, guionPath, guidePath, homePath } from '../paths.js
 
 export const NEWS = [
   {
+    date: '2026-12-09',
+    link: (lang) => simPath('sim-isomeros', lang),
+    langs: ['es'],
+    es: { title: 'Nueva simulación: Isómeros', text: 'Un visor de isomería para Bachillerato. Dos ventanas comparan dos isómeros fila a fila: el modelo 3D, con la geometría calculada de cada molécula, y las fórmulas semidesarrollada, desarrollada y esquemática, con una columna que dice cuál de ellas cambia. Isómeros de cadena, de posición y de función, cis-trans y enantiómeros, en 20 fórmulas moleculares. Se puede girar un enlace, superponer las dos moléculas y practicar con «¿Son isómeros?». Con guía docente y ficha de actividades.' },
+  },
+  {
     date: '2026-12-06',
     link: (lang) => simPath('sim-ajuste-reaccion', lang),
     es: { title: 'Ajuste de reacciones, renovada: una balanza que pesa tu ecuación', text: 'La simulación de ajuste de reacciones ahora es una escena. Una balanza pesa lo que dice la ecuación y solo se nivela cuando está ajustada, los subíndices llevan candado y la reacción se ve paso a paso: se rompen los enlaces, los átomos quedan sueltos y se unen de otra manera. En un matraz cerrado se comprueban la ley de Proust y el reactivo limitante. Con pistas, retos y enlace para clase.' },

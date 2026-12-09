@@ -3,6 +3,7 @@ import { COURSES, TOPICS, courseLabel } from '../data/simulations.js';
 import { getLang, L } from '../i18n.js';
 import { langSwitchMarkup } from './lang-switch.js';
 import { subscribeMarkup } from './subscribe.js';
+import { socialLinksMarkup, followLabel } from './social.js';
 
 const LINK = 'underline hover:text-[#0369a1]';
 
@@ -26,6 +27,10 @@ export function footerMarkup({ subscribe = true } = {}) {
     <footer data-print-hide class="border-t border-[#e2e8f0]">
       <div class="mx-auto max-w-6xl px-4 py-6 text-center text-xs text-[#64748b]">
         ${subscribe ? subscribeMarkup() : ''}
+        <p class="mb-4 flex flex-wrap items-center justify-center gap-x-1 gap-y-2">
+          <span class="mr-1 font-bold text-[#475569]">${followLabel()}:</span>
+          ${socialLinksMarkup({ linkClass: 'inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#cbd5e1] bg-white px-3 text-sm font-semibold text-[#334155] transition-colors hover:border-[#0369a1] hover:text-[#0369a1]' })}
+        </p>
         ${collectionLinks(lang)}
         Juan Ramón Grijota · ${L('Código bajo licencia', 'Code under the', 'Codi amb llicència', 'Kodea', 'Código baixo licenza')}
         <a href="https://opensource.org/license/mit" target="_blank" rel="noopener" class="${LINK}">MIT</a>

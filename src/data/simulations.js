@@ -266,6 +266,18 @@ export const simulations = [
     },
   },
   {
+    id: 'sim-isomeros',
+    title: 'Isómeros',
+    description:
+      'Compara dos isómeros fila a fila: modelo 3D de geometría calculada y fórmulas semidesarrollada, desarrollada y esquemática. Isomería de cadena, posición y función, cis-trans y enantiómeros.',
+    tags: ['Química', 'Bachillerato'],
+    url: 'https://jrgrijota.github.io/simulacion-isomeros/',
+    responsive: true,
+    params: ['f', 'a', 'b', 'dif', 'sup', 'modelo', 'modo', 'ea', 'eb'],
+    courses: ['1BACH', '2BACH'],
+    langs: ['es'],
+  },
+  {
     id: 'sim-enlaces-quimicos',
     title: 'Enlaces químicos',
     description:
@@ -742,7 +754,7 @@ export const TOPICS = [
   {
     id: 'reacciones',
     label: { es: 'Enlaces y reacciones', en: 'Bonds and reactions', ca: 'Enllaços i reaccions', eu: 'Loturak eta erreakzioak', gl: 'Enlaces e reaccións' },
-    sims: ['sim-enlaces-quimicos', 'sim-ajuste-reaccion', 'sim-velocidad-reaccion'],
+    sims: ['sim-enlaces-quimicos', 'sim-isomeros', 'sim-ajuste-reaccion', 'sim-velocidad-reaccion'],
   },
 ];
 

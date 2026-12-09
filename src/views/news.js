@@ -1,5 +1,6 @@
 // Novedades: lo nuevo que se nota en clase (src/data/news.js), la más reciente
 // primero, con su fecha, dos frases y un enlace. Canal RSS en /novedades.xml.
+import { socialLinksMarkup } from '../components/social.js';
 import { newsIn } from '../data/news.js';
 import { footerMarkup } from '../components/footer.js';
 import { subscribeMarkup } from '../components/subscribe.js';
@@ -55,6 +56,13 @@ export function renderNews(root) {
             'O novo de SimulaCiencia que se nota na clase: simulacións e prácticas novas, materiais para a aula e melloras en como se usan.',
           )}</p>
           ${lang === 'es' ? `<p class="mt-3 text-sm text-[#475569]"><a href="/novedades.xml" class="font-bold text-[#0369a1] underline underline-offset-4 hover:text-[#075985]">Canal RSS</a> para seguirlas desde tu lector de noticias.</p>` : ''}
+          <p class="mt-3 flex flex-wrap items-center gap-x-2 gap-y-2 text-sm text-[#475569]">${L(
+            'Las novedades también salen en',
+            'News also goes out on',
+            'Les novetats també surten a',
+            'Berriak hemen ere argitaratzen dira:',
+            'As novidades tamén saen en',
+          )} ${socialLinksMarkup({ linkClass: 'inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#cbd5e1] bg-white px-3 font-bold text-[#0369a1] transition-colors hover:border-[#0369a1]' })}</p>
         </div>
       </section>
 

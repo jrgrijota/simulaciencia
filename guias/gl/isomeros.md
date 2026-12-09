@@ -2,7 +2,7 @@
 
 ## Ficha rápida
 
-«Isómeros» é un visor para comparar dúas moléculas coa mesma fórmula molecular. Dúas ventás, A e B, mostran cada isómero en catro filas aliñadas: o **modelo 3D**, coa xeometría calculada da molécula, e as fórmulas **semidesenvolta**, **desenvolta** e **esquelética**. Unha columna central di, fila a fila, se esa representación é igual (=) ou distinta (≠) en A e en B, e así vese que fórmula fai falta para distinguir cada tipo de isomería. Trae 20 fórmulas moleculares e 62 compostos: isómeros de cadea, de posición e de función, isómeros cis-trans e enantiómeros. O seu uso principal é Química de 2.º de Bacharelato; en 1.º serve para relacionar as propiedades co grupo funcional.
+«Isómeros» é un visor para comparar dúas moléculas coa mesma fórmula molecular. Dúas ventás, A e B, mostran cada isómero en catro filas aliñadas: o **modelo 3D**, coa xeometría calculada da molécula, e as fórmulas **semidesenvolta**, **desenvolta** e **esquelética**. Unha columna central di, fila a fila, se esa representación é igual (=) ou distinta (≠) en A e en B, e así vese que fórmula fai falta para distinguir cada tipo de isomería. Trae 20 fórmulas moleculares e 62 compostos: isómeros de cadea, de posición e de función, isómeros cis-trans e enantiómeros. A capa **Polaridade** marca δ+ e δ− e debuxa o momento dipolar de cada isómero, para relacionar a xeometría coa polaridade e as propiedades. O seu uso principal é Química de 2.º de Bacharelato; en 1.º serve para relacionar as propiedades co grupo funcional.
 
 | Dato | Detalle |
 | --- | --- |
@@ -34,13 +34,14 @@ O panel dereito dá o tipo de isomería cunha explicación curta, unha táboa de
 - **Modelo**: bólas e variñas ou compacto.
 - **Resaltar a diferenza**: marca nas catro filas o grupo que cambia de sitio ou, nos enantiómeros, o C*.
 - **Superpoñer B sobre A**: coloca B en transparente enriba de A. Se coinciden átomo a átomo, é a mesma molécula; se non, son compostos distintos. Nos enantiómeros, dous substituíntes do C* quedan cambiados.
+- **Polaridade**: marca δ+ e δ− nos enlaces polares, debuxa cada momento de enlace (frecha branca) e o momento dipolar da molécula (frecha amarela), e engade μ á táboa. As frechas apuntan cara a δ−, como se adoita facer en Química; a IUPAC defíneo ao revés, de − a +. No modelo compacto a molécula colorease: vermello δ−, azul δ+. O μ é o medido en fase gas; se non hai medida, sae con ≈ o calculado. Con μ = 0 vese como os momentos de enlace se anulan.
 - **Xirar o enlace**: o enlace marcado en violeta xira. Un enlace simple dá a volta e o aviso di «Segue a ser a mesma molécula»; un dobre enlace forcexa e non xira («O dobre enlace non xira: habería que rompelo»). Escóllese outro enlace tocándoo no modelo ou con ↻.
 
 Ao pasar o rato por un átomo ou un grupo resáltase nas catro filas á vez, e ⤢ amplía calquera fórmula a pantalla grande, con A e B xuntas.
 
 **«Son isómeros?»** é o segundo modo. Propón 12 parellas, sen nomes nin fórmula, e hai que decidir se son a mesma molécula, isómeros estruturais, isómeros cis-trans, enantiómeros ou non son isómeros. Non hai puntos nin cronómetro: está pensado para discutir na clase e comprobar con «Superpoñer». Hai trampas a propósito: o butano noutra postura, o 2-metilbutano debuxado en espello (segue a ser o mesmo, porque non ten C*) ou dúas moléculas con distinta fórmula.
 
-**Ligazón para a clase.** O botón «Ligazón» copia un enderezo que abre o visor coa familia, os dous isómeros, o modelo, o resaltado, a superposición e o enlace escollido. Tamén se escribe a man: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?modelo=compacto` ou `?modo=reto`. Engade `&lang=gl` para que se abra en galego.
+**Ligazón para a clase.** O botón «Ligazón» copia un enderezo que abre o visor coa familia, os dous isómeros, o modelo, o resaltado, a superposición, a polaridade e o enlace escollido. Tamén se escribe a man: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?f=C2H2Cl2&pol=1`, `?modelo=compacto` ou `?modo=reto`. Engade `&lang=gl` para que se abra en galego.
 
 ## Uso en cada curso
 
@@ -50,9 +51,9 @@ En Galicia, a isomería é un contido da Química de 2.º de Bacharelato; en Fí
 
 *17–18 anos · 12th grade nos EUA · Year 13 no Reino Unido*
 
-**Contidos.** Bloque 4, «Química orgánica»: «Isomería. – Fórmulas moleculares e desenvoltas de compostos orgánicos. Diferentes tipos de isomería estrutural. – Modelos moleculares ou técnicas de representación 3D de moléculas. Isómeros espaciais dun composto e as súas propiedades.» Criterios CA4.3 (normas de nomenclatura da IUPAC) e CA4.5: «Representar e visualizar de forma eficiente os conceptos de química orgánica que presenten maiores dificultades utilizando ferramentas dixitais e recursos variados».
+**Contidos.** Bloque 4, «Química orgánica»: «Isomería. – Fórmulas moleculares e desenvoltas de compostos orgánicos. Diferentes tipos de isomería estrutural. – Modelos moleculares ou técnicas de representación 3D de moléculas. Isómeros espaciais dun composto e as súas propiedades.» Criterios CA4.3 (normas de nomenclatura da IUPAC) e CA4.5: «Representar e visualizar de forma eficiente os conceptos de química orgánica que presenten maiores dificultades utilizando ferramentas dixitais e recursos variados». Do bloque 2, «Enlace químico e estrutura da materia»: «Forzas intermoleculares: características do enlace químico e a xeometría das moléculas. Propiedades macroscópicas de compostos moleculares.»
 
-**Obxectivos.** Recoñecer e clasificar isómeros de cadea, de posición, de función, cis-trans e enantiómeros. Saber que fórmula fai falta para distinguir cada tipo. Explicar por que o dobre enlace impide a rotación e dá isómeros cis-trans. Identificar o carbono asimétrico e relacionar a quiralidade coa actividade óptica. Relacionar as diferenzas de estrutura coas de propiedades.
+**Obxectivos.** Recoñecer e clasificar isómeros de cadea, de posición, de función, cis-trans e enantiómeros. Saber que fórmula fai falta para distinguir cada tipo. Explicar por que o dobre enlace impide a rotación e dá isómeros cis-trans. Identificar o carbono asimétrico e relacionar a quiralidade coa actividade óptica. Relacionar as diferenzas de estrutura coas de propiedades. Relacionar a xeometría coa polaridade da molécula, e a polaridade coa temperatura de ebulición.
 
 **Secuencia de explicación (15–20 min).**
 
@@ -61,8 +62,9 @@ En Galicia, a isomería é un contido da Química de 2.º de Bacharelato; en Fí
 3. C₂H₆O: etanol fronte a metoximetano. Isómeros de función: un alcohol líquido e un éter gasoso, con 100 °C de diferenza na ebulición. Con «Resaltar a diferenza», ver onde está o osíxeno.
 4. C₄H₁₀O ou C₈H₁₀: isómeros de posición. Mesmo esqueleto e mesmo grupo noutro sitio (butan-1-ol e butan-2-ol; o-, m- e p-xileno con «Ver toda a familia»).
 5. C₄H₄O₄: ácido maleico (Z) e fumárico (E). A semidesenvolta é igual (=) e a desenvolta só cambia cos seus ángulos. Premer «Xirar o enlace C=C»: non xira. Comparar as propiedades: 150 °C de diferenza ao fundir e só o maleico dá anhídrido ao quentalo, porque os seus dous –COOH quedan preto.
-6. C₃H₆O₃: ácido láctico (S) e (R). Acender «Resaltar a diferenza» para ver o C* e os seus catro substituíntes distintos. Con ⇄ os modelos xiran como imaxe no espello. «Superpoñer B sobre A»: non coinciden, como as dúas mans. As propiedades físicas son iguais agás o xiro da luz polarizada.
-7. Pechar con «Son isómeros?»: proxectar unhas parellas e votar a man alzada antes de comprobar.
+6. C₂H₂Cl₂: (Z)- e (E)-1,2-dicloroeteno con «Polaridade». Os dous momentos C–Cl súmanse no cis (μ = 1,9 D) e anúlanse no trans (μ = 0). O cis, polar, ferve a 60 °C, e o trans, apolar, a 48 °C: a xeometría decide a polaridade, e a polaridade, as forzas entre moléculas.
+7. C₃H₆O₃: ácido láctico (S) e (R). Acender «Resaltar a diferenza» para ver o C* e os seus catro substituíntes distintos. Con ⇄ os modelos xiran como imaxe no espello. «Superpoñer B sobre A»: non coinciden, como as dúas mans. As propiedades físicas son iguais agás o xiro da luz polarizada.
+8. Pechar con «Son isómeros?»: proxectar unhas parellas e votar a man alzada antes de comprobar.
 
 ### 1.º de Bacharelato (Física e Química): propiedades e grupo funcional
 
@@ -71,6 +73,8 @@ En Galicia, a isomería é un contido da Química de 2.º de Bacharelato; en Fí
 **Contidos.** Bloque 4, «Química orgánica»: «Propiedades físicas e químicas xerais dos compostos orgánicos a partir dos seus grupos funcionais: xeneralidades nas diferentes series homólogas e aplicacións no mundo real.» e «Regras da IUPAC para formular e nomear correctamente algúns compostos orgánicos mono e polifuncionais (hidrocarburos, compostos osixenados e compostos nitroxenados).» Criterio CA4.2.
 
 En 1.º o visor serve para practicar a formulación coas tres fórmulas á vez e para ver que a mesma fórmula molecular pode dar substancias moi distintas. As parellas máis útiles son as de función: etanol e metoximetano (C₂H₆O), propanal e propanona (C₃H₆O), ácido propanoico e etanoato de metilo (C₃H₆O₂). En cada unha, o alumnado explica a diferenza de ebulición polas pontes de hidróxeno.
+
+Con «Polaridade» vese que unha molécula con enlaces polares pode ser apolar: no (E)-1,2-dicloroeteno os dous momentos C–Cl anúlanse (μ = 0). E que a polaridade non o explica todo: en C₃H₆O a propanona é máis polar (2,9 D) que o prop-2-en-1-ol (1,6 D), pero ferve a 56 °C fronte a 97 °C, porque só o alcohol forma pontes de hidróxeno.
 
 ## Concepcións alternativas que axuda a corrixir
 
@@ -84,6 +88,8 @@ En 1.º o visor serve para practicar a formulación coas tres fórmulas á vez e
 | «Os enantiómeros teñen propiedades distintas, como os demais isómeros» | Teñen as mesmas propiedades físicas agás o xiro da luz polarizada e o seu encaixe con outras moléculas quirais | Táboas do láctico, a alanina e a carvona (cheiran distinto) |
 | «Os isómeros teñen propiedades parecidas porque teñen os mesmos átomos» | A estrutura manda: etanol líquido e metoximetano gas | Táboa de C₂H₆O; cis e trans do maleico/fumárico |
 | «Un ciclo e unha cadea cos mesmos átomos non poden ser isómeros» | O but-1-eno e o ciclobutano son C₄H₈ | Familia C₄H₈ e parella 12 |
+| «Se unha molécula ten enlaces polares, é polar» | Os momentos de enlace súmanse como vectores e poden anularse pola xeometría | «Polaridade» no (E)-1,2-dicloroeteno: μ = 0 |
+| «Canto máis polar, máis alta a temperatura de ebulición» | Tamén contan as pontes de hidróxeno e o tamaño da molécula | «Polaridade» en C₃H₆O: propanona 2,9 D e 56 °C; prop-2-en-1-ol 1,6 D e 97 °C |
 
 ## Simplificacións que convén coñecer
 
@@ -94,6 +100,7 @@ En 1.º o visor serve para practicar a formulación coas tres fórmulas á vez e
 5. **Non están todos os isómeros de cada fórmula.** C₄H₁₀O ten 7 isómeros estruturais e o visor trae 5; a barra dío («5 dos seus 7 isómeros»). O butan-2-ol é quiral, pero na súa familia non se marca o seu C* para non mesturar dúas ideas.
 6. **Propiedades de táboas, arredondadas.** Proceden de táboas de datos (CRC Handbook e PubChem). O sentido do xiro da luz polarizada é o do composto puro.
 7. **Sen compostos meso.** O ácido tartárico e os compostos con dous C* quedan para unha versión posterior.
+8. **Polaridade aproximada.** A dirección das frechas, o μ calculado (≈) e a cor do modelo compacto saen dun cálculo cuántico aproximado (GFN2-xTB) da conformación que se ve: se se xira un enlace, o dipolo cambia. En alcohois e aminas a frecha é orientativa. O μ medido (fase gas; NSRDS-NBS 10 e stenutz.eu) é unha media de todas as conformacións.
 
 ## Ficha de actividades do alumnado
 

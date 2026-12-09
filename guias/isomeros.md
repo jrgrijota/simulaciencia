@@ -2,7 +2,7 @@
 
 ## Ficha rápida
 
-«Isómeros» es un visor para comparar dos moléculas con la misma fórmula molecular. Dos ventanas, A y B, muestran cada isómero en cuatro filas alineadas: el **modelo 3D**, con la geometría calculada de la molécula, y las fórmulas **semidesarrollada**, **desarrollada** y **esquemática**. Una columna central dice, fila a fila, si esa representación es igual (=) o distinta (≠) en A y en B, y así se ve qué fórmula hace falta para distinguir cada tipo de isomería. Trae 20 fórmulas moleculares y 62 compuestos: isómeros de cadena, de posición y de función, isómeros cis-trans y enantiómeros. Su uso principal es 2.º Bachillerato Química; en 1.º Bachillerato sirve para relacionar las propiedades con el grupo funcional.
+«Isómeros» es un visor para comparar dos moléculas con la misma fórmula molecular. Dos ventanas, A y B, muestran cada isómero en cuatro filas alineadas: el **modelo 3D**, con la geometría calculada de la molécula, y las fórmulas **semidesarrollada**, **desarrollada** y **esquemática**. Una columna central dice, fila a fila, si esa representación es igual (=) o distinta (≠) en A y en B, y así se ve qué fórmula hace falta para distinguir cada tipo de isomería. Trae 20 fórmulas moleculares y 62 compuestos: isómeros de cadena, de posición y de función, isómeros cis-trans y enantiómeros. La capa **Polaridad** marca δ+ y δ− y dibuja el momento dipolar de cada isómero, para relacionar la geometría con la polaridad y las propiedades. Su uso principal es 2.º Bachillerato Química; en 1.º Bachillerato sirve para relacionar las propiedades con el grupo funcional.
 
 | Dato | Detalle |
 | --- | --- |
@@ -36,13 +36,14 @@ El panel derecho da el tipo de isomería con una explicación corta, una tabla d
 - **Modelo**: bolas y varillas o compacto.
 - **Resaltar la diferencia**: marca en las cuatro filas el grupo que cambia de sitio o, en los enantiómeros, el C*.
 - **Superponer B sobre A**: coloca B en transparente encima de A. Si coinciden átomo a átomo, es la misma molécula; si no, son compuestos distintos. En los enantiómeros, dos sustituyentes del C* quedan cambiados.
+- **Polaridad**: marca δ+ y δ− en los enlaces polares, dibuja cada momento de enlace (flecha blanca) y el momento dipolar de la molécula (flecha amarilla), y añade μ a la tabla. Las flechas apuntan hacia δ−, como se suele hacer en Química; la IUPAC lo define al revés, de − a +. En el modelo compacto la molécula se colorea: rojo δ−, azul δ+. El μ es el medido en fase gas; si no hay medida, sale con ≈ el calculado. Con μ = 0 se ve cómo los momentos de enlace se anulan.
 - **Girar el enlace**: el enlace marcado en violeta gira. Un enlace sencillo da la vuelta y el aviso dice «Sigue siendo la misma molécula»; un doble enlace forcejea y no gira («El doble enlace no gira: habría que romperlo»). Se elige otro enlace tocándolo en el modelo o con ↻.
 
 Al pasar el ratón por un átomo o un grupo se resalta en las cuatro filas a la vez, y ⤢ amplía cualquier fórmula a pantalla grande, con A y B juntas.
 
 **«¿Son isómeros?»** es el segundo modo. Propone 12 parejas, sin nombres ni fórmula, y hay que decidir si son la misma molécula, isómeros estructurales, isómeros cis-trans, enantiómeros o no son isómeros. No hay puntos ni cronómetro: está pensado para discutir en clase y comprobar con «Superponer». Hay trampas a propósito: el butano en otra postura, el 2-metilbutano dibujado en espejo (sigue siendo el mismo, porque no tiene C*) o dos moléculas con distinta fórmula.
 
-**Enlace para clase.** El botón «Enlace» copia una dirección que abre el visor con la familia, los dos isómeros, el modelo, el resaltado, la superposición y el enlace elegido. También se escribe a mano: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?modelo=compacto` o `?modo=reto`.
+**Enlace para clase.** El botón «Enlace» copia una dirección que abre el visor con la familia, los dos isómeros, el modelo, el resaltado, la superposición, la polaridad y el enlace elegido. También se escribe a mano: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?f=C2H2Cl2&pol=1`, `?modelo=compacto` o `?modo=reto`.
 
 ## Uso en cada curso
 
@@ -52,9 +53,9 @@ Los saberes citados son los del currículo LOMLOE de la Comunidad de Madrid.
 
 *17–18 años · 12th grade en EE. UU. · Year 13 en Reino Unido*
 
-**Saberes básicos.** Bloque C, «Química orgánica»: «Isomería. Isomería de posición, cadena y función. Isomería cis-trans. Representación de moléculas orgánicas», «Fórmulas moleculares y desarrolladas de compuestos orgánicos. Diferentes tipos de isomería estructural» y «Modelos moleculares o técnicas de representación 3D de moléculas. Isómeros espaciales de un compuesto y sus propiedades».
+**Saberes básicos.** Bloque C, «Química orgánica»: «Isomería. Isomería de posición, cadena y función. Isomería cis-trans. Representación de moléculas orgánicas», «Fórmulas moleculares y desarrolladas de compuestos orgánicos. Diferentes tipos de isomería estructural» y «Modelos moleculares o técnicas de representación 3D de moléculas. Isómeros espaciales de un compuesto y sus propiedades». Del bloque A, «Enlace químico y estructura de la materia»: «Polaridad del enlace y de la molécula» y «Fuerzas intermoleculares a partir de las características del enlace químico y la geometría de las moléculas: enlaces de hidrógeno, fuerzas de dispersión y fuerzas entre dipolos permanentes».
 
-**Objetivos.** Reconocer y clasificar isómeros de cadena, de posición, de función, cis-trans y enantiómeros. Saber qué fórmula hace falta para distinguir cada tipo. Explicar por qué el doble enlace impide la rotación y da isómeros cis-trans. Identificar el carbono asimétrico y relacionar la quiralidad con la actividad óptica. Relacionar las diferencias de estructura con las de propiedades.
+**Objetivos.** Reconocer y clasificar isómeros de cadena, de posición, de función, cis-trans y enantiómeros. Saber qué fórmula hace falta para distinguir cada tipo. Explicar por qué el doble enlace impide la rotación y da isómeros cis-trans. Identificar el carbono asimétrico y relacionar la quiralidad con la actividad óptica. Relacionar las diferencias de estructura con las de propiedades. Relacionar la geometría con la polaridad de la molécula, y la polaridad con la temperatura de ebullición.
 
 **Secuencia de explicación (15–20 min).**
 
@@ -63,16 +64,19 @@ Los saberes citados son los del currículo LOMLOE de la Comunidad de Madrid.
 3. C₂H₆O: etanol frente a metoximetano. Isómeros de función: un alcohol líquido y un éter gaseoso, con 100 °C de diferencia en la ebullición. Con «Resaltar la diferencia», ver dónde está el oxígeno.
 4. C₄H₁₀O o C₈H₁₀: isómeros de posición. Mismo esqueleto y mismo grupo en otro sitio (butan-1-ol y butan-2-ol; o-, m- y p-xileno con «Ver toda la familia»).
 5. C₄H₄O₄: ácido maleico (Z) y fumárico (E). La semidesarrollada es igual (=) y la desarrollada solo cambia con sus ángulos. Pulsar «Girar el enlace C=C»: no gira. Comparar las propiedades: 150 °C de diferencia al fundir y solo el maleico da anhídrido al calentarlo, porque sus dos –COOH quedan cerca.
-6. C₃H₆O₃: ácido láctico (S) y (R). Encender «Resaltar la diferencia» para ver el C* y sus cuatro sustituyentes distintos. Con ⇄ los modelos giran como imagen en el espejo. «Superponer B sobre A»: no coinciden, como las dos manos. Las propiedades físicas son iguales salvo el giro de la luz polarizada.
-7. Cerrar con «¿Son isómeros?»: proyectar unas parejas y votar a mano alzada antes de comprobar.
+6. C₂H₂Cl₂: (Z)- y (E)-1,2-dicloroeteno con «Polaridad». Los dos momentos C–Cl se suman en el cis (μ = 1,9 D) y se anulan en el trans (μ = 0). El cis, polar, hierve a 60 °C, y el trans, apolar, a 48 °C: la geometría decide la polaridad, y la polaridad, las fuerzas entre moléculas.
+7. C₃H₆O₃: ácido láctico (S) y (R). Encender «Resaltar la diferencia» para ver el C* y sus cuatro sustituyentes distintos. Con ⇄ los modelos giran como imagen en el espejo. «Superponer B sobre A»: no coinciden, como las dos manos. Las propiedades físicas son iguales salvo el giro de la luz polarizada.
+8. Cerrar con «¿Son isómeros?»: proyectar unas parejas y votar a mano alzada antes de comprobar.
 
 ### 1.º Bachillerato Física y Química: propiedades y grupo funcional
 
 *16–17 años · 11th grade en EE. UU. · Year 12 en Reino Unido*
 
-**Saberes básicos.** Bloque C, «Química orgánica»: «Propiedades físicas y químicas generales de los compuestos orgánicos a partir de las estructuras químicas de sus grupos funcionales» y el estudio de las reglas de la IUPAC para formular y nombrar compuestos orgánicos.
+**Saberes básicos.** Bloque C, «Química orgánica»: «Propiedades físicas y químicas generales de los compuestos orgánicos a partir de las estructuras químicas de sus grupos funcionales» y el estudio de las reglas de la IUPAC para formular y nombrar compuestos orgánicos. Del bloque A: «La polaridad de las moléculas. Fuerzas intermoleculares».
 
 En 1.º el visor sirve para practicar la formulación con las tres fórmulas a la vez y para ver que la misma fórmula molecular puede dar sustancias muy distintas. Las parejas más útiles son las de función: etanol y metoximetano (C₂H₆O), propanal y propanona (C₃H₆O), ácido propanoico y etanoato de metilo (C₃H₆O₂). En cada una, el alumnado explica la diferencia de ebullición por los puentes de hidrógeno.
+
+Con «Polaridad» se ve que una molécula con enlaces polares puede ser apolar: en el (E)-1,2-dicloroeteno los dos momentos C–Cl se anulan (μ = 0). Y que la polaridad no lo explica todo: en C₃H₆O la propanona es más polar (2,9 D) que el prop-2-en-1-ol (1,6 D), pero hierve a 56 °C frente a 97 °C, porque solo el alcohol forma puentes de hidrógeno.
 
 ## Concepciones alternativas que ayuda a corregir
 
@@ -86,6 +90,8 @@ En 1.º el visor sirve para practicar la formulación con las tres fórmulas a l
 | «Los enantiómeros tienen propiedades distintas, como los demás isómeros» | Tienen las mismas propiedades físicas salvo el giro de la luz polarizada y su encaje con otras moléculas quirales | Tablas del láctico, la alanina y la carvona (huelen distinto) |
 | «Los isómeros tienen propiedades parecidas porque tienen los mismos átomos» | La estructura manda: etanol líquido y metoximetano gas | Tabla de C₂H₆O; cis y trans del maleico/fumárico |
 | «Un ciclo y una cadena con los mismos átomos no pueden ser isómeros» | But-1-eno y ciclobutano son C₄H₈ | Familia C₄H₈ y pareja 12 |
+| «Si una molécula tiene enlaces polares, es polar» | Los momentos de enlace se suman como vectores y pueden anularse por la geometría | «Polaridad» en el (E)-1,2-dicloroeteno: μ = 0 |
+| «Cuanto más polar, más alta la temperatura de ebullición» | También cuentan los puentes de hidrógeno y el tamaño de la molécula | «Polaridad» en C₃H₆O: propanona 2,9 D y 56 °C; prop-2-en-1-ol 1,6 D y 97 °C |
 
 ## Simplificaciones que conviene conocer
 
@@ -96,6 +102,7 @@ En 1.º el visor sirve para practicar la formulación con las tres fórmulas a l
 5. **No todos los isómeros de cada fórmula.** C₄H₁₀O tiene 7 isómeros estructurales y el visor trae 5; la barra lo dice («5 de sus 7 isómeros»). El butan-2-ol es quiral, pero en su familia no se marca su C* para no mezclar dos ideas.
 6. **Propiedades de tablas, redondeadas.** Proceden de tablas de datos (CRC Handbook y PubChem). El sentido del giro de la luz polarizada es el del compuesto puro.
 7. **Sin compuestos meso.** El ácido tartárico y los compuestos con dos C* quedan para una versión posterior.
+8. **Polaridad aproximada.** La dirección de las flechas, el μ calculado (≈) y el color del modelo compacto salen de un cálculo cuántico aproximado (GFN2-xTB) de la conformación que se ve: si se gira un enlace, el dipolo cambia. En alcoholes y aminas la flecha es orientativa. El μ medido (fase gas; NSRDS-NBS 10 y stenutz.eu) es un promedio de todas las conformaciones.
 
 ## Ficha de actividades del alumnado
 

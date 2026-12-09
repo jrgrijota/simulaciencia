@@ -2,7 +2,7 @@
 
 ## Fitxa ràpida
 
-«Isòmers» és un visor per comparar dues molècules amb la mateixa fórmula molecular. Dues finestres, A i B, mostren cada isòmer en quatre files alineades: el **model 3D**, amb la geometria calculada de la molècula, i les fórmules **semidesenvolupada**, **desenvolupada** i **esquelètica**. Una columna central diu, fila a fila, si aquella representació és igual (=) o diferent (≠) a A i a B, i així es veu quina fórmula cal per distingir cada tipus d’isomeria. Inclou 20 fórmules moleculars i 62 compostos: isòmers de cadena, de posició i de funció, isòmers cis-trans i enantiòmers. El seu ús principal és la Química de 2n de Batxillerat; a 1r serveix per relacionar les propietats amb el grup funcional.
+«Isòmers» és un visor per comparar dues molècules amb la mateixa fórmula molecular. Dues finestres, A i B, mostren cada isòmer en quatre files alineades: el **model 3D**, amb la geometria calculada de la molècula, i les fórmules **semidesenvolupada**, **desenvolupada** i **esquelètica**. Una columna central diu, fila a fila, si aquella representació és igual (=) o diferent (≠) a A i a B, i així es veu quina fórmula cal per distingir cada tipus d’isomeria. Inclou 20 fórmules moleculars i 62 compostos: isòmers de cadena, de posició i de funció, isòmers cis-trans i enantiòmers. La capa **Polaritat** marca δ+ i δ− i dibuixa el moment dipolar de cada isòmer, per relacionar la geometria amb la polaritat i les propietats. El seu ús principal és la Química de 2n de Batxillerat; a 1r serveix per relacionar les propietats amb el grup funcional.
 
 | Dada | Detall |
 | --- | --- |
@@ -34,13 +34,14 @@ El tauler dret dona el tipus d’isomeria amb una explicació curta, una taula d
 - **Model**: boles i varetes o compacte.
 - **Destaca la diferència**: marca a les quatre files el grup que canvia de lloc o, en els enantiòmers, el C*.
 - **Superposa B sobre A**: col·loca B en transparència a sobre d’A. Si coincideixen àtom a àtom, és la mateixa molècula; si no, són compostos diferents. En els enantiòmers, dos substituents del C* queden intercanviats.
+- **Polaritat**: marca δ+ i δ− als enllaços polars, dibuixa cada moment d’enllaç (fletxa blanca) i el moment dipolar de la molècula (fletxa groga), i afegeix μ a la taula. Les fletxes apunten cap a δ−, com se sol fer en Química; la IUPAC el defineix al revés, de − a +. En el model compacte la molècula s’acoloreix: vermell δ−, blau δ+. El μ és el mesurat en fase gasosa; si no hi ha mesura, surt amb ≈ el calculat. Amb μ = 0 es veu com els moments d’enllaç s’anul·len.
 - **Gira l’enllaç**: l’enllaç marcat en violeta gira. Un enllaç senzill fa la volta i l’avís diu «Continua sent la mateixa molècula»; un doble enllaç força i no gira («El doble enllaç no gira: caldria trencar-lo»). Se’n tria un altre tocant-lo al model o amb ↻.
 
 En passar el ratolí per un àtom o un grup es destaca a les quatre files alhora, i ⤢ amplia qualsevol fórmula a pantalla gran, amb A i B juntes.
 
 **«Són isòmers?»** és el segon mode. Proposa 12 parelles, sense noms ni fórmula, i cal decidir si són la mateixa molècula, isòmers estructurals, isòmers cis-trans, enantiòmers o no són isòmers. No hi ha punts ni cronòmetre: està pensat per debatre a classe i comprovar-ho amb «Superposa». Hi ha paranys a propòsit: el butà en una altra postura, el 2-metilbutà dibuixat en mirall (continua sent el mateix, perquè no té C*) o dues molècules amb fórmula diferent.
 
-**Enllaç per a classe.** El botó «Enllaç» copia una adreça que obre el visor amb la família, els dos isòmers, el model, el ressaltat, la superposició i l’enllaç triat. També es pot escriure a mà: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?modelo=compacto` o `?modo=reto`. Afegeix-hi `&lang=ca` perquè s’obri en català.
+**Enllaç per a classe.** El botó «Enllaç» copia una adreça que obre el visor amb la família, els dos isòmers, el model, el ressaltat, la superposició, la polaritat i l’enllaç triat. També es pot escriure a mà: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?f=C2H2Cl2&pol=1`, `?modelo=compacto` o `?modo=reto`. Afegeix-hi `&lang=ca` perquè s’obri en català.
 
 ## Ús a cada curs
 
@@ -50,9 +51,9 @@ A Catalunya, la isomeria és un saber de la Química de 2n de Batxillerat; a la 
 
 *17–18 anys · 12th grade als EUA · Year 13 al Regne Unit*
 
-**Sabers.** Bloc «Química orgànica › Isomeria»: «Utilització de fórmules moleculars i desenvolupades de compostos orgànics, amb relació a les seves propietats, orígens o usos. Diferents tipus d’isomeria estructural en compostos en relació amb la vida quotidiana i/o problemàtiques rellevants.» i «Utilització de models moleculars o tècniques de representació 3D de molècules. Isòmers espacials d’un compost i propietats en compostos en relació amb la vida quotidiana i/o problemàtiques rellevants.»
+**Sabers.** Bloc «Química orgànica › Isomeria»: «Utilització de fórmules moleculars i desenvolupades de compostos orgànics, amb relació a les seves propietats, orígens o usos. Diferents tipus d’isomeria estructural en compostos en relació amb la vida quotidiana i/o problemàtiques rellevants.» i «Utilització de models moleculars o tècniques de representació 3D de molècules. Isòmers espacials d’un compost i propietats en compostos en relació amb la vida quotidiana i/o problemàtiques rellevants.» Del bloc «Enllaç químic i estructura de la matèria › Enllaç químic i forces intermoleculars»: «Aplicació de les estructures de Lewis i teoria de RPECV per explicar i predir geometries de compostos moleculars i la seva polaritat amb relació al seu comportament en fenòmens de l’entorn quotidià» i «Relacions entre forces intermoleculars i propietats macroscòpiques de compostos moleculars».
 
-**Objectius.** Reconèixer i classificar isòmers de cadena, de posició, de funció, cis-trans i enantiòmers. Saber quina fórmula cal per distingir cada tipus. Explicar per què el doble enllaç impedeix la rotació i dona isòmers cis-trans. Identificar el carboni asimètric i relacionar la quiralitat amb l’activitat òptica. Relacionar les diferències d’estructura amb les de propietats.
+**Objectius.** Reconèixer i classificar isòmers de cadena, de posició, de funció, cis-trans i enantiòmers. Saber quina fórmula cal per distingir cada tipus. Explicar per què el doble enllaç impedeix la rotació i dona isòmers cis-trans. Identificar el carboni asimètric i relacionar la quiralitat amb l’activitat òptica. Relacionar les diferències d’estructura amb les de propietats. Relacionar la geometria amb la polaritat de la molècula, i la polaritat amb la temperatura d’ebullició.
 
 **Seqüència d’explicació (15–20 min).**
 
@@ -61,8 +62,9 @@ A Catalunya, la isomeria és un saber de la Química de 2n de Batxillerat; a la 
 3. C₂H₆O: etanol enfront de metoximetà. Isòmers de funció: un alcohol líquid i un èter gasós, amb 100 °C de diferència en l’ebullició. Amb «Destaca la diferència», veure on és l’oxigen.
 4. C₄H₁₀O o C₈H₁₀: isòmers de posició. Mateix esquelet i mateix grup en un altre lloc (butan-1-ol i butan-2-ol; o-, m- i p-xilè amb «Mostra tota la família»).
 5. C₄H₄O₄: àcid maleic (Z) i fumàric (E). La semidesenvolupada és igual (=) i la desenvolupada només canvia pels angles. Prémer «Gira l’enllaç C=C»: no gira. Comparar les propietats: 150 °C de diferència en fondre’s i només el maleic dona anhídrid en escalfar-lo, perquè els seus dos –COOH queden a prop.
-6. C₃H₆O₃: àcid làctic (S) i (R). Encendre «Destaca la diferència» per veure el C* i els seus quatre substituents diferents. Amb ⇄ els models giren com a imatge especular. «Superposa B sobre A»: no coincideixen, com les dues mans. Les propietats físiques són iguals tret de la desviació de la llum polaritzada.
-7. Tancar amb «Són isòmers?»: projectar unes quantes parelles i votar a mà alçada abans de comprovar-ho.
+6. C₂H₂Cl₂: (Z)- i (E)-1,2-dicloroetè amb «Polaritat». Els dos moments C–Cl se sumen en el cis (μ = 1,9 D) i s’anul·len en el trans (μ = 0). El cis, polar, bull a 60 °C, i el trans, apolar, a 48 °C: la geometria decideix la polaritat, i la polaritat, les forces entre molècules.
+7. C₃H₆O₃: àcid làctic (S) i (R). Encendre «Destaca la diferència» per veure el C* i els seus quatre substituents diferents. Amb ⇄ els models giren com a imatge especular. «Superposa B sobre A»: no coincideixen, com les dues mans. Les propietats físiques són iguals tret de la desviació de la llum polaritzada.
+8. Tancar amb «Són isòmers?»: projectar unes quantes parelles i votar a mà alçada abans de comprovar-ho.
 
 ### Química de 1r de Batxillerat: propietats i grup funcional
 
@@ -71,6 +73,8 @@ A Catalunya, la isomeria és un saber de la Química de 2n de Batxillerat; a la 
 **Sabers.** Bloc «Química orgànica»: «Identificació i comparació de propietats físiques i químiques generals dels compostos orgànics a partir de les estructures químiques dels seus grups funcionals: generalitats en les diferents sèries homòlogues i les seves aplicacions, en especial en contextos propers a l’alumnat i en situacions reals.» i «Utilització de les regles de la IUPAC per formular i anomenar correctament alguns compostos orgànics monofuncionals i polifuncionals (hidrocarburs, compostos oxigenats i compostos nitrogenats)».
 
 A 1r el visor serveix per practicar la formulació amb les tres fórmules alhora i per veure que la mateixa fórmula molecular pot donar substàncies molt diferents. Les parelles més útils són les de funció: etanol i metoximetà (C₂H₆O), propanal i propanona (C₃H₆O), àcid propanoic i etanoat de metil (C₃H₆O₂). En cadascuna, l’alumnat explica la diferència d’ebullició pels ponts d’hidrogen.
+
+Amb «Polaritat» es veu que una molècula amb enllaços polars pot ser apolar: en el (E)-1,2-dicloroetè els dos moments C–Cl s’anul·len (μ = 0). I que la polaritat no ho explica tot: a C₃H₆O la propanona és més polar (2,9 D) que el prop-2-en-1-ol (1,6 D), però bull a 56 °C enfront de 97 °C, perquè només l’alcohol forma ponts d’hidrogen.
 
 ## Concepcions alternatives que ajuda a corregir
 
@@ -84,6 +88,8 @@ A 1r el visor serveix per practicar la formulació amb les tres fórmules alhora
 | «Els enantiòmers tenen propietats diferents, com els altres isòmers» | Tenen les mateixes propietats físiques tret de la desviació de la llum polaritzada i l’encaix amb altres molècules quirals | Taules del làctic, l’alanina i la carvona (fan una olor diferent) |
 | «Els isòmers tenen propietats semblants perquè tenen els mateixos àtoms» | L’estructura mana: etanol líquid i metoximetà gas | Taula de C₂H₆O; cis i trans del maleic/fumàric |
 | «Un cicle i una cadena amb els mateixos àtoms no poden ser isòmers» | El but-1-è i el ciclobutà són C₄H₈ | Família C₄H₈ i parella 12 |
+| «Si una molècula té enllaços polars, és polar» | Els moments d’enllaç se sumen com a vectors i es poden anul·lar per la geometria | «Polaritat» en el (E)-1,2-dicloroetè: μ = 0 |
+| «Com més polar, més alta la temperatura d’ebullició» | També compten els ponts d’hidrogen i la mida de la molècula | «Polaritat» a C₃H₆O: propanona 2,9 D i 56 °C; prop-2-en-1-ol 1,6 D i 97 °C |
 
 ## Simplificacions que convé conèixer
 
@@ -94,6 +100,7 @@ A 1r el visor serveix per practicar la formulació amb les tres fórmules alhora
 5. **No tots els isòmers de cada fórmula.** C₄H₁₀O té 7 isòmers estructurals i el visor n’inclou 5; la barra ho diu («5 dels seus 7 isòmers»). El butan-2-ol és quiral, però a la seva família no es marca el C* per no barrejar dues idees.
 6. **Propietats de taules, arrodonides.** Provenen de taules de dades (CRC Handbook i PubChem). El sentit de la desviació de la llum polaritzada és el del compost pur.
 7. **Sense compostos meso.** L’àcid tartàric i els compostos amb dos C* queden per a una versió posterior.
+8. **Polaritat aproximada.** La direcció de les fletxes, el μ calculat (≈) i el color del model compacte surten d’un càlcul quàntic aproximat (GFN2-xTB) de la conformació que es veu: si es gira un enllaç, el dipol canvia. En alcohols i amines la fletxa és orientativa. El μ mesurat (fase gasosa; NSRDS-NBS 10 i stenutz.eu) és una mitjana de totes les conformacions.
 
 ## Fitxa d’activitats de l’alumnat
 

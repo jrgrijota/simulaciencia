@@ -2,7 +2,7 @@
 
 ## Quick reference
 
-“Isomers” is a viewer for comparing two molecules with the same molecular formula. Two windows, A and B, show each isomer in four aligned rows: the **3D model**, with the calculated geometry of the molecule, and the **condensed**, **displayed** and **skeletal** formulas. A central column says, row by row, whether that representation is the same (=) or different (≠) in A and B, so students can see which formula is needed to tell each type of isomerism apart. It includes 20 molecular formulas and 62 compounds: chain, position and functional group isomers, cis-trans isomers and enantiomers. Its main use is Bachillerato 2 Chemistry; in Bachillerato 1 it helps to relate properties to the functional group.
+“Isomers” is a viewer for comparing two molecules with the same molecular formula. Two windows, A and B, show each isomer in four aligned rows: the **3D model**, with the calculated geometry of the molecule, and the **condensed**, **displayed** and **skeletal** formulas. A central column says, row by row, whether that representation is the same (=) or different (≠) in A and B, so students can see which formula is needed to tell each type of isomerism apart. It includes 20 molecular formulas and 62 compounds: chain, position and functional group isomers, cis-trans isomers and enantiomers. The **Polarity** layer marks δ+ and δ− and draws the dipole moment of each isomer, to relate geometry to polarity and properties. Its main use is Bachillerato 2 Chemistry; in Bachillerato 1 it helps to relate properties to the functional group.
 
 | Item | Detail |
 | --- | --- |
@@ -34,13 +34,14 @@ The right-hand panel gives the type of isomerism with a short explanation, a tab
 - **Model**: ball and stick or space-filling.
 - **Show the difference**: marks, in all four rows, the group that changes place or, in enantiomers, the C*.
 - **Superimpose B on A**: places a transparent B on top of A. If they match atom by atom, it is the same molecule; if not, they are different compounds. In enantiomers, two substituents on C* are swapped.
+- **Polarity**: marks δ+ and δ− on polar bonds, draws each bond moment (white arrow) and the dipole moment of the molecule (yellow arrow), and adds μ to the table. The arrows point towards δ−, as is usual in chemistry; IUPAC defines it the other way round, from − to +. In the space-filling model the molecule is coloured: red δ−, blue δ+. μ is the value measured in the gas phase; if there is no measurement, the calculated value is shown with ≈. With μ = 0 you can see the bond moments cancelling out.
 - **Rotate the bond**: the bond marked in violet rotates. A single bond turns all the way round and the message says “Still the same molecule”; a double bond strains and does not rotate (“The double bond does not rotate: you would have to break it”). Another bond is chosen by tapping it on the model or with ↻.
 
 Hovering over an atom or a group highlights it in all four rows at once, and ⤢ enlarges any formula to full screen, with A and B side by side.
 
 **“Are they isomers?”** is the second mode. It offers 12 pairs, without names or formula, and students decide whether they are the same molecule, structural isomers, cis-trans isomers, enantiomers or not isomers. There are no points and no timer: it is meant for class discussion and for checking with “Superimpose”. There are deliberate traps: butane in another pose, 2-methylbutane drawn as a mirror image (it is still the same, because it has no C*) or two molecules with different formulas.
 
-**Class link.** The “Link” button copies an address that opens the viewer with the family, both isomers, the model, the highlighting, the superimposition and the chosen bond. It can also be typed by hand: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?modelo=compacto` or `?modo=reto`. Add `&lang=en` to open it in English.
+**Class link.** The “Link” button copies an address that opens the viewer with the family, both isomers, the model, the highlighting, the superimposition, polarity and the chosen bond. It can also be typed by hand: `?f=C4H4O4`, `?f=C2H6O&a=etol&b=dme`, `?f=C3H6O3&dif=1&sup=1`, `?f=C2H2Cl2&pol=1`, `?modelo=compacto` or `?modo=reto`. Add `&lang=en` to open it in English.
 
 ## Use in each year group
 
@@ -50,9 +51,9 @@ The curriculum content cited is that of the LOMLOE curriculum of the Community o
 
 *Ages 17–18 · 12th grade in the US · Year 13 in the UK*
 
-**Core content.** Block C, “Organic chemistry”: “Isomerism. Position, chain and functional group isomerism. Cis-trans isomerism. Representation of organic molecules”, “Molecular and displayed formulas of organic compounds. Different types of structural isomerism” and “Molecular models or 3D representation techniques for molecules. Spatial isomers of a compound and their properties”.
+**Core content.** Block C, “Organic chemistry”: “Isomerism. Position, chain and functional group isomerism. Cis-trans isomerism. Representation of organic molecules”, “Molecular and displayed formulas of organic compounds. Different types of structural isomerism” and “Molecular models or 3D representation techniques for molecules. Spatial isomers of a compound and their properties”. From block A, “Chemical bonding and the structure of matter”: “Polarity of the bond and of the molecule” and “Intermolecular forces based on the characteristics of the chemical bond and the geometry of molecules: hydrogen bonds, dispersion forces and permanent dipole forces”.
 
-**Objectives.** Recognise and classify chain, position, functional group, cis-trans isomers and enantiomers. Know which formula is needed to tell each type apart. Explain why the double bond prevents rotation and gives cis-trans isomers. Identify the asymmetric carbon and relate chirality to optical activity. Relate differences in structure to differences in properties.
+**Objectives.** Recognise and classify chain, position, functional group, cis-trans isomers and enantiomers. Know which formula is needed to tell each type apart. Explain why the double bond prevents rotation and gives cis-trans isomers. Identify the asymmetric carbon and relate chirality to optical activity. Relate differences in structure to differences in properties. Relate geometry to the polarity of the molecule, and polarity to boiling point.
 
 **Teaching sequence (15–20 min).**
 
@@ -61,16 +62,19 @@ The curriculum content cited is that of the LOMLOE curriculum of the Community o
 3. C₂H₆O: ethanol versus methoxymethane. Functional group isomers: a liquid alcohol and a gaseous ether, with 100 °C between their boiling points. With “Show the difference”, see where the oxygen is.
 4. C₄H₁₀O or C₈H₁₀: position isomers. The same skeleton and the same group in another place (butan-1-ol and butan-2-ol; o-, m- and p-xylene with “See the whole family”).
 5. C₄H₄O₄: maleic (Z) and fumaric (E) acids. The condensed formula is the same (=) and the displayed formula only changes in its angles. Press “Rotate the C=C bond”: it does not rotate. Compare the properties: their melting points differ by 150 °C, and only maleic acid gives an anhydride when heated, because its two –COOH groups are close together.
-6. C₃H₆O₃: (S)- and (R)-lactic acid. Turn on “Show the difference” to see the C* and its four different substituents. With ⇄ the models rotate as mirror images. “Superimpose B on A”: they do not match, like your two hands. The physical properties are the same except for the rotation of polarised light.
-7. Finish with “Are they isomers?”: project a few pairs and have a show of hands before checking.
+6. C₂H₂Cl₂: (Z)- and (E)-1,2-dichloroethene with “Polarity”. The two C–Cl moments add up in the cis isomer (μ = 1.9 D) and cancel out in the trans isomer (μ = 0). The polar cis isomer boils at 60 °C and the non-polar trans isomer at 48 °C: geometry decides polarity, and polarity decides the forces between molecules.
+7. C₃H₆O₃: (S)- and (R)-lactic acid. Turn on “Show the difference” to see the C* and its four different substituents. With ⇄ the models rotate as mirror images. “Superimpose B on A”: they do not match, like your two hands. The physical properties are the same except for the rotation of polarised light.
+8. Finish with “Are they isomers?”: project a few pairs and have a show of hands before checking.
 
 ### Bachillerato 1 Physics and Chemistry: properties and functional group
 
 *Ages 16–17 · 11th grade in the US · Year 12 in the UK*
 
-**Core content.** Block C, “Organic chemistry”: “General physical and chemical properties of organic compounds based on the chemical structures of their functional groups” and the study of the IUPAC rules for writing formulas and naming organic compounds.
+**Core content.** Block C, “Organic chemistry”: “General physical and chemical properties of organic compounds based on the chemical structures of their functional groups” and the study of the IUPAC rules for writing formulas and naming organic compounds. From block A: “The polarity of molecules. Intermolecular forces”.
 
 In Bachillerato 1 the viewer is useful for practising nomenclature with the three formulas at once and for seeing that the same molecular formula can give very different substances. The most useful pairs are functional group isomers: ethanol and methoxymethane (C₂H₆O), propanal and propanone (C₃H₆O), propanoic acid and methyl ethanoate (C₃H₆O₂). In each one, students explain the difference in boiling point by hydrogen bonding.
+
+With “Polarity” students see that a molecule with polar bonds can be non-polar: in (E)-1,2-dichloroethene the two C–Cl moments cancel out (μ = 0). They also see that polarity does not explain everything: in C₃H₆O, propanone is more polar (2.9 D) than prop-2-en-1-ol (1.6 D), but it boils at 56 °C against 97 °C, because only the alcohol forms hydrogen bonds.
 
 ## Misconceptions it helps to address
 
@@ -84,6 +88,8 @@ In Bachillerato 1 the viewer is useful for practising nomenclature with the thre
 | “Enantiomers have different properties, like other isomers” | They have the same physical properties except the rotation of polarised light and the way they fit other chiral molecules | Tables for lactic acid, alanine and carvone (they smell different) |
 | “Isomers have similar properties because they have the same atoms” | Structure is what matters: ethanol is a liquid and methoxymethane a gas | C₂H₆O table; cis and trans in maleic/fumaric acid |
 | “A ring and a chain with the same atoms cannot be isomers” | But-1-ene and cyclobutane are both C₄H₈ | C₄H₈ family and pair 12 |
+| “If a molecule has polar bonds, it is polar” | Bond moments add up as vectors and can cancel out because of the geometry | “Polarity” on (E)-1,2-dichloroethene: μ = 0 |
+| “The more polar, the higher the boiling point” | Hydrogen bonds and the size of the molecule also count | “Polarity” in C₃H₆O: propanone 2.9 D and 56 °C; prop-2-en-1-ol 1.6 D and 97 °C |
 
 ## Simplifications worth knowing
 
@@ -94,6 +100,7 @@ In Bachillerato 1 the viewer is useful for practising nomenclature with the thre
 5. **Not every isomer of each formula.** C₄H₁₀O has 7 structural isomers and the viewer includes 5; the bar says so (“5 of its 7 isomers”). Butan-2-ol is chiral, but its C* is not marked in its family so as not to mix two ideas.
 6. **Properties from tables, rounded.** They come from data tables (CRC Handbook and PubChem). The direction of rotation of polarised light is that of the pure compound.
 7. **No meso compounds.** Tartaric acid and compounds with two C* are left for a later version.
+8. **Approximate polarity.** The direction of the arrows, the calculated μ (≈) and the colour of the space-filling model come from an approximate quantum calculation (GFN2-xTB) of the conformation shown: if a bond is rotated, the dipole changes. In alcohols and amines the arrow is only a guide. The measured μ (gas phase; NSRDS-NBS 10 and stenutz.eu) is an average over all conformations.
 
 ## Student activity worksheet
 

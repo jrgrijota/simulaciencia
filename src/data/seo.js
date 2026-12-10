@@ -240,6 +240,20 @@ export const SIM_SEO = {
       guideDescription: 'How to teach electron configuration, Hund’s rule, the Pauli principle and filling order with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
     },
   },
+  'sim-orbitales': {
+    es: {
+      title: 'Visor de orbitales atómicos en 3D: s, p, d y f',
+      description: 'Visor de orbitales atómicos calculados con la ecuación de Schrödinger: isosuperficie con fase, densidad y puntos, nodos, cortes y probabilidad radial. Del 1s al 6f y átomos de H a Kr. Gratis.',
+      guideTitle: 'Orbitales atómicos: guía didáctica con simulación para Bachillerato',
+      guideDescription: 'Cómo enseñar el concepto de orbital, los números cuánticos y los nodos con un visor 3D: secuencia de clase e ideas previas del alumnado. En PDF y Word.',
+    },
+    en: {
+      title: 'Atomic Orbital Viewer in 3D: s, p, d and f Orbitals',
+      description: 'Free viewer of atomic orbitals calculated from the Schrödinger equation: isosurface with phase, density and points, nodes, cuts and radial probability. From 1s to 6f, atoms from H to Kr.',
+      guideTitle: 'Teaching Atomic Orbitals: Simulation Guide for Ages 16–18',
+      guideDescription: 'How to teach the orbital concept, quantum numbers and nodes with a 3D viewer: lesson sequence and common misconceptions. PDF and Word.',
+    },
+  },
   'sim-isomeros': {
     es: {
       title: 'Visor de isomería: isómeros en 3D y sus fórmulas',

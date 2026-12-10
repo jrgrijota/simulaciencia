@@ -318,6 +318,24 @@ const THUMBS = {
     <text x="178" y="130" ${MONO} font-size="12" fill="#0f172a">1s² 2s² 2p²</text>`;
   })(),
 
+  // Orbital 3d_z² con sus dos fases (lóbulos naranja, anillo azul), ejes y la
+  // gráfica de probabilidad radial al lado.
+  'sim-orbitales': `
+    <rect x="14" y="14" width="168" height="152" rx="10" fill="#0f1b26"/>
+    <line x1="98" y1="26" x2="98" y2="154" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="30" y1="104" x2="166" y2="76" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 4"/>
+    <ellipse cx="98" cy="90" rx="46" ry="15" fill="#3b82f6" stroke="#93c5fd" stroke-width="1.2"/>
+    <ellipse cx="98" cy="88" rx="22" ry="6" fill="#0f1b26"/>
+    <path d="M98 88C76 70 74 36 98 32C122 36 120 70 98 88Z" fill="#f97316" stroke="#fdba74" stroke-width="1.2"/>
+    <path d="M98 92C76 110 74 144 98 148C122 144 120 110 98 92Z" fill="#f97316" stroke="#fdba74" stroke-width="1.2"/>
+    <circle cx="90" cy="48" r="5" fill="#fed7aa" opacity=".8"/>
+    <rect x="196" y="30" width="110" height="96" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.6"/>
+    <path d="M206 114C222 114 226 50 246 46C266 44 276 104 298 112" fill="#fed7aa" stroke="#c2410c" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="246" y1="46" x2="246" y2="114" stroke="#c2410c" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <line x1="204" y1="114" x2="300" y2="114" stroke="#0f172a" stroke-width="1.4"/>
+    <text x="251" y="146" ${MONO} font-size="13" text-anchor="middle" fill="#0f172a">3d<tspan font-size="9" dy="3">z²</tspan></text>
+    <text x="251" y="166" ${MONO} font-size="11" text-anchor="middle" fill="#64748b">ψ &gt; 0 · ψ &lt; 0</text>`,
+
   // Dos isómeros de C4H10 frente a frente: cadena lineal y ramificada en fórmula
   // esquemática, con la fórmula molecular común en medio.
   'sim-isomeros': `
@@ -377,7 +395,7 @@ export function thumbSvgMarkup(simId) {
 // simulaciones que no tienen captura siguen con su esquema SVG.
 const PHOTOS = new Set([
   'sim-arquimedes', 'sim-atomo-real', 'sim-caida-libre', 'sim-cambios-estado', 'sim-cinematica', 'sim-circuitos',
-  'sim-configuracion-electronica', 'sim-densidad', 'sim-isomeros', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
+  'sim-configuracion-electronica', 'sim-densidad', 'sim-isomeros', 'sim-orbitales', 'sim-energia-mecanica', 'sim-enlaces-quimicos', 'sim-espectros', 'sim-gases', 'sim-modelos', 'sim-ondas', 'sim-orbitas',
   'sim-velocidad-reaccion', 'sim-practica-boyle', 'sim-practica-densidad', 'sim-practica-gay-lussac', 'sim-practica-hooke',
 ]);
 

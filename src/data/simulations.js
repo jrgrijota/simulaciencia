@@ -266,6 +266,37 @@ export const simulations = [
     },
   },
   {
+    id: 'sim-orbitales',
+    title: 'Orbitales atómicos',
+    description:
+      'Visor de orbitales calculados, no dibujados: isosuperficie con la fase, densidad o puntos sorteados con |ψ|², cortes con nodos y gráficas radiales. Del 1s al 6f y los átomos de H a Kr.',
+    tags: ['Química', 'Bachillerato'],
+    url: 'https://jrgrijota.github.io/simulacion-orbitales/',
+    responsive: true,
+    params: ['vista', 'nivel', 'n', 'l', 'k', 'Z', 'rep', 'p', 'exp', 'fase', 'ejes', 'nodos', 'fondo', 'corte', 'plano', 'cs', 'curvas', 'yaw', 'pitch', 'zoom', 'el', 'sub', 'ka', 'zef', 'esc', 'acum'],
+    courses: ['1BACH', '2BACH'],
+    en: {
+      title: 'Atomic Orbitals',
+      description:
+        'A viewer of orbitals that are calculated, not drawn: isosurface with phase, density or points sampled from |ψ|², cuts showing nodes and radial plots. From 1s to 6f, and atoms from H to Kr.',
+    },
+    ca: {
+      title: 'Orbitals atòmics',
+      description:
+        'Visor d’orbitals calculats, no dibuixats: isosuperfície amb la fase, densitat o punts sortejats amb |ψ|², talls amb els nodes i gràfiques radials. De l’1s al 6f i els àtoms d’H a Kr.',
+    },
+    eu: {
+      title: 'Orbital atomikoak',
+      description:
+        'Kalkulatutako orbitalen ikustailea, ez marraztuak: isogainazala fasearekin, dentsitatea edo |ψ|²-rekin zozketatutako puntuak, nodoak erakusten dituzten ebakidurak eta grafiko erradialak. 1s-tik 6f-ra, eta H-tik Kr-ra bitarteko atomoak.',
+    },
+    gl: {
+      title: 'Orbitais atómicos',
+      description:
+        'Visor de orbitais calculados, non debuxados: isosuperficie coa fase, densidade ou puntos sorteados con |ψ|², cortes cos nós e gráficas radiais. Do 1s ao 6f e os átomos de H a Kr.',
+    },
+  },
+  {
     id: 'sim-isomeros',
     title: 'Isómeros',
     description:
@@ -737,7 +768,7 @@ export const TOPICS = [
   {
     id: 'atomo',
     label: { es: 'El átomo', en: 'The atom', ca: "L'àtom", eu: 'Atomoa', gl: 'O átomo' },
-    sims: ['sim-modelos', 'sim-atomo-real', 'sim-configuracion-electronica', 'sim-espectros'],
+    sims: ['sim-modelos', 'sim-atomo-real', 'sim-configuracion-electronica', 'sim-orbitales', 'sim-espectros'],
   },
   {
     id: 'reacciones',

@@ -254,12 +254,32 @@ export const SIM_SEO = {
       guideDescription: 'How to teach electron configuration, Hund’s rule, the Pauli principle and filling order with a free simulation: lesson sequence and common misconceptions. PDF and Word.',
     },
   },
+  'sim-orbitales': {
+    es: {
+      title: 'Visor de orbitales atómicos en 3D: s, p, d y f',
+      description: 'Visor de orbitales atómicos calculados con la ecuación de Schrödinger: isosuperficie con fase, densidad y puntos, nodos, cortes y probabilidad radial. Del 1s al 6f y átomos de H a Kr. Gratis.',
+      guideTitle: 'Orbitales atómicos: guía didáctica con simulación para Bachillerato',
+      guideDescription: 'Cómo enseñar el concepto de orbital, los números cuánticos y los nodos con un visor 3D: secuencia de clase e ideas previas del alumnado. En PDF y Word.',
+    },
+    en: {
+      title: 'Atomic Orbital Viewer in 3D: s, p, d and f Orbitals',
+      description: 'Free viewer of atomic orbitals calculated from the Schrödinger equation: isosurface with phase, density and points, nodes, cuts and radial probability. From 1s to 6f, atoms from H to Kr.',
+      guideTitle: 'Teaching Atomic Orbitals: Simulation Guide for Ages 16–18',
+      guideDescription: 'How to teach the orbital concept, quantum numbers and nodes with a 3D viewer: lesson sequence and common misconceptions. PDF and Word.',
+    },
+  },
   'sim-isomeros': {
     es: {
       title: 'Visor de isomería: isómeros en 3D y sus fórmulas',
       description: 'Visor de isomería para Bachillerato: compara dos isómeros con su modelo 3D y sus fórmulas semidesarrollada, desarrollada y esquemática. Cadena, posición, función, cis-trans y enantiómeros. Gratis.',
       guideTitle: 'Isomería: guía didáctica con simulación para Bachillerato',
       guideDescription: 'Cómo enseñar la isomería estructural y la estereoisomería (cis-trans y enantiómeros) con un visor 3D: secuencia de clase e ideas previas. En PDF y Word.',
+    },
+    en: {
+      title: 'Isomerism Viewer: 3D Isomers and Their Formulas',
+      description: 'Free isomerism viewer: compare two isomers with their 3D model and their condensed, displayed and skeletal formulas. Chain, position, functional group, cis-trans and enantiomers. Ages 16–18.',
+      guideTitle: 'Teaching Isomerism: Simulation Guide for Ages 16–18',
+      guideDescription: 'How to teach structural isomerism and stereoisomerism (cis-trans and enantiomers) with a 3D viewer: lesson sequence and common misconceptions. PDF and Word.',
     },
   },
   'sim-caida-libre': {

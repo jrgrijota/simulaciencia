@@ -1,5 +1,5 @@
 import { navigateToCatalog, buildShareUrl } from '../router.js';
-import { guidePath, guionPath, simPath, absoluteUrl, coursePath, topicPath, PAGE_PATHS } from '../paths.js';
+import { guidePath, guionPath, simPath, absoluteUrl, coursePath, topicPath, pagePath } from '../paths.js';
 import { PLATFORMS } from '../data/platforms.js';
 import { trackEvent } from '../analytics.js';
 import { guideLangFor, guideLabel, hasGuion, loadGuide } from '../data/guides.js';
@@ -52,9 +52,9 @@ function buildEmbedCode(sim) {
         '<a href="{}">SimulaCiencia</a> webguneko simulazioa, irakaslearen gidarekin eta jarduera-fitxarekin.',
         'Simulación de <a href="{}">SimulaCiencia</a>, con guía docente e ficha de actividades.',
       ).replace('{}', page);
-  // En español, una línea más que lleva a la página de ayuda: quien ve la simulación
-  // insertada en el aula virtual de otro docente descubre que puede hacer lo mismo.
-  const more = lang === 'es' ? ` <a href="${absoluteUrl(PAGE_PATHS.insertar)}">Insértala en tu aula virtual</a>.` : '';
+  // Una línea más que lleva a la página de ayuda: quien ve la simulación insertada
+  // en el aula virtual de otro docente descubre que puede hacer lo mismo.
+  const more = ` <a href="${absoluteUrl(pagePath('insertar', lang))}">${L('Insértala en tu aula virtual', 'Embed it in your virtual classroom', 'Insereix-la a la teva aula virtual', 'Txertatu zure ikasgela birtualean', 'Insírea na túa aula virtual')}</a>.`;
   return `<iframe\n  src="${url}"\n  title="${simTitle(sim, lang)}"\n  width="100%"\n  height="600"\n  frameborder="0"\n  allowfullscreen\n></iframe>\n<p style="font-size:14px">${credit}${more}</p>`;
 }
 
@@ -104,7 +104,7 @@ function createModal(sim, view) {
   const shareUrl = withSimParams(sim, buildShareUrl(sim.id));
   const embedCode = buildEmbedCode(sim);
   const lang = getLang();
-  const helpPath = PAGE_PATHS.insertar;
+  const helpPath = pagePath('insertar', lang);
 
   const title =
     view === 'embed'
@@ -145,7 +145,7 @@ function createModal(sim, view) {
       ${PLATFORMS.map((p, i) => platformPanel(p, shareUrl, embedCode, i === 0)).join('')}
       <div class="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-[#e2e8f0] px-5 py-3 text-xs text-[#64748b]">
         <span>${L('Funciona en el ordenador, la pizarra digital y el móvil, y se actualiza sola.', 'Works on computers, interactive whiteboards and phones, and updates itself.', 'Funciona a l’ordinador, la pissarra digital i el mòbil, i s’actualitza sola.', 'Ordenagailuan, arbel digitalean eta mugikorrean dabil, eta bere kabuz eguneratzen da.', 'Funciona no ordenador, no encerado dixital e no móbil, e actualízase soa.')}</span>
-        <a href="${helpPath}" data-route${lang !== 'es' ? ' hreflang="es"' : ''} class="font-semibold text-[#0369a1] underline hover:text-[#075985]">${L('Más ayuda paso a paso', 'Step-by-step help (in Spanish)', 'Més ajuda pas a pas (en castellà)', 'Laguntza gehiago (gaztelaniaz)', 'Máis axuda paso a paso (en castelán)')}</a>
+        <a href="${helpPath}" data-route class="font-semibold text-[#0369a1] underline hover:text-[#075985]">${L('Más ayuda paso a paso', 'Step-by-step help', 'Més ajuda pas a pas', 'Laguntza gehiago urratsez urrats', 'Máis axuda paso a paso')}</a>
       </div>`;
 
   const el = document.createElement('div');

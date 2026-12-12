@@ -8,8 +8,8 @@
 //   /fichas/<nombre>/          => Ficha de actividades del alumnado de una simulación
 //   /sobre-el-proyecto/        => Página "Sobre el proyecto"
 //   /aviso-legal/              => Aviso legal y privacidad
-//   /insertar-en-tu-aula/      => Cómo insertar las simulaciones en Moodle, Google Sites, una web… (por ahora, solo en español)
-//   /recursos/                 => Recursos recomendados: enlaces externos útiles para el profesorado (por ahora, solo en español)
+//   /insertar-en-tu-aula/      => Cómo insertar las simulaciones en Moodle, Google Sites, una web…
+//   /recursos/                 => Recursos recomendados: enlaces externos útiles para el profesorado
 //   /novedades/                => Novedades (selección de lo nuevo; canal RSS en /novedades.xml)
 //   /cursos/<curso>/           => Simulaciones y prácticas de un curso (2-eso, 1-bachillerato…)
 //   /temas/<tema>/             => Simulaciones y prácticas de un bloque temático
@@ -23,6 +23,8 @@
 //   /en/worksheets/<nombre>/   /ca/fitxes/<nombre>/       /eu/fitxak/<nombre>/        /gl/fichas/<nombre>/      => Ficha de actividades
 //   /en/lab-sheets/<nombre>/   /ca/guions/<nombre>/       /eu/gidoiak/<nombre>/       /gl/guions/<nombre>/      => Guion de una práctica
 //   /en/about/                 /ca/sobre-el-projecte/     /eu/proiektuari-buruz/      /gl/sobre-o-proxecto/     => Sobre el proyecto
+//   /en/resources/             /ca/recursos/              /eu/baliabideak/            /gl/recursos/             => Recursos recomendados
+//   /en/embed/                 /ca/inserir/               /eu/txertatu/               /gl/inserir/              => Insertar en tu aula
 //   /en/year-groups/<curso>/   /ca/cursos/<curso>/        /eu/mailak/<curso>/         /gl/cursos/<curso>/       => Por curso
 //   /en/topics/<tema>/         /ca/temes/<tema>/          /eu/gaiak/<tema>/           /gl/temas/<tema>/         => Por tema
 // (el nombre del curso y del tema va traducido: COURSE_SLUGS y TOPIC_SLUGS)
@@ -104,10 +106,10 @@ const bySlug = (slugs, lang, value) => Object.keys(slugs).find((id) => slugs[id]
 export const PAGE_PATHS = { about: '/sobre-el-proyecto/', news: '/novedades/', legal: '/aviso-legal/', insertar: '/insertar-en-tu-aula/', recursos: '/recursos/' };
 const PAGES = {
   es: PAGE_PATHS,
-  en: { about: '/en/about/', news: '/en/news/' },
-  ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/' },
-  eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/' },
-  gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/' },
+  en: { about: '/en/about/', news: '/en/news/', recursos: '/en/resources/', insertar: '/en/embed/' },
+  ca: { about: '/ca/sobre-el-projecte/', news: '/ca/novetats/', recursos: '/ca/recursos/', insertar: '/ca/inserir/' },
+  eu: { about: '/eu/proiektuari-buruz/', news: '/eu/berriak/', recursos: '/eu/baliabideak/', insertar: '/eu/txertatu/' },
+  gl: { about: '/gl/sobre-o-proxecto/', news: '/gl/novidades/', recursos: '/gl/recursos/', insertar: '/gl/inserir/' },
 };
 
 // Páginas fijas de un idioma (para el sitemap y las páginas pregeneradas).

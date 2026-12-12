@@ -54,9 +54,17 @@ const ABOUT_DESCRIPTION = {
 };
 const EMBED_DESCRIPTION = {
   es: 'Inserta gratis las simulaciones de Física y Química de SimulaCiencia en tu Moodle, Google Sites, web o blog, paso a paso. Y cómo compartirlas en Classroom y Teams.',
+  en: 'Embed the free SimulaCiencia Physics and Chemistry simulations in your Moodle, Google Sites, website or blog, step by step. And how to share them in Classroom and Teams.',
+  ca: 'Insereix gratis les simulacions de Física i Química de SimulaCiencia al teu Moodle, Google Sites, web o blog, pas a pas. I com compartir-les a Classroom i Teams.',
+  eu: 'Txertatu doan SimulaCienciaren Fisika eta Kimikako simulazioak zure Moodle, Google Sites, webgune edo blogean, urratsez urrats. Eta nola partekatu Classroom eta Teams-en.',
+  gl: 'Insire de balde as simulacións de Física e Química de SimulaCiencia no teu Moodle, Google Sites, web ou blog, paso a paso. E como compartilas en Classroom e Teams.',
 };
 const RESOURCES_DESCRIPTION = {
   es: 'Recursos recomendados para el profesorado de Física y Química de ESO y Bachillerato: simulaciones, apuntes, problemas resueltos, vídeos y comunidad docente.',
+  en: 'Recommended resources for secondary Physics and Chemistry teachers: simulations, notes, worked problems, videos and teaching communities.',
+  ca: 'Recursos recomanats per al professorat de Física i Química d’ESO i Batxillerat: simulacions, apunts, problemes resolts, vídeos i comunitat docent.',
+  eu: 'DBHko eta Batxilergoko Fisika eta Kimikako irakasleentzako baliabide gomendatuak: simulazioak, apunteak, ariketa ebatziak, bideoak eta irakasle-komunitatea.',
+  gl: 'Recursos recomendados para o profesorado de Física e Química de ESO e Bacharelato: simulacións, apuntamentos, problemas resoltos, vídeos e comunidade docente.',
 };
 const NEWS_DESCRIPTION = {
   es: 'Novedades de SimulaCiencia: simulaciones y prácticas de laboratorio nuevas, guías y fichas para el aula y mejoras de las simulaciones de Física y Química.',
@@ -220,8 +228,8 @@ function withBreadcrumb(data, lang, trail) {
 const PAGES = {
   about: { es: `Quién hace SimulaCiencia y por qué · Sobre el proyecto`, en: `Who makes SimulaCiencia and why · About the project`, ca: `Sobre el projecte · ${SITE}`, eu: `Proiektuari buruz · ${SITE}`, gl: `Sobre o proxecto · ${SITE}` },
   legal: { es: `Aviso legal y privacidad · ${SITE}` },
-  insertar: { es: `Cómo insertar las simulaciones en Moodle, Google Sites o tu web · ${SITE}` },
-  recursos: { es: `Recursos recomendados para Física y Química · ${SITE}` },
+  insertar: { es: `Cómo insertar las simulaciones en Moodle, Google Sites o tu web · ${SITE}`, en: `How to embed the simulations in Moodle, Google Sites or your website · ${SITE}`, ca: `Com inserir les simulacions a Moodle, Google Sites o la teva web · ${SITE}`, eu: `Nola txertatu simulazioak Moodle, Google Sites edo zure webgunean · ${SITE}`, gl: `Como inserir as simulacións en Moodle, Google Sites ou a túa web · ${SITE}` },
+  recursos: { es: `Recursos recomendados para Física y Química · ${SITE}`, en: `Recommended resources for Physics and Chemistry · ${SITE}`, ca: `Recursos recomanats per a Física i Química · ${SITE}`, eu: `Fisika eta Kimikarako baliabide gomendatuak · ${SITE}`, gl: `Recursos recomendados para Física e Química · ${SITE}` },
   news: { es: `Novedades · ${SITE}`, en: `What’s new · ${SITE}`, ca: `Novetats · ${SITE}`, eu: `Berriak · ${SITE}`, gl: `Novidades · ${SITE}` },
 };
 

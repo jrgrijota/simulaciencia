@@ -4,7 +4,7 @@
 // En móviles estrechos solo queda el logo (sin el nombre); si hay botón propio, además
 // se oculta «Escríbeme» (la guía ya lo ofrece en su tarjeta del final).
 // El laboratorio tiene su propia barra de herramientas.
-import { pagePath, homePath, PAGE_PATHS } from '../paths.js';
+import { pagePath, homePath } from '../paths.js';
 import { getLang, L } from '../i18n.js';
 import { langSwitchMarkup } from './lang-switch.js';
 import { contactHeaderButton } from './contact.js';
@@ -27,7 +27,7 @@ export function siteHeaderMarkup({ current = null, extra = '' } = {}) {
             <i data-lucide="newspaper" class="h-4 w-4 sm:hidden"></i>
             <span>${L('Novedades', 'What’s new', 'Novetats', 'Berriak', 'Novidades')}</span>
           </a>
-          <a href="${PAGE_PATHS.recursos}" data-route${lang !== 'es' ? ' hreflang="es"' : ''}${current === 'recursos' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'recursos' ? ' text-[#0369a1]' : ''}">
+          <a href="${pagePath('recursos', lang)}" data-route${current === 'recursos' ? ' aria-current="page"' : ''} class="${NAV_LINK}${current === 'recursos' ? ' text-[#0369a1]' : ''}">
             <i data-lucide="library" class="h-4 w-4 sm:hidden"></i>
             <span>${L('Recursos', 'Resources', 'Recursos', 'Baliabideak', 'Recursos')}</span>
           </a>
